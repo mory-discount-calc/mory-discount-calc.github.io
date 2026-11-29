@@ -1,6 +1,6 @@
 /* حاسبة الخصم — service worker
    Bump CACHE when index.html changes. */
-const CACHE = 'calc-v8';
+const CACHE = 'calc-v9';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './9-khasmy-192.png', './10-khasmy-512.png', './7-khasmy-apple-180.png'];
 
 self.addEventListener('install', (event) => {
@@ -20,6 +20,7 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const request = event.request;
   if (request.method !== 'GET') return;
+  if (new URL(request.url).pathname.indexOf('/raha/') === 0) return;
 
   // Pages: network first, so a new version shows up; cache is the offline fallback.
   if (request.mode === 'navigate') {
