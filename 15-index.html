@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efec">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="حاسبة الخصم">
+<title>حاسبة الخصم</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('calc-theme'); } catch (e) {}
+    var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  })();
+</script>
+<style>
+  :root {
+    --sand: #f4efec;
+    --page: #ffffff;
+    --ink: #251f21;
+    --ink-2: #585254;
+    --teal: #73a89a;
+    --hairline: #eae9ea;
+  }
+  :root[data-theme="dark"] {
+    --sand: #221c1f;
+    --page: #171315;
+    --ink: #f2ece9;
+    --ink-2: #b0a7aa;
+    --teal: #8ec4b5;
+    --hairline: #3a3236;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--page);
+    color: var(--ink);
+    font-family: -apple-system, "SF Arabic", "Noto Naskh Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+    font-size: 14px;
+    line-height: 24px;
+    padding: calc(16px + env(safe-area-inset-top)) 24px calc(32px + env(safe-area-inset-bottom));
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  .theme {
+    display: inline-flex;
+    gap: 4px;
+    padding: 4px;
+    border: 1px solid var(--hairline);
+    border-radius: 999px;
+    margin-bottom: 24px;
+  }
+  .theme button {
+    font: inherit;
+    min-height: 36px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink-2);
+    cursor: pointer;
+  }
+  .theme button[aria-pressed="true"] { background: var(--teal); color: #fff; font-weight: 600; }
+  h1 {
+    font-size: 28px;
+    line-height: 1.15;
+    font-weight: 400;
+    margin: 0 0 8px;
+    letter-spacing: -0.01em;
+  }
+  .fact { color: var(--teal); font-weight: 600; margin: 0 0 20px; }
+  .intro { margin: 0 0 40px; }
+  .section-label { color: var(--ink-2); margin: 0 0 16px; }
+  .field { margin-bottom: 20px; }
+  .field label { display: block; color: var(--ink-2); margin-bottom: 8px; }
+  .field input {
+    width: 100%;
+    font: inherit;
+    font-size: 18px;
+    padding: 10px 12px;
+    border: 1px solid var(--hairline);
+    border-radius: 4px;
+    background: var(--page);
+    color: var(--ink);
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  .field input:focus { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .chips-label { color: var(--ink-2); margin: 0 0 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px; }
+  .chip {
+    font: inherit;
+    min-height: 44px;
+    min-width: 64px;
+    padding: 8px 14px;
+    border: 1px solid var(--hairline);
+    border-radius: 4px;
+    background: var(--page);
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .chip[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+  .result, .empty { border-radius: 24px; background: var(--sand); padding: 24px; }
+  .empty { color: var(--ink-2); }
+  .line { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+  .line + .line { margin-top: 16px; }
+  .label { color: var(--ink-2); }
+  .final {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: var(--teal);
+    font-variant-numeric: tabular-nums;
+  }
+  .final .cur { font-size: 16px; }
+  .value { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .quiet .value { color: var(--ink-2); font-weight: 400; }
+  .closing { color: var(--ink-2); margin: 40px 0 0; }
+  @media (min-width: 768px) { .final { font-size: 48px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="theme" role="group" aria-label="وضع العرض">
+    <button type="button" id="theme-light" aria-pressed="true">نهاري</button>
+    <button type="button" id="theme-dark" aria-pressed="false">ليلي</button>
+  </div>
+
+  <h1>سعرك بعد الخصم</h1>
+  <p class="fact">الجنيه المصري</p>
+  <p class="intro">اكتب سعر الحاجة ونسبة الخصم اللي في المحل، ويطلع لك مبلغ الخصم والسعر اللي هتدفعه على طول.</p>
+
+  <p class="section-label">الأسعار</p>
+  <div class="field">
+    <label for="price">السعر قبل الخصم (جنيه)</label>
+    <input id="price" type="text" inputmode="decimal" autocomplete="off" placeholder="1000" dir="ltr">
+  </div>
+  <div class="field">
+    <label for="discount">نسبة الخصم (%)</label>
+    <input id="discount" type="text" inputmode="decimal" autocomplete="off" placeholder="30" dir="ltr">
+  </div>
+  <p class="chips-label">خصومات شائعة</p>
+  <div class="chips" id="chips"></div>
+
+  <div id="out" aria-live="polite">
+    <div class="empty">الحساب هيظهر هنا أول ما تكتب السعر ونسبة الخصم.</div>
+  </div>
+
+  <p class="closing">الحساب بيتم على جهازك، ومفيش أي حاجة بتتبعت. التقريب لأقرب قرش.</p>
+</div>
+<script>
+  var priceEl = document.getElementById('price');
+  var discountEl = document.getElementById('discount');
+  var out = document.getElementById('out');
+  var chips = document.getElementById('chips');
+  var lightBtn = document.getElementById('theme-light');
+  var darkBtn = document.getElementById('theme-dark');
+  var QUICK = [10, 20, 25, 30, 50];
+
+  function applyTheme(mode) {
+    document.documentElement.setAttribute('data-theme', mode);
+    lightBtn.setAttribute('aria-pressed', mode === 'dark' ? 'false' : 'true');
+    darkBtn.setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false');
+    try { localStorage.setItem('calc-theme', mode); } catch (e) {}
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', mode === 'dark' ? '#171315' : '#f4efec');
+  }
+
+  function toLatin(raw) {
+    var arabic = '٠١٢٣٤٥٦٧٨٩', persian = '۰۱۲۳۴۵۶۷۸۹', res = '';
+    for (var i = 0; i < raw.length; i++) {
+      var ch = raw[i];
+      var a = arabic.indexOf(ch), p = persian.indexOf(ch);
+      if (a >= 0) res += String(a);
+      else if (p >= 0) res += String(p);
+      else if (ch === '٫') res += '.';
+      else res += ch;
+    }
+    return res;
+  }
+
+  function parseNumber(raw) {
+    var cleaned = toLatin(raw).replace(/[\s,٬]/g, '').replace(/[^\d.]/g, '');
+    if (!cleaned || cleaned === '.') return null;
+    var n = Number(cleaned);
+    return isFinite(n) ? n : null;
+  }
+
+  function money(n) {
+    var r = Math.round(n * 100) / 100;
+    var s = (Math.abs(r - Math.round(r)) < 1e-9) ? String(Math.round(r)) : r.toFixed(2);
+    var parts = s.split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return parts.join('.');
+  }
+
+  function render() {
+    var price = parseNumber(priceEl.value);
+    var discount = parseNumber(discountEl.value);
+    var priceOk = price !== null && price > 0;
+    var discountOk = discount !== null && discount >= 0 && discount <= 100;
+
+    if (priceOk && discountOk) {
+      var finalPrice = Math.round(price * (100 - discount)) / 100;
+      var saved = Math.round((price - finalPrice) * 100) / 100;
+      out.innerHTML =
+        '<div class="result">' +
+          '<div class="line"><span class="label">السعر بعد الخصم</span>' +
+            '<span class="final">' + money(finalPrice) + ' <span class="cur">ج.م</span></span></div>' +
+          '<div class="line"><span class="label">مبلغ الخصم</span>' +
+            '<span class="value">' + money(saved) + ' ج.م</span></div>' +
+          '<div class="line quiet"><span class="label">السعر الأصلي</span>' +
+            '<span class="value">' + money(price) + ' ج.م</span></div>' +
+        '</div>';
+    } else if (discount !== null && discount > 100) {
+      out.innerHTML = '<div class="empty">نسبة الخصم مش بتعدي 100%. راجع الرقم.</div>';
+    } else {
+      out.innerHTML = '<div class="empty">الحساب هيظهر هنا أول ما تكتب السعر ونسبة الخصم.</div>';
+    }
+
+    var current = discountEl.value.trim();
+    for (var i = 0; i < chips.children.length; i++) {
+      chips.children[i].setAttribute('aria-pressed', chips.children[i].dataset.value === current ? 'true' : 'false');
+    }
+  }
+
+  QUICK.forEach(function (n) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip';
+    b.textContent = n + '%';
+    b.dataset.value = String(n);
+    b.setAttribute('aria-pressed', 'false');
+    b.addEventListener('click', function () {
+      discountEl.value = String(n);
+      render();
+    });
+    chips.appendChild(b);
+  });
+
+  lightBtn.addEventListener('click', function () { applyTheme('light'); });
+  darkBtn.addEventListener('click', function () { applyTheme('dark'); });
+  priceEl.addEventListener('input', render);
+  discountEl.addEventListener('input', render);
+
+  applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  render();
+</script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('./sw.js').catch(function () {});
+    });
+  }
+</script>
+</body>
+</html>
