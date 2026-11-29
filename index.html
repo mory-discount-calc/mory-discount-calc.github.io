@@ -17,6 +17,10 @@
     try { saved = localStorage.getItem('calc-theme'); } catch (e) {}
     var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
     document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var lang = 'ar';
+    try { if (localStorage.getItem('calc-lang') === 'en') lang = 'en'; } catch (e) {}
+    document.documentElement.setAttribute('lang', lang);
+    document.documentElement.setAttribute('dir', lang === 'en' ? 'ltr' : 'rtl');
   })();
 </script>
 <style>
@@ -47,13 +51,13 @@
     padding: calc(16px + env(safe-area-inset-top)) 24px calc(32px + env(safe-area-inset-bottom));
   }
   .wrap { max-width: 640px; margin: 0 auto; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
   .theme {
     display: inline-flex;
     gap: 4px;
     padding: 4px;
     border: 1px solid var(--hairline);
     border-radius: 999px;
-    margin-bottom: 24px;
   }
   .theme button {
     font: inherit;
@@ -90,6 +94,8 @@
     text-align: right;
     font-variant-numeric: tabular-nums;
   }
+  html[dir="ltr"] .field input { text-align: left; }
+  html[dir="ltr"] body { font-family: -apple-system, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
   .field input:focus { outline: 2px solid var(--ink); outline-offset: 2px; }
   .chips-label { color: var(--ink-2); margin: 0 0 12px; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px; }
@@ -126,32 +132,38 @@
 </head>
 <body>
 <div class="wrap">
-  <div class="theme" role="group" aria-label="وضع العرض">
-    <button type="button" id="theme-light" aria-pressed="true">نهاري</button>
-    <button type="button" id="theme-dark" aria-pressed="false">ليلي</button>
+  <div class="bar">
+    <div class="theme" id="theme-group" role="group" aria-label="وضع العرض">
+      <button type="button" id="theme-light" aria-pressed="true">نهاري</button>
+      <button type="button" id="theme-dark" aria-pressed="false">ليلي</button>
+    </div>
+    <div class="theme" id="lang-group" role="group" aria-label="اللغة">
+      <button type="button" id="lang-ar" aria-pressed="true">العربية</button>
+      <button type="button" id="lang-en" aria-pressed="false">English</button>
+    </div>
   </div>
 
-  <h1>سعرك بعد الخصم</h1>
-  <p class="fact">الجنيه المصري</p>
-  <p class="intro">اكتب سعر الحاجة ونسبة الخصم اللي في المحل، ويطلع لك مبلغ الخصم والسعر اللي هتدفعه على طول.</p>
+  <h1 data-i="title">سعرك بعد الخصم</h1>
+  <p class="fact" data-i="fact">الجنيه المصري</p>
+  <p class="intro" data-i="intro">اكتب سعر الحاجة ونسبة الخصم اللي في المحل، ويطلع لك مبلغ الخصم والسعر اللي هتدفعه على طول.</p>
 
-  <p class="section-label">الأسعار</p>
+  <p class="section-label" data-i="section">الأسعار</p>
   <div class="field">
-    <label for="price">السعر قبل الخصم (جنيه)</label>
+    <label for="price" data-i="price">السعر قبل الخصم (جنيه)</label>
     <input id="price" type="text" inputmode="decimal" autocomplete="off" placeholder="1000" dir="ltr">
   </div>
   <div class="field">
-    <label for="discount">نسبة الخصم (%)</label>
+    <label for="discount" data-i="discount">نسبة الخصم (%)</label>
     <input id="discount" type="text" inputmode="decimal" autocomplete="off" placeholder="30" dir="ltr">
   </div>
-  <p class="chips-label">خصومات شائعة</p>
+  <p class="chips-label" data-i="chips">خصومات شائعة</p>
   <div class="chips" id="chips"></div>
 
   <div id="out" aria-live="polite">
     <div class="empty">الحساب هيظهر هنا أول ما تكتب السعر ونسبة الخصم.</div>
   </div>
 
-  <p class="closing">تطوير عمرو مصطفي</p>
+  <p class="closing" data-i="closing">تطوير عمرو مصطفي</p>
 </div>
 <script>
   var priceEl = document.getElementById('price');
@@ -161,6 +173,52 @@
   var lightBtn = document.getElementById('theme-light');
   var darkBtn = document.getElementById('theme-dark');
   var QUICK = [10, 20, 25, 30, 50];
+  var arBtn = document.getElementById('lang-ar');
+  var enBtn = document.getElementById('lang-en');
+  var LANG = document.documentElement.getAttribute('lang') === 'en' ? 'en' : 'ar';
+  var T = {
+    ar: {
+      doctitle: 'حاسبة الخصم', title: 'سعرك بعد الخصم', fact: 'الجنيه المصري',
+      intro: 'اكتب سعر الحاجة ونسبة الخصم اللي في المحل، ويطلع لك مبلغ الخصم والسعر اللي هتدفعه على طول.',
+      section: 'الأسعار', price: 'السعر قبل الخصم (جنيه)', discount: 'نسبة الخصم (%)',
+      chips: 'خصومات شائعة', closing: 'تطوير عمرو مصطفي',
+      light: 'نهاري', dark: 'ليلي', themeAria: 'وضع العرض', langAria: 'اللغة',
+      empty: 'الحساب هيظهر هنا أول ما تكتب السعر ونسبة الخصم.',
+      over: 'نسبة الخصم مش بتعدي 100%. راجع الرقم.',
+      after: 'السعر بعد الخصم', saved: 'مبلغ الخصم', orig: 'السعر الأصلي', cur: 'ج.م'
+    },
+    en: {
+      doctitle: 'Discount Calculator', title: 'Your price after discount', fact: 'Egyptian pound',
+      intro: 'Enter the item price and the discount from the shop, and you get the discount amount and the price you will pay right away.',
+      section: 'Prices', price: 'Price before discount (EGP)', discount: 'Discount (%)',
+      chips: 'Common discounts', closing: 'Developed by Amr Mostafa',
+      light: 'Light', dark: 'Dark', themeAria: 'Display mode', langAria: 'Language',
+      empty: 'Your result will show up here once you enter the price and the discount.',
+      over: 'The discount cannot be more than 100%. Check the number.',
+      after: 'Price after discount', saved: 'Discount amount', orig: 'Original price', cur: 'EGP'
+    }
+  };
+
+  function applyLang(lang) {
+    LANG = lang === 'en' ? 'en' : 'ar';
+    var d = document.documentElement;
+    d.setAttribute('lang', LANG);
+    d.setAttribute('dir', LANG === 'en' ? 'ltr' : 'rtl');
+    var s = T[LANG];
+    var nodes = document.querySelectorAll('[data-i]');
+    for (var i = 0; i < nodes.length; i++) nodes[i].textContent = s[nodes[i].getAttribute('data-i')];
+    lightBtn.textContent = s.light;
+    darkBtn.textContent = s.dark;
+    document.getElementById('theme-group').setAttribute('aria-label', s.themeAria);
+    document.getElementById('lang-group').setAttribute('aria-label', s.langAria);
+    arBtn.setAttribute('aria-pressed', LANG === 'ar' ? 'true' : 'false');
+    enBtn.setAttribute('aria-pressed', LANG === 'en' ? 'true' : 'false');
+    document.title = s.doctitle;
+    var at = document.querySelector('meta[name="apple-mobile-web-app-title"]');
+    if (at) at.setAttribute('content', s.doctitle);
+    try { localStorage.setItem('calc-lang', LANG); } catch (e) {}
+    render();
+  }
 
   function applyTheme(mode) {
     document.documentElement.setAttribute('data-theme', mode);
@@ -200,6 +258,7 @@
   }
 
   function render() {
+    var s = T[LANG];
     var price = parseNumber(priceEl.value);
     var discount = parseNumber(discountEl.value);
     var priceOk = price !== null && price > 0;
@@ -210,17 +269,17 @@
       var saved = Math.round((price - finalPrice) * 100) / 100;
       out.innerHTML =
         '<div class="result">' +
-          '<div class="line"><span class="label">السعر بعد الخصم</span>' +
-            '<span class="final">' + money(finalPrice) + ' <span class="cur">ج.م</span></span></div>' +
-          '<div class="line"><span class="label">مبلغ الخصم</span>' +
-            '<span class="value">' + money(saved) + ' ج.م</span></div>' +
-          '<div class="line quiet"><span class="label">السعر الأصلي</span>' +
-            '<span class="value">' + money(price) + ' ج.م</span></div>' +
+          '<div class="line"><span class="label">' + s.after + '</span>' +
+            '<span class="final">' + money(finalPrice) + ' <span class="cur">' + s.cur + '</span></span></div>' +
+          '<div class="line"><span class="label">' + s.saved + '</span>' +
+            '<span class="value">' + money(saved) + ' ' + s.cur + '</span></div>' +
+          '<div class="line quiet"><span class="label">' + s.orig + '</span>' +
+            '<span class="value">' + money(price) + ' ' + s.cur + '</span></div>' +
         '</div>';
     } else if (discount !== null && discount > 100) {
-      out.innerHTML = '<div class="empty">نسبة الخصم مش بتعدي 100%. راجع الرقم.</div>';
+      out.innerHTML = '<div class="empty">' + s.over + '</div>';
     } else {
-      out.innerHTML = '<div class="empty">الحساب هيظهر هنا أول ما تكتب السعر ونسبة الخصم.</div>';
+      out.innerHTML = '<div class="empty">' + s.empty + '</div>';
     }
 
     var current = discountEl.value.trim();
@@ -245,11 +304,13 @@
 
   lightBtn.addEventListener('click', function () { applyTheme('light'); });
   darkBtn.addEventListener('click', function () { applyTheme('dark'); });
+  arBtn.addEventListener('click', function () { applyLang('ar'); });
+  enBtn.addEventListener('click', function () { applyLang('en'); });
   priceEl.addEventListener('input', render);
   discountEl.addEventListener('input', render);
 
   applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
-  render();
+  applyLang(LANG);
 </script>
 <script>
   if ('serviceWorker' in navigator) {
