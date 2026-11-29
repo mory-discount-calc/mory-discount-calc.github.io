@@ -8,9 +8,10 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="خصمي">
 <title>خصمي</title>
-<link rel="manifest" href="./manifest.webmanifest">
-<link rel="apple-touch-icon" href="./1-khasmi-apple-180.png">
-<link rel="icon" type="image/png" href="./4-khasmi-fav-64.png">
+<meta name="application-name" content="خصمي">
+<link rel="manifest" href="./manifest.webmanifest?v=7">
+<link rel="apple-touch-icon" href="./1-khasmid-apple-180.png">
+<link rel="icon" type="image/png" href="./5-khasmid-fav-64.png">
 <script>
   (function () {
     var saved = null;
@@ -213,9 +214,6 @@
     document.getElementById('lang-group').setAttribute('aria-label', s.langAria);
     arBtn.setAttribute('aria-pressed', LANG === 'ar' ? 'true' : 'false');
     enBtn.setAttribute('aria-pressed', LANG === 'en' ? 'true' : 'false');
-    document.title = s.doctitle;
-    var at = document.querySelector('meta[name="apple-mobile-web-app-title"]');
-    if (at) at.setAttribute('content', s.doctitle);
     try { localStorage.setItem('calc-lang', LANG); } catch (e) {}
     render();
   }
