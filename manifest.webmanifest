@@ -1,6 +1,6 @@
 {
-  "name": "خصمي",
-  "short_name": "خصمي",
+  "name": "خصم",
+  "short_name": "خصم",
   "description": "اكتب السعر ونسبة الخصم، ويطلع لك مبلغ الخصم والسعر النهائي على طول.",
   "lang": "ar",
   "dir": "rtl",
@@ -11,8 +11,8 @@
   "background_color": "#f4efec",
   "theme_color": "#f4efec",
   "icons": [
-    { "src": "2-khasmid-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "3-khasmid-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "3-khasmid-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "9-khasmy-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "10-khasmy-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "10-khasmy-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
