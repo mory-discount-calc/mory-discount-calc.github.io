@@ -18,6 +18,9 @@
     try { saved = localStorage.getItem('calc-theme'); } catch (e) {}
     var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
     document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var acc = 'green';
+    try { var a0 = localStorage.getItem('calc-accent'); if (a0 && /^(green|red|black|gray|yellow)$/.test(a0)) acc = a0; } catch (e) {}
+    document.documentElement.setAttribute('data-accent', acc);
     var lang = 'ar';
     try { if (localStorage.getItem('calc-lang') === 'en') lang = 'en'; } catch (e) {}
     document.documentElement.setAttribute('lang', lang);
@@ -32,6 +35,8 @@
     --ink-2: #585254;
     --teal: #73a89a;
     --hairline: #eae9ea;
+    --on: #fff;
+    --acct: #73a89a;
   }
   :root[data-theme="dark"] {
     --sand: #221c1f;
@@ -40,7 +45,17 @@
     --ink-2: #b0a7aa;
     --teal: #8ec4b5;
     --hairline: #3a3236;
+    --on: #fff;
+    --acct: #8ec4b5;
   }
+  :root[data-accent="red"] { --teal:#d64545; --on:#fff; --acct:#c23a3a; }
+  :root[data-accent="black"] { --teal:#1e1e1e; --on:#fff; --acct:#1e1e1e; }
+  :root[data-accent="gray"] { --teal:#6f6f73; --on:#fff; --acct:#5f5f63; }
+  :root[data-accent="yellow"] { --teal:#f5b800; --on:#1e1e1e; --acct:#8a6200; }
+  :root[data-theme="dark"][data-accent="red"] { --teal:#ef6b6b; --on:#1e1e1e; --acct:#ef6b6b; }
+  :root[data-theme="dark"][data-accent="black"] { --teal:#f2ece9; --on:#1e1e1e; --acct:#f2ece9; }
+  :root[data-theme="dark"][data-accent="gray"] { --teal:#a9a9ae; --on:#1e1e1e; --acct:#a9a9ae; }
+  :root[data-theme="dark"][data-accent="yellow"] { --teal:#ffc83d; --on:#1e1e1e; --acct:#ffc83d; }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; padding: 0; }
   body {
@@ -70,7 +85,7 @@
     color: var(--ink-2);
     cursor: pointer;
   }
-  .theme button[aria-pressed="true"] { background: var(--teal); color: #fff; font-weight: 600; }
+  .theme button[aria-pressed="true"] { background: var(--teal); color: var(--on); font-weight: 600; }
   h1 {
     font-size: 28px;
     line-height: 1.15;
@@ -78,7 +93,7 @@
     margin: 0 0 8px;
     letter-spacing: -0.01em;
   }
-  .fact { color: var(--teal); font-weight: 600; margin: 0 0 20px; }
+  .fact { color: var(--acct); font-weight: 600; margin: 0 0 20px; }
   .intro { margin: 0 0 40px; }
   .section-label { color: var(--ink-2); margin: 0 0 16px; }
   .field { margin-bottom: 20px; }
@@ -111,7 +126,7 @@
     color: var(--ink);
     cursor: pointer;
   }
-  .chip[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+  .chip[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--on); }
   .result, .empty { border-radius: 24px; background: var(--sand); padding: 24px; }
   .empty { color: var(--ink-2); }
   .line { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
@@ -121,13 +136,18 @@
     font-size: 40px;
     font-weight: 600;
     line-height: 1.1;
-    color: var(--teal);
+    color: var(--acct);
     font-variant-numeric: tabular-nums;
   }
   .final .cur { font-size: 16px; }
   .value { font-weight: 600; font-variant-numeric: tabular-nums; }
   .quiet .value { color: var(--ink-2); font-weight: 400; }
-  .closing { color: var(--ink-2); margin: 40px 0 0; text-align: center; }
+  .accent { margin-top: 32px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .accent .lbl { color: var(--ink-2); }
+  .sw { width: 32px; height: 32px; padding: 0; border-radius: 50%; border: 0; cursor: pointer; box-shadow: inset 0 0 0 1px rgba(128,128,128,.55); position: relative; }
+  .sw::before { content: ""; position: absolute; inset: -6px; }
+  .sw[aria-pressed="true"] { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .closing { color: var(--ink-2); margin: 16px 0 0; text-align: center; }
   @media (min-width: 768px) { .final { font-size: 48px; } }
 </style>
 </head>
@@ -164,6 +184,8 @@
     <div class="empty">الحساب هيظهر هنا أول ما تكتب السعر ونسبة الخصم.</div>
   </div>
 
+  <div class="accent" id="accent" role="group" aria-label="اللون"><span class="lbl" data-i="accent">اللون</span></div>
+
   <p class="closing"><span data-i="closing">تطوير عمرو مصطفى توفيق</span><br><span data-i="version">v1.0</span></p>
 </div>
 <script>
@@ -176,13 +198,14 @@
   var QUICK = [10, 20, 25, 30, 50];
   var arBtn = document.getElementById('lang-ar');
   var enBtn = document.getElementById('lang-en');
+  var ACC = [['green', '#73a89a', 'أخضر', 'Green'], ['red', '#d64545', 'أحمر', 'Red'], ['black', '#1e1e1e', 'أسود', 'Black'], ['gray', '#8a8a8f', 'رمادي', 'Gray'], ['yellow', '#ffc83d', 'أصفر', 'Yellow']];
   var LANG = document.documentElement.getAttribute('lang') === 'en' ? 'en' : 'ar';
   var T = {
     ar: {
       doctitle: 'خصم', title: 'خصم', fact: 'حاسبة الخصم · الجنيه المصري',
       intro: 'اكتب سعر الحاجة ونسبة الخصم اللي في المحل، ويطلع لك مبلغ الخصم والسعر اللي هتدفعه على طول.',
       section: 'الأسعار', price: 'السعر قبل الخصم (جنيه)', discount: 'نسبة الخصم (%)',
-      chips: 'خصومات شائعة', closing: 'تطوير عمرو مصطفى توفيق', version: 'v1.0', langAr: 'العربية', langEn: 'English',
+      accent: 'اللون', chips: 'خصومات شائعة', closing: 'تطوير عمرو مصطفى توفيق', version: 'v1.0', langAr: 'العربية', langEn: 'English',
       light: 'نهاري', dark: 'ليلي', themeAria: 'وضع العرض', langAria: 'اللغة',
       empty: 'الحساب هيظهر هنا أول ما تكتب السعر ونسبة الخصم.',
       over: 'نسبة الخصم مش بتعدي 100%. راجع الرقم.',
@@ -192,7 +215,7 @@
       doctitle: 'Khasm', title: 'Khasm', fact: 'Discount calculator · Egyptian pound',
       intro: 'Enter the item price and the discount from the shop, and you get the discount amount and the price you will pay right away.',
       section: 'Prices', price: 'Price before discount (EGP)', discount: 'Discount (%)',
-      chips: 'Common discounts', closing: 'Developed by Amr Moustafa Tawfik', version: 'v1.0', langAr: 'Arabic', langEn: 'English',
+      accent: 'Color', chips: 'Common discounts', closing: 'Developed by Amr Moustafa Tawfik', version: 'v1.0', langAr: 'Arabic', langEn: 'English',
       light: 'Light', dark: 'Dark', themeAria: 'Display mode', langAria: 'Language',
       empty: 'Your result will show up here once you enter the price and the discount.',
       over: 'The discount cannot be more than 100%. Check the number.',
@@ -214,6 +237,9 @@
     document.getElementById('lang-group').setAttribute('aria-label', s.langAria);
     arBtn.setAttribute('aria-pressed', LANG === 'ar' ? 'true' : 'false');
     enBtn.setAttribute('aria-pressed', LANG === 'en' ? 'true' : 'false');
+    var sws = document.querySelectorAll('.sw');
+    for (var q = 0; q < sws.length; q++) sws[q].setAttribute('aria-label', ACC[q][LANG === 'en' ? 3 : 2]);
+    document.getElementById('accent').setAttribute('aria-label', s.accent);
     try { localStorage.setItem('calc-lang', LANG); } catch (e) {}
     render();
   }
@@ -307,6 +333,19 @@
   priceEl.addEventListener('input', render);
   discountEl.addEventListener('input', render);
 
+  function setAccent(name) {
+    document.documentElement.setAttribute('data-accent', name);
+    var sws = document.querySelectorAll('.sw');
+    for (var q = 0; q < sws.length; q++) sws[q].setAttribute('aria-pressed', sws[q].dataset.c === name ? 'true' : 'false');
+    try { localStorage.setItem('calc-accent', name); } catch (e) {}
+  }
+  ACC.forEach(function (a) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'sw'; b.dataset.c = a[0];
+    b.style.background = a[1]; b.setAttribute('aria-pressed', 'false');
+    b.addEventListener('click', function () { setAccent(a[0]); });
+    document.getElementById('accent').appendChild(b);
+  });
+  setAccent(document.documentElement.getAttribute('data-accent') || 'green');
   applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
   applyLang(LANG);
 </script>
