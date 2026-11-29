@@ -1,7 +1,7 @@
 /* حاسبة الخصم — service worker
    Bump CACHE when index.html changes. */
-const CACHE = 'calc-v7';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './2-khasmid-192.png', './3-khasmid-512.png', './1-khasmid-apple-180.png'];
+const CACHE = 'calc-v8';
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './9-khasmy-192.png', './10-khasmy-512.png', './7-khasmy-apple-180.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
