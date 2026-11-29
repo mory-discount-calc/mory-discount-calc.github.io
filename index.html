@@ -138,8 +138,8 @@
       <button type="button" id="theme-dark" aria-pressed="false">ليلي</button>
     </div>
     <div class="theme" id="lang-group" role="group" aria-label="اللغة">
-      <button type="button" id="lang-ar" aria-pressed="true">العربية</button>
-      <button type="button" id="lang-en" aria-pressed="false">English</button>
+      <button type="button" id="lang-ar" aria-pressed="true" data-i="langAr">العربية</button>
+      <button type="button" id="lang-en" aria-pressed="false" data-i="langEn">English</button>
     </div>
   </div>
 
@@ -163,7 +163,7 @@
     <div class="empty">الحساب هيظهر هنا أول ما تكتب السعر ونسبة الخصم.</div>
   </div>
 
-  <p class="closing" data-i="closing">تطوير عمرو مصطفى توفيق</p>
+  <p class="closing"><span data-i="closing">تطوير عمرو مصطفى توفيق</span><br><span data-i="version">v1.0</span></p>
 </div>
 <script>
   var priceEl = document.getElementById('price');
@@ -181,7 +181,7 @@
       doctitle: 'حاسبة الخصم', title: 'سعرك بعد الخصم', fact: 'الجنيه المصري',
       intro: 'اكتب سعر الحاجة ونسبة الخصم اللي في المحل، ويطلع لك مبلغ الخصم والسعر اللي هتدفعه على طول.',
       section: 'الأسعار', price: 'السعر قبل الخصم (جنيه)', discount: 'نسبة الخصم (%)',
-      chips: 'خصومات شائعة', closing: 'تطوير عمرو مصطفى توفيق',
+      chips: 'خصومات شائعة', closing: 'تطوير عمرو مصطفى توفيق', version: 'v1.0', langAr: 'العربية', langEn: 'English',
       light: 'نهاري', dark: 'ليلي', themeAria: 'وضع العرض', langAria: 'اللغة',
       empty: 'الحساب هيظهر هنا أول ما تكتب السعر ونسبة الخصم.',
       over: 'نسبة الخصم مش بتعدي 100%. راجع الرقم.',
@@ -191,7 +191,7 @@
       doctitle: 'Discount Calculator', title: 'Your price after discount', fact: 'Egyptian pound',
       intro: 'Enter the item price and the discount from the shop, and you get the discount amount and the price you will pay right away.',
       section: 'Prices', price: 'Price before discount (EGP)', discount: 'Discount (%)',
-      chips: 'Common discounts', closing: 'Developed by Amr Mostafa Tawfik',
+      chips: 'Common discounts', closing: 'Developed by Amr Mostafa Tawfik', version: 'v1.0', langAr: 'Arabic', langEn: 'English',
       light: 'Light', dark: 'Dark', themeAria: 'Display mode', langAria: 'Language',
       empty: 'Your result will show up here once you enter the price and the discount.',
       over: 'The discount cannot be more than 100%. Check the number.',
