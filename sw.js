@@ -1,6 +1,6 @@
 /* حاسبة الخصم — service worker
    Bump CACHE when index.html changes. */
-const CACHE = 'calc-v1';
+const CACHE = 'calc-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './16-icon-192.png', './20-icon-512.png', './19-apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
