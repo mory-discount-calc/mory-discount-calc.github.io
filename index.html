@@ -40,12 +40,12 @@
     --acct: #73a89a;
   }
   :root[data-theme="dark"] {
-    --sand: #221c1f;
-    --page: #171315;
+    --sand: #141414;
+    --page: #0a0a0a;
     --ink: #f2ece9;
-    --ink-2: #b0a7aa;
+    --ink-2: #b0b0b0;
     --teal: #8ec4b5;
-    --hairline: #3a3236;
+    --hairline: #262626;
     --on: #fff;
     --acct: #8ec4b5;
   }
@@ -151,7 +151,7 @@
   .closing { color: var(--ink-2); margin: 16px 0 0; text-align: center; }
   @media (min-width: 768px) { .final { font-size: 48px; } }
 </style>
-<style>html{background:var(--page)}html.pre body{visibility:hidden}</style><script>(function(){var d=document.documentElement.getAttribute('data-theme')==='dark',m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',d?'#171315':'#f4efec')})();if(document.documentElement.getAttribute('lang')==='en'){document.documentElement.classList.add('pre');setTimeout(function(){document.documentElement.classList.remove('pre')},1500)}</script>
+<style>html{background:var(--page)}html.pre body{visibility:hidden}</style><script>(function(){var d=document.documentElement.getAttribute('data-theme')==='dark',m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',d?'#0a0a0a':'#f4efec')})();if(document.documentElement.getAttribute('lang')==='en'){document.documentElement.classList.add('pre');setTimeout(function(){document.documentElement.classList.remove('pre')},1500)}</script>
 </head>
 <body>
 <div class="wrap">
@@ -251,7 +251,7 @@
     darkBtn.setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false');
     try { localStorage.setItem('calc-theme', mode); } catch (e) {}
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', mode === 'dark' ? '#171315' : '#f4efec');
+    if (meta) meta.setAttribute('content', mode === 'dark' ? '#0a0a0a' : '#f4efec');
   }
 
   function toLatin(raw) {
