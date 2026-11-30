@@ -1,7 +1,7 @@
 /* حاسبة الخصم — service worker
    Bump CACHE when index.html changes.
    Pages: cache first (opens instantly), refreshed in the background; the new version shows on the next open. */
-const CACHE = 'calc-v19';
+const CACHE = 'calc-v20';
 const PREFIX = 'calc-';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './9-khasmy-192.png', './10-khasmy-512.png', './7-khasmy-apple-180.png'];
 
@@ -24,7 +24,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  { const p = url.pathname; if (p.indexOf('/raha/') === 0 || p.indexOf('/matches/') === 0 || p.indexOf('/masrouf/') === 0 || p.indexOf('/gym/') === 0 || p.indexOf('/shopping/') === 0) return; }
+  { const p = url.pathname; if (p.indexOf('/raha/') === 0 || p.indexOf('/matches/') === 0 || p.indexOf('/masrouf/') === 0 || p.indexOf('/gym/') === 0 || p.indexOf('/shopping/') === 0 || p.indexOf('/salati/') === 0) return; }
 
   // Pages: serve the saved copy at once, then refresh it in the background.
   if (request.mode === 'navigate') {
