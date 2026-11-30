@@ -1,7 +1,7 @@
 /* حاسبة الخصم — service worker
    Bump CACHE when index.html changes.
    Pages: cache first (opens instantly), refreshed in the background; the new version shows on the next open. */
-const CACHE = 'calc-v20';
+const CACHE = 'calc-v21';
 const PREFIX = 'calc-';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './9-khasmy-192.png', './10-khasmy-512.png', './7-khasmy-apple-180.png'];
 
