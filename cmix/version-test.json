@@ -1,11 +1,11 @@
 {
-  "versionCode": 266,
-  "versionName": "1.266",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v266.apk",
-  "md5": "fb9a42e19a99860b08e904edd648dddb",
+  "versionCode": 267,
+  "versionName": "1.267",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v267.apk",
+  "md5": "a4c5359c2a3770d51c73b8b0144d96ca",
   "size": 4480000,
-  "notes_ar": "تحديث v266: البانر الجديد، والمسافات، وسلاسة الأقسام",
-  "notes_en": "v266: the new banner, tighter spacing, smoother sections",
+  "notes_ar": "تحديث v267: البانر الجديد، والمسافات، وسلاسة الأقسام",
+  "notes_en": "v267: the new banner, tighter spacing, smoother sections",
   "changes_ar": [
     "المعاينات مش بتفضى بعد ما تغيّر اللغة",
     "نقطة الإعدادات بتنوّر لما يكون في جديد فيها",
