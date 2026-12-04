@@ -1,27 +1,20 @@
 {
-  "versionCode": 268,
-  "versionName": "1.268",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v268.apk",
-  "md5": "df3fcc3e2ca44e0fca222219fbe5ddbf",
+  "versionCode": 269,
+  "versionName": "1.269",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v269.apk",
+  "md5": "7d3feee64b6edd9693aea3f35bd4df24",
   "size": 4480000,
-  "notes_ar": "تحديث v268: إطار البانر، مسافات أقرب، النقطة، والويدجتات بعد التحديث",
-  "notes_en": "v268: banner edge, tighter spacing, the tab dot, and widgets after an update",
+  "notes_ar": "تحديث v269: اسم الويدجت رجع مكانه، والسطر اللي تحته أقرب",
+  "notes_en": "v269: the widget name back under its picture, the line under it a little closer",
   "changes_ar": [
-    "بانر التحديث له إطار خفيف دلوقتي، وبيبان في التيمات التلاتة",
-    "المسافات أقرب: اسم الويدجت لصورته وللوصف اللي تحته، في كل الكروت",
-    "النقطة على التبويبات بقت نفس نقطة «الجديد» بالظبط، من غير هالة حواليها",
-    "النقطة بتنوّر مع كل تحديث جديد، مش مرة في اليوم",
-    "الويدجتات مش بتظهر رسالة خطأ بعد التحديث، وبترجع لوحدها على طول"
+    "اسم الويدجت رجع تحت صورته زي الأول، من غير ما يلزق في الكارت",
+    "السطر اللي تحت الاسم بقى أقرب منه شوية"
   ],
   "changes_en": [
-    "The update banner has a light edge now, and it shows in all three themes",
-    "Tighter spacing: the widget name sits closer to its picture and to its description, in every card",
-    "The tab dots are the same dot as the New chip now, with no halo around them",
-    "The dot lights with every new update, not once a day",
-    "Widgets no longer show an error after an update: they come back on their own straight away"
+    "The widget name is back under its picture, where it was, instead of being pulled up to the card",
+    "The line under the name sits a little closer to it"
   ],
   "tabs": [
-    "widgets",
-    "settings"
+    "widgets"
   ]
 }
