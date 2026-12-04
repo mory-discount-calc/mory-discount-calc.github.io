@@ -1,9 +1,9 @@
 {
-  "versionCode": 253,
-  "versionName": "1.253",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v253.apk",
-  "md5": "371737599c6b602d2c23eeb314f979fd",
+  "versionCode": 254,
+  "versionName": "1.254",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v254.apk",
+  "md5": "84fc8abdd4f46bc1f4e10311f91c0e9a",
   "size": 4467712,
-  "notes_ar": "التحديث بقى يفحص بسرعة: يفحص فور فتح التطبيق، ويفحص فورًا لما تشغّل قناة التجربة، وبيقرأ ملف الإصدار طازة دايمًا من غير نسخة قديمة. غير كده مفيش أي تغيير.",
-  "notes_en": "The update check is quick now: it looks the moment the app opens, checks straight away when the test channel is switched on, and always reads a fresh copy of the version file. Nothing else changed."
+  "notes_ar": "قناة التجربة بقت مربوطة بالمفتاح: أول ما تقفله الصف كله يختفي والتطبيق يبقى على القناة العامة، والضغط المطوّل على رقم الإصدار بيرجّعه زي ما هو. والمسافة بين السطرين بقت أوسع شوية.",
+  "notes_en": "The test channel row is now tied to its switch: turn it off and the whole row disappears and the app is on the public channel; press and hold the version line to bring it back. The two lines in the row have a little more air between them."
 }
