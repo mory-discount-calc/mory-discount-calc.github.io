@@ -1,9 +1,9 @@
 {
-  "versionCode": 260,
-  "versionName": "1.260",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v260.apk",
-  "md5": "2d94e98445ef10d3de77d48eeaa6aaa6",
-  "size": 4471808,
-  "notes_ar": "١) مسافة أكبر شوية بين سطري قناة التجربة. ٢) شريط التحديث يظهر والتطبيق مفتوح. ٣) الودجات ترجع لوحدها بعد التحديث.",
-  "notes_en": "1) A little more air between the test-channel row's two lines. 2) The update bar appears while the app is open. 3) Widgets come back on their own after an update."
+  "versionCode": 262,
+  "versionName": "1.262",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v262.apk",
+  "md5": "170a7d218b81a5ef74cf9b1faa3b0f96",
+  "size": 4475904,
+  "notes_ar": "إعادة تصميم صفحة الإعدادات بالكامل: ترتيب جديد للصفوف، شريط لغة وسمة بمحدد متحرك، لون التطبيق ككبسولة، مفتاح جديد 49x28، أيقونات ثنائية، حركة موحدة للأشرطة، نفس التصميم في الداكن والفاتح",
+  "notes_en": "Full Settings redesign: new row order, language/theme bars with moving selector, App colour capsule, new 49x28 switch, duotone icons, shared motion helper across bars, same redesign in dark and light"
 }
