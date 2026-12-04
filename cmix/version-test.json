@@ -1,24 +1,30 @@
 {
-  "versionCode": 270,
-  "versionName": "1.270",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v270.apk",
-  "md5": "fbac811fd035ce5179794270e34b3bce",
+  "versionCode": 271,
+  "versionName": "1.271",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v271.apk",
+  "md5": "8bafa43bd446b55ca03f517e405ea8d1",
   "size": 4488192,
-  "notes_ar": "نسخة 270",
-  "notes_en": "Version 270",
+  "notes_ar": "تحديث 271: إصلاحات وتحسينات",
+  "notes_en": "Update 271: fixes and improvements",
   "changes_ar": [
-    "رسالة ترحيب تظهر مرة واحدة عند أول تشغيل بعد التثبيت",
-    "بطاقات الأذونات بنفس شكل الترحيب: البطارية، دقة المواعيد، الموقع، الإشعارات",
-    "إذن الإشعارات للمشغّل",
-    "صفحة مطوّر التطبيق بتصميم جديد: ثلاثة أزرار ذهبية، وعدّاد التنزيلات يظهر بالضغط المطوّل على سطر مطوّر التطبيق",
-    "عدّاد التنزيلات يحسب الضغط على زر البدء، وإن كان الاتصال مقطوعًا يُحفظ ويُرسل عند الفتح التالي"
+    "بطاقات الأذونات: عرض ثابت لا يتمدد على الشاشات الكبيرة",
+    "زر الموقع والإشعارات يفتح إعدادات التطبيق بعد رفضين، لأن أندرويد لا يعرض النافذة بعدها",
+    "ودجت الموسيقى: سطر يشرح «السماح بالإعدادات المقيّدة» على أندرويد 13 وأحدث",
+    "صفحة المطوّر: رقم التنزيلات في منتصف الزرار تحت العنوان، والأرقام العربية بفاصلة الآلاف",
+    "أيقونة التصدير تقف على سطر الكتابة",
+    "الضغط على تبويب الودجات أو الخلفيات وهو مفتوح يرجّع الصفحة لأولها",
+    "اختفت نقطة التحديث من تبويب الإعدادات",
+    "سجل تشخيص التحديث: ضغط مطوّل على سطر الإصدار في الإعدادات (بعد تفعيل قناة التجربة)"
   ],
   "changes_en": [
-    "A welcome message appears once, the first time the app opens after install",
-    "Permission cards in the welcome style: battery, exact timing, location, notifications",
-    "Notifications permission for the media player",
-    "New App developer page: three gold buttons, with the downloads count shown by pressing and holding the App developer line",
-    "The downloads counter counts the Start button tap; offline taps are saved and sent on the next open"
+    "Permission cards: fixed width, no stretching on large screens",
+    "The Location and Notifications buttons open the app's settings after two denials, since Android stops showing its dialog",
+    "Music widget: a line explaining Allow restricted settings on Android 13 and newer",
+    "Developer page: the downloads number is centred under its label, and Arabic numbers use a thousands comma",
+    "The export icon sits on the text baseline",
+    "Tapping the open Widgets or Wallpapers tab scrolls the page back to the top",
+    "The update dot is gone from the Settings tab",
+    "Update diagnostics log: press and hold the version line in Settings (once the test channel is on)"
   ],
   "tabs": [
     "settings"
