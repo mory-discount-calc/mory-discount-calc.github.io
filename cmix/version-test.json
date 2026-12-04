@@ -1,9 +1,9 @@
 {
-  "versionCode": 252,
-  "versionName": "1.252",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v252.apk",
-  "md5": "06d1b93a4d96362583ea54af3c3ed52b",
+  "versionCode": 253,
+  "versionName": "1.253",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v253.apk",
+  "md5": "371737599c6b602d2c23eeb314f979fd",
   "size": 4467712,
-  "notes_ar": "بناء اختبار للتحديث: نفس v1.251 بالضبط، والفرق الوحيد رقم الإصدار، لتجربة شريط التحديث.",
-  "notes_en": "Update test build: exactly v1.251, the only difference is the version number, to try the update bar."
+  "notes_ar": "التحديث بقى يفحص بسرعة: يفحص فور فتح التطبيق، ويفحص فورًا لما تشغّل قناة التجربة، وبيقرأ ملف الإصدار طازة دايمًا من غير نسخة قديمة. غير كده مفيش أي تغيير.",
+  "notes_en": "The update check is quick now: it looks the moment the app opens, checks straight away when the test channel is switched on, and always reads a fresh copy of the version file. Nothing else changed."
 }
