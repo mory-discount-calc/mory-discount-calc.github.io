@@ -1,9 +1,9 @@
 {
-  "versionCode": 257,
-  "versionName": "1.257",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v257.apk",
-  "md5": "13bae0b42effc02b50a02ec76c928abd",
+  "versionCode": 258,
+  "versionName": "1.258",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v258.apk",
+  "md5": "2364aa99f1cdbfa5f9b6d19185a0ff74",
   "size": 4467712,
-  "notes_ar": "١) أي ودجت يعلق على رسالة الخطأ بعد التحديث يرجع لوحده أول ما تفتح التطبيق. ٢) المسافة بين سطري قناة التجربة صارت ٤ بدل ٦.",
-  "notes_en": "1) A widget stuck on the error box after an update now recovers by itself when you open the app. 2) The test-channel row's two lines now sit 4dp apart instead of 6."
+  "notes_ar": "سطري قناة التجربة بقوا تحت بعض مباشرة، والكلام في نص الكارت زي السويتش.",
+  "notes_en": "The test-channel row's two lines now sit directly under each other, with the text block centred in the card like the switch."
 }
