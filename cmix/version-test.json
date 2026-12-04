@@ -1,62 +1,230 @@
 {
-  "versionCode": 277,
-  "versionName": "1.277",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v277.apk",
-  "md5": "cdb1abc91b51dc93a9a71d933a94b6e6",
+  "versionCode": 278,
+  "versionName": "1.278",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v278.apk",
+  "md5": "e258ef7be024af43843b1548e4e54d59",
   "size": 4496384,
-  "notes_ar": "تحديث ٢٧٧: فحص كل دقيقة، ورمز من 4 أرقام لقناة التجربة",
-  "notes_en": "Update 277: a check every minute, and a 4-digit code for the Test channel",
+  "notes_ar": "تحديث ٢٧٨: بطاقة الرمز أصغر وبطاقة التحديث أضبط",
+  "notes_en": "Update 278: smaller code card, tighter update card",
   "changes_ar": [
-    "بطاقات الأذونات: عرض ثابت لا يتمدد على الشاشات الكبيرة",
-    "زر الموقع والإشعارات يفتح إعدادات التطبيق بعد رفضين، لأن أندرويد لا يعرض النافذة بعدها",
-    "ودجت الموسيقى: سطر يشرح «السماح بالإعدادات المقيّدة» على أندرويد 13 وأحدث",
-    "صفحة المطوّر: رقم التنزيلات في منتصف الزرار تحت العنوان، والأرقام العربية بفاصلة الآلاف",
-    "أيقونة التصدير تقف على سطر الكتابة",
-    "الضغط على تبويب الودجات أو الخلفيات وهو مفتوح يرجّع الصفحة لأولها",
-    "اختفت نقطة التحديث من تبويب الإعدادات",
-    "بطاقة التحديث في المنتصف بدل الشريط: أربع نقاط وسطر «عرض بقية التحديثات»، وتفتح لارتفاع ثابت والقائمة تتحرك داخلها",
-    "«حدّث الآن» و«لاحقًا» بنفس شكل بطاقات الأذونات، وتحديث إلزامي عند طلبه من ملف الإصدار",
-    "النقطة الذهبية في منتصف السطر الأول وكلمة «حدّث الآن» في منتصف الزر",
-    "حُذف شريط التحديث القديم من أعلى صفحة الودجات نهائيًا، والبطاقة هي الشكل الوحيد للتحديث",
-    "زر «حدّث الآن»: النص كله بحجم واحد ويتصغّر ليبقى داخل الزر، مع النسبة أثناء التنزيل",
-    "المسافة بين العنوان والإصدار والنقاط أصبحت كما في التصميم",
-    "صف جديد في الإعدادات «البحث عن تحديث» يُرجع بطاقة التحديث",
-    "بطاقة التحديث: المسافة بين العنوان والإصدار والنقاط أقل والبطاقة أقصر قليلًا",
-    "فتح وإغلاق «عرض باقي التحديثات» أصبح أسلس",
-    "حُذف سجل التشخيص نهائيًا",
-    "سطر الإصدار صار تحت البطاقة بخط أكبر",
-    "نقطة تذكير بالتحديث على أيقونة الإعدادات وبجانب «البحث عن تحديث» تختفي بعد التحديث",
-    "رسالة «أنت على أحدث إصدار» صارت بيضاوية فوق شريط التنقل",
-    "نقطة «جديد» في المنتصف تمامًا على النص بالعربية والإنجليزية",
-    "فحص التحديث كل دقيقة والتطبيق مفتوح",
-    "قناة التجربة تظهر بعد رمز من 4 أرقام عند الضغط المطوّل على سطر الإصدار، ببطاقة بنفس شكل بطاقة التحديث"
+    "بطاقة الرمز أصغر: أربع خانات فقط بلا أزرار، تتحقق من الرمز عند الرقم الرابع وتتبع الثيم",
+    "بطاقة التحديث: «لاحقًا» أقرب لزر التحديث ومسافة أقل أسفل البطاقة",
+    "بطاقة التحديث تعرض الآن ما جدّ منذ إصدارك فقط"
   ],
   "changes_en": [
-    "Permission cards: fixed width, no stretching on large screens",
-    "The Location and Notifications buttons open the app's settings after two denials, since Android stops showing its dialog",
-    "Music widget: a line explaining Allow restricted settings on Android 13 and newer",
-    "Developer page: the downloads number is centred under its label, and Arabic numbers use a thousands comma",
-    "The export icon sits on the text baseline",
-    "Tapping the open Widgets or Wallpapers tab scrolls the page back to the top",
-    "The update dot is gone from the Settings tab",
-    "Update card in the middle of the screen instead of the bar: four bullets and a \"See the rest of the updates\" line; it opens to one fixed height and the list scrolls inside",
-    "Update now and Later look like the permission cards; a required update when the version file asks for it",
-    "The gold dot is centred on the first line and the Update now word is centred in the button",
-    "The old update bar at the top of the Widgets page is removed for good; the card is the only update screen",
-    "Update now button: the label is one size and shrinks to stay inside the button, with a percent while downloading",
-    "The gap between the title, version and bullets now matches the design",
-    "New Settings row, Check for updates, brings the update card back",
-    "Update card: the title, version and first bullet sit closer and the card is a little shorter",
-    "Opening and closing See the rest of the updates is smoother",
-    "The diagnostics log is removed",
-    "The version line sits below the card in a bigger font",
-    "An update reminder dot on the Settings tab and beside Check for updates, gone once updated",
-    "The You're up to date message is now a pill above the bottom bar",
-    "The New chip dot is centred on the text in Arabic and English",
-    "The app checks for updates every minute while it is open",
-    "The Test channel now needs a 4-digit code after holding the version line, in a card styled like the update card"
+    "Code card is smaller: just the four boxes, no buttons; it checks on the 4th digit and follows the theme",
+    "Update card: Later sits closer to the Update now button and the bottom space is shorter",
+    "The update card now lists only what is new since your version"
   ],
   "tabs": [
     "settings"
+  ],
+  "history": [
+    {
+      "code": 278,
+      "ar": [
+        "بطاقة الرمز أصغر: أربع خانات فقط بلا أزرار، تتحقق من الرمز عند الرقم الرابع وتتبع الثيم",
+        "بطاقة التحديث: «لاحقًا» أقرب لزر التحديث ومسافة أقل أسفل البطاقة",
+        "بطاقة التحديث تعرض الآن ما جدّ منذ إصدارك فقط"
+      ],
+      "en": [
+        "Code card is smaller: just the four boxes, no buttons; it checks on the 4th digit and follows the theme",
+        "Update card: Later sits closer to the Update now button and the bottom space is shorter",
+        "The update card now lists only what is new since your version"
+      ]
+    },
+    {
+      "code": 277,
+      "ar": [
+        "قناة التجربة تظهر بعد رمز من 4 أرقام عند الضغط المطوّل على سطر الإصدار، ببطاقة بنفس شكل بطاقة التحديث",
+        "فحص التحديث كل دقيقة والتطبيق مفتوح"
+      ],
+      "en": [
+        "The Test channel now needs a 4-digit code after holding the version line, in a card styled like the update card",
+        "The app checks for updates every minute while it is open"
+      ]
+    },
+    {
+      "code": 276,
+      "ar": [
+        "حُذف سجل التشخيص نهائيًا",
+        "سطر الإصدار صار تحت البطاقة بخط أكبر",
+        "نقطة تذكير بالتحديث على أيقونة الإعدادات وبجانب «البحث عن تحديث» تختفي بعد التحديث",
+        "رسالة «أنت على أحدث إصدار» صارت بيضاوية فوق شريط التنقل",
+        "نقطة «جديد» في المنتصف تمامًا على النص بالعربية والإنجليزية"
+      ],
+      "en": [
+        "The diagnostics log is removed",
+        "The version line sits below the card in a bigger font",
+        "An update reminder dot on the Settings tab and beside Check for updates, gone once updated",
+        "The You're up to date message is now a pill above the bottom bar",
+        "The New chip dot is centred on the text in Arabic and English"
+      ]
+    },
+    {
+      "code": 275,
+      "ar": [
+        "بطاقة التحديث: المسافة بين العنوان والإصدار والنقاط أقل والبطاقة أقصر قليلًا",
+        "فتح وإغلاق «عرض باقي التحديثات» أصبح أسلس"
+      ],
+      "en": [
+        "Update card: the title, version and first bullet sit closer and the card is a little shorter",
+        "Opening and closing See the rest of the updates is smoother"
+      ]
+    },
+    {
+      "code": 274,
+      "ar": [
+        "زر «حدّث الآن»: النص كله بحجم واحد ويتصغّر ليبقى داخل الزر، مع النسبة أثناء التنزيل",
+        "المسافة بين العنوان والإصدار والنقاط أصبحت كما في التصميم",
+        "صف جديد في الإعدادات «البحث عن تحديث» يُرجع بطاقة التحديث"
+      ],
+      "en": [
+        "Update now button: the label is one size and shrinks to stay inside the button, with a percent while downloading",
+        "The gap between the title, version and bullets now matches the design",
+        "New Settings row, Check for updates, brings the update card back"
+      ]
+    },
+    {
+      "code": 273,
+      "ar": [
+        "حُذف شريط التحديث القديم من أعلى صفحة الودجات نهائيًا، والبطاقة هي الشكل الوحيد للتحديث"
+      ],
+      "en": [
+        "The old update bar at the top of the Widgets page is removed for good; the card is the only update screen"
+      ]
+    },
+    {
+      "code": 272,
+      "ar": [
+        "بطاقة التحديث في المنتصف بدل الشريط: أربع نقاط وسطر «عرض بقية التحديثات»، وتفتح لارتفاع ثابت والقائمة تتحرك داخلها",
+        "«حدّث الآن» و«لاحقًا» بنفس شكل بطاقات الأذونات، وتحديث إلزامي عند طلبه من ملف الإصدار",
+        "النقطة الذهبية في منتصف السطر الأول وكلمة «حدّث الآن» في منتصف الزر"
+      ],
+      "en": [
+        "Update card in the middle of the screen instead of the bar: four bullets and a \"See the rest of the updates\" line; it opens to one fixed height and the list scrolls inside",
+        "Update now and Later look like the permission cards; a required update when the version file asks for it",
+        "The gold dot is centred on the first line and the Update now word is centred in the button"
+      ]
+    },
+    {
+      "code": 271,
+      "ar": [
+        "بطاقات الأذونات: عرض ثابت لا يتمدد على الشاشات الكبيرة",
+        "زر الموقع والإشعارات يفتح إعدادات التطبيق بعد رفضين، لأن أندرويد لا يعرض النافذة بعدها",
+        "ودجت الموسيقى: سطر يشرح «السماح بالإعدادات المقيّدة» على أندرويد 13 وأحدث",
+        "صفحة المطوّر: رقم التنزيلات في منتصف الزرار تحت العنوان، والأرقام العربية بفاصلة الآلاف",
+        "أيقونة التصدير تقف على سطر الكتابة",
+        "الضغط على تبويب الودجات أو الخلفيات وهو مفتوح يرجّع الصفحة لأولها",
+        "اختفت نقطة التحديث من تبويب الإعدادات"
+      ],
+      "en": [
+        "Permission cards: fixed width, no stretching on large screens",
+        "The Location and Notifications buttons open the app's settings after two denials, since Android stops showing its dialog",
+        "Music widget: a line explaining Allow restricted settings on Android 13 and newer",
+        "Developer page: the downloads number is centred under its label, and Arabic numbers use a thousands comma",
+        "The export icon sits on the text baseline",
+        "Tapping the open Widgets or Wallpapers tab scrolls the page back to the top",
+        "The update dot is gone from the Settings tab"
+      ]
+    },
+    {
+      "code": 270,
+      "ar": [
+        "رسالة ترحيب تظهر مرة واحدة عند أول تشغيل بعد التثبيت",
+        "بطاقات الأذونات بنفس شكل الترحيب: البطارية، دقة المواعيد، الموقع، الإشعارات",
+        "إذن الإشعارات للمشغّل",
+        "صفحة مطوّر التطبيق بتصميم جديد: ثلاثة أزرار ذهبية، وعدّاد التنزيلات يظهر بالضغط المطوّل على سطر مطوّر التطبيق",
+        "عدّاد التنزيلات يحسب الضغط على زر البدء، وإن كان الاتصال مقطوعًا يُحفظ ويُرسل عند الفتح التالي"
+      ],
+      "en": [
+        "A welcome message appears once, the first time the app opens after install",
+        "Permission cards in the welcome style: battery, exact timing, location, notifications",
+        "Notifications permission for the media player",
+        "New App developer page: three gold buttons, with the downloads count shown by pressing and holding the App developer line",
+        "The downloads counter counts the Start button tap; offline taps are saved and sent on the next open"
+      ]
+    },
+    {
+      "code": 269,
+      "ar": [
+        "اسم الويدجت رجع تحت صورته زي الأول، من غير ما يلزق في الكارت",
+        "السطر اللي تحت الاسم بقى أقرب منه شوية"
+      ],
+      "en": [
+        "The widget name is back under its picture, where it was, instead of being pulled up to the card",
+        "The line under the name sits a little closer to it"
+      ]
+    },
+    {
+      "code": 268,
+      "ar": [
+        "بانر التحديث له إطار خفيف دلوقتي، وبيبان في التيمات التلاتة",
+        "المسافات أقرب: اسم الويدجت لصورته وللوصف اللي تحته، في كل الكروت",
+        "النقطة على التبويبات بقت نفس نقطة «الجديد» بالظبط، من غير هالة حواليها",
+        "النقطة بتنوّر مع كل تحديث جديد، مش مرة في اليوم",
+        "الويدجتات مش بتظهر رسالة خطأ بعد التحديث، وبترجع لوحدها على طول"
+      ],
+      "en": [
+        "The update banner has a light edge now, and it shows in all three themes",
+        "Tighter spacing: the widget name sits closer to its picture and to its description, in every card",
+        "The tab dots are the same dot as the New chip now, with no halo around them",
+        "The dot lights with every new update, not once a day",
+        "Widgets no longer show an error after an update: they come back on their own straight away"
+      ]
+    },
+    {
+      "code": 266,
+      "ar": [
+        "المعاينات مش بتفضى بعد ما تغيّر اللغة",
+        "نقطة الإعدادات بتنوّر لما يكون في جديد فيها",
+        "بانر التحديث: من غير إطار، والزر بقى «الجديد» وبيفتح اللي الجديد بدل التثبيت",
+        "البانر بقى بيضاوي زي الزرار اللي جواه، والزرار جواه على نفس المسافة من كل ناحية",
+        "المسافات بقت أقرب: العنوان لتحته، واسم الويدجت لصورته ووصفه",
+        "الأقسام بتفتح وتقفل بسلاسة، من غير إعادة رسم كل سطر"
+      ],
+      "en": [
+        "Previews no longer go blank after a language change",
+        "The Settings dot lights when there is something new there",
+        "Update banner: no frame, and the button now says What's new and opens the sheet instead of installing",
+        "The banner is an oval now, matching the pill inside it, with the same gap on every side",
+        "Tighter spacing: title to subtitle, widget name to picture and to its description",
+        "Sections open and close smoothly, without re-drawing every row"
+      ]
+    },
+    {
+      "code": 265,
+      "ar": [
+        "اللغة والمظهر يتغيروا في نفس اللحظة، من غير أي وميض",
+        "الأقسام تفتح وتقفل بسلاسة، والكارت بيقفل مع السطور",
+        "أسماء التبويبات تحت بتتغير مع اللغة",
+        "شرايط الفلتر: الرمادي بس اللي بيتحرك، والإطار ثابت على كل زر"
+      ],
+      "en": [
+        "Language and theme change on the spot, with no flash",
+        "Sections open and close smoothly, the card closing with its rows",
+        "The bottom tab names follow the language",
+        "Filter chips: only the grey fill moves, the ring stays put"
+      ]
+    },
+    {
+      "code": 264,
+      "ar": [
+        "شريط تحديث جديد، واضغط عليه تشوف الجديد في التحديث",
+        "نقطة صغيرة على التبويب اللي فيه جديد",
+        "انتقال أنعم بين الصفحات",
+        "الأقسام تفتح وتقفل بسلاسة",
+        "عنوان صفحة الإعدادات في وسط السهم",
+        "الودجتات ترجع ترسم نفسها بعد إعادة تشغيل الجهاز"
+      ],
+      "en": [
+        "New update bar - tap it to see what's new",
+        "A small dot on a tab that has something new",
+        "Smoother page slide",
+        "Sections open and close without stutter",
+        "Settings title lined up with the back arrow",
+        "Widgets redraw themselves after a restart"
+      ]
+    }
   ]
 }
