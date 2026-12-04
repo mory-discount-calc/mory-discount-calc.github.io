@@ -1,11 +1,11 @@
 {
-  "versionCode": 276,
-  "versionName": "1.276",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v276.apk",
-  "md5": "a7a15e7a663acfa65e74497d773ee949",
-  "size": 4492288,
-  "notes_ar": "نسخة 276: نقطة التحديث، رسالة بيضاوية، سطر الإصدار تحت البطاقة، حذف سجل التشخيص",
-  "notes_en": "Version 276: update dot, pill message, version line below the card, diagnostics removed",
+  "versionCode": 277,
+  "versionName": "1.277",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v277.apk",
+  "md5": "cdb1abc91b51dc93a9a71d933a94b6e6",
+  "size": 4496384,
+  "notes_ar": "تحديث ٢٧٧: فحص كل دقيقة، ورمز من 4 أرقام لقناة التجربة",
+  "notes_en": "Update 277: a check every minute, and a 4-digit code for the Test channel",
   "changes_ar": [
     "بطاقات الأذونات: عرض ثابت لا يتمدد على الشاشات الكبيرة",
     "زر الموقع والإشعارات يفتح إعدادات التطبيق بعد رفضين، لأن أندرويد لا يعرض النافذة بعدها",
@@ -27,7 +27,9 @@
     "سطر الإصدار صار تحت البطاقة بخط أكبر",
     "نقطة تذكير بالتحديث على أيقونة الإعدادات وبجانب «البحث عن تحديث» تختفي بعد التحديث",
     "رسالة «أنت على أحدث إصدار» صارت بيضاوية فوق شريط التنقل",
-    "نقطة «جديد» في المنتصف تمامًا على النص بالعربية والإنجليزية"
+    "نقطة «جديد» في المنتصف تمامًا على النص بالعربية والإنجليزية",
+    "فحص التحديث كل دقيقة والتطبيق مفتوح",
+    "قناة التجربة تظهر بعد رمز من 4 أرقام عند الضغط المطوّل على سطر الإصدار، ببطاقة بنفس شكل بطاقة التحديث"
   ],
   "changes_en": [
     "Permission cards: fixed width, no stretching on large screens",
@@ -50,7 +52,9 @@
     "The version line sits below the card in a bigger font",
     "An update reminder dot on the Settings tab and beside Check for updates, gone once updated",
     "The You're up to date message is now a pill above the bottom bar",
-    "The New chip dot is centred on the text in Arabic and English"
+    "The New chip dot is centred on the text in Arabic and English",
+    "The app checks for updates every minute while it is open",
+    "The Test channel now needs a 4-digit code after holding the version line, in a card styled like the update card"
   ],
   "tabs": [
     "settings"
