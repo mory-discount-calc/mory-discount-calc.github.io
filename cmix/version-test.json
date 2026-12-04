@@ -1,20 +1,26 @@
 {
-  "versionCode": 269,
-  "versionName": "1.269",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v269.apk",
-  "md5": "7d3feee64b6edd9693aea3f35bd4df24",
-  "size": 4480000,
-  "notes_ar": "تحديث v269: اسم الويدجت رجع مكانه، والسطر اللي تحته أقرب",
-  "notes_en": "v269: the widget name back under its picture, the line under it a little closer",
+  "versionCode": 270,
+  "versionName": "1.270",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v270.apk",
+  "md5": "fbac811fd035ce5179794270e34b3bce",
+  "size": 4488192,
+  "notes_ar": "نسخة 270",
+  "notes_en": "Version 270",
   "changes_ar": [
-    "اسم الويدجت رجع تحت صورته زي الأول، من غير ما يلزق في الكارت",
-    "السطر اللي تحت الاسم بقى أقرب منه شوية"
+    "رسالة ترحيب تظهر مرة واحدة عند أول تشغيل بعد التثبيت",
+    "بطاقات الأذونات بنفس شكل الترحيب: البطارية، دقة المواعيد، الموقع، الإشعارات",
+    "إذن الإشعارات للمشغّل",
+    "صفحة مطوّر التطبيق بتصميم جديد: ثلاثة أزرار ذهبية، وعدّاد التنزيلات يظهر بالضغط المطوّل على سطر مطوّر التطبيق",
+    "عدّاد التنزيلات يحسب الضغط على زر البدء، وإن كان الاتصال مقطوعًا يُحفظ ويُرسل عند الفتح التالي"
   ],
   "changes_en": [
-    "The widget name is back under its picture, where it was, instead of being pulled up to the card",
-    "The line under the name sits a little closer to it"
+    "A welcome message appears once, the first time the app opens after install",
+    "Permission cards in the welcome style: battery, exact timing, location, notifications",
+    "Notifications permission for the media player",
+    "New App developer page: three gold buttons, with the downloads count shown by pressing and holding the App developer line",
+    "The downloads counter counts the Start button tap; offline taps are saved and sent on the next open"
   ],
   "tabs": [
-    "widgets"
+    "settings"
   ]
 }
