@@ -1,9 +1,9 @@
 {
-  "versionCode": 262,
-  "versionName": "1.262",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v262.apk",
-  "md5": "170a7d218b81a5ef74cf9b1faa3b0f96",
+  "versionCode": 263,
+  "versionName": "1.263",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v263.apk",
+  "md5": "5b7fd195b4d0cb633d2673b9436936b1",
   "size": 4475904,
-  "notes_ar": "إعادة تصميم صفحة الإعدادات بالكامل: ترتيب جديد للصفوف، شريط لغة وسمة بمحدد متحرك، لون التطبيق ككبسولة، مفتاح جديد 49x28، أيقونات ثنائية، حركة موحدة للأشرطة، نفس التصميم في الداكن والفاتح",
-  "notes_en": "Full Settings redesign: new row order, language/theme bars with moving selector, App colour capsule, new 49x28 switch, duotone icons, shared motion helper across bars, same redesign in dark and light"
+  "notes_ar": "حركة أنعم في كل التطبيق: الصفحات تتحرك مع الشريط السفلي، شرائح الرئيسية بالحركة السائلة، تبديل اللغة والمظهر فوري، فتح وقفل الأقسام أنعم، وإعادة تصميم الإعدادات كاملة في الأوضاع التلاتة",
+  "notes_en": "Smoother motion across the app: pages travel with the bottom bar spot, home chips with the liquid spot, instant language and theme switch, smoother section open/close, plus the full Settings redesign in all three themes"
 }
