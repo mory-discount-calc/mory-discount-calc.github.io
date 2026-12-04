@@ -1,36 +1,32 @@
 {
-  "versionCode": 279,
-  "versionName": "1.279",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v279.apk",
-  "md5": "deab0f0ba7d35ab93b58c6509ac85292",
+  "versionCode": 280,
+  "versionName": "1.280",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v280.apk",
+  "md5": "e17c1ef8514d5a6ed6d9090a2cb01397",
   "size": 4496384,
-  "notes_ar": "قائمة الإعدادات بقت كارت واحد: أيقونة والقيمة الحالية على كل سطر",
-  "notes_en": "Settings list is one card: an icon and the current value on every row",
+  "notes_ar": "رجوع لشكل المرجعية 278 — قائمة الإعدادات زي ما كانت",
+  "notes_en": "Back to the 278 reference look - settings list as it was",
   "changes_ar": [
-    "قائمة الإعدادات بقت كارت واحد: أيقونة صغيرة والقيمة الحالية على كل سطر",
-    "خط فاصل رفيع بين السطور، والسهم بقى أهدى",
-    "زر «أضف الويدجت» أعرض بلمعة خفيفة"
+    "رجعنا لشكل المرجعية 278: قائمة الإعدادات زي ما كانت بالظبط",
+    "النسخة التجريبية 279 اتشالت من القناة"
   ],
   "changes_en": [
-    "The settings list is one card now: a small icon and the current value on every row",
-    "A thin divider between rows, and a calmer arrow",
-    "The Add widget button is wider with a soft glow"
+    "Back to the 278 reference look: the settings list is exactly as it was",
+    "The 279 experiment is gone from the channel"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
     {
-      "code": 279,
+      "code": 280,
       "ar": [
-        "قائمة الإعدادات بقت كارت واحد: أيقونة صغيرة والقيمة الحالية على كل سطر",
-        "خط فاصل رفيع بين السطور، والسهم بقى أهدى",
-        "زر «أضف الويدجت» أعرض بلمعة خفيفة"
+        "رجعنا لشكل المرجعية 278: قائمة الإعدادات زي ما كانت بالظبط",
+        "النسخة التجريبية 279 اتشالت من القناة"
       ],
       "en": [
-        "The settings list is one card now: a small icon and the current value on every row",
-        "A thin divider between rows, and a calmer arrow",
-        "The Add widget button is wider with a soft glow"
+        "Back to the 278 reference look: the settings list is exactly as it was",
+        "The 279 experiment is gone from the channel"
       ]
     },
     {
