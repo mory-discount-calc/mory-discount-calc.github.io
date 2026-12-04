@@ -1,33 +1,46 @@
 {
-  "versionCode": 281,
-  "versionName": "1.281",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v281.apk",
-  "md5": "893dbaf4932fc789bc288c5a2aa0b39a",
+  "versionCode": 282,
+  "versionName": "1.282",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v282.apk",
+  "md5": "4af740152f9adea2d83439d5e3cf762e",
   "size": 4496384,
-  "notes_ar": "الشكل الجديد للشكل كله: الأقسام حبّات مدورة، كل تحكم ألوان كبسولة واحدة، ونافذة لون زي كارت التحديثات",
-  "notes_en": "The new look: rounded section pills, one capsule for every colour control, and the colour window matching the update card",
+  "notes_ar": "عناوين أقسام بسطر واحد وحبّة أقصر، كبسولة أضف الويدجت بنفس الشكل، وإصلاح حركة فتح وقفل الأقسام",
+  "notes_en": "One-line section titles and a shorter pill, the Add widget capsule matching, and a fix for the open/close motion",
   "changes_ar": [
-    "أقسام الإعدادات بقت حبّة واحدة مدورة، والعنوان في النص مع سطر اضغط للفتح",
-    "شيلنا الأسهم من كل الأقسام، وخط رفيع واحد حوالين كل حبّة",
-    "كبسولة أضف الويدجت بقت بنفس شكل الأقسام",
-    "كل تحكّم ألوان بقى نفس الكبسولة: الخلفية والنص وكل ألوان الويدجت",
-    "نافذة اختيار اللون بقت زي كارت التحديثات: عنوان في النص، كبسولة لون واحدة، ومن غير كود اللون",
-    "صفحة المطوّر بنفس الشكل الجديد وبالمقاس القديم",
-    "إصلاح تهنيج فتح وقفل الأقسام"
+    "عناوين الأقسام بقت سطر واحد بخط أكبر، من غير سطر اضغط للفتح، والحبّة بقت أقصر وأطرافها مدورة زي شريط التنقل",
+    "كبسولة أضف الويدجت بقت نفس شكل ولون باقي الحبّات",
+    "صفحة المطوّر: الكلام أبيض والأيقونات بلون التطبيق",
+    "كارت التحديثات بقى على قد كلامه من غير فراغ",
+    "إصلاح الكروت اللي كانت تطير فوق معاينة الويدجت وقت فتح وقفل الأقسام"
   ],
   "changes_en": [
-    "Settings sections are one rounded pill, title centred with a TAP TO OPEN line",
-    "The arrows are gone from every section, with one thin outline around each pill",
-    "The Add widget capsule now matches the section pills",
-    "Every colour control is the same capsule: background, text and every widget colour",
-    "The colour window now matches the update card: centred title, one colour capsule, no colour code",
-    "The App developer page in the new look at the old size",
-    "Fixed the stutter when a section opens and closes"
+    "Section titles are one line and bigger, with no TAP TO OPEN line, and the pill is shorter with fully rounded ends like the nav bar",
+    "The Add widget capsule is now the same shape and colour as the other pills",
+    "App developer page: white label, icons in the app colour",
+    "The update card now fits its own text, with no empty gap",
+    "Fixed the cards that flew over the widget preview when a section opened or closed"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 282,
+      "ar": [
+        "عناوين الأقسام بقت سطر واحد بخط أكبر، من غير سطر اضغط للفتح، والحبّة بقت أقصر وأطرافها مدورة زي شريط التنقل",
+        "كبسولة أضف الويدجت بقت نفس شكل ولون باقي الحبّات",
+        "صفحة المطوّر: الكلام أبيض والأيقونات بلون التطبيق",
+        "كارت التحديثات بقى على قد كلامه من غير فراغ",
+        "إصلاح الكروت اللي كانت تطير فوق معاينة الويدجت وقت فتح وقفل الأقسام"
+      ],
+      "en": [
+        "Section titles are one line and bigger, with no TAP TO OPEN line, and the pill is shorter with fully rounded ends like the nav bar",
+        "The Add widget capsule is now the same shape and colour as the other pills",
+        "App developer page: white label, icons in the app colour",
+        "The update card now fits its own text, with no empty gap",
+        "Fixed the cards that flew over the widget preview when a section opened or closed"
+      ]
+    },
     {
       "code": 281,
       "ar": [
