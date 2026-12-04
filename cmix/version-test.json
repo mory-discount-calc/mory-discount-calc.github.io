@@ -1,11 +1,11 @@
 {
-  "versionCode": 273,
-  "versionName": "1.273",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v273.apk",
-  "md5": "fedb24efd50aae966e034b438354c64f",
+  "versionCode": 274,
+  "versionName": "1.274",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v274.apk",
+  "md5": "b14ec0530de2c87bed5caf468a1e47f4",
   "size": 4492288,
-  "notes_ar": "نسخة 273: حُذف شريط التحديث القديم، والبطاقة هي الوحيدة",
-  "notes_en": "Version 273: the old update bar is removed; the card is the only update screen",
+  "notes_ar": "نسخة 274: نص زر التحديث داخل الزر مع النسبة، مسافات البطاقة، وصف «البحث عن تحديث» في الإعدادات",
+  "notes_en": "Version 274: update button label fits inside with a percent, card spacing, and a Check for updates row in Settings",
   "changes_ar": [
     "بطاقات الأذونات: عرض ثابت لا يتمدد على الشاشات الكبيرة",
     "زر الموقع والإشعارات يفتح إعدادات التطبيق بعد رفضين، لأن أندرويد لا يعرض النافذة بعدها",
@@ -18,7 +18,10 @@
     "بطاقة التحديث في المنتصف بدل الشريط: أربع نقاط وسطر «عرض بقية التحديثات»، وتفتح لارتفاع ثابت والقائمة تتحرك داخلها",
     "«حدّث الآن» و«لاحقًا» بنفس شكل بطاقات الأذونات، وتحديث إلزامي عند طلبه من ملف الإصدار",
     "النقطة الذهبية في منتصف السطر الأول وكلمة «حدّث الآن» في منتصف الزر",
-    "حُذف شريط التحديث القديم من أعلى صفحة الودجات نهائيًا، والبطاقة هي الشكل الوحيد للتحديث"
+    "حُذف شريط التحديث القديم من أعلى صفحة الودجات نهائيًا، والبطاقة هي الشكل الوحيد للتحديث",
+    "زر «حدّث الآن»: النص كله بحجم واحد ويتصغّر ليبقى داخل الزر، مع النسبة أثناء التنزيل",
+    "المسافة بين العنوان والإصدار والنقاط أصبحت كما في التصميم",
+    "صف جديد في الإعدادات «البحث عن تحديث» يُرجع بطاقة التحديث"
   ],
   "changes_en": [
     "Permission cards: fixed width, no stretching on large screens",
@@ -32,7 +35,10 @@
     "Update card in the middle of the screen instead of the bar: four bullets and a \"See the rest of the updates\" line; it opens to one fixed height and the list scrolls inside",
     "Update now and Later look like the permission cards; a required update when the version file asks for it",
     "The gold dot is centred on the first line and the Update now word is centred in the button",
-    "The old update bar at the top of the Widgets page is removed for good; the card is the only update screen"
+    "The old update bar at the top of the Widgets page is removed for good; the card is the only update screen",
+    "Update now button: the label is one size and shrinks to stay inside the button, with a percent while downloading",
+    "The gap between the title, version and bullets now matches the design",
+    "New Settings row, Check for updates, brings the update card back"
   ],
   "tabs": [
     "settings"
