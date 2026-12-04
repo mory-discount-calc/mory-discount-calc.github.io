@@ -1,11 +1,11 @@
 {
-  "versionCode": 274,
-  "versionName": "1.274",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v274.apk",
-  "md5": "b14ec0530de2c87bed5caf468a1e47f4",
+  "versionCode": 275,
+  "versionName": "1.275",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v275.apk",
+  "md5": "ab70b8f64cc5ec0bb173c50821054010",
   "size": 4492288,
-  "notes_ar": "نسخة 274: نص زر التحديث داخل الزر مع النسبة، مسافات البطاقة، وصف «البحث عن تحديث» في الإعدادات",
-  "notes_en": "Version 274: update button label fits inside with a percent, card spacing, and a Check for updates row in Settings",
+  "notes_ar": "نسخة 275: مسافات بطاقة التحديث أقل وفتح قائمة التحديثات أسلس",
+  "notes_en": "Version 275: tighter update card spacing and a smoother expand",
   "changes_ar": [
     "بطاقات الأذونات: عرض ثابت لا يتمدد على الشاشات الكبيرة",
     "زر الموقع والإشعارات يفتح إعدادات التطبيق بعد رفضين، لأن أندرويد لا يعرض النافذة بعدها",
@@ -21,7 +21,9 @@
     "حُذف شريط التحديث القديم من أعلى صفحة الودجات نهائيًا، والبطاقة هي الشكل الوحيد للتحديث",
     "زر «حدّث الآن»: النص كله بحجم واحد ويتصغّر ليبقى داخل الزر، مع النسبة أثناء التنزيل",
     "المسافة بين العنوان والإصدار والنقاط أصبحت كما في التصميم",
-    "صف جديد في الإعدادات «البحث عن تحديث» يُرجع بطاقة التحديث"
+    "صف جديد في الإعدادات «البحث عن تحديث» يُرجع بطاقة التحديث",
+    "بطاقة التحديث: المسافة بين العنوان والإصدار والنقاط أقل والبطاقة أقصر قليلًا",
+    "فتح وإغلاق «عرض باقي التحديثات» أصبح أسلس"
   ],
   "changes_en": [
     "Permission cards: fixed width, no stretching on large screens",
@@ -38,7 +40,9 @@
     "The old update bar at the top of the Widgets page is removed for good; the card is the only update screen",
     "Update now button: the label is one size and shrinks to stay inside the button, with a percent while downloading",
     "The gap between the title, version and bullets now matches the design",
-    "New Settings row, Check for updates, brings the update card back"
+    "New Settings row, Check for updates, brings the update card back",
+    "Update card: the title, version and first bullet sit closer and the card is a little shorter",
+    "Opening and closing See the rest of the updates is smoother"
   ],
   "tabs": [
     "settings"
