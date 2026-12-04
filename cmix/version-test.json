@@ -1,24 +1,29 @@
 {
-  "versionCode": 265,
-  "versionName": "1.265",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v265.apk",
-  "md5": "b5cd0c1a65ca5d0db6ea128b46435a3d",
+  "versionCode": 266,
+  "versionName": "1.266",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v266.apk",
+  "md5": "fb9a42e19a99860b08e904edd648dddb",
   "size": 4480000,
-  "notes_ar": "اللغة والمظهر يتغيروا في نفس اللحظة بدون وميض، الأقسام تفتح وتقفل بسلاسة والكارت بيقفل مع السطور، أسماء التبويبات بتتغير مع اللغة، وفي شرايط الفلتر الرمادي بس اللي بيتحرك",
-  "notes_en": "Language and theme change on the spot with no flash, sections open and close smoothly with the card closing with its rows, the bottom tab names follow the language, and on the filter chips only the grey fill moves",
+  "notes_ar": "تحديث v266: البانر الجديد، والمسافات، وسلاسة الأقسام",
+  "notes_en": "v266: the new banner, tighter spacing, smoother sections",
   "changes_ar": [
-    "اللغة والمظهر يتغيروا في نفس اللحظة، من غير أي وميض",
-    "الأقسام تفتح وتقفل بسلاسة، والكارت بيقفل مع السطور",
-    "أسماء التبويبات تحت بتتغير مع اللغة",
-    "شرايط الفلتر: الرمادي بس اللي بيتحرك، والإطار ثابت على كل زر"
+    "المعاينات مش بتفضى بعد ما تغيّر اللغة",
+    "نقطة الإعدادات بتنوّر لما يكون في جديد فيها",
+    "بانر التحديث: من غير إطار، والزر بقى «الجديد» وبيفتح اللي الجديد بدل التثبيت",
+    "البانر بقى بيضاوي زي الزرار اللي جواه، والزرار جواه على نفس المسافة من كل ناحية",
+    "المسافات بقت أقرب: العنوان لتحته، واسم الويدجت لصورته ووصفه",
+    "الأقسام بتفتح وتقفل بسلاسة، من غير إعادة رسم كل سطر"
   ],
   "changes_en": [
-    "Language and theme change on the spot, with no flash",
-    "Sections open and close smoothly, the card closing with its rows",
-    "The bottom tab names follow the language",
-    "Filter chips: only the grey fill moves, the ring stays put"
+    "Previews no longer go blank after a language change",
+    "The Settings dot lights when there is something new there",
+    "Update banner: no frame, and the button now says What's new and opens the sheet instead of installing",
+    "The banner is an oval now, matching the pill inside it, with the same gap on every side",
+    "Tighter spacing: title to subtitle, widget name to picture and to its description",
+    "Sections open and close smoothly, without re-drawing every row"
   ],
   "tabs": [
-    "widgets"
+    "widgets",
+    "settings"
   ]
 }
