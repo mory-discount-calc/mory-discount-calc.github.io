@@ -1,9 +1,9 @@
 {
-  "versionCode": 254,
-  "versionName": "1.254",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v254.apk",
-  "md5": "84fc8abdd4f46bc1f4e10311f91c0e9a",
+  "versionCode": 255,
+  "versionName": "1.255",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v255.apk",
+  "md5": "d1d3689c14bcfed907ff13ad0a450fb0",
   "size": 4467712,
-  "notes_ar": "قناة التجربة بقت مربوطة بالمفتاح: أول ما تقفله الصف كله يختفي والتطبيق يبقى على القناة العامة، والضغط المطوّل على رقم الإصدار بيرجّعه زي ما هو. والمسافة بين السطرين بقت أوسع شوية.",
-  "notes_en": "The test channel row is now tied to its switch: turn it off and the whole row disappears and the app is on the public channel; press and hold the version line to bring it back. The two lines in the row have a little more air between them."
+  "notes_ar": "شريط التحديث بقى يفضل ظاهر: لو فتحت التطبيق وسبته من غير تحديث، الشريط يرجع تاني أول ما تفتح، ويفضل لغاية ما تحدّث فعلًا. مفيش أي تغيير تاني.",
+  "notes_en": "The update bar now stays: if you open the app and leave without updating, it is there again the next time you open, and it stays until you actually update. Nothing else changed."
 }
