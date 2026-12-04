@@ -1,25 +1,38 @@
 {
-  "versionCode": 278,
-  "versionName": "1.278",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v278.apk",
-  "md5": "e258ef7be024af43843b1548e4e54d59",
+  "versionCode": 279,
+  "versionName": "1.279",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v279.apk",
+  "md5": "deab0f0ba7d35ab93b58c6509ac85292",
   "size": 4496384,
-  "notes_ar": "تحديث ٢٧٨: بطاقة الرمز أصغر وبطاقة التحديث أضبط",
-  "notes_en": "Update 278: smaller code card, tighter update card",
+  "notes_ar": "قائمة الإعدادات بقت كارت واحد: أيقونة والقيمة الحالية على كل سطر",
+  "notes_en": "Settings list is one card: an icon and the current value on every row",
   "changes_ar": [
-    "بطاقة الرمز أصغر: أربع خانات فقط بلا أزرار، تتحقق من الرمز عند الرقم الرابع وتتبع الثيم",
-    "بطاقة التحديث: «لاحقًا» أقرب لزر التحديث ومسافة أقل أسفل البطاقة",
-    "بطاقة التحديث تعرض الآن ما جدّ منذ إصدارك فقط"
+    "قائمة الإعدادات بقت كارت واحد: أيقونة صغيرة والقيمة الحالية على كل سطر",
+    "خط فاصل رفيع بين السطور، والسهم بقى أهدى",
+    "زر «أضف الويدجت» أعرض بلمعة خفيفة"
   ],
   "changes_en": [
-    "Code card is smaller: just the four boxes, no buttons; it checks on the 4th digit and follows the theme",
-    "Update card: Later sits closer to the Update now button and the bottom space is shorter",
-    "The update card now lists only what is new since your version"
+    "The settings list is one card now: a small icon and the current value on every row",
+    "A thin divider between rows, and a calmer arrow",
+    "The Add widget button is wider with a soft glow"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 279,
+      "ar": [
+        "قائمة الإعدادات بقت كارت واحد: أيقونة صغيرة والقيمة الحالية على كل سطر",
+        "خط فاصل رفيع بين السطور، والسهم بقى أهدى",
+        "زر «أضف الويدجت» أعرض بلمعة خفيفة"
+      ],
+      "en": [
+        "The settings list is one card now: a small icon and the current value on every row",
+        "A thin divider between rows, and a calmer arrow",
+        "The Add widget button is wider with a soft glow"
+      ]
+    },
     {
       "code": 278,
       "ar": [
