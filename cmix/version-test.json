@@ -1,26 +1,22 @@
 {
-  "versionCode": 264,
-  "versionName": "1.264",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v264.apk",
-  "md5": "84822d46de81787bb15674dbda05552f",
+  "versionCode": 265,
+  "versionName": "1.265",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v265.apk",
+  "md5": "b5cd0c1a65ca5d0db6ea128b46435a3d",
   "size": 4480000,
-  "notes_ar": "شريط تحديث جديد ونافذة تعرض الجديد في التحديث، نقطة على التبويب اللي فيه جديد، انتقال أنعم بين الصفحات، الأقسام تفتح وتقفل بسلاسة، عنوان صفحة الإعدادات في وسط السهم، والودجتات ترجع ترسم نفسها بعد إعادة تشغيل الجهاز",
-  "notes_en": "New update bar with a what's-new sheet, a dot on a tab that has something new, smoother page slide, sections open and close without stutter, settings title lined up with the back arrow, and widgets redraw themselves after a restart",
+  "notes_ar": "اللغة والمظهر يتغيروا في نفس اللحظة بدون وميض، الأقسام تفتح وتقفل بسلاسة والكارت بيقفل مع السطور، أسماء التبويبات بتتغير مع اللغة، وفي شرايط الفلتر الرمادي بس اللي بيتحرك",
+  "notes_en": "Language and theme change on the spot with no flash, sections open and close smoothly with the card closing with its rows, the bottom tab names follow the language, and on the filter chips only the grey fill moves",
   "changes_ar": [
-    "شريط تحديث جديد، واضغط عليه تشوف الجديد في التحديث",
-    "نقطة صغيرة على التبويب اللي فيه جديد",
-    "انتقال أنعم بين الصفحات",
-    "الأقسام تفتح وتقفل بسلاسة",
-    "عنوان صفحة الإعدادات في وسط السهم",
-    "الودجتات ترجع ترسم نفسها بعد إعادة تشغيل الجهاز"
+    "اللغة والمظهر يتغيروا في نفس اللحظة، من غير أي وميض",
+    "الأقسام تفتح وتقفل بسلاسة، والكارت بيقفل مع السطور",
+    "أسماء التبويبات تحت بتتغير مع اللغة",
+    "شرايط الفلتر: الرمادي بس اللي بيتحرك، والإطار ثابت على كل زر"
   ],
   "changes_en": [
-    "New update bar - tap it to see what's new",
-    "A small dot on a tab that has something new",
-    "Smoother page slide",
-    "Sections open and close without stutter",
-    "Settings title lined up with the back arrow",
-    "Widgets redraw themselves after a restart"
+    "Language and theme change on the spot, with no flash",
+    "Sections open and close smoothly, the card closing with its rows",
+    "The bottom tab names follow the language",
+    "Filter chips: only the grey fill moves, the ring stays put"
   ],
   "tabs": [
     "widgets"
