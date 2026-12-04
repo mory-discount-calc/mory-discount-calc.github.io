@@ -1,26 +1,24 @@
 {
-  "versionCode": 267,
-  "versionName": "1.267",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v267.apk",
-  "md5": "a4c5359c2a3770d51c73b8b0144d96ca",
+  "versionCode": 268,
+  "versionName": "1.268",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v268.apk",
+  "md5": "df3fcc3e2ca44e0fca222219fbe5ddbf",
   "size": 4480000,
-  "notes_ar": "تحديث v267: البانر الجديد، والمسافات، وسلاسة الأقسام",
-  "notes_en": "v267: the new banner, tighter spacing, smoother sections",
+  "notes_ar": "تحديث v268: إطار البانر، مسافات أقرب، النقطة، والويدجتات بعد التحديث",
+  "notes_en": "v268: banner edge, tighter spacing, the tab dot, and widgets after an update",
   "changes_ar": [
-    "المعاينات مش بتفضى بعد ما تغيّر اللغة",
-    "نقطة الإعدادات بتنوّر لما يكون في جديد فيها",
-    "بانر التحديث: من غير إطار، والزر بقى «الجديد» وبيفتح اللي الجديد بدل التثبيت",
-    "البانر بقى بيضاوي زي الزرار اللي جواه، والزرار جواه على نفس المسافة من كل ناحية",
-    "المسافات بقت أقرب: العنوان لتحته، واسم الويدجت لصورته ووصفه",
-    "الأقسام بتفتح وتقفل بسلاسة، من غير إعادة رسم كل سطر"
+    "بانر التحديث له إطار خفيف دلوقتي، وبيبان في التيمات التلاتة",
+    "المسافات أقرب: اسم الويدجت لصورته وللوصف اللي تحته، في كل الكروت",
+    "النقطة على التبويبات بقت نفس نقطة «الجديد» بالظبط، من غير هالة حواليها",
+    "النقطة بتنوّر مع كل تحديث جديد، مش مرة في اليوم",
+    "الويدجتات مش بتظهر رسالة خطأ بعد التحديث، وبترجع لوحدها على طول"
   ],
   "changes_en": [
-    "Previews no longer go blank after a language change",
-    "The Settings dot lights when there is something new there",
-    "Update banner: no frame, and the button now says What's new and opens the sheet instead of installing",
-    "The banner is an oval now, matching the pill inside it, with the same gap on every side",
-    "Tighter spacing: title to subtitle, widget name to picture and to its description",
-    "Sections open and close smoothly, without re-drawing every row"
+    "The update banner has a light edge now, and it shows in all three themes",
+    "Tighter spacing: the widget name sits closer to its picture and to its description, in every card",
+    "The tab dots are the same dot as the New chip now, with no halo around them",
+    "The dot lights with every new update, not once a day",
+    "Widgets no longer show an error after an update: they come back on their own straight away"
   ],
   "tabs": [
     "widgets",
