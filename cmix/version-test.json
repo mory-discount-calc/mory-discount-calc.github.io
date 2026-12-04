@@ -1,9 +1,9 @@
 {
-  "versionCode": 259,
-  "versionName": "1.259",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v259.apk",
-  "md5": "6de0f30ed33c98a013c4c52e722ce0f7",
-  "size": 4467712,
-  "notes_ar": "شريط التحديث بقى يظهر والتطبيق مفتوح، من غير ما تقفله وتفتحه تاني.",
-  "notes_en": "The update bar now appears while the app is open, without closing and reopening it."
+  "versionCode": 260,
+  "versionName": "1.260",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v260.apk",
+  "md5": "2d94e98445ef10d3de77d48eeaa6aaa6",
+  "size": 4471808,
+  "notes_ar": "١) مسافة أكبر شوية بين سطري قناة التجربة. ٢) شريط التحديث يظهر والتطبيق مفتوح. ٣) الودجات ترجع لوحدها بعد التحديث.",
+  "notes_en": "1) A little more air between the test-channel row's two lines. 2) The update bar appears while the app is open. 3) Widgets come back on their own after an update."
 }
