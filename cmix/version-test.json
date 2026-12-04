@@ -1,9 +1,9 @@
 {
-  "versionCode": 258,
-  "versionName": "1.258",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v258.apk",
-  "md5": "2364aa99f1cdbfa5f9b6d19185a0ff74",
+  "versionCode": 259,
+  "versionName": "1.259",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v259.apk",
+  "md5": "6de0f30ed33c98a013c4c52e722ce0f7",
   "size": 4467712,
-  "notes_ar": "سطري قناة التجربة بقوا تحت بعض مباشرة، والكلام في نص الكارت زي السويتش.",
-  "notes_en": "The test-channel row's two lines now sit directly under each other, with the text block centred in the card like the switch."
+  "notes_ar": "شريط التحديث بقى يظهر والتطبيق مفتوح، من غير ما تقفله وتفتحه تاني.",
+  "notes_en": "The update bar now appears while the app is open, without closing and reopening it."
 }
