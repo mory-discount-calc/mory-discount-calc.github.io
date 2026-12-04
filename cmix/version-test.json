@@ -1,11 +1,11 @@
 {
-  "versionCode": 271,
-  "versionName": "1.271",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v271.apk",
-  "md5": "8bafa43bd446b55ca03f517e405ea8d1",
-  "size": 4488192,
-  "notes_ar": "تحديث 271: إصلاحات وتحسينات",
-  "notes_en": "Update 271: fixes and improvements",
+  "versionCode": 272,
+  "versionName": "1.272",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v272.apk",
+  "md5": "d36974a6983599de6c98bcef915cc57b",
+  "size": 4492288,
+  "notes_ar": "تحديث 272: بطاقة التحديث الجديدة وإصلاحات",
+  "notes_en": "Update 272: the new update card and fixes",
   "changes_ar": [
     "بطاقات الأذونات: عرض ثابت لا يتمدد على الشاشات الكبيرة",
     "زر الموقع والإشعارات يفتح إعدادات التطبيق بعد رفضين، لأن أندرويد لا يعرض النافذة بعدها",
@@ -14,7 +14,10 @@
     "أيقونة التصدير تقف على سطر الكتابة",
     "الضغط على تبويب الودجات أو الخلفيات وهو مفتوح يرجّع الصفحة لأولها",
     "اختفت نقطة التحديث من تبويب الإعدادات",
-    "سجل تشخيص التحديث: ضغط مطوّل على سطر الإصدار في الإعدادات (بعد تفعيل قناة التجربة)"
+    "سجل تشخيص التحديث: ضغط مطوّل على سطر الإصدار في الإعدادات (بعد تفعيل قناة التجربة)",
+    "بطاقة التحديث في المنتصف بدل الشريط: أربع نقاط وسطر «عرض بقية التحديثات»، وتفتح لارتفاع ثابت والقائمة تتحرك داخلها",
+    "«حدّث الآن» و«لاحقًا» بنفس شكل بطاقات الأذونات، وتحديث إلزامي عند طلبه من ملف الإصدار",
+    "النقطة الذهبية في منتصف السطر الأول وكلمة «حدّث الآن» في منتصف الزر"
   ],
   "changes_en": [
     "Permission cards: fixed width, no stretching on large screens",
@@ -24,7 +27,10 @@
     "The export icon sits on the text baseline",
     "Tapping the open Widgets or Wallpapers tab scrolls the page back to the top",
     "The update dot is gone from the Settings tab",
-    "Update diagnostics log: press and hold the version line in Settings (once the test channel is on)"
+    "Update diagnostics log: press and hold the version line in Settings (once the test channel is on)",
+    "Update card in the middle of the screen instead of the bar: four bullets and a \"See the rest of the updates\" line; it opens to one fixed height and the list scrolls inside",
+    "Update now and Later look like the permission cards; a required update when the version file asks for it",
+    "The gold dot is centred on the first line and the Update now word is centred in the button"
   ],
   "tabs": [
     "settings"
