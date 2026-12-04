@@ -1,9 +1,28 @@
 {
-  "versionCode": 263,
-  "versionName": "1.263",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v263.apk",
-  "md5": "5b7fd195b4d0cb633d2673b9436936b1",
-  "size": 4475904,
-  "notes_ar": "حركة أنعم في كل التطبيق: الصفحات تتحرك مع الشريط السفلي، شرائح الرئيسية بالحركة السائلة، تبديل اللغة والمظهر فوري، فتح وقفل الأقسام أنعم، وإعادة تصميم الإعدادات كاملة في الأوضاع التلاتة",
-  "notes_en": "Smoother motion across the app: pages travel with the bottom bar spot, home chips with the liquid spot, instant language and theme switch, smoother section open/close, plus the full Settings redesign in all three themes"
+  "versionCode": 264,
+  "versionName": "1.264",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v264.apk",
+  "md5": "84822d46de81787bb15674dbda05552f",
+  "size": 4480000,
+  "notes_ar": "شريط تحديث جديد ونافذة تعرض الجديد في التحديث، نقطة على التبويب اللي فيه جديد، انتقال أنعم بين الصفحات، الأقسام تفتح وتقفل بسلاسة، عنوان صفحة الإعدادات في وسط السهم، والودجتات ترجع ترسم نفسها بعد إعادة تشغيل الجهاز",
+  "notes_en": "New update bar with a what's-new sheet, a dot on a tab that has something new, smoother page slide, sections open and close without stutter, settings title lined up with the back arrow, and widgets redraw themselves after a restart",
+  "changes_ar": [
+    "شريط تحديث جديد، واضغط عليه تشوف الجديد في التحديث",
+    "نقطة صغيرة على التبويب اللي فيه جديد",
+    "انتقال أنعم بين الصفحات",
+    "الأقسام تفتح وتقفل بسلاسة",
+    "عنوان صفحة الإعدادات في وسط السهم",
+    "الودجتات ترجع ترسم نفسها بعد إعادة تشغيل الجهاز"
+  ],
+  "changes_en": [
+    "New update bar - tap it to see what's new",
+    "A small dot on a tab that has something new",
+    "Smoother page slide",
+    "Sections open and close without stutter",
+    "Settings title lined up with the back arrow",
+    "Widgets redraw themselves after a restart"
+  ],
+  "tabs": [
+    "widgets"
+  ]
 }
