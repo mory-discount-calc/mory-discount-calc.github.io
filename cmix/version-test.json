@@ -1,9 +1,9 @@
 {
-  "versionCode": 255,
-  "versionName": "1.255",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v255.apk",
-  "md5": "d1d3689c14bcfed907ff13ad0a450fb0",
+  "versionCode": 256,
+  "versionName": "1.256",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v256.apk",
+  "md5": "92cbdccb9d9d4236311a4cfe5e6d95d6",
   "size": 4467712,
-  "notes_ar": "شريط التحديث بقى يفضل ظاهر: لو فتحت التطبيق وسبته من غير تحديث، الشريط يرجع تاني أول ما تفتح، ويفضل لغاية ما تحدّث فعلًا. مفيش أي تغيير تاني.",
-  "notes_en": "The update bar now stays: if you open the app and leave without updating, it is there again the next time you open, and it stays until you actually update. Nothing else changed."
+  "notes_ar": "إصلاح: أي ودجت يعلق على رسالة الخطأ بعد التحديث يرجع لوحده أول ما تفتح التطبيق.",
+  "notes_en": "Fix: a widget stuck on the error box after an update now recovers by itself the next time you open the app."
 }
