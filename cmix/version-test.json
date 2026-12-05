@@ -1,27 +1,46 @@
 {
-  "versionCode": 283,
-  "versionName": "1.283",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v283.apk",
-  "md5": "c98b1f3afd0af76b3cc95a6db4a60829",
+  "versionCode": 284,
+  "versionName": "1.284",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v284.apk",
+  "md5": "cdf44a0dca74077c080ff3ea2fbc61c0",
   "size": 4496384,
-  "notes_ar": "سوايتش لون واحد في كل صف، زرار السهم الدائري، وإصلاح تداخل الكروت وقت فتح الأقسام",
-  "notes_en": "One colour swatch per row, the round arrow button, and a fix for the cards overlapping while a section opens",
+  "notes_ar": "تحسينات في الأقسام والويدجت",
+  "notes_en": "Section and widget fixes",
   "changes_ar": [
-    "صفوف الألوان بقى فيها سوايتش واحد بس، وشيلنا الشيب اللي من غير لون",
-    "صفحة المطوّر: كلمة ورقم تنزيلات التطبيق بقوا بلون نص الصفحة، والأيقونات زي ما هي",
-    "زرار السهم بقى دايرة زي زرار الرجوع، والسهم لتحت وقت القفل ولفوق وقت الفتح",
-    "إصلاح تداخل الكروت وقت فتح وقفل الأقسام"
+    "إصلاح الحلقة حوالين سهم القسم — كانت مقطوعة من ناحية اليمين",
+    "زرار أضف الويدجت بقى بنفس مقاس الأقسام، مدوّر بالكامل وأصغر",
+    "فتح وقفل الأقسام بقى أنعم: الصفوف بتتحرك مع حرف الكارت بدل ما تظهر في مكانها",
+    "إصلاح القسم اللي كان بيفضل مقطوع لو اتقفل تاني وهو بيتحرك",
+    "الويدجتس بتتحدث لوحدها أول ما التطبيق يفتح بعد التحديث"
   ],
   "changes_en": [
-    "Colour rows now carry one swatch only - the no-colour chip is gone",
-    "App developer page: the downloads label and count use the page text colour, icons unchanged",
-    "The section arrow is now the round back-button shape, pointing down when closed and up when open",
-    "Fixed the cards overlapping while a section opens or closes"
+    "Fixed the ring around the section arrow - it was cut off on the right side",
+    "The add-widget button is now the size of the sections, fully rounded and smaller",
+    "Sections open and close more smoothly - the rows move with the card's edge instead of appearing in place",
+    "Fixed a section staying cut off when it was closed again while it was still moving",
+    "Widgets refresh on their own as soon as the app opens after an update"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 284,
+      "ar": [
+        "إصلاح الحلقة حوالين سهم القسم — كانت مقطوعة من ناحية اليمين",
+        "زرار أضف الويدجت بقى بنفس مقاس الأقسام، مدوّر بالكامل وأصغر",
+        "فتح وقفل الأقسام بقى أنعم: الصفوف بتتحرك مع حرف الكارت بدل ما تظهر في مكانها",
+        "إصلاح القسم اللي كان بيفضل مقطوع لو اتقفل تاني وهو بيتحرك",
+        "الويدجتس بتتحدث لوحدها أول ما التطبيق يفتح بعد التحديث"
+      ],
+      "en": [
+        "Fixed the ring around the section arrow - it was cut off on the right side",
+        "The add-widget button is now the size of the sections, fully rounded and smaller",
+        "Sections open and close more smoothly - the rows move with the card's edge instead of appearing in place",
+        "Fixed a section staying cut off when it was closed again while it was still moving",
+        "Widgets refresh on their own as soon as the app opens after an update"
+      ]
+    },
     {
       "code": 283,
       "ar": [
