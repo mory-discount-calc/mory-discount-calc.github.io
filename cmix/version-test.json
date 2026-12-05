@@ -1,19 +1,32 @@
 {
-  "versionCode": 318,
-  "versionName": "1.318",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v318.apk",
-  "md5": "712f39806fa18ccb3a165916cb6060be",
+  "versionCode": 319,
+  "versionName": "1.319",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v319.apk",
+  "md5": "cf338e39b78340c92189b34637335ff9",
   "size": 3685674,
-  "notes_ar": "تحديث 1.318",
-  "notes_en": "CMix 1.318",
+  "notes_ar": "تحديث 1.319",
+  "notes_en": "CMix 1.319",
   "changes_ar": [
-    "لون عقرب الثواني بقى بيظهر على ويدجت الساعة العادية زي ما هو في المعاينة، من غير أي ودجت مخصص"
+    "لون عقرب الثواني بقى بيظهر على ويدجت الساعة العادية زي ما هو في المعاينة",
+    "نفس الإصلاح على ويدجت الساعة العريضة: لون عقرب الثواني بقى بيوصل للويدجت"
   ],
   "changes_en": [
-    "The second-hand colour now shows on the analog clock widget, the same as in the preview, with no custom widget view"
+    "The second-hand colour now shows on the analog clock widget, the same as in the preview",
+    "The same fix on the wide clock widget: its second-hand colour now reaches the widget"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 319,
+      "ar": [
+        "لون عقرب الثواني بقى بيظهر على ويدجت الساعة العادية زي ما هو في المعاينة",
+        "نفس الإصلاح على ويدجت الساعة العريضة: لون عقرب الثواني بقى بيوصل للويدجت"
+      ],
+      "en": [
+        "The second-hand colour now shows on the analog clock widget, the same as in the preview",
+        "The same fix on the wide clock widget: its second-hand colour now reaches the widget"
+      ]
+    },
     {
       "code": 318,
       "ar": [
