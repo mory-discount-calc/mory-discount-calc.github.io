@@ -1,24 +1,30 @@
 {
-  "versionCode": 306,
-  "versionName": "1.306",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v306.apk",
-  "md5": "fa0c41987a444c6a1e02f2c699bc6e71",
+  "versionCode": 307,
+  "versionName": "1.307",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v307.apk",
+  "md5": "1664eb0bce28df12732181bac2543421",
   "size": 3677370,
-  "notes_ar": "إشعارات التطبيق في صفحة لوحدها، وقلب المفضلة بنفس الحجم في كل الكروت",
-  "notes_en": "App notifications on their own page, and the favourite heart the same size on every card",
+  "notes_ar": "إشعارات التطبيق بقت تفتح من الإعدادات",
+  "notes_en": "App notifications now opens from Settings",
   "changes_ar": [
-    "قلب المفضلة بقى بنفس الحجم في كل كروت المعاينة",
-    "إشعار عند نزول تحديث جديد للتطبيق"
+    "إشعارات التطبيق بقت تفتح من الإعدادات"
   ],
   "changes_en": [
-    "The favourite heart is the same size on every preview card now",
-    "A notification when a new app update is out"
+    "App notifications now opens from Settings"
   ],
   "tabs": [
-    "widgets",
     "settings"
   ],
   "history": [
+    {
+      "code": 307,
+      "ar": [
+        "إشعارات التطبيق بقت تفتح من الإعدادات"
+      ],
+      "en": [
+        "App notifications now opens from Settings"
+      ]
+    },
     {
       "code": 306,
       "ar": [
