@@ -1,23 +1,38 @@
 {
-  "versionCode": 285,
-  "versionName": "1.285",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v285.apk",
-  "md5": "c6fbcd4a008916ad07fca3375b5ca824",
+  "versionCode": 286,
+  "versionName": "1.286",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v286.apk",
+  "md5": "947f1eb19139d18dd43dd273c44426e1",
   "size": 4496384,
-  "notes_ar": "تحسين حركة الأقسام وحلقة السهم",
-  "notes_en": "Section motion and arrow ring",
+  "notes_ar": "بناء 286: حلقة السهم بقت كاملة، والنص مبقاش يبان برة القسم، ورقم الإصدار بقى v1.286",
+  "notes_en": "v286: the arrow's ring is whole, section text no longer shows outside the card, and the version now reads v1.286",
   "changes_ar": [
-    "الصفوف بقت بتتحرك لوحدها: كل صف بيطلع لمكانه مع ما القسم يفتح، الأول الأول",
-    "إصلاح حلقة سهم القسم — كانت مقطوعة من ناحية اليمين، بقت دايرة كاملة ومتوسطة في طرف الكبسولة"
+    "حلقة السهم بقت كاملة فعلاً — مساحة الكارت اتظبطت فمفيش حاجة بتقطعها من الجناب",
+    "النص مبقاش يبان برة القسم: الصفوف بتتقص مع حرف الكارت وب تدوب مع الحركة بدل ما تفضل لامعة على الحرف",
+    "رقم الإصدار بقى متطابق مع التحديث — بيقرا v1.286"
   ],
   "changes_en": [
-    "Rows now move on their own: each one settles into its place as the section opens, first row first",
-    "Fixed the section arrow's ring - it was cut on the right side and is now a whole circle, centred in the capsule's end"
+    "The arrow's ring is whole at last - the card's own spacing no longer lets anything cut its sides",
+    "The text no longer shows outside a section: rows are clipped with the card's edge and fade as they go, instead of sitting bright on it",
+    "The version number now matches the update - the app reads v1.286"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 286,
+      "ar": [
+        "حلقة السهم بقت كاملة فعلاً — مساحة الكارت اتظبطت فمفيش حاجة بتقطعها من الجناب",
+        "النص مبقاش يبان برة القسم: الصفوف بتتقص مع حرف الكارت وب تدوب مع الحركة بدل ما تفضل لامعة على الحرف",
+        "رقم الإصدار بقى متطابق مع التحديث — بيقرا v1.286"
+      ],
+      "en": [
+        "The arrow's ring is whole at last - the card's own spacing no longer lets anything cut its sides",
+        "The text no longer shows outside a section: rows are clipped with the card's edge and fade as they go, instead of sitting bright on it",
+        "The version number now matches the update - the app reads v1.286"
+      ]
+    },
     {
       "code": 285,
       "ar": [
