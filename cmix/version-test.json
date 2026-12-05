@@ -1,25 +1,38 @@
 {
-  "versionCode": 288,
-  "versionName": "1.288",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v288.apk",
-  "md5": "0f9e4f52f2fa14a1a9301b865caa6423",
+  "versionCode": 289,
+  "versionName": "1.289",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v289.apk",
+  "md5": "c2ab8198904f58a813458a869292bb37",
   "size": 4496384,
-  "notes_ar": "بناء 288: الصفوف بقت بتتحرك مع فتح القسم، والكارت مبقاش يطلع أكبر في أول الفتحة، ومفيش كارت بيبان جوه قسم بيقفل",
-  "notes_en": "v288: rows now travel with the section opening, the card no longer pops taller on the first frame, and no card shows inside a closing section",
+  "notes_ar": "المحتوى بيتسحب مع حد الكارت بدل ما يتقطع",
+  "notes_en": "Content travels with the card's edge instead of being sliced",
   "changes_ar": [
-    "الصفوف بقت بتطلع مع حركة القسم بدل ما تبان في مكانها من أول إطار",
-    "الكارت مبقاش بيكبر فجأة 8 نقط في أول الفتحة — بيبدأ من مقاسه المقفول ويكبر مع المحتوى",
-    "بعد القفل، كارت القسم اللي بعده مبقاش يبان جوه القسم اللي بيقفل"
+    "عند القفل، المحتوى بيتسحب لفوق مع حد الكارت بدل ما يتقطع سطر سطر — آخر صف بيفضل ملزوق في الحد",
+    "عند الفتح، خط الكشف بقى على حد الكارت بالظبط، مش قبله بـ10 نقط",
+    "شكل الكبسولة وارتفاعها وطريقة كبرها زي ما هم — مفيش تغيير في الشكل"
   ],
   "changes_en": [
-    "Rows now travel as a section opens instead of sitting in place from the first frame",
-    "The card no longer pops 8 dp taller on the first frame of an open - it starts at its closed height and grows with the content",
-    "After a close, the next section's card no longer shows inside the closing card for a frame"
+    "On a close, the content is pulled up with the card's edge instead of being sliced line by line - the last row stays glued to the edge",
+    "On an open, the uncovering line now sits exactly on the card's edge, not 10 dp before it",
+    "The capsule shape, its height and how it grows are exactly as before"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 289,
+      "ar": [
+        "عند القفل، المحتوى بيتسحب لفوق مع حد الكارت بدل ما يتقطع سطر سطر — آخر صف بيفضل ملزوق في الحد",
+        "عند الفتح، خط الكشف بقى على حد الكارت بالظبط، مش قبله بـ10 نقط",
+        "شكل الكبسولة وارتفاعها وطريقة كبرها زي ما هم — مفيش تغيير في الشكل"
+      ],
+      "en": [
+        "On a close, the content is pulled up with the card's edge instead of being sliced line by line - the last row stays glued to the edge",
+        "On an open, the uncovering line now sits exactly on the card's edge, not 10 dp before it",
+        "The capsule shape, its height and how it grows are exactly as before"
+      ]
+    },
     {
       "code": 288,
       "ar": [
