@@ -1,21 +1,36 @@
 {
-  "versionCode": 316,
-  "versionName": "1.316",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v316.apk",
-  "md5": "ec784e9cb5c500353fb7958d396678ab",
+  "versionCode": 317,
+  "versionName": "1.317",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v317.apk",
+  "md5": "33d2569c7f863318f9d85a8f47931cd7",
   "size": 3685674,
-  "notes_ar": "تحديث 1.316",
-  "notes_en": "CMix 1.316",
+  "notes_ar": "تحديث 1.317",
+  "notes_en": "CMix 1.317",
   "changes_ar": [
     "ويدجت الساعة العادية رجع يشتغل زي الأول - كان بيطلع رسالة خطأ بدل الساعة",
-    "الكبسولة بقت بتنضغط بس لما تدوس عليها هي نفسها، وكل عنصر جواها بقى بياخد ضغطته بنفسه"
+    "تأثير الضغط على الكبسولة بقى في الحالة المقفولة بس - لما القسم يفتح مبقاش فيه أي ضغط على الكبسولة ولا على عنوانها",
+    "كل عنصر جوه القسم المفتوح بيدوس على نفسه لوحده"
   ],
   "changes_en": [
     "The analog clock widget loads again as before - it was showing an error box instead of the clock",
-    "A capsule dips only when you press the capsule itself; every control inside it takes its own press"
+    "The capsule press is now in the closed state only - once a section is open there is no capsule press at all, body or header",
+    "Every control inside an open section presses on its own"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 317,
+      "ar": [
+        "ويدجت الساعة العادية رجع يشتغل زي الأول - كان بيطلع رسالة خطأ بدل الساعة",
+        "تأثير الضغط على الكبسولة بقى في الحالة المقفولة بس - لما القسم يفتح مبقاش فيه أي ضغط على الكبسولة ولا على عنوانها",
+        "كل عنصر جوه القسم المفتوح بيدوس على نفسه لوحده"
+      ],
+      "en": [
+        "The analog clock widget loads again as before - it was showing an error box instead of the clock",
+        "The capsule press is now in the closed state only - once a section is open there is no capsule press at all, body or header",
+        "Every control inside an open section presses on its own"
+      ]
+    },
     {
       "code": 316,
       "ar": [
