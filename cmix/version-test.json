@@ -1,23 +1,34 @@
 {
-  "versionCode": 291,
-  "versionName": "1.291",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v291.apk",
-  "md5": "1b7b285981d209039d556ac8d1e011d3",
+  "versionCode": 292,
+  "versionName": "1.292",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v292.apk",
+  "md5": "be045e6ccefea602d844bdc8fc8050a8",
   "size": 4500480,
-  "notes_ar": "الصفوف بتخفت قبل ما حد الكارت يوصلها",
-  "notes_en": "Rows dim before the card's edge reaches them",
+  "notes_ar": "الكبسولة اللي تحت بتفضل في مكانها بمسافة ثابتة",
+  "notes_en": "The capsule below holds a constant gap",
   "changes_ar": [
-    "عند القفل، الصفوف بتخفت قبل ما حد الكارت يوصلها — مبقاش في نص مقطوع في أي إطار",
-    "الفتح زي ما هو بالظبط، مفيش أي تغيير فيه"
+    "الكبسولة اللي تحت القسم المقفول بقت تفضل في مكانها بمسافة ثابتة — مبقاش فيه نقلة في آخر إطار",
+    "الفتح زي ما هو، مفيش أي تغيير فيه"
   ],
   "changes_en": [
-    "On a close, rows dim before the card's edge reaches them - no half-cut text in any frame",
-    "The open is exactly as it was, no change"
+    "The capsule below a closing section now holds a constant gap - no jump on the last frame",
+    "The open is unchanged"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 292,
+      "ar": [
+        "الكبسولة اللي تحت القسم المقفول بقت تفضل في مكانها بمسافة ثابتة — مبقاش فيه نقلة في آخر إطار",
+        "الفتح زي ما هو، مفيش أي تغيير فيه"
+      ],
+      "en": [
+        "The capsule below a closing section now holds a constant gap - no jump on the last frame",
+        "The open is unchanged"
+      ]
+    },
     {
       "code": 291,
       "ar": [
