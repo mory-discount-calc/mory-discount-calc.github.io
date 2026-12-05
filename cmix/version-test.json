@@ -1,23 +1,28 @@
 {
-  "versionCode": 317,
-  "versionName": "1.317",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v317.apk",
-  "md5": "33d2569c7f863318f9d85a8f47931cd7",
+  "versionCode": 318,
+  "versionName": "1.318",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v318.apk",
+  "md5": "712f39806fa18ccb3a165916cb6060be",
   "size": 3685674,
-  "notes_ar": "تحديث 1.317",
-  "notes_en": "CMix 1.317",
+  "notes_ar": "تحديث 1.318",
+  "notes_en": "CMix 1.318",
   "changes_ar": [
-    "ويدجت الساعة العادية رجع يشتغل زي الأول - كان بيطلع رسالة خطأ بدل الساعة",
-    "تأثير الضغط على الكبسولة بقى في الحالة المقفولة بس - لما القسم يفتح مبقاش فيه أي ضغط على الكبسولة ولا على عنوانها",
-    "كل عنصر جوه القسم المفتوح بيدوس على نفسه لوحده"
+    "لون عقرب الثواني بقى بيظهر على ويدجت الساعة العادية زي ما هو في المعاينة، من غير أي ودجت مخصص"
   ],
   "changes_en": [
-    "The analog clock widget loads again as before - it was showing an error box instead of the clock",
-    "The capsule press is now in the closed state only - once a section is open there is no capsule press at all, body or header",
-    "Every control inside an open section presses on its own"
+    "The second-hand colour now shows on the analog clock widget, the same as in the preview, with no custom widget view"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 318,
+      "ar": [
+        "لون عقرب الثواني بقى بيظهر على ويدجت الساعة العادية زي ما هو في المعاينة، من غير أي ودجت مخصص"
+      ],
+      "en": [
+        "The second-hand colour now shows on the analog clock widget, the same as in the preview, with no custom widget view"
+      ]
+    },
     {
       "code": 317,
       "ar": [
