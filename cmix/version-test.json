@@ -1,27 +1,34 @@
 {
-  "versionCode": 302,
-  "versionName": "1.302",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v302.apk",
-  "md5": "77a3ff7f30280d07644107fdda55dc16",
+  "versionCode": 303,
+  "versionName": "1.303",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v303.apk",
+  "md5": "6255c69dd9ec3eac5faa9cf171ade945",
   "size": 3673274,
-  "notes_ar": "الأسهم والعنوان اتظبطوا، رسالة أحدث إصدار بقت سوداء 45%، والتطبيق أصغر من غير أي تغيير في الصور",
-  "notes_en": "Arrows and the page title aligned, the up-to-date message is 45% black, and the app is smaller with no change to the images",
+  "notes_ar": "إصلاح شكل سهم الرجوع، ومحاذاة عنوان الصفحة مع السهم",
+  "notes_en": "Back arrow chevron restored, page title aligned with the arrow",
   "changes_ar": [
-    "حدود كل الأسهم في التطبيق بقت واحدة، ودوايرها بقت بزجاج خفيف زي كروت المعاينات",
-    "عنوان الصفحة اتظبط على نفس خط سهم الرجوع، وأسهم الرجوع كلها بقت بنفس الحجم",
-    "رسالة أنت على أحدث إصدار بقت سوداء شفافة 45%، مش بنفسجي",
-    "التطبيق بقى أصغر: من 4.5 ميجا لـ 3.6 ميجا، من غير أي تغيير في الصور"
+    "سهم الرجوع رجع شيفرون زي الأول، وكل أسهم الرجوع بقيت بنفس الحجم",
+    "عنوان الصفحة بقى على نفس خط السهم في صفحات الودجتات وصفحة المطور"
   ],
   "changes_en": [
-    "Every arrow ring in the app is now the same edge, with the light glass of the preview cards",
-    "The page title lines up with the back arrow, and every back arrow is now the same size",
-    "The you're up to date message is now 45% see-through black, not purple",
-    "The app is smaller: 4.5 MB down to 3.6 MB, with no change to the images"
+    "The back arrow is a chevron again, and every back arrow is the same size",
+    "The page title now sits on the arrow's line on the widget pages and the developer page"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 303,
+      "ar": [
+        "سهم الرجوع رجع شيفرون زي الأول، وكل أسهم الرجوع بقيت بنفس الحجم",
+        "عنوان الصفحة بقى على نفس خط السهم في صفحات الودجتات وصفحة المطور"
+      ],
+      "en": [
+        "The back arrow is a chevron again, and every back arrow is the same size",
+        "The page title now sits on the arrow's line on the widget pages and the developer page"
+      ]
+    },
     {
       "code": 302,
       "ar": [
