@@ -1,33 +1,32 @@
 {
-  "versionCode": 308,
-  "versionName": "1.308",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v308.apk",
-  "md5": "24eb3e8289b3439e29d468924648859f",
+  "versionCode": 309,
+  "versionName": "1.309",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v309.apk",
+  "md5": "3f5b4ac39c022c387b8025b70b7404ae",
   "size": 3681466,
-  "notes_ar": "إشعارات التحديث بشكل جديد، وتأثير الضغط بقى على الكروت والكبسولات كلها",
-  "notes_en": "A new look for update notices, and the press effect now covers every card and capsule",
+  "notes_ar": "كبسولات إعدادات الودجت بقت بتضغط كلها زي باقي التطبيق",
+  "notes_en": "Widget settings capsules now press as a whole, like the rest of the app",
   "changes_ar": [
-    "إشعار التحديث بقى بأيقونة التطبيق الكبيرة، وأيقونة صغيرة بلون واحد",
-    "إشعارات التحديث بقت بتيجي بلغة التطبيق، في الأنواع التلاتة",
-    "نقطة الجديد بقت تظهر بس لما يبقى فيه حاجة جديدة فعلًا",
-    "كروت صفحة الإشعارات بقت بنفس حدود كروت المعاينات، من قيمة واحدة",
-    "كل كارت معاينة وكبسولة فلتر وكبسولة في إعدادات الودجت بقت بتضغط كلها، مش الكلام بس",
-    "مفتاح التشغيل بقى هو اللي بيقلب الكارت، مش الكارت كله",
-    "التطبيق بيشيّك على تحديث جديد كل مرة يتفتح"
+    "كبسولات إعدادات الودجت بقت بتضغط كلها — الكارت كله بيتحرك مع أي ضغطة جواه، مش الكلام بس",
+    "الصفوف جوه الكبسولة لسه بتفتح وتشتغل زي الأول، والمفتاح وزرار الرجوع ليهم ضغطتهم لوحدهم"
   ],
   "changes_en": [
-    "The update notice has the app's large icon and a one-colour small icon",
-    "Update notices now arrive in the app's language, in all three kinds",
-    "The New dot shows only when something really is new",
-    "The notification cards use the preview cards' frame, from one shared value",
-    "Every preview card, filter chip and widget-settings capsule presses as a whole, not just the text",
-    "The switch is the only thing that flips a card, not the whole card",
-    "The app checks for a new update every time it opens"
+    "Widget settings capsules now press as a whole: the whole capsule moves on any touch inside it, not just the text",
+    "Rows inside still open and work as before, and the switch and the reset button keep their own press"
   ],
-  "tabs": [
-    "settings"
-  ],
+  "tabs": [],
   "history": [
+    {
+      "code": 309,
+      "ar": [
+        "كبسولات إعدادات الودجت بقت بتضغط كلها — الكارت كله بيتحرك مع أي ضغطة جواه، مش الكلام بس",
+        "الصفوف جوه الكبسولة لسه بتفتح وتشتغل زي الأول، والمفتاح وزرار الرجوع ليهم ضغطتهم لوحدهم"
+      ],
+      "en": [
+        "Widget settings capsules now press as a whole: the whole capsule moves on any touch inside it, not just the text",
+        "Rows inside still open and work as before, and the switch and the reset button keep their own press"
+      ]
+    },
     {
       "code": 308,
       "ar": [
