@@ -1,21 +1,35 @@
 {
-  "versionCode": 305,
-  "versionName": "1.305",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v305.apk",
-  "md5": "63c1b99c634fac7c15205ceccc5bcdcf",
-  "size": 3673274,
-  "notes_ar": "عنوان الصفحة على نفس خط سهم الرجوع في اللغتين",
-  "notes_en": "Page title on the back arrow's line in both languages",
+  "versionCode": 306,
+  "versionName": "1.306",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v306.apk",
+  "md5": "fa0c41987a444c6a1e02f2c699bc6e71",
+  "size": 3677370,
+  "notes_ar": "إشعارات التطبيق في صفحة لوحدها، وقلب المفضلة بنفس الحجم في كل الكروت",
+  "notes_en": "App notifications on their own page, and the favourite heart the same size on every card",
   "changes_ar": [
-    "عنوان الصفحة بقى على نفس خط سهم الرجوع في اللغتين، عربي وإنجليزي"
+    "قلب المفضلة بقى بنفس الحجم في كل كروت المعاينة",
+    "إشعار عند نزول تحديث جديد للتطبيق"
   ],
   "changes_en": [
-    "The page title now sits on the back arrow's line in both Arabic and English"
+    "The favourite heart is the same size on every preview card now",
+    "A notification when a new app update is out"
   ],
   "tabs": [
+    "widgets",
     "settings"
   ],
   "history": [
+    {
+      "code": 306,
+      "ar": [
+        "قلب المفضلة بقى بنفس الحجم في كل كروت المعاينة",
+        "إشعار عند نزول تحديث جديد للتطبيق"
+      ],
+      "en": [
+        "The favourite heart is the same size on every preview card now",
+        "A notification when a new app update is out"
+      ]
+    },
     {
       "code": 305,
       "ar": [
