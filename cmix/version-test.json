@@ -1,29 +1,34 @@
 {
-  "versionCode": 284,
-  "versionName": "1.284",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v284.apk",
-  "md5": "cdf44a0dca74077c080ff3ea2fbc61c0",
+  "versionCode": 285,
+  "versionName": "1.285",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v285.apk",
+  "md5": "c6fbcd4a008916ad07fca3375b5ca824",
   "size": 4496384,
-  "notes_ar": "تحسينات في الأقسام والويدجت",
-  "notes_en": "Section and widget fixes",
+  "notes_ar": "تحسين حركة الأقسام وحلقة السهم",
+  "notes_en": "Section motion and arrow ring",
   "changes_ar": [
-    "إصلاح الحلقة حوالين سهم القسم — كانت مقطوعة من ناحية اليمين",
-    "زرار أضف الويدجت بقى بنفس مقاس الأقسام، مدوّر بالكامل وأصغر",
-    "فتح وقفل الأقسام بقى أنعم: الصفوف بتتحرك مع حرف الكارت بدل ما تظهر في مكانها",
-    "إصلاح القسم اللي كان بيفضل مقطوع لو اتقفل تاني وهو بيتحرك",
-    "الويدجتس بتتحدث لوحدها أول ما التطبيق يفتح بعد التحديث"
+    "الصفوف بقت بتتحرك لوحدها: كل صف بيطلع لمكانه مع ما القسم يفتح، الأول الأول",
+    "إصلاح حلقة سهم القسم — كانت مقطوعة من ناحية اليمين، بقت دايرة كاملة ومتوسطة في طرف الكبسولة"
   ],
   "changes_en": [
-    "Fixed the ring around the section arrow - it was cut off on the right side",
-    "The add-widget button is now the size of the sections, fully rounded and smaller",
-    "Sections open and close more smoothly - the rows move with the card's edge instead of appearing in place",
-    "Fixed a section staying cut off when it was closed again while it was still moving",
-    "Widgets refresh on their own as soon as the app opens after an update"
+    "Rows now move on their own: each one settles into its place as the section opens, first row first",
+    "Fixed the section arrow's ring - it was cut on the right side and is now a whole circle, centred in the capsule's end"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 285,
+      "ar": [
+        "الصفوف بقت بتتحرك لوحدها: كل صف بيطلع لمكانه مع ما القسم يفتح، الأول الأول",
+        "إصلاح حلقة سهم القسم — كانت مقطوعة من ناحية اليمين، بقت دايرة كاملة ومتوسطة في طرف الكبسولة"
+      ],
+      "en": [
+        "Rows now move on their own: each one settles into its place as the section opens, first row first",
+        "Fixed the section arrow's ring - it was cut on the right side and is now a whole circle, centred in the capsule's end"
+      ]
+    },
     {
       "code": 284,
       "ar": [
