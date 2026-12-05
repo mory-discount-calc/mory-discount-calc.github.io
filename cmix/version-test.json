@@ -1,19 +1,32 @@
 {
-  "versionCode": 313,
-  "versionName": "1.313",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v313.apk",
-  "md5": "8b52668b5b98bce1cabd65ee41fd47e8",
+  "versionCode": 314,
+  "versionName": "1.314",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v314.apk",
+  "md5": "02ec9f52de76b6a3d5e2e004a2fd9ffc",
   "size": 3685674,
-  "notes_ar": "أيقونة تصدير صور الودجت نزلت شوية",
-  "notes_en": "Export previews icon sits a little lower",
+  "notes_ar": "حجم الأرقام اتشال من قسم الحجم في إعدادات الساعة الرقمية، وحجم الأرقام فضل زي ما هو",
+  "notes_en": "Number size is gone from the Size section of the Digital clock settings; the number's size stays exactly as it was",
   "changes_ar": [
-    "أيقونة تصدير صور الودجت نزلت شوية"
+    "حجم الأرقام اتشال من قسم الحجم في إعدادات الساعة الرقمية، وحجم الأرقام فضل زي ما هو",
+    "صفحة مطوّر التطبيق بقت محتاجة رمز الأربع أرقام: ضغطة طويلة على «مطوّر التطبيق» بتفتح الرمز، والرمز الصح بيظهر كبسولتي التحميلات وتصدير الصور، والضغطة التانية بتخفيها، والاختيار بيفضل محفوظ"
   ],
   "changes_en": [
-    "Export previews icon sits a little lower"
+    "Number size is gone from the Size section of the Digital clock settings; the number's size stays exactly as it was",
+    "The App developer page now asks for the 4-digit code: a long press on \"App developer\" opens it, the right code shows both the downloads and the export pills, a second long press hides them, and the choice is remembered"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 314,
+      "ar": [
+        "حجم الأرقام اتشال من قسم الحجم في إعدادات الساعة الرقمية، وحجم الأرقام فضل زي ما هو",
+        "صفحة مطوّر التطبيق بقت محتاجة رمز الأربع أرقام: ضغطة طويلة على «مطوّر التطبيق» بتفتح الرمز، والرمز الصح بيظهر كبسولتي التحميلات وتصدير الصور، والضغطة التانية بتخفيها، والاختيار بيفضل محفوظ"
+      ],
+      "en": [
+        "Number size is gone from the Size section of the Digital clock settings; the number's size stays exactly as it was",
+        "The App developer page now asks for the 4-digit code: a long press on \"App developer\" opens it, the right code shows both the downloads and the export pills, a second long press hides them, and the choice is remembered"
+      ]
+    },
     {
       "code": 313,
       "ar": [
