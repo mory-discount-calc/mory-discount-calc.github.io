@@ -1,25 +1,30 @@
 {
-  "versionCode": 286,
-  "versionName": "1.286",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v286.apk",
-  "md5": "947f1eb19139d18dd43dd273c44426e1",
+  "versionCode": 287,
+  "versionName": "1.287",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v287.apk",
+  "md5": "30771d94ceb44e3845e0791b31babc1b",
   "size": 4496384,
-  "notes_ar": "بناء 286: حلقة السهم بقت كاملة، والنص مبقاش يبان برة القسم، ورقم الإصدار بقى v1.286",
-  "notes_en": "v286: the arrow's ring is whole, section text no longer shows outside the card, and the version now reads v1.286",
+  "notes_ar": "إصلاح النص: منع ظهور النص أعلى الكارت أثناء فتح وإغلاق الأقسام (قصّ المحتوى 10dp داخل الكارت وإزالة تلاشي الصفوف)",
+  "notes_en": "Text fix: no more text showing at the top while a section opens or closes (content clipped 10dp inside the card, row fade removed)",
   "changes_ar": [
-    "حلقة السهم بقت كاملة فعلاً — مساحة الكارت اتظبطت فمفيش حاجة بتقطعها من الجناب",
-    "النص مبقاش يبان برة القسم: الصفوف بتتقص مع حرف الكارت وب تدوب مع الحركة بدل ما تفضل لامعة على الحرف",
-    "رقم الإصدار بقى متطابق مع التحديث — بيقرا v1.286"
+    "النص مبقاش يبان متقطع: شيلنا التلاشي اللي كان بيعمل وميض رمادي، والصفوف بتتقص نضيف جوّه الكارت"
   ],
   "changes_en": [
-    "The arrow's ring is whole at last - the card's own spacing no longer lets anything cut its sides",
-    "The text no longer shows outside a section: rows are clipped with the card's edge and fade as they go, instead of sitting bright on it",
-    "The version number now matches the update - the app reads v1.286"
+    "The text no longer flashes: the fade that made it flicker grey is gone, and rows are cut cleanly inside the card"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 287,
+      "ar": [
+        "النص مبقاش يبان متقطع: شيلنا التلاشي اللي كان بيعمل وميض رمادي، والصفوف بتتقص نضيف جوّه الكارت"
+      ],
+      "en": [
+        "The text no longer flashes: the fade that made it flicker grey is gone, and rows are cut cleanly inside the card"
+      ]
+    },
     {
       "code": 286,
       "ar": [
