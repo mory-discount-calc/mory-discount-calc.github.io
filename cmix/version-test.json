@@ -1,21 +1,38 @@
 {
-  "versionCode": 293,
-  "versionName": "1.293",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v293.apk",
-  "md5": "14842b6bc6f406815bf6e2958760278b",
+  "versionCode": 294,
+  "versionName": "1.294",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v294.apk",
+  "md5": "af6b5933799e1f16f338959e39dc5ae6",
   "size": 4500480,
-  "notes_ar": "الكروت تحت القسم المقفول مبتظهرش فوق مكانها لإطار",
-  "notes_en": "Cards below a closed section no longer flash too high",
+  "notes_ar": "تحديث: لون التطبيق الافتراضي، الصورة بدون إطار وأكبر شوية، ولمس أدق في التطبيق كله",
+  "notes_en": "App colour default, the photo without its ring and a little bigger, and sharper touch across the app",
   "changes_ar": [
-    "بعد قفل أي قسم، الكروت اللي تحته مبقتش بتظهر لمدة إطار واحد فوق مكانها — بتفضل في مكانها الصح من أول إطار"
+    "لون التطبيق الافتراضي بقى الأزرق اللي في الصورة",
+    "الإطار الأزرق حوالين الصورة اتشال والصورة بقت أكبر شوية، في الإعدادات وفي صفحة مطوّر التطبيق",
+    "اللمس بقى أدق: الكبسولة والتاب بيفتحوا من أول ضغطة، وأي ضغطة على قسم بيتحرك بتخلّص حركته وتنفّذ على طول"
   ],
   "changes_en": [
-    "After closing a section, the cards below it no longer flash one frame too high - they are in their right place from the first frame"
+    "The app colour default is now the blue from the screenshot",
+    "The blue ring around the photo is gone and the photo is a little bigger, in Settings and on the App developer page",
+    "Sharper touch: the pill and the tabs open on the first press, and a tap during a section move finishes that move at once and lands"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 294,
+      "ar": [
+        "لون التطبيق الافتراضي بقى الأزرق اللي في الصورة",
+        "الإطار الأزرق حوالين الصورة اتشال والصورة بقت أكبر شوية، في الإعدادات وفي صفحة مطوّر التطبيق",
+        "اللمس بقى أدق: الكبسولة والتاب بيفتحوا من أول ضغطة، وأي ضغطة على قسم بيتحرك بتخلّص حركته وتنفّذ على طول"
+      ],
+      "en": [
+        "The app colour default is now the blue from the screenshot",
+        "The blue ring around the photo is gone and the photo is a little bigger, in Settings and on the App developer page",
+        "Sharper touch: the pill and the tabs open on the first press, and a tap during a section move finishes that move at once and lands"
+      ]
+    },
     {
       "code": 293,
       "ar": [
