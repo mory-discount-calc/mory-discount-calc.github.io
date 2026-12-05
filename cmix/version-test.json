@@ -1,25 +1,42 @@
 {
-  "versionCode": 297,
-  "versionName": "1.297",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v297.apk",
-  "md5": "9cd3e4e9e90bcd4e4246198369ee5965",
-  "size": 4500480,
-  "notes_ar": "حد واحد لكل حاجة في التطبيق: ٢٠٪ أبيض في الزجاجي والليلي، و٢٠٪ أسود في النهاري",
-  "notes_en": "One border everywhere: 20% white in Glass and Dark, 20% black in Light",
+  "versionCode": 302,
+  "versionName": "1.302",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v302.apk",
+  "md5": "77a3ff7f30280d07644107fdda55dc16",
+  "size": 3673274,
+  "notes_ar": "الأسهم والعنوان اتظبطوا، رسالة أحدث إصدار بقت سوداء 45%، والتطبيق أصغر من غير أي تغيير في الصور",
+  "notes_en": "Arrows and the page title aligned, the up-to-date message is 45% black, and the app is smaller with no change to the images",
   "changes_ar": [
-    "الوضع الداكن بقى بحدود زي جلاس بالظبط، فالحد واحد في التطبيق كله",
-    "الوضع الفاتح بقى بحد أسود خفيف ٢٠٪ بدل الرمادي الباهت، عشان الحد يبان بنفس التقيل",
-    "نفس الحد على كل الكروت والكبسولات والكلام اللي بيفتح، في الثيمات التلاتة"
+    "حدود كل الأسهم في التطبيق بقت واحدة، ودوايرها بقت بزجاج خفيف زي كروت المعاينات",
+    "عنوان الصفحة اتظبط على نفس خط سهم الرجوع، وأسهم الرجوع كلها بقت بنفس الحجم",
+    "رسالة أنت على أحدث إصدار بقت سوداء شفافة 45%، مش بنفسجي",
+    "التطبيق بقى أصغر: من 4.5 ميجا لـ 3.6 ميجا، من غير أي تغيير في الصور"
   ],
   "changes_en": [
-    "Dark now draws the same edge as Glass, so the border is one weight across the whole app",
-    "Light uses a 20% black edge instead of the old pale grey, so the border reads at the same weight",
-    "The same edge on every card, capsule and dialog, in all three themes"
+    "Every arrow ring in the app is now the same edge, with the light glass of the preview cards",
+    "The page title lines up with the back arrow, and every back arrow is now the same size",
+    "The you're up to date message is now 45% see-through black, not purple",
+    "The app is smaller: 4.5 MB down to 3.6 MB, with no change to the images"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 302,
+      "ar": [
+        "حدود كل الأسهم في التطبيق بقت واحدة، ودوايرها بقت بزجاج خفيف زي كروت المعاينات",
+        "عنوان الصفحة اتظبط على نفس خط سهم الرجوع، وأسهم الرجوع كلها بقت بنفس الحجم",
+        "رسالة أنت على أحدث إصدار بقت سوداء شفافة 45%، مش بنفسجي",
+        "التطبيق بقى أصغر: من 4.5 ميجا لـ 3.6 ميجا، من غير أي تغيير في الصور"
+      ],
+      "en": [
+        "Every arrow ring in the app is now the same edge, with the light glass of the preview cards",
+        "The page title lines up with the back arrow, and every back arrow is now the same size",
+        "The you're up to date message is now 45% see-through black, not purple",
+        "The app is smaller: 4.5 MB down to 3.6 MB, with no change to the images"
+      ]
+    },
     {
       "code": 297,
       "ar": [
