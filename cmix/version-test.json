@@ -1,25 +1,38 @@
 {
-  "versionCode": 295,
-  "versionName": "1.295",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v295.apk",
-  "md5": "8c4f66dff23f944da3e1134a1c3bc308",
+  "versionCode": 297,
+  "versionName": "1.297",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v297.apk",
+  "md5": "9cd3e4e9e90bcd4e4246198369ee5965",
   "size": 4500480,
-  "notes_ar": "الحركة الجديدة للكروت، وخانات الإعدادات بقت أقصر وليها أيقونات",
-  "notes_en": "The new card motion, shorter Settings rows and their icons",
+  "notes_ar": "حد واحد لكل حاجة في التطبيق: ٢٠٪ أبيض في الزجاجي والليلي، و٢٠٪ أسود في النهاري",
+  "notes_en": "One border everywhere: 20% white in Glass and Dark, 20% black in Light",
   "changes_ar": [
-    "حركة كروت الصفحة الرئيسية بقت أوسع: كل كارت بيطلع بعد اللي قبله بفاصل أكبر، والحركة نفسها أطول شوية",
-    "خانات صفحة الإعدادات بقت كلها بنفس الارتفاع وبقت أقصر شوية، فالكارت كله بقى أقصر",
-    "خانات صفحة الإعدادات بقى ليها أيقونات: نقطة للألوان، دايرة بعلامة صح للبحث عن التحديث، ودورق لقناة التجربة"
+    "الوضع الداكن بقى بحدود زي جلاس بالظبط، فالحد واحد في التطبيق كله",
+    "الوضع الفاتح بقى بحد أسود خفيف ٢٠٪ بدل الرمادي الباهت، عشان الحد يبان بنفس التقيل",
+    "نفس الحد على كل الكروت والكبسولات والكلام اللي بيفتح، في الثيمات التلاتة"
   ],
   "changes_en": [
-    "The home cards now rise one after another with a wider gap, and each one takes a little longer",
-    "Every row on the Settings page is now the same height and a little shorter, so the whole card is shorter",
-    "The Settings rows have their own icons now: a drop for App colour, a ring with a tick for Check for updates, and a flask for Test channel"
+    "Dark now draws the same edge as Glass, so the border is one weight across the whole app",
+    "Light uses a 20% black edge instead of the old pale grey, so the border reads at the same weight",
+    "The same edge on every card, capsule and dialog, in all three themes"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 297,
+      "ar": [
+        "الوضع الداكن بقى بحدود زي جلاس بالظبط، فالحد واحد في التطبيق كله",
+        "الوضع الفاتح بقى بحد أسود خفيف ٢٠٪ بدل الرمادي الباهت، عشان الحد يبان بنفس التقيل",
+        "نفس الحد على كل الكروت والكبسولات والكلام اللي بيفتح، في الثيمات التلاتة"
+      ],
+      "en": [
+        "Dark now draws the same edge as Glass, so the border is one weight across the whole app",
+        "Light uses a 20% black edge instead of the old pale grey, so the border reads at the same weight",
+        "The same edge on every card, capsule and dialog, in all three themes"
+      ]
+    },
     {
       "code": 295,
       "ar": [
