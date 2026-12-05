@@ -1,29 +1,42 @@
 {
-  "versionCode": 282,
-  "versionName": "1.282",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v282.apk",
-  "md5": "4af740152f9adea2d83439d5e3cf762e",
+  "versionCode": 283,
+  "versionName": "1.283",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v283.apk",
+  "md5": "c98b1f3afd0af76b3cc95a6db4a60829",
   "size": 4496384,
-  "notes_ar": "عناوين أقسام بسطر واحد وحبّة أقصر، كبسولة أضف الويدجت بنفس الشكل، وإصلاح حركة فتح وقفل الأقسام",
-  "notes_en": "One-line section titles and a shorter pill, the Add widget capsule matching, and a fix for the open/close motion",
+  "notes_ar": "سوايتش لون واحد في كل صف، زرار السهم الدائري، وإصلاح تداخل الكروت وقت فتح الأقسام",
+  "notes_en": "One colour swatch per row, the round arrow button, and a fix for the cards overlapping while a section opens",
   "changes_ar": [
-    "عناوين الأقسام بقت سطر واحد بخط أكبر، من غير سطر اضغط للفتح، والحبّة بقت أقصر وأطرافها مدورة زي شريط التنقل",
-    "كبسولة أضف الويدجت بقت نفس شكل ولون باقي الحبّات",
-    "صفحة المطوّر: الكلام أبيض والأيقونات بلون التطبيق",
-    "كارت التحديثات بقى على قد كلامه من غير فراغ",
-    "إصلاح الكروت اللي كانت تطير فوق معاينة الويدجت وقت فتح وقفل الأقسام"
+    "صفوف الألوان بقى فيها سوايتش واحد بس، وشيلنا الشيب اللي من غير لون",
+    "صفحة المطوّر: كلمة ورقم تنزيلات التطبيق بقوا بلون نص الصفحة، والأيقونات زي ما هي",
+    "زرار السهم بقى دايرة زي زرار الرجوع، والسهم لتحت وقت القفل ولفوق وقت الفتح",
+    "إصلاح تداخل الكروت وقت فتح وقفل الأقسام"
   ],
   "changes_en": [
-    "Section titles are one line and bigger, with no TAP TO OPEN line, and the pill is shorter with fully rounded ends like the nav bar",
-    "The Add widget capsule is now the same shape and colour as the other pills",
-    "App developer page: white label, icons in the app colour",
-    "The update card now fits its own text, with no empty gap",
-    "Fixed the cards that flew over the widget preview when a section opened or closed"
+    "Colour rows now carry one swatch only - the no-colour chip is gone",
+    "App developer page: the downloads label and count use the page text colour, icons unchanged",
+    "The section arrow is now the round back-button shape, pointing down when closed and up when open",
+    "Fixed the cards overlapping while a section opens or closes"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 283,
+      "ar": [
+        "صفوف الألوان بقى فيها سوايتش واحد بس، وشيلنا الشيب اللي من غير لون",
+        "صفحة المطوّر: كلمة ورقم تنزيلات التطبيق بقوا بلون نص الصفحة، والأيقونات زي ما هي",
+        "زرار السهم بقى دايرة زي زرار الرجوع، والسهم لتحت وقت القفل ولفوق وقت الفتح",
+        "إصلاح تداخل الكروت وقت فتح وقفل الأقسام"
+      ],
+      "en": [
+        "Colour rows now carry one swatch only - the no-colour chip is gone",
+        "App developer page: the downloads label and count use the page text colour, icons unchanged",
+        "The section arrow is now the round back-button shape, pointing down when closed and up when open",
+        "Fixed the cards overlapping while a section opens or closes"
+      ]
+    },
     {
       "code": 282,
       "ar": [
