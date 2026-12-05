@@ -1,21 +1,44 @@
 {
-  "versionCode": 309,
-  "versionName": "1.309",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v309.apk",
-  "md5": "3f5b4ac39c022c387b8025b70b7404ae",
-  "size": 3681466,
-  "notes_ar": "كبسولات إعدادات الودجت بقت بتضغط كلها زي باقي التطبيق",
-  "notes_en": "Widget settings capsules now press as a whole, like the rest of the app",
+  "versionCode": 310,
+  "versionName": "1.310",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v310.apk",
+  "md5": "ef12bf00ae706aca306456e180f6087d",
+  "size": 3685562,
+  "notes_ar": "صفحة صلاحيات التطبيق الجديدة، وإشعارات أوضح، وكبسولات بنفس ارتفاع إعدادات الودجت",
+  "notes_en": "New App permissions page, clearer notifications, and capsules that match the widget settings height",
   "changes_ar": [
-    "كبسولات إعدادات الودجت بقت بتضغط كلها — الكارت كله بيتحرك مع أي ضغطة جواه، مش الكلام بس",
-    "الصفوف جوه الكبسولة لسه بتفتح وتشتغل زي الأول، والمفتاح وزرار الرجوع ليهم ضغطتهم لوحدهم"
+    "صفحة صلاحيات التطبيق: كل إذن في كبسولة، والمفتاح بيفتح شاشة أندرويد اللي بتمنح الإذن ده",
+    "صفحة إشعارات التطبيق: كبسولة السماح بالإشعارات بقت الأول، وبتفتح إعدادات إشعارات التطبيق في أندرويد",
+    "لما الإشعارات تكون مقفولة من أندرويد، مفاتيح التحديثات والويدجتات والخلفيات بتبان مقفولة ومش شغالة",
+    "كبسولات صفحتي الإشعارات والصلاحيات بقت بنفس ارتفاع كبسولات إعدادات الودجت، وبتضغط كلها",
+    "فحص التحديثات بقى بيشتغل كمان لما الشاشة تفتح، من غير أي صلاحية جديدة"
   ],
   "changes_en": [
-    "Widget settings capsules now press as a whole: the whole capsule moves on any touch inside it, not just the text",
-    "Rows inside still open and work as before, and the switch and the reset button keep their own press"
+    "New App permissions page: one capsule per permission, and the switch opens the exact Android screen for it",
+    "App notifications: the Allow notifications capsule comes first and opens the app's notification settings in Android",
+    "When Android blocks notifications, the update, widgets and wallpapers switches read as unusable and stay inert",
+    "The notification and permission capsules are now the height of the widget settings capsules, and press as a whole",
+    "The update check now also runs when the screen wakes, with no new permission"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 310,
+      "ar": [
+        "صفحة صلاحيات التطبيق: كل إذن في كبسولة، والمفتاح بيفتح شاشة أندرويد اللي بتمنح الإذن ده",
+        "صفحة إشعارات التطبيق: كبسولة السماح بالإشعارات بقت الأول، وبتفتح إعدادات إشعارات التطبيق في أندرويد",
+        "لما الإشعارات تكون مقفولة من أندرويد، مفاتيح التحديثات والويدجتات والخلفيات بتبان مقفولة ومش شغالة",
+        "كبسولات صفحتي الإشعارات والصلاحيات بقت بنفس ارتفاع كبسولات إعدادات الودجت، وبتضغط كلها",
+        "فحص التحديثات بقى بيشتغل كمان لما الشاشة تفتح، من غير أي صلاحية جديدة"
+      ],
+      "en": [
+        "New App permissions page: one capsule per permission, and the switch opens the exact Android screen for it",
+        "App notifications: the Allow notifications capsule comes first and opens the app's notification settings in Android",
+        "When Android blocks notifications, the update, widgets and wallpapers switches read as unusable and stay inert",
+        "The notification and permission capsules are now the height of the widget settings capsules, and press as a whole",
+        "The update check now also runs when the screen wakes, with no new permission"
+      ]
+    },
     {
       "code": 309,
       "ar": [
