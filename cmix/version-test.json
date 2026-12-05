@@ -1,21 +1,32 @@
 {
-  "versionCode": 315,
-  "versionName": "1.315",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v315.apk",
-  "md5": "7c54f9110dcd61addce70c569093ed61",
+  "versionCode": 316,
+  "versionName": "1.316",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v316.apk",
+  "md5": "ec784e9cb5c500353fb7958d396678ab",
   "size": 3685674,
-  "notes_ar": "لون عقرب الثواني بقى بيظهر على ويدجت الساعة العادية زي ما هو في المعاينة",
-  "notes_en": "The second-hand colour now shows on the analog clock widget, the same as in the preview",
+  "notes_ar": "تحديث 1.316",
+  "notes_en": "CMix 1.316",
   "changes_ar": [
-    "لون عقرب الثواني بقى بيظهر على ويدجت الساعة العادية زي ما هو في المعاينة",
+    "ويدجت الساعة العادية رجع يشتغل زي الأول - كان بيطلع رسالة خطأ بدل الساعة",
     "الكبسولة بقت بتنضغط بس لما تدوس عليها هي نفسها، وكل عنصر جواها بقى بياخد ضغطته بنفسه"
   ],
   "changes_en": [
-    "The second-hand colour now shows on the analog clock widget, the same as in the preview",
+    "The analog clock widget loads again as before - it was showing an error box instead of the clock",
     "A capsule dips only when you press the capsule itself; every control inside it takes its own press"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 316,
+      "ar": [
+        "ويدجت الساعة العادية رجع يشتغل زي الأول - كان بيطلع رسالة خطأ بدل الساعة",
+        "الكبسولة بقت بتنضغط بس لما تدوس عليها هي نفسها، وكل عنصر جواها بقى بياخد ضغطته بنفسه"
+      ],
+      "en": [
+        "The analog clock widget loads again as before - it was showing an error box instead of the clock",
+        "A capsule dips only when you press the capsule itself; every control inside it takes its own press"
+      ]
+    },
     {
       "code": 315,
       "ar": [
