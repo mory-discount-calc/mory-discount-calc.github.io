@@ -1,23 +1,34 @@
 {
-  "versionCode": 290,
-  "versionName": "1.290",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v290.apk",
-  "md5": "e7e03e6a01b4ce67ab9064473b0d2f18",
-  "size": 4496384,
-  "notes_ar": "آخر صف بيمشي مع حد الكارت وبيختفي قبل ما يقفل",
-  "notes_en": "The last row clears with the card's edge before it closes",
+  "versionCode": 291,
+  "versionName": "1.291",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v291.apk",
+  "md5": "1b7b285981d209039d556ac8d1e011d3",
+  "size": 4500480,
+  "notes_ar": "الصفوف بتخفت قبل ما حد الكارت يوصلها",
+  "notes_en": "Rows dim before the card's edge reaches them",
   "changes_ar": [
-    "عند القفل، آخر صف بيمشي مع حد الكارت ويختفي قبل ما الكارت يقفل — مبقاش يفضل معلق جوه كارت مقفول",
-    "الكارت المقفول بقى بارتفاع الكبسولة بالظبط، كان أعلى منها بـ8 نقط"
+    "عند القفل، الصفوف بتخفت قبل ما حد الكارت يوصلها — مبقاش في نص مقطوع في أي إطار",
+    "الفتح زي ما هو بالظبط، مفيش أي تغيير فيه"
   ],
   "changes_en": [
-    "On a close, the last row travels with the card's edge and is gone before the card finishes closing - it no longer hangs inside a closed card",
-    "The closed card is now exactly the capsule's height; it was 8 dp taller"
+    "On a close, rows dim before the card's edge reaches them - no half-cut text in any frame",
+    "The open is exactly as it was, no change"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 291,
+      "ar": [
+        "عند القفل، الصفوف بتخفت قبل ما حد الكارت يوصلها — مبقاش في نص مقطوع في أي إطار",
+        "الفتح زي ما هو بالظبط، مفيش أي تغيير فيه"
+      ],
+      "en": [
+        "On a close, rows dim before the card's edge reaches them - no half-cut text in any frame",
+        "The open is exactly as it was, no change"
+      ]
+    },
     {
       "code": 290,
       "ar": [
