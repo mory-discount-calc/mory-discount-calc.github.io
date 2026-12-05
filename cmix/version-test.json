@@ -1,21 +1,32 @@
 {
-  "versionCode": 314,
-  "versionName": "1.314",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v314.apk",
-  "md5": "02ec9f52de76b6a3d5e2e004a2fd9ffc",
+  "versionCode": 315,
+  "versionName": "1.315",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v315.apk",
+  "md5": "7c54f9110dcd61addce70c569093ed61",
   "size": 3685674,
-  "notes_ar": "حجم الأرقام اتشال من قسم الحجم في إعدادات الساعة الرقمية، وحجم الأرقام فضل زي ما هو",
-  "notes_en": "Number size is gone from the Size section of the Digital clock settings; the number's size stays exactly as it was",
+  "notes_ar": "لون عقرب الثواني بقى بيظهر على ويدجت الساعة العادية زي ما هو في المعاينة",
+  "notes_en": "The second-hand colour now shows on the analog clock widget, the same as in the preview",
   "changes_ar": [
-    "حجم الأرقام اتشال من قسم الحجم في إعدادات الساعة الرقمية، وحجم الأرقام فضل زي ما هو",
-    "صفحة مطوّر التطبيق بقت محتاجة رمز الأربع أرقام: ضغطة طويلة على «مطوّر التطبيق» بتفتح الرمز، والرمز الصح بيظهر كبسولتي التحميلات وتصدير الصور، والضغطة التانية بتخفيها، والاختيار بيفضل محفوظ"
+    "لون عقرب الثواني بقى بيظهر على ويدجت الساعة العادية زي ما هو في المعاينة",
+    "الكبسولة بقت بتنضغط بس لما تدوس عليها هي نفسها، وكل عنصر جواها بقى بياخد ضغطته بنفسه"
   ],
   "changes_en": [
-    "Number size is gone from the Size section of the Digital clock settings; the number's size stays exactly as it was",
-    "The App developer page now asks for the 4-digit code: a long press on \"App developer\" opens it, the right code shows both the downloads and the export pills, a second long press hides them, and the choice is remembered"
+    "The second-hand colour now shows on the analog clock widget, the same as in the preview",
+    "A capsule dips only when you press the capsule itself; every control inside it takes its own press"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 315,
+      "ar": [
+        "لون عقرب الثواني بقى بيظهر على ويدجت الساعة العادية زي ما هو في المعاينة",
+        "الكبسولة بقت بتنضغط بس لما تدوس عليها هي نفسها، وكل عنصر جواها بقى بياخد ضغطته بنفسه"
+      ],
+      "en": [
+        "The second-hand colour now shows on the analog clock widget, the same as in the preview",
+        "A capsule dips only when you press the capsule itself; every control inside it takes its own press"
+      ]
+    },
     {
       "code": 314,
       "ar": [
