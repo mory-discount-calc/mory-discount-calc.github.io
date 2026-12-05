@@ -1,25 +1,40 @@
 {
-  "versionCode": 311,
-  "versionName": "1.311",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v311.apk",
-  "md5": "4cb6d6fa95a98504233eb0e58ec98fa8",
-  "size": 3685562,
-  "notes_ar": "إشعار التحديث بقى بيقول v1.311، والسويتش بقى بينفذ من أول ضغطة",
-  "notes_en": "The update notification now reads v1.311, and a switch works on the first tap",
+  "versionCode": 312,
+  "versionName": "1.312",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v312.apk",
+  "md5": "7bfe89d3d10fae3f376678a0d7331ded",
+  "size": 3685674,
+  "notes_ar": "الإصدار في الإعدادات اتظبط في النص، وأيقونة شريط الحالة بقت الشعار",
+  "notes_en": "Settings version line centred, and the status-bar icon is now the logo",
   "changes_ar": [
-    "إشعار التحديث بقى بيقول v1.311 بصغيرة v، عربي وإنجليزي",
-    "الضغط على السويتش بقى بيحرك السويتش لوحده، وبينفذ من أول ضغطة",
-    "تأثير الضغطة على جسم الكبسولة بس، والسويتش مش بيحرك الكبسولة معاه",
-    "نفس القاعدة على كل كبسولة فيها سويتش: صفحة الإشعارات وصفحة الصلاحيات وإعدادات الودجتات"
+    "الإصدار اللي تحت الكارت في الإعدادات بقى في نص المسافة بين الكارت والشريط اللي تحت",
+    "خط الإصدار بقى أصغر شوية",
+    "كبسولة «أنت على أحدث إصدار» بتغطي رقم الإصدار بالكامل، والرقم بيفضل مختفي طول ما الكبسولة موجودة",
+    "أيقونة التطبيق في شريط الحالة بقت شعار التطبيق نفسه، بألوانه"
   ],
   "changes_en": [
-    "The update notification now reads v1.311 with the small v, in both languages",
-    "A tap on a switch moves only the switch, and it works on the first tap",
-    "The capsule press runs on the capsule body only, and a switch never moves the capsule",
-    "The same rule on every capsule that holds a switch: App notifications, App permissions and the widget settings"
+    "The version line under the card in Settings now sits in the middle of the gap between the card and the bottom bar",
+    "The version line is a little smaller",
+    "The “You’re up to date” pill covers the version number completely, and the number stays hidden while the pill is up",
+    "The status-bar icon is now the app’s own logo, in its own colours"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 312,
+      "ar": [
+        "الإصدار اللي تحت الكارت في الإعدادات بقى في نص المسافة بين الكارت والشريط اللي تحت",
+        "خط الإصدار بقى أصغر شوية",
+        "كبسولة «أنت على أحدث إصدار» بتغطي رقم الإصدار بالكامل، والرقم بيفضل مختفي طول ما الكبسولة موجودة",
+        "أيقونة التطبيق في شريط الحالة بقت شعار التطبيق نفسه، بألوانه"
+      ],
+      "en": [
+        "The version line under the card in Settings now sits in the middle of the gap between the card and the bottom bar",
+        "The version line is a little smaller",
+        "The “You’re up to date” pill covers the version number completely, and the number stays hidden while the pill is up",
+        "The status-bar icon is now the app’s own logo, in its own colours"
+      ]
+    },
     {
       "code": 311,
       "ar": [
