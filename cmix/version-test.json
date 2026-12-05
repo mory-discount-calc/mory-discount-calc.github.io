@@ -1,8 +1,8 @@
 {
-  "versionCode": 304,
-  "versionName": "1.304",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v304.apk",
-  "md5": "c88527d5eb5383dbc973ba3736e71f02",
+  "versionCode": 305,
+  "versionName": "1.305",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v305.apk",
+  "md5": "63c1b99c634fac7c15205ceccc5bcdcf",
   "size": 3673274,
   "notes_ar": "عنوان الصفحة على نفس خط سهم الرجوع في اللغتين",
   "notes_en": "Page title on the back arrow's line in both languages",
@@ -16,6 +16,15 @@
     "settings"
   ],
   "history": [
+    {
+      "code": 305,
+      "ar": [
+        "عنوان الصفحة بقى على نفس خط سهم الرجوع في اللغتين، عربي وإنجليزي"
+      ],
+      "en": [
+        "The page title now sits on the back arrow's line in both Arabic and English"
+      ]
+    },
     {
       "code": 304,
       "ar": [
