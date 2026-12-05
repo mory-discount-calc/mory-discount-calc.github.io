@@ -1,27 +1,40 @@
 {
-  "versionCode": 310,
-  "versionName": "1.310",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v310.apk",
-  "md5": "ef12bf00ae706aca306456e180f6087d",
+  "versionCode": 311,
+  "versionName": "1.311",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v311.apk",
+  "md5": "4cb6d6fa95a98504233eb0e58ec98fa8",
   "size": 3685562,
-  "notes_ar": "صفحة صلاحيات التطبيق الجديدة، وإشعارات أوضح، وكبسولات بنفس ارتفاع إعدادات الودجت",
-  "notes_en": "New App permissions page, clearer notifications, and capsules that match the widget settings height",
+  "notes_ar": "إشعار التحديث بقى بيقول v1.311، والسويتش بقى بينفذ من أول ضغطة",
+  "notes_en": "The update notification now reads v1.311, and a switch works on the first tap",
   "changes_ar": [
-    "صفحة صلاحيات التطبيق: كل إذن في كبسولة، والمفتاح بيفتح شاشة أندرويد اللي بتمنح الإذن ده",
-    "صفحة إشعارات التطبيق: كبسولة السماح بالإشعارات بقت الأول، وبتفتح إعدادات إشعارات التطبيق في أندرويد",
-    "لما الإشعارات تكون مقفولة من أندرويد، مفاتيح التحديثات والويدجتات والخلفيات بتبان مقفولة ومش شغالة",
-    "كبسولات صفحتي الإشعارات والصلاحيات بقت بنفس ارتفاع كبسولات إعدادات الودجت، وبتضغط كلها",
-    "فحص التحديثات بقى بيشتغل كمان لما الشاشة تفتح، من غير أي صلاحية جديدة"
+    "إشعار التحديث بقى بيقول v1.311 بصغيرة v، عربي وإنجليزي",
+    "الضغط على السويتش بقى بيحرك السويتش لوحده، وبينفذ من أول ضغطة",
+    "تأثير الضغطة على جسم الكبسولة بس، والسويتش مش بيحرك الكبسولة معاه",
+    "نفس القاعدة على كل كبسولة فيها سويتش: صفحة الإشعارات وصفحة الصلاحيات وإعدادات الودجتات"
   ],
   "changes_en": [
-    "New App permissions page: one capsule per permission, and the switch opens the exact Android screen for it",
-    "App notifications: the Allow notifications capsule comes first and opens the app's notification settings in Android",
-    "When Android blocks notifications, the update, widgets and wallpapers switches read as unusable and stay inert",
-    "The notification and permission capsules are now the height of the widget settings capsules, and press as a whole",
-    "The update check now also runs when the screen wakes, with no new permission"
+    "The update notification now reads v1.311 with the small v, in both languages",
+    "A tap on a switch moves only the switch, and it works on the first tap",
+    "The capsule press runs on the capsule body only, and a switch never moves the capsule",
+    "The same rule on every capsule that holds a switch: App notifications, App permissions and the widget settings"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 311,
+      "ar": [
+        "إشعار التحديث بقى بيقول v1.311 بصغيرة v، عربي وإنجليزي",
+        "الضغط على السويتش بقى بيحرك السويتش لوحده، وبينفذ من أول ضغطة",
+        "تأثير الضغطة على جسم الكبسولة بس، والسويتش مش بيحرك الكبسولة معاه",
+        "نفس القاعدة على كل كبسولة فيها سويتش: صفحة الإشعارات وصفحة الصلاحيات وإعدادات الودجتات"
+      ],
+      "en": [
+        "The update notification now reads v1.311 with the small v, in both languages",
+        "A tap on a switch moves only the switch, and it works on the first tap",
+        "The capsule press runs on the capsule body only, and a switch never moves the capsule",
+        "The same rule on every capsule that holds a switch: App notifications, App permissions and the widget settings"
+      ]
+    },
     {
       "code": 310,
       "ar": [
