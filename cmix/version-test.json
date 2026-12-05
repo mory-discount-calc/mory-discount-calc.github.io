@@ -1,25 +1,28 @@
 {
-  "versionCode": 312,
-  "versionName": "1.312",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v312.apk",
-  "md5": "7bfe89d3d10fae3f376678a0d7331ded",
+  "versionCode": 313,
+  "versionName": "1.313",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v313.apk",
+  "md5": "8b52668b5b98bce1cabd65ee41fd47e8",
   "size": 3685674,
-  "notes_ar": "الإصدار في الإعدادات اتظبط في النص، وأيقونة شريط الحالة بقت الشعار",
-  "notes_en": "Settings version line centred, and the status-bar icon is now the logo",
+  "notes_ar": "أيقونة تصدير صور الودجت نزلت شوية",
+  "notes_en": "Export previews icon sits a little lower",
   "changes_ar": [
-    "الإصدار اللي تحت الكارت في الإعدادات بقى في نص المسافة بين الكارت والشريط اللي تحت",
-    "خط الإصدار بقى أصغر شوية",
-    "كبسولة «أنت على أحدث إصدار» بتغطي رقم الإصدار بالكامل، والرقم بيفضل مختفي طول ما الكبسولة موجودة",
-    "أيقونة التطبيق في شريط الحالة بقت شعار التطبيق نفسه، بألوانه"
+    "أيقونة تصدير صور الودجت نزلت شوية"
   ],
   "changes_en": [
-    "The version line under the card in Settings now sits in the middle of the gap between the card and the bottom bar",
-    "The version line is a little smaller",
-    "The “You’re up to date” pill covers the version number completely, and the number stays hidden while the pill is up",
-    "The status-bar icon is now the app’s own logo, in its own colours"
+    "Export previews icon sits a little lower"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 313,
+      "ar": [
+        "أيقونة تصدير صور الودجت نزلت شوية"
+      ],
+      "en": [
+        "Export previews icon sits a little lower"
+      ]
+    },
     {
       "code": 312,
       "ar": [
