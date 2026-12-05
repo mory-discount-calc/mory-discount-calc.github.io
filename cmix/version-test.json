@@ -1,21 +1,38 @@
 {
-  "versionCode": 287,
-  "versionName": "1.287",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v287.apk",
-  "md5": "30771d94ceb44e3845e0791b31babc1b",
+  "versionCode": 288,
+  "versionName": "1.288",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v288.apk",
+  "md5": "0f9e4f52f2fa14a1a9301b865caa6423",
   "size": 4496384,
-  "notes_ar": "إصلاح النص: منع ظهور النص أعلى الكارت أثناء فتح وإغلاق الأقسام (قصّ المحتوى 10dp داخل الكارت وإزالة تلاشي الصفوف)",
-  "notes_en": "Text fix: no more text showing at the top while a section opens or closes (content clipped 10dp inside the card, row fade removed)",
+  "notes_ar": "بناء 288: الصفوف بقت بتتحرك مع فتح القسم، والكارت مبقاش يطلع أكبر في أول الفتحة، ومفيش كارت بيبان جوه قسم بيقفل",
+  "notes_en": "v288: rows now travel with the section opening, the card no longer pops taller on the first frame, and no card shows inside a closing section",
   "changes_ar": [
-    "النص مبقاش يبان متقطع: شيلنا التلاشي اللي كان بيعمل وميض رمادي، والصفوف بتتقص نضيف جوّه الكارت"
+    "الصفوف بقت بتطلع مع حركة القسم بدل ما تبان في مكانها من أول إطار",
+    "الكارت مبقاش بيكبر فجأة 8 نقط في أول الفتحة — بيبدأ من مقاسه المقفول ويكبر مع المحتوى",
+    "بعد القفل، كارت القسم اللي بعده مبقاش يبان جوه القسم اللي بيقفل"
   ],
   "changes_en": [
-    "The text no longer flashes: the fade that made it flicker grey is gone, and rows are cut cleanly inside the card"
+    "Rows now travel as a section opens instead of sitting in place from the first frame",
+    "The card no longer pops 8 dp taller on the first frame of an open - it starts at its closed height and grows with the content",
+    "After a close, the next section's card no longer shows inside the closing card for a frame"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 288,
+      "ar": [
+        "الصفوف بقت بتطلع مع حركة القسم بدل ما تبان في مكانها من أول إطار",
+        "الكارت مبقاش بيكبر فجأة 8 نقط في أول الفتحة — بيبدأ من مقاسه المقفول ويكبر مع المحتوى",
+        "بعد القفل، كارت القسم اللي بعده مبقاش يبان جوه القسم اللي بيقفل"
+      ],
+      "en": [
+        "Rows now travel as a section opens instead of sitting in place from the first frame",
+        "The card no longer pops 8 dp taller on the first frame of an open - it starts at its closed height and grows with the content",
+        "After a close, the next section's card no longer shows inside the closing card for a frame"
+      ]
+    },
     {
       "code": 287,
       "ar": [
