@@ -1,25 +1,38 @@
 {
-  "versionCode": 294,
-  "versionName": "1.294",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v294.apk",
-  "md5": "af6b5933799e1f16f338959e39dc5ae6",
+  "versionCode": 295,
+  "versionName": "1.295",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v295.apk",
+  "md5": "8c4f66dff23f944da3e1134a1c3bc308",
   "size": 4500480,
-  "notes_ar": "تحديث: لون التطبيق الافتراضي، الصورة بدون إطار وأكبر شوية، ولمس أدق في التطبيق كله",
-  "notes_en": "App colour default, the photo without its ring and a little bigger, and sharper touch across the app",
+  "notes_ar": "الحركة الجديدة للكروت، وخانات الإعدادات بقت أقصر وليها أيقونات",
+  "notes_en": "The new card motion, shorter Settings rows and their icons",
   "changes_ar": [
-    "لون التطبيق الافتراضي بقى الأزرق اللي في الصورة",
-    "الإطار الأزرق حوالين الصورة اتشال والصورة بقت أكبر شوية، في الإعدادات وفي صفحة مطوّر التطبيق",
-    "اللمس بقى أدق: الكبسولة والتاب بيفتحوا من أول ضغطة، وأي ضغطة على قسم بيتحرك بتخلّص حركته وتنفّذ على طول"
+    "حركة كروت الصفحة الرئيسية بقت أوسع: كل كارت بيطلع بعد اللي قبله بفاصل أكبر، والحركة نفسها أطول شوية",
+    "خانات صفحة الإعدادات بقت كلها بنفس الارتفاع وبقت أقصر شوية، فالكارت كله بقى أقصر",
+    "خانات صفحة الإعدادات بقى ليها أيقونات: نقطة للألوان، دايرة بعلامة صح للبحث عن التحديث، ودورق لقناة التجربة"
   ],
   "changes_en": [
-    "The app colour default is now the blue from the screenshot",
-    "The blue ring around the photo is gone and the photo is a little bigger, in Settings and on the App developer page",
-    "Sharper touch: the pill and the tabs open on the first press, and a tap during a section move finishes that move at once and lands"
+    "The home cards now rise one after another with a wider gap, and each one takes a little longer",
+    "Every row on the Settings page is now the same height and a little shorter, so the whole card is shorter",
+    "The Settings rows have their own icons now: a drop for App colour, a ring with a tick for Check for updates, and a flask for Test channel"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 295,
+      "ar": [
+        "حركة كروت الصفحة الرئيسية بقت أوسع: كل كارت بيطلع بعد اللي قبله بفاصل أكبر، والحركة نفسها أطول شوية",
+        "خانات صفحة الإعدادات بقت كلها بنفس الارتفاع وبقت أقصر شوية، فالكارت كله بقى أقصر",
+        "خانات صفحة الإعدادات بقى ليها أيقونات: نقطة للألوان، دايرة بعلامة صح للبحث عن التحديث، ودورق لقناة التجربة"
+      ],
+      "en": [
+        "The home cards now rise one after another with a wider gap, and each one takes a little longer",
+        "Every row on the Settings page is now the same height and a little shorter, so the whole card is shorter",
+        "The Settings rows have their own icons now: a drop for App colour, a ring with a tick for Check for updates, and a flask for Test channel"
+      ]
+    },
     {
       "code": 294,
       "ar": [
