@@ -1,23 +1,30 @@
 {
-  "versionCode": 292,
-  "versionName": "1.292",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v292.apk",
-  "md5": "be045e6ccefea602d844bdc8fc8050a8",
+  "versionCode": 293,
+  "versionName": "1.293",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v293.apk",
+  "md5": "14842b6bc6f406815bf6e2958760278b",
   "size": 4500480,
-  "notes_ar": "الكبسولة اللي تحت بتفضل في مكانها بمسافة ثابتة",
-  "notes_en": "The capsule below holds a constant gap",
+  "notes_ar": "الكروت تحت القسم المقفول مبتظهرش فوق مكانها لإطار",
+  "notes_en": "Cards below a closed section no longer flash too high",
   "changes_ar": [
-    "الكبسولة اللي تحت القسم المقفول بقت تفضل في مكانها بمسافة ثابتة — مبقاش فيه نقلة في آخر إطار",
-    "الفتح زي ما هو، مفيش أي تغيير فيه"
+    "بعد قفل أي قسم، الكروت اللي تحته مبقتش بتظهر لمدة إطار واحد فوق مكانها — بتفضل في مكانها الصح من أول إطار"
   ],
   "changes_en": [
-    "The capsule below a closing section now holds a constant gap - no jump on the last frame",
-    "The open is unchanged"
+    "After closing a section, the cards below it no longer flash one frame too high - they are in their right place from the first frame"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 293,
+      "ar": [
+        "بعد قفل أي قسم، الكروت اللي تحته مبقتش بتظهر لمدة إطار واحد فوق مكانها — بتفضل في مكانها الصح من أول إطار"
+      ],
+      "en": [
+        "After closing a section, the cards below it no longer flash one frame too high - they are in their right place from the first frame"
+      ]
+    },
     {
       "code": 292,
       "ar": [
