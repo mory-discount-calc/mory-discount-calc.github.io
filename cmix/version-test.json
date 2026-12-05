@@ -1,25 +1,34 @@
 {
-  "versionCode": 289,
-  "versionName": "1.289",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v289.apk",
-  "md5": "c2ab8198904f58a813458a869292bb37",
+  "versionCode": 290,
+  "versionName": "1.290",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v290.apk",
+  "md5": "e7e03e6a01b4ce67ab9064473b0d2f18",
   "size": 4496384,
-  "notes_ar": "المحتوى بيتسحب مع حد الكارت بدل ما يتقطع",
-  "notes_en": "Content travels with the card's edge instead of being sliced",
+  "notes_ar": "آخر صف بيمشي مع حد الكارت وبيختفي قبل ما يقفل",
+  "notes_en": "The last row clears with the card's edge before it closes",
   "changes_ar": [
-    "عند القفل، المحتوى بيتسحب لفوق مع حد الكارت بدل ما يتقطع سطر سطر — آخر صف بيفضل ملزوق في الحد",
-    "عند الفتح، خط الكشف بقى على حد الكارت بالظبط، مش قبله بـ10 نقط",
-    "شكل الكبسولة وارتفاعها وطريقة كبرها زي ما هم — مفيش تغيير في الشكل"
+    "عند القفل، آخر صف بيمشي مع حد الكارت ويختفي قبل ما الكارت يقفل — مبقاش يفضل معلق جوه كارت مقفول",
+    "الكارت المقفول بقى بارتفاع الكبسولة بالظبط، كان أعلى منها بـ8 نقط"
   ],
   "changes_en": [
-    "On a close, the content is pulled up with the card's edge instead of being sliced line by line - the last row stays glued to the edge",
-    "On an open, the uncovering line now sits exactly on the card's edge, not 10 dp before it",
-    "The capsule shape, its height and how it grows are exactly as before"
+    "On a close, the last row travels with the card's edge and is gone before the card finishes closing - it no longer hangs inside a closed card",
+    "The closed card is now exactly the capsule's height; it was 8 dp taller"
   ],
   "tabs": [
     "settings"
   ],
   "history": [
+    {
+      "code": 290,
+      "ar": [
+        "عند القفل، آخر صف بيمشي مع حد الكارت ويختفي قبل ما الكارت يقفل — مبقاش يفضل معلق جوه كارت مقفول",
+        "الكارت المقفول بقى بارتفاع الكبسولة بالظبط، كان أعلى منها بـ8 نقط"
+      ],
+      "en": [
+        "On a close, the last row travels with the card's edge and is gone before the card finishes closing - it no longer hangs inside a closed card",
+        "The closed card is now exactly the capsule's height; it was 8 dp taller"
+      ]
+    },
     {
       "code": 289,
       "ar": [
