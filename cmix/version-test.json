@@ -1,29 +1,40 @@
 {
-  "versionCode": 323,
-  "versionName": "1.323",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v323.apk",
-  "md5": "0d2397d5b59bae5b13235b696471e9f5",
+  "versionCode": 324,
+  "versionName": "1.324",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v324.apk",
+  "md5": "92f2789389e979efae629bbe59a0e36f",
   "size": 3689770,
-  "notes_ar": "تحديث 1.323",
-  "notes_en": "CMix 1.323",
+  "notes_ar": "تحديث 1.324",
+  "notes_en": "CMix 1.324",
   "changes_ar": [
-    "شكل تقويم الشهر بقى أقرب للصورة اللي بعتها: الصفوف أقرب لبعضها ودائرة اليوم أكبر",
-    "كل اللي جوه البطاقة بقى في نصها بالظبط، فوق وتحت وشمال ويمين",
-    "اسم الشهر بقى يبدأ من نفس عمود أول حرف من أيام الأسبوع",
-    "اسم الشهر بقى ليه لون لوحده في قسم اللون، أبيض افتراضيًا",
-    "لون الأرقام مبقاش يغيّر اسم الشهر، بيغيّر الأرقام بس",
-    "أسماء أوضح في إعدادات تقويم الشهر: لون رقم اليوم، ولون رقم النهاردة"
+    "كتلة التقويم بقت في نص البطاقة بالظبط، فوق وتحت كمان",
+    "اسم الشهر بقى أقرب لصف أيام الأسبوع",
+    "دائرة اليوم اتظبط حجمها: أصغر شوية وبتشيل رقمين مرتاحين",
+    "اسم الشهر بقى أعرض شوية من اللي كان"
   ],
   "changes_en": [
-    "The month grid is tighter and the today circle is bigger, closer to the reference",
-    "Everything inside the card now sits exactly centred, top and bottom, left and right",
-    "The month name starts on the same column as the first weekday letter",
-    "The month name has its own colour in the Colour section, white by default",
-    "The numbers colour no longer changes the month name; it colours the numbers only",
-    "Clearer row names in Month Calendar settings: Day number color, Today's number color"
+    "The calendar block is now centred in the card top and bottom as well as left and right",
+    "The month name sits closer to the weekday row",
+    "The today circle is a touch smaller and still holds two-digit days comfortably",
+    "The month name is slightly bigger than before"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 324,
+      "ar": [
+        "كتلة التقويم بقت في نص البطاقة بالظبط، فوق وتحت كمان",
+        "اسم الشهر بقى أقرب لصف أيام الأسبوع",
+        "دائرة اليوم اتظبط حجمها: أصغر شوية وبتشيل رقمين مرتاحين",
+        "اسم الشهر بقى أعرض شوية من اللي كان"
+      ],
+      "en": [
+        "The calendar block is now centred in the card top and bottom as well as left and right",
+        "The month name sits closer to the weekday row",
+        "The today circle is a touch smaller and still holds two-digit days comfortably",
+        "The month name is slightly bigger than before"
+      ]
+    },
     {
       "code": 323,
       "ar": [
