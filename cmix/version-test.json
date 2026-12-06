@@ -1,21 +1,36 @@
 {
-  "versionCode": 320,
-  "versionName": "1.320",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v320.apk",
-  "md5": "228e1511c6917e31136c30bb9965992d",
-  "size": 3685674,
-  "notes_ar": "تحديث 1.320",
-  "notes_en": "CMix 1.320",
+  "versionCode": 321,
+  "versionName": "1.321",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v321.apk",
+  "md5": "090ed0d485f6ae5d2e29e76098243190",
+  "size": 3689770,
+  "notes_ar": "كرت التحديث والإشعار بقوا مع بعض، و«لاحقًا» بقت تقفل الكرت لنفس البناء",
+  "notes_en": "The update card and the notification now agree, and Later dismisses that build for good",
   "changes_ar": [
-    "مربع لون اسم اليوم في إعدادات التاريخ بقى بيعرض الأحمر اللي على الويدجت، مش لون التطبيق",
-    "مربع لون اليوم في إعدادات تقويم الشهر بقى بيعرض الأحمر الصح، ولونه بقى بيوصل للويدجت فعلًا"
+    "كرت التحديث بقى يظهر في نفس لحظة وصول الإشعار، مش بعده",
+    "الإشعار مش هيجيلك لحاجة شوفت كرتها أصلًا",
+    "«لاحقًا» بقت تقفل الكرت لنفس البناء خالص، والنقطة في الإعدادات هي اللي تفضل منوّرة لحد ما تحدّث من هناك"
   ],
   "changes_en": [
-    "The weekday swatch on the Date settings page now shows the red the widget uses, not the app colour",
-    "The today swatch on the Month settings page now shows the right red, and its colour now reaches the widget"
+    "The update card now appears at the same moment as the update notification, not after it",
+    "No notification for an update you have already seen in the card",
+    "Later now dismisses that build for good; the dot in Settings stays lit until you update from there"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 321,
+      "ar": [
+        "كرت التحديث بقى يظهر في نفس لحظة وصول الإشعار، مش بعده",
+        "الإشعار مش هيجيلك لحاجة شوفت كرتها أصلًا",
+        "«لاحقًا» بقت تقفل الكرت لنفس البناء خالص، والنقطة في الإعدادات هي اللي تفضل منوّرة لحد ما تحدّث من هناك"
+      ],
+      "en": [
+        "The update card now appears at the same moment as the update notification, not after it",
+        "No notification for an update you have already seen in the card",
+        "Later now dismisses that build for good; the dot in Settings stays lit until you update from there"
+      ]
+    },
     {
       "code": 320,
       "ar": [
