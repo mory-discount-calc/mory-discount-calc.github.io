@@ -1,23 +1,34 @@
 {
-  "versionCode": 338,
-  "versionName": "1.338",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v338.apk",
-  "md5": "50461fabb4ee2c4731209725c5dc8dbb",
-  "size": 3706380,
-  "notes_ar": "لمسة القلب من أول مرة، ونص ودجت الميديا كامل، وكارت الخلفيات أكبر",
-  "notes_en": "First-tap hearts, the full media line, and a bigger wallpapers card",
+  "versionCode": 339,
+  "versionName": "1.339",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v339.apk",
+  "md5": "e1118558d8d20f66f04b4728be8fdf62",
+  "size": 4105293,
+  "notes_ar": "ودجت جديد: ساعة مع مواقيت الصلاة (4×2)",
+  "notes_en": "New widget: Clock with Prayer Times (4x2)",
   "changes_ar": [
-    "القلب جنب كل ودجت بقى يتفعّل من أول لمسة، مش لازم تدوس مرتين",
-    "ودجت الميديا: النص تحت العنوان بقى يبان كامل، والكلام كله في نص الكارت",
-    "صفحة الخلفيات: كارت «خلفيات قريباً» بقى أكبر"
+    "ودجت جديد 4×2: «ساعة مع مواقيت الصلاة» بأرقامك وأيقوناتك، وسطر تاريخ فيه الصلاة القادمة",
+    "الكارت في الأول في المعرض وبدون إطار، وبيفتح صفحة إعداداته"
   ],
   "changes_en": [
-    "The heart beside every widget now toggles on the first tap",
-    "Media widget: the line under the title reads in full, and the block sits exactly in the middle of the card",
-    "Wallpapers: the 'coming soon' card is bigger"
+    "New 4x2 widget: Clock with Prayer Times, drawn from your own digits and icons, with a date line that shows the next prayer",
+    "Its card leads the gallery with no frame, and opens its own settings page"
   ],
-  "tabs": [],
+  "tabs": [
+    "widgets"
+  ],
   "history": [
+    {
+      "code": 339,
+      "ar": [
+        "ودجت جديد 4×2: «ساعة مع مواقيت الصلاة» بأرقامك وأيقوناتك، وسطر تاريخ فيه الصلاة القادمة",
+        "الكارت في الأول في المعرض وبدون إطار، وبيفتح صفحة إعداداته"
+      ],
+      "en": [
+        "New 4x2 widget: Clock with Prayer Times, drawn from your own digits and icons, with a date line that shows the next prayer",
+        "Its card leads the gallery with no frame, and opens its own settings page"
+      ]
+    },
     {
       "code": 338,
       "ar": [
