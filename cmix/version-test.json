@@ -1,21 +1,32 @@
 {
-  "versionCode": 330,
-  "versionName": "1.330",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v330.apk",
-  "md5": "e169f881adbbeef64bab89fd337096bb",
+  "versionCode": 331,
+  "versionName": "1.331",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v331.apk",
+  "md5": "12d1b69e0abf2ce39f818f62511bc841",
   "size": 3739091,
-  "notes_ar": "ألوان أيقونات صفحة المطوّر بقت لون التطبيق في كل الأوضاع، وملف التصدير بقى يرسم كل صورة بثيمها",
-  "notes_en": "The App developer icons take the app colour in every theme, and the export draws each picture in its own theme",
+  "notes_ar": "صور الودجت في نافذة الإضافة رجعت زي ما كانت قبل 329",
+  "notes_en": "The add-widget pictures are back to how they were before 329",
   "changes_ar": [
-    "أيقونة التليجرام وأيقونة تصدير الصور بقوا بلون التطبيق في كل الأوضاع، النهاري والدارك والجلاس",
-    "ملف التصدير بقى كل صورة فيه بثيمها: النهاري لوحده والدارك والجلاس لوحدهم، وأسماء الصور بقت day و night"
+    "صور الودجت في نافذة الإضافة رجعت زي ما كانت قبل 329، وشيلنا الصور اللي كانت بتطلع غامقة في الوضع الليلي",
+    "صور التقويم والطقس والطقس العريض رجعت لرسمتها القديمة اللي كانت مظبوطة"
   ],
   "changes_en": [
-    "The Telegram and export icons now take the app colour in every theme: day, dark and glass",
-    "The export now draws every picture in its own theme, day alone and dark and glass together, with the names now -day and -night"
+    "The add-widget pictures are back to how they were before 329, with the ones that came out dark in the night set removed",
+    "The month, weather and weather wide pictures are back to their older, correct drawings"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 331,
+      "ar": [
+        "صور الودجت في نافذة الإضافة رجعت زي ما كانت قبل 329، وشيلنا الصور اللي كانت بتطلع غامقة في الوضع الليلي",
+        "صور التقويم والطقس والطقس العريض رجعت لرسمتها القديمة اللي كانت مظبوطة"
+      ],
+      "en": [
+        "The add-widget pictures are back to how they were before 329, with the ones that came out dark in the night set removed",
+        "The month, weather and weather wide pictures are back to their older, correct drawings"
+      ]
+    },
     {
       "code": 330,
       "ar": [
