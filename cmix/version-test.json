@@ -1,23 +1,38 @@
 {
-  "versionCode": 346,
-  "versionName": "1.346",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v346.apk",
-  "md5": "b00af965609c5a3af378dc5d1aa84905",
-  "size": 4109389,
-  "notes_ar": "الصفحة بقت تتمدد مع صباعك لما تسحب بعد أولها أو آخرها وبترجع مكانها، وأيقونات المواقيت اترتبت على محور واحد",
-  "notes_en": "The page stretches with your finger past the top and bottom and springs back, and the prayer icons now share one axis",
+  "versionCode": 347,
+  "versionName": "1.347",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v347.apk",
+  "md5": "41ebf33d47db2d1c427f0a51e1939de6",
+  "size": 4236533,
+  "notes_ar": "تحديث جديد: تقويم الشهرين",
+  "notes_en": "New: two-month calendar widget",
   "changes_ar": [
-    "الصفحة بقت تتمدد مع صباعك لما تسحب بعد أولها أو آخرها، وبترجع مكانها لوحدها",
+    "ويدجت تقويم الشهرين الجديد: شهرين جنب بعض، الشهر الحالي على الشمال، بأيام الأسبوع والأرقام، وله صفحة إعدادات",
+    "شيلنا تأثير السحبة اللي فوق واللي تحت، ورجّعنا تأثير الإصدار 345",
     "أيقونات مواقيت الصلاة في الويدجت بقت على محور واحد في كل عمود"
   ],
   "changes_en": [
-    "The page stretches with your finger when you drag past the top or the bottom, and springs back on release",
+    "New two-month calendar widget: two months side by side with the current month on the left, weekday initials, and its own settings page",
+    "Removed the overscroll stretch at the top and bottom; the 345 effect is back",
     "The prayer-time icons in the widget now share one axis in each column"
   ],
   "tabs": [
     "widgets"
   ],
   "history": [
+    {
+      "code": 347,
+      "ar": [
+        "ويدجت تقويم الشهرين الجديد: شهرين جنب بعض، الشهر الحالي على الشمال، بأيام الأسبوع والأرقام، وله صفحة إعدادات",
+        "شيلنا تأثير السحبة اللي فوق واللي تحت، ورجّعنا تأثير الإصدار 345",
+        "أيقونات مواقيت الصلاة في الويدجت بقت على محور واحد في كل عمود"
+      ],
+      "en": [
+        "New two-month calendar widget: two months side by side with the current month on the left, weekday initials, and its own settings page",
+        "Removed the overscroll stretch at the top and bottom; the 345 effect is back",
+        "The prayer-time icons in the widget now share one axis in each column"
+      ]
+    },
     {
       "code": 346,
       "ar": [
