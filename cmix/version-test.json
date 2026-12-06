@@ -1,31 +1,47 @@
 {
-  "versionCode": 340,
-  "versionName": "1.340",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v340.apk",
-  "md5": "13cb2749ceea9041decf531b77f78296",
+  "versionCode": 344,
+  "versionName": "1.344",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v344.apk",
+  "md5": "1a1521d6aa9321d57c821236c2a63211",
   "size": 4105293,
-  "notes_ar": "تحديث: الهالة اتشالت، تخصيص الويدجت، ولمبة New اتظبطت",
-  "notes_en": "Update: halo removed, Customize widget, New chip fixed",
+  "notes_ar": "سلايدر حجم الويدجت في كل الويدجتات، سلايدرات النص في النص، وويدجت الساعة والمواقيت بنسب صورتك",
+  "notes_en": "Widget-size slider on every widget, text sliders centred, and the clock + prayer widget at your picture's proportions",
   "changes_ar": [
-    "الهالة السوداء اتشالت من سطر التواريخ والساعة والمواقيت — بقوا بلونهم وشكلهم بس",
-    "سلايدر حجم الويدجت بقى يكبّر الويدجت نفسها جوه صفحة ثابتة",
-    "«تخصيص الويدجت» في عنوان كل صفحات الويدجتات، في نص الصفحة وعلى خط السهم",
-    "في العربي، بداية الكلام جوه الكبسولات بقت ١٨، نفس مسافة السهم",
-    "لمبة New بتنوّر بس لما يبقى جواها ويدجت جديد، والويدجت الجديد ظاهر فيها",
-    "Color بدل Colour في كل ليبلات الإنجليزي"
+    "سلايدر «حجم الويدجت» بقى في كل الويدجتات بنفس الاسم ونفس المعنى: ١٠٠ معناها الخلية بالكامل",
+    "سلايدرات حجم النص كلها بقت تفتح في النص، والنص هو شكل الويدجت الحالي بالظبط",
+    "سقف كل سلايدر نص متقاس على حد الويدجت نفسه، فمفيش أي حاجة بتتقص",
+    "ويدجت الساعة والمواقيت بقى بنسب الصورة بالملي، ومعه سلايدر الحجم",
+    "الرجوع من صفحة إعدادات الويدجت بيرجع للجاليري مرة واحدة، مش مرتين"
   ],
   "changes_en": [
-    "The dark halo is gone from the date line, the clock and the prayer times - they keep their own colour and shape",
-    "The widget-size slider now scales the widget itself inside a fixed preview page",
-    "Every widget settings page is headed \"Customize widget\", centred and on the back arrow's line",
-    "In Arabic the section capsule labels start 18 dp in, the same as the arrow",
-    "The New chip lights only while it holds a new widget, and the new widget is listed there",
-    "Colour is now Color in every English label"
+    "The widget-size slider is on every widget with one meaning: 100 is the whole cell",
+    "Every text-size slider opens in the middle, and the middle is the widget's current look",
+    "Each text slider's top is measured at its own widget's edge, so nothing clips anywhere",
+    "The clock and prayer-times widget now follows the reference picture's exact proportions",
+    "Back from a widget settings page returns to the gallery once, not twice"
   ],
   "tabs": [
-    "widgets"
+    "widgets",
+    "settings"
   ],
   "history": [
+    {
+      "code": 344,
+      "ar": [
+        "سلايدر «حجم الويدجت» بقى في كل الويدجتات بنفس الاسم ونفس المعنى: ١٠٠ معناها الخلية بالكامل",
+        "سلايدرات حجم النص كلها بقت تفتح في النص، والنص هو شكل الويدجت الحالي بالظبط",
+        "سقف كل سلايدر نص متقاس على حد الويدجت نفسه، فمفيش أي حاجة بتتقص",
+        "ويدجت الساعة والمواقيت بقى بنسب الصورة بالملي، ومعه سلايدر الحجم",
+        "الرجوع من صفحة إعدادات الويدجت بيرجع للجاليري مرة واحدة، مش مرتين"
+      ],
+      "en": [
+        "The widget-size slider is on every widget with one meaning: 100 is the whole cell",
+        "Every text-size slider opens in the middle, and the middle is the widget's current look",
+        "Each text slider's top is measured at its own widget's edge, so nothing clips anywhere",
+        "The clock and prayer-times widget now follows the reference picture's exact proportions",
+        "Back from a widget settings page returns to the gallery once, not twice"
+      ]
+    },
     {
       "code": 340,
       "ar": [
