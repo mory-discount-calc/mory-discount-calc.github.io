@@ -1,25 +1,42 @@
 {
-  "versionCode": 347,
-  "versionName": "1.347",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v347.apk",
-  "md5": "41ebf33d47db2d1c427f0a51e1939de6",
-  "size": 4236533,
-  "notes_ar": "تحديث جديد: تقويم الشهرين",
-  "notes_en": "New: two-month calendar widget",
+  "versionCode": 348,
+  "versionName": "1.348",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v348.apk",
+  "md5": "89f7ba704c4392605c0134796e492be9",
+  "size": 4240629,
+  "notes_ar": "تحديث جديد: أسهم التقويم ووضوح الكتابة على الزجاج",
+  "notes_en": "New: calendar arrows and text that reads on the glass",
   "changes_ar": [
-    "ويدجت تقويم الشهرين الجديد: شهرين جنب بعض، الشهر الحالي على الشمال، بأيام الأسبوع والأرقام، وله صفحة إعدادات",
-    "شيلنا تأثير السحبة اللي فوق واللي تحت، ورجّعنا تأثير الإصدار 345",
-    "أيقونات مواقيت الصلاة في الويدجت بقت على محور واحد في كل عمود"
+    "أسهم التقويم بقت نفس أسهم الصورة اللي بعتها، بنفس السمك والشكل، والشهر والسنة بينهم على نفس الخط",
+    "الضغط على الشريط اللي فوق في التقويم بينقل شهرين لقدام أو لورا، والضغط على باقي الويدجت بيفتح إعداداته",
+    "كتابة التقويم بقت واضحة على الزجاج، وترجع لألوانها الأصلية أول ما تغيّر لون الخلفية",
+    "بقى تقدر تغيّر لون خلية اليوم من صفحة إعدادات ويدجت التقويم"
   ],
   "changes_en": [
-    "New two-month calendar widget: two months side by side with the current month on the left, weekday initials, and its own settings page",
-    "Removed the overscroll stretch at the top and bottom; the 345 effect is back",
-    "The prayer-time icons in the widget now share one axis in each column"
+    "The calendar arrows are now the ones from the picture, same weight and shape, with the month and year on their centre line",
+    "Tapping the calendar's header band moves two months back or forward; tapping the rest of the widget opens its settings",
+    "The calendar's text now reads clearly on the glass, and returns to his own palette as soon as another background colour is picked",
+    "Today's cell colour can now be changed from the calendar widget's settings"
   ],
   "tabs": [
     "widgets"
   ],
   "history": [
+    {
+      "code": 348,
+      "ar": [
+        "أسهم التقويم بقت نفس أسهم الصورة اللي بعتها، بنفس السمك والشكل، والشهر والسنة بينهم على نفس الخط",
+        "الضغط على الشريط اللي فوق في التقويم بينقل شهرين لقدام أو لورا، والضغط على باقي الويدجت بيفتح إعداداته",
+        "كتابة التقويم بقت واضحة على الزجاج، وترجع لألوانها الأصلية أول ما تغيّر لون الخلفية",
+        "بقى تقدر تغيّر لون خلية اليوم من صفحة إعدادات ويدجت التقويم"
+      ],
+      "en": [
+        "The calendar arrows are now the ones from the picture, same weight and shape, with the month and year on their centre line",
+        "Tapping the calendar's header band moves two months back or forward; tapping the rest of the widget opens its settings",
+        "The calendar's text now reads clearly on the glass, and returns to his own palette as soon as another background colour is picked",
+        "Today's cell colour can now be changed from the calendar widget's settings"
+      ]
+    },
     {
       "code": 347,
       "ar": [
