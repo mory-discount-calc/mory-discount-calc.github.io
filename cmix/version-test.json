@@ -1,31 +1,54 @@
 {
-  "versionCode": 327,
-  "versionName": "1.327",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v327.apk",
-  "md5": "a938fdf86e728597ae3a64c0d6af3dfd",
+  "versionCode": 328,
+  "versionName": "1.328",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v328.apk",
+  "md5": "507f8a7a462fd7119378a6fc01543c1e",
   "size": 3739091,
-  "notes_ar": "مشغل وسائط عريض جاهز: الكارت الجديد، صفحة إعداداته، وإصلاحات من جهازك",
-  "notes_en": "Media Wide ready: the new card, its settings page, and the fixes from your phone",
+  "notes_ar": "مشغل وسائط عريض: السلايدر والألوان وحجم الصورة، وأيقونة التطبيق اللي بيشغّل",
+  "notes_en": "Media Wide: slider, colours and preview size, plus the playing app's icon",
   "changes_ar": [
-    "مشغل وسائط عريض: الكلام بقى في نص الدايره البيضا بالظبط",
-    "اسم الكارت ووصفه بقوا بلغة التطبيق: عربي مع العربي وإنجليزي مع الإنجليزي",
-    "كارته في القائمة بقت رفيعة على قد الويدجت، والمحتوى في نصها، والمسافة بين الاسم والوصف زي باقي الكروت",
-    "ضغط الويدجت بقى بيفتح صفحة إعداداته بدل ما التطبيق يقفل",
-    "صفحة الخلفيات: العنوان والوصف قرّبوا لبعض، وكارت خلفيات قريباً بقى أقصر وفي نص الصفحة",
-    "صورة الويدجت في قائمة الويدجتات بقت بشكلها الصح بحواف مدوّرة"
+    "مشغل وسائط عريض: السلايدر بقى بيغيّر حجم الويدجت على الشاشة على طول",
+    "صفحة إعداداته بقى اسمها «إعدادات مشغل وسائط عريض»",
+    "صورته في الإعدادات بقت بنفس حجم كارت الطقس العريض، والويدجت مالي العرض",
+    "الألوان: لون النص للعنوان، ولون التمييز للسطر اللي تحته، والأزرار والمؤشرات ثابتة أبيض",
+    "الويدجتين بقوا بيوروا أيقونة التطبيق اللي بيشغّل الأغنية بدل النوتة",
+    "الضغط على الويدجت بقى بيفتح تطبيق التشغيل تاني على أندرويد 11 وأحدث",
+    "النور في تبويب الويدجتس مش بيولّع غير لما ينزل ويدجت جديد، مش مع أي تعديل"
   ],
   "changes_en": [
-    "Media Wide: the two text lines now sit on the white circle's centre line",
-    "Its card name and description follow the app's language, Arabic with Arabic and English with English",
-    "Its card in the list now hugs the thin widget, its content centred, with the same name-to-description gap as the other cards",
-    "Tapping the widget opens its settings page instead of closing the app",
-    "Wallpapers page: the title and subtitle sit closer, and the coming-soon card is shorter and centred on the page",
-    "The widget's picture in the widget list has its proper rounded shape"
+    "Media Wide: the size slider now resizes the placed widget straight away",
+    "Its settings page is titled Media Wide settings",
+    "Its settings preview is now the size of the Weather Wide card, with the widget filling its width",
+    "Colours: Text color on the top line, Accent color on the line under it, and the controls and meters stay white",
+    "Both media widgets show the playing app's icon instead of the note",
+    "Tapping a media widget opens the playing app again on Android 11 and up",
+    "The widgets tab dot lights only when a genuinely new widget ships, never for an edit"
   ],
   "tabs": [
     "widgets"
   ],
   "history": [
+    {
+      "code": 328,
+      "ar": [
+        "مشغل وسائط عريض: السلايدر بقى بيغيّر حجم الويدجت على الشاشة على طول",
+        "صفحة إعداداته بقى اسمها «إعدادات مشغل وسائط عريض»",
+        "صورته في الإعدادات بقت بنفس حجم كارت الطقس العريض، والويدجت مالي العرض",
+        "الألوان: لون النص للعنوان، ولون التمييز للسطر اللي تحته، والأزرار والمؤشرات ثابتة أبيض",
+        "الويدجتين بقوا بيوروا أيقونة التطبيق اللي بيشغّل الأغنية بدل النوتة",
+        "الضغط على الويدجت بقى بيفتح تطبيق التشغيل تاني على أندرويد 11 وأحدث",
+        "النور في تبويب الويدجتس مش بيولّع غير لما ينزل ويدجت جديد، مش مع أي تعديل"
+      ],
+      "en": [
+        "Media Wide: the size slider now resizes the placed widget straight away",
+        "Its settings page is titled Media Wide settings",
+        "Its settings preview is now the size of the Weather Wide card, with the widget filling its width",
+        "Colours: Text color on the top line, Accent color on the line under it, and the controls and meters stay white",
+        "Both media widgets show the playing app's icon instead of the note",
+        "Tapping a media widget opens the playing app again on Android 11 and up",
+        "The widgets tab dot lights only when a genuinely new widget ships, never for an edit"
+      ]
+    },
     {
       "code": 327,
       "ar": [
