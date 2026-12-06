@@ -1,19 +1,36 @@
 {
-  "versionCode": 337,
-  "versionName": "1.337",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v337.apk",
-  "md5": "975e78a298c3250f6aa60c08f59798f6",
+  "versionCode": 338,
+  "versionName": "1.338",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v338.apk",
+  "md5": "50461fabb4ee2c4731209725c5dc8dbb",
   "size": 3706380,
-  "notes_ar": "القلب جنب كل ودجت بقى يتفعّل من أول لمسة",
-  "notes_en": "The heart beside every widget now toggles on the first tap",
+  "notes_ar": "لمسة القلب من أول مرة، ونص ودجت الميديا كامل، وكارت الخلفيات أكبر",
+  "notes_en": "First-tap hearts, the full media line, and a bigger wallpapers card",
   "changes_ar": [
-    "القلب جنب كل ودجت بقى يتفعّل من أول لمسة، مش لازم تدوس مرتين"
+    "القلب جنب كل ودجت بقى يتفعّل من أول لمسة، مش لازم تدوس مرتين",
+    "ودجت الميديا: النص تحت العنوان بقى يبان كامل، والكلام كله في نص الكارت",
+    "صفحة الخلفيات: كارت «خلفيات قريباً» بقى أكبر"
   ],
   "changes_en": [
-    "The heart beside every widget now toggles on the first tap, no second tap needed"
+    "The heart beside every widget now toggles on the first tap",
+    "Media widget: the line under the title reads in full, and the block sits exactly in the middle of the card",
+    "Wallpapers: the 'coming soon' card is bigger"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 338,
+      "ar": [
+        "القلب جنب كل ودجت بقى يتفعّل من أول لمسة، مش لازم تدوس مرتين",
+        "ودجت الميديا: النص تحت العنوان بقى يبان كامل، والكلام كله في نص الكارت",
+        "صفحة الخلفيات: كارت «خلفيات قريباً» بقى أكبر"
+      ],
+      "en": [
+        "The heart beside every widget now toggles on the first tap",
+        "Media widget: the line under the title reads in full, and the block sits exactly in the middle of the card",
+        "Wallpapers: the 'coming soon' card is bigger"
+      ]
+    },
     {
       "code": 337,
       "ar": [
