@@ -1,38 +1,23 @@
 {
-  "versionCode": 350,
-  "versionName": "1.350",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v350.apk",
-  "md5": "10101f768b2f528a967f6dc46892daa7",
-  "size": 4248968,
-  "notes_ar": "زجاج التقويم زي باقي الويدجتات، الأسهم في أعمدة الأيام، وخط الشهر والسنة زي المرجع",
-  "notes_en": "Calendar glass matches the other widgets, the arrows sit in the weekday columns, and the header typeface is copied from the reference",
+  "versionCode": 349,
+  "versionName": "1.349",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v349.apk",
+  "md5": "d95052d9b1f83557f9564d88baf4748d",
+  "size": 4232437,
+  "notes_ar": "تحديث جديد: زجاج التقويم زي باقي الويدجتات",
+  "notes_en": "New: the calendar on the same glass as the other widgets",
   "changes_ar": [
     "زجاج التقويم بقى نفس زجاج باقي الويدجتات بالظبط، وشريط الشفافية بيشتغل زي عندهم",
-    "أسهم التقويم بقت في نفس عمود أيام الأسبوع اللي تحتها، وعلى نفس خط الشهر والسنة",
-    "خط الشهر والسنة بقى خط المرجع نفسه: الشهر أبيض والسنة حمرا، والسنة أكبر شوية من الشهر زي الصورة"
+    "أسهم التقويم بقت في نفس عمود أيام الأسبوع اللي تحتها، وعلى نفس خط الشهر والسنة"
   ],
   "changes_en": [
     "The calendar's glass is now exactly the same as the other widgets', and its transparency slider behaves the same way",
-    "The calendar arrows now sit in the same column as the weekday letters below them, on the month and year's own line",
-    "The month and year now use the reference's own typeface: month white, year red, the year a little larger than the month as in his picture"
+    "The calendar arrows now sit in the same column as the weekday letters below them, on the month and year's own line"
   ],
   "tabs": [
     "widgets"
   ],
   "history": [
-    {
-      "code": 350,
-      "ar": [
-        "زجاج التقويم بقى نفس زجاج باقي الويدجتات بالظبط، وشريط الشفافية بيشتغل زي عندهم",
-        "أسهم التقويم بقت في نفس عمود أيام الأسبوع اللي تحتها، وعلى نفس خط الشهر والسنة",
-        "خط الشهر والسنة بقى خط المرجع نفسه: الشهر أبيض والسنة حمرا، والسنة أكبر شوية من الشهر زي الصورة"
-      ],
-      "en": [
-        "The calendar's glass is now exactly the same as the other widgets', and its transparency slider behaves the same way",
-        "The calendar arrows now sit in the same column as the weekday letters below them, on the month and year's own line",
-        "The month and year now use the reference's own typeface: month white, year red, the year a little larger than the month as in his picture"
-      ]
-    },
     {
       "code": 349,
       "ar": [
