@@ -1,33 +1,32 @@
 {
-  "versionCode": 328,
-  "versionName": "1.328",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v328.apk",
-  "md5": "507f8a7a462fd7119378a6fc01543c1e",
+  "versionCode": 329,
+  "versionName": "1.329",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v329.apk",
+  "md5": "ee869fae6bf77cbb39a4f75c15d0d606",
   "size": 3739091,
-  "notes_ar": "مشغل وسائط عريض: السلايدر والألوان وحجم الصورة، وأيقونة التطبيق اللي بيشغّل",
-  "notes_en": "Media Wide: slider, colours and preview size, plus the playing app's icon",
+  "notes_ar": "صور المعاينة بقت صورك، وملف التصدير فيه كل الويدجتات",
+  "notes_en": "Your own preview pictures, and the export carries every widget",
   "changes_ar": [
-    "مشغل وسائط عريض: السلايدر بقى بيغيّر حجم الويدجت على الشاشة على طول",
-    "صفحة إعداداته بقى اسمها «إعدادات مشغل وسائط عريض»",
-    "صورته في الإعدادات بقت بنفس حجم كارت الطقس العريض، والويدجت مالي العرض",
-    "الألوان: لون النص للعنوان، ولون التمييز للسطر اللي تحته، والأزرار والمؤشرات ثابتة أبيض",
-    "الويدجتين بقوا بيوروا أيقونة التطبيق اللي بيشغّل الأغنية بدل النوتة",
-    "الضغط على الويدجت بقى بيفتح تطبيق التشغيل تاني على أندرويد 11 وأحدث",
-    "النور في تبويب الويدجتس مش بيولّع غير لما ينزل ويدجت جديد، مش مع أي تعديل"
+    "صور المعاينة بقت صورك للساعة الرقمية والساعة العريضة والتاريخ والتقويم والطقس والطقس العريض",
+    "ملف التصدير بقى فيه الـ15 ويدجت كلهم، 30 صورة بالحجم الكامل، والقائمة اتصلحت"
   ],
   "changes_en": [
-    "Media Wide: the size slider now resizes the placed widget straight away",
-    "Its settings page is titled Media Wide settings",
-    "Its settings preview is now the size of the Weather Wide card, with the widget filling its width",
-    "Colours: Text color on the top line, Accent color on the line under it, and the controls and meters stay white",
-    "Both media widgets show the playing app's icon instead of the note",
-    "Tapping a media widget opens the playing app again on Android 11 and up",
-    "The widgets tab dot lights only when a genuinely new widget ships, never for an edit"
+    "The preview pictures are now your own for the digital clock, clock wide, date, month, weather and weather wide",
+    "The export now carries all 15 widgets, 30 pictures at full size, with a corrected list"
   ],
-  "tabs": [
-    "widgets"
-  ],
+  "tabs": [],
   "history": [
+    {
+      "code": 329,
+      "ar": [
+        "صور المعاينة بقت صورك للساعة الرقمية والساعة العريضة والتاريخ والتقويم والطقس والطقس العريض",
+        "ملف التصدير بقى فيه الـ15 ويدجت كلهم، 30 صورة بالحجم الكامل، والقائمة اتصلحت"
+      ],
+      "en": [
+        "The preview pictures are now your own for the digital clock, clock wide, date, month, weather and weather wide",
+        "The export now carries all 15 widgets, 30 pictures at full size, with a corrected list"
+      ]
+    },
     {
       "code": 328,
       "ar": [
