@@ -1,21 +1,32 @@
 {
-  "versionCode": 331,
-  "versionName": "1.331",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v331.apk",
-  "md5": "12d1b69e0abf2ce39f818f62511bc841",
-  "size": 3739091,
-  "notes_ar": "صور الودجت في نافذة الإضافة رجعت زي ما كانت قبل 329",
-  "notes_en": "The add-widget pictures are back to how they were before 329",
+  "versionCode": 332,
+  "versionName": "1.332",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v332.apk",
+  "md5": "6ce0830a8d48026080db1d94c959117c",
+  "size": 3702284,
+  "notes_ar": "صور التقويم والطقس والطقس العريض ومشغل الوسائط العريض بقت بالتصميم الجديد",
+  "notes_en": "The month, weather, weather wide and media wide add-widget pictures now show the new design",
   "changes_ar": [
-    "صور الودجت في نافذة الإضافة رجعت زي ما كانت قبل 329، وشيلنا الصور اللي كانت بتطلع غامقة في الوضع الليلي",
-    "صور التقويم والطقس والطقس العريض رجعت لرسمتها القديمة اللي كانت مظبوطة"
+    "صور التقويم والطقس والطقس العريض ومشغل الوسائط العريض في نافذة الإضافة بقت بالتصميم الجديد",
+    "الصور دي مرسومة بكود التطبيق نفسه، مش صور قديمة محفوظة"
   ],
   "changes_en": [
-    "The add-widget pictures are back to how they were before 329, with the ones that came out dark in the night set removed",
-    "The month, weather and weather wide pictures are back to their older, correct drawings"
+    "The month, weather, weather wide and media wide pictures in the add-widget window now show the new design",
+    "Those pictures are drawn by the app's own code, not old saved images"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 332,
+      "ar": [
+        "صور التقويم والطقس والطقس العريض ومشغل الوسائط العريض في نافذة الإضافة بقت بالتصميم الجديد",
+        "الصور دي مرسومة بكود التطبيق نفسه، مش صور قديمة محفوظة"
+      ],
+      "en": [
+        "The month, weather, weather wide and media wide pictures in the add-widget window now show the new design",
+        "Those pictures are drawn by the app's own code, not old saved images"
+      ]
+    },
     {
       "code": 331,
       "ar": [
