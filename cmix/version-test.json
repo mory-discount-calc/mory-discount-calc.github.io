@@ -1,25 +1,44 @@
 {
-  "versionCode": 324,
-  "versionName": "1.324",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v324.apk",
-  "md5": "92f2789389e979efae629bbe59a0e36f",
+  "versionCode": 325,
+  "versionName": "1.325",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v325.apk",
+  "md5": "2ea47a5f78c2a2003e35bac8968d24c2",
   "size": 3689770,
-  "notes_ar": "تحديث 1.324",
-  "notes_en": "CMix 1.324",
+  "notes_ar": "تحديث 1.325",
+  "notes_en": "CMix 1.325",
   "changes_ar": [
-    "كتلة التقويم بقت في نص البطاقة بالظبط، فوق وتحت كمان",
-    "اسم الشهر بقى أقرب لصف أيام الأسبوع",
-    "دائرة اليوم اتظبط حجمها: أصغر شوية وبتشيل رقمين مرتاحين",
-    "اسم الشهر بقى أعرض شوية من اللي كان"
+    "كتلة التقويم بقت في نص البطاقة فوق وتحت زي الشمال واليمين",
+    "اسم الشهر بقى أكبر شوية من اللي كان",
+    "معاينة الودجت في الإعدادات بقت بنفس حجم معاينة الطقس العريض على كل صفحات 2x4",
+    "عقرب الدقايق بقى بنفس لون عقرب الساعات، والصف بقى اسمه لون العقارب",
+    "نافذة اللون بقت فيها لونين جنب بعض: اللي بتختاره واللي اخترته قبله، ودوس على أي واحد يتطبق فورًا"
   ],
   "changes_en": [
-    "The calendar block is now centred in the card top and bottom as well as left and right",
-    "The month name sits closer to the weekday row",
-    "The today circle is a touch smaller and still holds two-digit days comfortably",
-    "The month name is slightly bigger than before"
+    "The calendar block is centred in the card top and bottom as well as left and right",
+    "The month name is a little bigger than before",
+    "Settings previews on the 2x4 widgets are now the same size as the Weather Wide one",
+    "The minute hand is now the same colour as the hour hand, and the row is called Hands color",
+    "The colour window shows two swatches now: the colour you are picking and the one before it, tap either to apply"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 325,
+      "ar": [
+        "كتلة التقويم بقت في نص البطاقة فوق وتحت زي الشمال واليمين",
+        "اسم الشهر بقى أكبر شوية من اللي كان",
+        "معاينة الودجت في الإعدادات بقت بنفس حجم معاينة الطقس العريض على كل صفحات 2x4",
+        "عقرب الدقايق بقى بنفس لون عقرب الساعات، والصف بقى اسمه لون العقارب",
+        "نافذة اللون بقت فيها لونين جنب بعض: اللي بتختاره واللي اخترته قبله، ودوس على أي واحد يتطبق فورًا"
+      ],
+      "en": [
+        "The calendar block is centred in the card top and bottom as well as left and right",
+        "The month name is a little bigger than before",
+        "Settings previews on the 2x4 widgets are now the same size as the Weather Wide one",
+        "The minute hand is now the same colour as the hour hand, and the row is called Hands color",
+        "The colour window shows two swatches now: the colour you are picking and the one before it, tap either to apply"
+      ]
+    },
     {
       "code": 324,
       "ar": [
