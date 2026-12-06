@@ -1,21 +1,32 @@
 {
-  "versionCode": 319,
-  "versionName": "1.319",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v319.apk",
-  "md5": "cf338e39b78340c92189b34637335ff9",
+  "versionCode": 320,
+  "versionName": "1.320",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v320.apk",
+  "md5": "228e1511c6917e31136c30bb9965992d",
   "size": 3685674,
-  "notes_ar": "تحديث 1.319",
-  "notes_en": "CMix 1.319",
+  "notes_ar": "تحديث 1.320",
+  "notes_en": "CMix 1.320",
   "changes_ar": [
-    "لون عقرب الثواني بقى بيظهر على ويدجت الساعة العادية زي ما هو في المعاينة",
-    "نفس الإصلاح على ويدجت الساعة العريضة: لون عقرب الثواني بقى بيوصل للويدجت"
+    "مربع لون اسم اليوم في إعدادات التاريخ بقى بيعرض الأحمر اللي على الويدجت، مش لون التطبيق",
+    "مربع لون اليوم في إعدادات تقويم الشهر بقى بيعرض الأحمر الصح، ولونه بقى بيوصل للويدجت فعلًا"
   ],
   "changes_en": [
-    "The second-hand colour now shows on the analog clock widget, the same as in the preview",
-    "The same fix on the wide clock widget: its second-hand colour now reaches the widget"
+    "The weekday swatch on the Date settings page now shows the red the widget uses, not the app colour",
+    "The today swatch on the Month settings page now shows the right red, and its colour now reaches the widget"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 320,
+      "ar": [
+        "مربع لون اسم اليوم في إعدادات التاريخ بقى بيعرض الأحمر اللي على الويدجت، مش لون التطبيق",
+        "مربع لون اليوم في إعدادات تقويم الشهر بقى بيعرض الأحمر الصح، ولونه بقى بيوصل للويدجت فعلًا"
+      ],
+      "en": [
+        "The weekday swatch on the Date settings page now shows the red the widget uses, not the app colour",
+        "The today swatch on the Month settings page now shows the right red, and its colour now reaches the widget"
+      ]
+    },
     {
       "code": 319,
       "ar": [
