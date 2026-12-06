@@ -1,23 +1,50 @@
 {
-  "versionCode": 339,
-  "versionName": "1.339",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v339.apk",
-  "md5": "e1118558d8d20f66f04b4728be8fdf62",
+  "versionCode": 340,
+  "versionName": "1.340",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v340.apk",
+  "md5": "13cb2749ceea9041decf531b77f78296",
   "size": 4105293,
-  "notes_ar": "ودجت جديد: ساعة مع مواقيت الصلاة (4×2)",
-  "notes_en": "New widget: Clock with Prayer Times (4x2)",
+  "notes_ar": "تحديث: الهالة اتشالت، تخصيص الويدجت، ولمبة New اتظبطت",
+  "notes_en": "Update: halo removed, Customize widget, New chip fixed",
   "changes_ar": [
-    "ودجت جديد 4×2: «ساعة مع مواقيت الصلاة» بأرقامك وأيقوناتك، وسطر تاريخ فيه الصلاة القادمة",
-    "الكارت في الأول في المعرض وبدون إطار، وبيفتح صفحة إعداداته"
+    "الهالة السوداء اتشالت من سطر التواريخ والساعة والمواقيت — بقوا بلونهم وشكلهم بس",
+    "سلايدر حجم الويدجت بقى يكبّر الويدجت نفسها جوه صفحة ثابتة",
+    "«تخصيص الويدجت» في عنوان كل صفحات الويدجتات، في نص الصفحة وعلى خط السهم",
+    "في العربي، بداية الكلام جوه الكبسولات بقت ١٨، نفس مسافة السهم",
+    "لمبة New بتنوّر بس لما يبقى جواها ويدجت جديد، والويدجت الجديد ظاهر فيها",
+    "Color بدل Colour في كل ليبلات الإنجليزي"
   ],
   "changes_en": [
-    "New 4x2 widget: Clock with Prayer Times, drawn from your own digits and icons, with a date line that shows the next prayer",
-    "Its card leads the gallery with no frame, and opens its own settings page"
+    "The dark halo is gone from the date line, the clock and the prayer times - they keep their own colour and shape",
+    "The widget-size slider now scales the widget itself inside a fixed preview page",
+    "Every widget settings page is headed \"Customize widget\", centred and on the back arrow's line",
+    "In Arabic the section capsule labels start 18 dp in, the same as the arrow",
+    "The New chip lights only while it holds a new widget, and the new widget is listed there",
+    "Colour is now Color in every English label"
   ],
   "tabs": [
     "widgets"
   ],
   "history": [
+    {
+      "code": 340,
+      "ar": [
+        "الهالة السوداء اتشالت من سطر التواريخ والساعة والمواقيت — بقوا بلونهم وشكلهم بس",
+        "سلايدر حجم الويدجت بقى يكبّر الويدجت نفسها جوه صفحة ثابتة",
+        "«تخصيص الويدجت» في عنوان كل صفحات الويدجتات، في نص الصفحة وعلى خط السهم",
+        "في العربي، بداية الكلام جوه الكبسولات بقت ١٨، نفس مسافة السهم",
+        "لمبة New بتنوّر بس لما يبقى جواها ويدجت جديد، والويدجت الجديد ظاهر فيها",
+        "Color بدل Colour في كل ليبلات الإنجليزي"
+      ],
+      "en": [
+        "The dark halo is gone from the date line, the clock and the prayer times - they keep their own colour and shape",
+        "The widget-size slider now scales the widget itself inside a fixed preview page",
+        "Every widget settings page is headed \"Customize widget\", centred and on the back arrow's line",
+        "In Arabic the section capsule labels start 18 dp in, the same as the arrow",
+        "The New chip lights only while it holds a new widget, and the new widget is listed there",
+        "Colour is now Color in every English label"
+      ]
+    },
     {
       "code": 339,
       "ar": [
