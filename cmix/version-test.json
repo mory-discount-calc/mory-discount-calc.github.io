@@ -1,23 +1,32 @@
 {
-  "versionCode": 321,
-  "versionName": "1.321",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v321.apk",
-  "md5": "090ed0d485f6ae5d2e29e76098243190",
+  "versionCode": 322,
+  "versionName": "1.322",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v322.apk",
+  "md5": "113211d39f07d4b9f331fd8fc0c17a2b",
   "size": 3689770,
-  "notes_ar": "كرت التحديث والإشعار بقوا مع بعض، و«لاحقًا» بقت تقفل الكرت لنفس البناء",
-  "notes_en": "The update card and the notification now agree, and Later dismisses that build for good",
+  "notes_ar": "تحديث 1.322",
+  "notes_en": "CMix 1.322",
   "changes_ar": [
-    "كرت التحديث بقى يظهر في نفس لحظة وصول الإشعار، مش بعده",
-    "الإشعار مش هيجيلك لحاجة شوفت كرتها أصلًا",
-    "«لاحقًا» بقت تقفل الكرت لنفس البناء خالص، والنقطة في الإعدادات هي اللي تفضل منوّرة لحد ما تحدّث من هناك"
+    "اسم اليوم اتشال من هيدر تقويم الشهر، واسم الشهر بقى في مكانه",
+    "اسم الشهر بقى بحروف كبيرة، زي اسم اليوم ما كان"
   ],
   "changes_en": [
-    "The update card now appears at the same moment as the update notification, not after it",
-    "No notification for an update you have already seen in the card",
-    "Later now dismisses that build for good; the dot in Settings stays lit until you update from there"
+    "The day name is gone from the month calendar header; the month name now takes its place",
+    "The month name is set in capitals, the same look the day name had"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 322,
+      "ar": [
+        "اسم اليوم اتشال من هيدر تقويم الشهر، واسم الشهر بقى في مكانه",
+        "اسم الشهر بقى بحروف كبيرة، زي اسم اليوم ما كان"
+      ],
+      "en": [
+        "The day name is gone from the month calendar header; the month name now takes its place",
+        "The month name is set in capitals, the same look the day name had"
+      ]
+    },
     {
       "code": 321,
       "ar": [
