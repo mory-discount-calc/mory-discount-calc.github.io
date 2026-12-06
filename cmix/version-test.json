@@ -1,27 +1,32 @@
 {
-  "versionCode": 333,
-  "versionName": "1.333",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v333.apk",
-  "md5": "28f0469026bade1c2a50071077af41a7",
+  "versionCode": 334,
+  "versionName": "1.334",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v334.apk",
+  "md5": "703893eef4d09c7b366b07a6dc53f058",
   "size": 3702284,
-  "notes_ar": "إصلاحات اللمس والمعاينة وصور التصدير",
-  "notes_en": "Touch, settings preview and export picture fixes",
+  "notes_ar": "لمسة أسهل وأيقونة التطبيق في الودجت",
+  "notes_en": "Easier taps and the playing app's mark in the widget",
   "changes_ar": [
-    "الإعدادات: شريط الخيار بيتفتح من أي حتة فيه، مش من النص بس",
-    "معاينة وضع النهار في الإعدادات بقت بمقاس الكارت الصح",
-    "الصفحات: لمسة واحدة بتوقف السلايد، وقايمة الكروت بتقف أسرع",
-    "صور التصدير: كل ودجت في وضع النهار بقى بصورته الفاتحة",
-    "صورة ميديا وايد: العنوان مبقاش يركب على أزرار التشغيل"
+    "السهم الرجوع وشرايط الفلاتر والقلوب بقت تتلمس من أول مرة، والشكل زي ما هو",
+    "علامة التطبيق اللي بيشغل (يوتيوب وغيره) بقت تطلع صح بدل المربع الفاضي"
   ],
   "changes_en": [
-    "Settings: a pill opens from a tap anywhere on it, not only on its text",
-    "The day-mode settings preview is measured at the card's real size",
-    "Pages: one touch settles a slide, and the card list stops moving sooner",
-    "Export: every widget's day picture is drawn as its light card",
-    "Media Wide picture: the title no longer runs into the transport buttons"
+    "The back arrow, the filter chips and the favourite hearts are easier to hit first time, and nothing looks different",
+    "The playing app's mark (YouTube and others) now shows instead of a blank square"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 334,
+      "ar": [
+        "السهم الرجوع وشرايط الفلاتر والقلوب بقت تتلمس من أول مرة، والشكل زي ما هو",
+        "علامة التطبيق اللي بيشغل (يوتيوب وغيره) بقت تطلع صح بدل المربع الفاضي"
+      ],
+      "en": [
+        "The back arrow, the filter chips and the favourite hearts are easier to hit first time, and nothing looks different",
+        "The playing app's mark (YouTube and others) now shows instead of a blank square"
+      ]
+    },
     {
       "code": 333,
       "ar": [
