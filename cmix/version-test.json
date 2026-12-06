@@ -2,10 +2,10 @@
   "versionCode": 350,
   "versionName": "1.350",
   "apk": "https://mory-discount-calc.github.io/cmix/CMix-v350.apk",
-  "md5": "ba117f0e6fa42d2b618e94ef07f53f45",
+  "md5": "7285096e8ba577bba6cd70766b0c48e3",
   "size": 4248968,
-  "notes_ar": "زجاج مشترك زي باقي الويدجتات، خط المرجع للشهر والسنة، الأسهم فوق أعمدة الأرقام، بدون خلايا ملونة، والنهارده في مربع أحمر",
-  "notes_en": "Shared glass, the reference header typeface, arrows over the number columns, no coloured tiles, and today in a red cell",
+  "notes_ar": "زجاج مشترك زي باقي الويدجتات، خط المرجع للشهر والسنة، الأسهم فوق أعمدة الأرقام، بدون خلايا ملونة، والنهارده في مربع أحمر، ولون واحد للسنة واليوم",
+  "notes_en": "Shared glass, the reference header typeface, arrows over the number columns, no coloured tiles, today in a red cell, and one colour for the year and today",
   "changes_ar": [
     "زجاج التقويم بقى نفس زجاج باقي الويدجتات بالظبط، وشريط الشفافية بيشتغل زي عندهم",
     "خط الشهر والسنة بقى خط المرجع نفسه: الشهر أبيض والسنة حمرا، والسنة أكبر شوية من الشهر",
