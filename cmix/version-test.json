@@ -1,24 +1,34 @@
 {
-  "versionCode": 345,
-  "versionName": "1.345",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v345.apk",
-  "md5": "3851f8d2d502aef5621d6f2aa7ee57bd",
-  "size": 4105293,
-  "notes_ar": "سلايدر الحجم بقى يكبّر الويدجت مش الصفحة، ولما تخفي المواقيت الساعة والتواريخ بيتوسّطوا",
-  "notes_en": "The size slider now scales the widget, not the page, and hiding the prayer times centres the date and clock",
+  "versionCode": 346,
+  "versionName": "1.346",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v346.apk",
+  "md5": "b00af965609c5a3af378dc5d1aa84905",
+  "size": 4109389,
+  "notes_ar": "الصفحة بقت تتمدد مع صباعك لما تسحب بعد أولها أو آخرها وبترجع مكانها، وأيقونات المواقيت اترتبت على محور واحد",
+  "notes_en": "The page stretches with your finger past the top and bottom and springs back, and the prayer icons now share one axis",
   "changes_ar": [
-    "سلايدر حجم الويدجت بقى يكبّر ويصغّر الويدجت نفسها في صفحة الإعدادات، والصفحة ثابتة في مكانها",
-    "لما تخفي مواقيت الصلاة، الساعة والتواريخ بيتوسّطوا في المربع، وترجع زي ما كانت لما تظهرها"
+    "الصفحة بقت تتمدد مع صباعك لما تسحب بعد أولها أو آخرها، وبترجع مكانها لوحدها",
+    "أيقونات مواقيت الصلاة في الويدجت بقت على محور واحد في كل عمود"
   ],
   "changes_en": [
-    "The widget-size slider now grows and shrinks the widget itself in the settings page, with the page standing still",
-    "With the prayer times hidden, the date line and the clock centre in the box, and return to the old layout when shown"
+    "The page stretches with your finger when you drag past the top or the bottom, and springs back on release",
+    "The prayer-time icons in the widget now share one axis in each column"
   ],
   "tabs": [
-    "widgets",
-    "settings"
+    "widgets"
   ],
   "history": [
+    {
+      "code": 346,
+      "ar": [
+        "الصفحة بقت تتمدد مع صباعك لما تسحب بعد أولها أو آخرها، وبترجع مكانها لوحدها",
+        "أيقونات مواقيت الصلاة في الويدجت بقت على محور واحد في كل عمود"
+      ],
+      "en": [
+        "The page stretches with your finger when you drag past the top or the bottom, and springs back on release",
+        "The prayer-time icons in the widget now share one axis in each column"
+      ]
+    },
     {
       "code": 345,
       "ar": [
