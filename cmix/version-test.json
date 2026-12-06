@@ -1,30 +1,35 @@
 {
-  "versionCode": 344,
-  "versionName": "1.344",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v344.apk",
-  "md5": "1a1521d6aa9321d57c821236c2a63211",
+  "versionCode": 345,
+  "versionName": "1.345",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v345.apk",
+  "md5": "3851f8d2d502aef5621d6f2aa7ee57bd",
   "size": 4105293,
-  "notes_ar": "سلايدر حجم الويدجت في كل الويدجتات، سلايدرات النص في النص، وويدجت الساعة والمواقيت بنسب صورتك",
-  "notes_en": "Widget-size slider on every widget, text sliders centred, and the clock + prayer widget at your picture's proportions",
+  "notes_ar": "سلايدر الحجم بقى يكبّر الويدجت مش الصفحة، ولما تخفي المواقيت الساعة والتواريخ بيتوسّطوا",
+  "notes_en": "The size slider now scales the widget, not the page, and hiding the prayer times centres the date and clock",
   "changes_ar": [
-    "سلايدر «حجم الويدجت» بقى في كل الويدجتات بنفس الاسم ونفس المعنى: ١٠٠ معناها الخلية بالكامل",
-    "سلايدرات حجم النص كلها بقت تفتح في النص، والنص هو شكل الويدجت الحالي بالظبط",
-    "سقف كل سلايدر نص متقاس على حد الويدجت نفسه، فمفيش أي حاجة بتتقص",
-    "ويدجت الساعة والمواقيت بقى بنسب الصورة بالملي، ومعه سلايدر الحجم",
-    "الرجوع من صفحة إعدادات الويدجت بيرجع للجاليري مرة واحدة، مش مرتين"
+    "سلايدر حجم الويدجت بقى يكبّر ويصغّر الويدجت نفسها في صفحة الإعدادات، والصفحة ثابتة في مكانها",
+    "لما تخفي مواقيت الصلاة، الساعة والتواريخ بيتوسّطوا في المربع، وترجع زي ما كانت لما تظهرها"
   ],
   "changes_en": [
-    "The widget-size slider is on every widget with one meaning: 100 is the whole cell",
-    "Every text-size slider opens in the middle, and the middle is the widget's current look",
-    "Each text slider's top is measured at its own widget's edge, so nothing clips anywhere",
-    "The clock and prayer-times widget now follows the reference picture's exact proportions",
-    "Back from a widget settings page returns to the gallery once, not twice"
+    "The widget-size slider now grows and shrinks the widget itself in the settings page, with the page standing still",
+    "With the prayer times hidden, the date line and the clock centre in the box, and return to the old layout when shown"
   ],
   "tabs": [
     "widgets",
     "settings"
   ],
   "history": [
+    {
+      "code": 345,
+      "ar": [
+        "سلايدر حجم الويدجت بقى يكبّر ويصغّر الويدجت نفسها في صفحة الإعدادات، والصفحة ثابتة في مكانها",
+        "لما تخفي مواقيت الصلاة، الساعة والتواريخ بيتوسّطوا في المربع، وترجع زي ما كانت لما تظهرها"
+      ],
+      "en": [
+        "The widget-size slider now grows and shrinks the widget itself in the settings page, with the page standing still",
+        "With the prayer times hidden, the date line and the clock centre in the box, and return to the old layout when shown"
+      ]
+    },
     {
       "code": 344,
       "ar": [
