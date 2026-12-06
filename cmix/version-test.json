@@ -1,27 +1,34 @@
 {
-  "versionCode": 348,
-  "versionName": "1.348",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v348.apk",
-  "md5": "89f7ba704c4392605c0134796e492be9",
-  "size": 4240629,
-  "notes_ar": "تحديث جديد: أسهم التقويم ووضوح الكتابة على الزجاج",
-  "notes_en": "New: calendar arrows and text that reads on the glass",
+  "versionCode": 349,
+  "versionName": "1.349",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v349.apk",
+  "md5": "d95052d9b1f83557f9564d88baf4748d",
+  "size": 4232437,
+  "notes_ar": "تحديث جديد: زجاج التقويم زي باقي الويدجتات",
+  "notes_en": "New: the calendar on the same glass as the other widgets",
   "changes_ar": [
-    "أسهم التقويم بقت نفس أسهم الصورة اللي بعتها، بنفس السمك والشكل، والشهر والسنة بينهم على نفس الخط",
-    "الضغط على الشريط اللي فوق في التقويم بينقل شهرين لقدام أو لورا، والضغط على باقي الويدجت بيفتح إعداداته",
-    "كتابة التقويم بقت واضحة على الزجاج، وترجع لألوانها الأصلية أول ما تغيّر لون الخلفية",
-    "بقى تقدر تغيّر لون خلية اليوم من صفحة إعدادات ويدجت التقويم"
+    "زجاج التقويم بقى نفس زجاج باقي الويدجتات بالظبط، وشريط الشفافية بيشتغل زي عندهم",
+    "أسهم التقويم بقت في نفس عمود أيام الأسبوع اللي تحتها، وعلى نفس خط الشهر والسنة"
   ],
   "changes_en": [
-    "The calendar arrows are now the ones from the picture, same weight and shape, with the month and year on their centre line",
-    "Tapping the calendar's header band moves two months back or forward; tapping the rest of the widget opens its settings",
-    "The calendar's text now reads clearly on the glass, and returns to his own palette as soon as another background colour is picked",
-    "Today's cell colour can now be changed from the calendar widget's settings"
+    "The calendar's glass is now exactly the same as the other widgets', and its transparency slider behaves the same way",
+    "The calendar arrows now sit in the same column as the weekday letters below them, on the month and year's own line"
   ],
   "tabs": [
     "widgets"
   ],
   "history": [
+    {
+      "code": 349,
+      "ar": [
+        "زجاج التقويم بقى نفس زجاج باقي الويدجتات بالظبط، وشريط الشفافية بيشتغل زي عندهم",
+        "أسهم التقويم بقت في نفس عمود أيام الأسبوع اللي تحتها، وعلى نفس خط الشهر والسنة"
+      ],
+      "en": [
+        "The calendar's glass is now exactly the same as the other widgets', and its transparency slider behaves the same way",
+        "The calendar arrows now sit in the same column as the weekday letters below them, on the month and year's own line"
+      ]
+    },
     {
       "code": 348,
       "ar": [
