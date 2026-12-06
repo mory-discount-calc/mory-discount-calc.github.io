@@ -1,27 +1,50 @@
 {
-  "versionCode": 326,
-  "versionName": "1.326",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v326.apk",
-  "md5": "081373795131a4858085184ff11d2594",
-  "size": 3706323,
-  "notes_ar": "ويدجت جديد: مشغل وسائط عريض 4x1",
-  "notes_en": "New widget: Media Wide 4x1",
+  "versionCode": 327,
+  "versionName": "1.327",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v327.apk",
+  "md5": "a938fdf86e728597ae3a64c0d6af3dfd",
+  "size": 3739091,
+  "notes_ar": "مشغل وسائط عريض جاهز: الكارت الجديد، صفحة إعداداته، وإصلاحات من جهازك",
+  "notes_en": "Media Wide ready: the new card, its settings page, and the fixes from your phone",
   "changes_ar": [
-    "ويدجت جديد: مشغل وسائط عريض 4x1، دائرة النوتة والأغنية وأزرار التشغيل على شريط واحد",
-    "كارته في قائمة التطبيق بقت فوق الطقس العريض مباشرة، بنفس شكل الويدجت العريض الرفيع",
-    "إعداداته هي نفس صفحة مشغل الوسائط، بمعاينة على شكل 4x1",
-    "زرّي السابق والتالي بينقلوا للأغنية اللي قبل واللي بعد، مش تقديم وتأخير"
+    "مشغل وسائط عريض: الكلام بقى في نص الدايره البيضا بالظبط",
+    "اسم الكارت ووصفه بقوا بلغة التطبيق: عربي مع العربي وإنجليزي مع الإنجليزي",
+    "كارته في القائمة بقت رفيعة على قد الويدجت، والمحتوى في نصها، والمسافة بين الاسم والوصف زي باقي الكروت",
+    "ضغط الويدجت بقى بيفتح صفحة إعداداته بدل ما التطبيق يقفل",
+    "صفحة الخلفيات: العنوان والوصف قرّبوا لبعض، وكارت خلفيات قريباً بقى أقصر وفي نص الصفحة",
+    "صورة الويدجت في قائمة الويدجتات بقت بشكلها الصح بحواف مدوّرة"
   ],
   "changes_en": [
-    "New widget: Media Wide, a 4x1 media player with the note circle, the track and the transport buttons on one pill",
-    "Its card in the app list now sits directly above Weather Wide, a wide thin frame on the widget's own shape",
-    "Its settings are the media player's own page, with a 4x1 preview",
-    "Previous and next move to the previous and next track, not seek"
+    "Media Wide: the two text lines now sit on the white circle's centre line",
+    "Its card name and description follow the app's language, Arabic with Arabic and English with English",
+    "Its card in the list now hugs the thin widget, its content centred, with the same name-to-description gap as the other cards",
+    "Tapping the widget opens its settings page instead of closing the app",
+    "Wallpapers page: the title and subtitle sit closer, and the coming-soon card is shorter and centred on the page",
+    "The widget's picture in the widget list has its proper rounded shape"
   ],
   "tabs": [
     "widgets"
   ],
   "history": [
+    {
+      "code": 327,
+      "ar": [
+        "مشغل وسائط عريض: الكلام بقى في نص الدايره البيضا بالظبط",
+        "اسم الكارت ووصفه بقوا بلغة التطبيق: عربي مع العربي وإنجليزي مع الإنجليزي",
+        "كارته في القائمة بقت رفيعة على قد الويدجت، والمحتوى في نصها، والمسافة بين الاسم والوصف زي باقي الكروت",
+        "ضغط الويدجت بقى بيفتح صفحة إعداداته بدل ما التطبيق يقفل",
+        "صفحة الخلفيات: العنوان والوصف قرّبوا لبعض، وكارت خلفيات قريباً بقى أقصر وفي نص الصفحة",
+        "صورة الويدجت في قائمة الويدجتات بقت بشكلها الصح بحواف مدوّرة"
+      ],
+      "en": [
+        "Media Wide: the two text lines now sit on the white circle's centre line",
+        "Its card name and description follow the app's language, Arabic with Arabic and English with English",
+        "Its card in the list now hugs the thin widget, its content centred, with the same name-to-description gap as the other cards",
+        "Tapping the widget opens its settings page instead of closing the app",
+        "Wallpapers page: the title and subtitle sit closer, and the coming-soon card is shorter and centred on the page",
+        "The widget's picture in the widget list has its proper rounded shape"
+      ]
+    },
     {
       "code": 326,
       "ar": [
