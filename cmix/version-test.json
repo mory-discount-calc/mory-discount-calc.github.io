@@ -1,21 +1,48 @@
 {
-  "versionCode": 322,
-  "versionName": "1.322",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v322.apk",
-  "md5": "113211d39f07d4b9f331fd8fc0c17a2b",
+  "versionCode": 323,
+  "versionName": "1.323",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v323.apk",
+  "md5": "0d2397d5b59bae5b13235b696471e9f5",
   "size": 3689770,
-  "notes_ar": "تحديث 1.322",
-  "notes_en": "CMix 1.322",
+  "notes_ar": "تحديث 1.323",
+  "notes_en": "CMix 1.323",
   "changes_ar": [
-    "اسم اليوم اتشال من هيدر تقويم الشهر، واسم الشهر بقى في مكانه",
-    "اسم الشهر بقى بحروف كبيرة، زي اسم اليوم ما كان"
+    "شكل تقويم الشهر بقى أقرب للصورة اللي بعتها: الصفوف أقرب لبعضها ودائرة اليوم أكبر",
+    "كل اللي جوه البطاقة بقى في نصها بالظبط، فوق وتحت وشمال ويمين",
+    "اسم الشهر بقى يبدأ من نفس عمود أول حرف من أيام الأسبوع",
+    "اسم الشهر بقى ليه لون لوحده في قسم اللون، أبيض افتراضيًا",
+    "لون الأرقام مبقاش يغيّر اسم الشهر، بيغيّر الأرقام بس",
+    "أسماء أوضح في إعدادات تقويم الشهر: لون رقم اليوم، ولون رقم النهاردة"
   ],
   "changes_en": [
-    "The day name is gone from the month calendar header; the month name now takes its place",
-    "The month name is set in capitals, the same look the day name had"
+    "The month grid is tighter and the today circle is bigger, closer to the reference",
+    "Everything inside the card now sits exactly centred, top and bottom, left and right",
+    "The month name starts on the same column as the first weekday letter",
+    "The month name has its own colour in the Colour section, white by default",
+    "The numbers colour no longer changes the month name; it colours the numbers only",
+    "Clearer row names in Month Calendar settings: Day number color, Today's number color"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 323,
+      "ar": [
+        "شكل تقويم الشهر بقى أقرب للصورة اللي بعتها: الصفوف أقرب لبعضها ودائرة اليوم أكبر",
+        "كل اللي جوه البطاقة بقى في نصها بالظبط، فوق وتحت وشمال ويمين",
+        "اسم الشهر بقى يبدأ من نفس عمود أول حرف من أيام الأسبوع",
+        "اسم الشهر بقى ليه لون لوحده في قسم اللون، أبيض افتراضيًا",
+        "لون الأرقام مبقاش يغيّر اسم الشهر، بيغيّر الأرقام بس",
+        "أسماء أوضح في إعدادات تقويم الشهر: لون رقم اليوم، ولون رقم النهاردة"
+      ],
+      "en": [
+        "The month grid is tighter and the today circle is bigger, closer to the reference",
+        "Everything inside the card now sits exactly centred, top and bottom, left and right",
+        "The month name starts on the same column as the first weekday letter",
+        "The month name has its own colour in the Colour section, white by default",
+        "The numbers colour no longer changes the month name; it colours the numbers only",
+        "Clearer row names in Month Calendar settings: Day number color, Today's number color"
+      ]
+    },
     {
       "code": 322,
       "ar": [
