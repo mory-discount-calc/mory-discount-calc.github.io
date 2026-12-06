@@ -1,29 +1,50 @@
 {
-  "versionCode": 351,
-  "versionName": "1.351",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v351.apk",
-  "md5": "719d8af4eddd415aeb4d99fc9b93eaed",
+  "versionCode": 352,
+  "versionName": "1.352",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v352.apk",
+  "md5": "aa948c40f98e57206ff9c687b1971ec1",
   "size": 4248968,
-  "notes_ar": "زجاج مشترك زي باقي الويدجتات، خط المرجع، الأسهم فوق أعمدة الأرقام، بدون خلايا ملونة، والنهارده في مربع أحمر، ولون واحد للسنة والنهارده",
-  "notes_en": "Shared glass, the reference header, arrows over the number columns, no coloured tiles, today in a red square, and one colour for the year and today",
+  "notes_ar": "زجاج مشترك، خط المرجع، الأسهم فوق أعمدة الأرقام، بدون خلايا ملونة، النهارده في مربع أحمر، لون واحد للسنة والنهارده، وسهم الرجوع بنفس حجم صفحة المطوّر",
+  "notes_en": "Shared glass, the reference header, arrows over the number columns, no coloured tiles, today in a red square, one colour for the year and today, and the back arrow now the App developer page's size",
   "changes_ar": [
     "زجاج التقويم بقى نفس زجاج باقي الويدجتات بالظبط، وشريط الشفافية بيشتغل زي عندهم",
     "خط الشهر والسنة بقى خط المرجع نفسه: الشهر أبيض والسنة حمرا، والسنة أكبر شوية من الشهر",
     "أسهم التقويم بقت فوق أعمدة الأرقام، في أول عمود وآخر عمود",
     "الخلايا الملونة اتشالت: الأرقام بيضا على الزجاج، وعمق الأسبوع بقى لمسة بيضا خفيفة",
-    "لون واحد للسنة والنهارده: السنة، وحرف النهارده، ومربع النهارده، كله في نفس الأحمر"
+    "لون واحد للسنة والنهارده: السنة، وحرف النهارده، ومربع النهارده، كله في نفس الأحمر",
+    "سهم الرجوع في صفحات تخصيص الويدجت بقى بنفس حجم سهم صفحة مطوّر التطبيق"
   ],
   "changes_en": [
     "The calendar's glass is now exactly the same as the other widgets', and its transparency slider behaves the same way",
     "The month and year now use the reference's own typeface: month white, year red, the year a little larger than the month",
     "The calendar arrows now sit over the number columns, on the first and the last",
     "The coloured tiles are gone: white numbers on the glass, and the weekend is a faint white tint",
-    "One colour for the year and today: the year, today's weekday letter and today's square all follow it"
+    "One colour for the year and today: the year, today's weekday letter and today's square all follow it",
+    "The back arrow on the widget pages is now the same size as the App developer page's"
   ],
   "tabs": [
     "widgets"
   ],
   "history": [
+    {
+      "code": 352,
+      "ar": [
+        "زجاج التقويم بقى نفس زجاج باقي الويدجتات بالظبط، وشريط الشفافية بيشتغل زي عندهم",
+        "خط الشهر والسنة بقى خط المرجع نفسه: الشهر أبيض والسنة حمرا، والسنة أكبر شوية من الشهر",
+        "أسهم التقويم بقت فوق أعمدة الأرقام، في أول عمود وآخر عمود",
+        "الخلايا الملونة اتشالت: الأرقام بيضا على الزجاج، وعمق الأسبوع بقى لمسة بيضا خفيفة",
+        "لون واحد للسنة والنهارده: السنة، وحرف النهارده، ومربع النهارده، كله في نفس الأحمر",
+        "سهم الرجوع في صفحات تخصيص الويدجت بقى بنفس حجم سهم صفحة مطوّر التطبيق"
+      ],
+      "en": [
+        "The calendar's glass is now exactly the same as the other widgets', and its transparency slider behaves the same way",
+        "The month and year now use the reference's own typeface: month white, year red, the year a little larger than the month",
+        "The calendar arrows now sit over the number columns, on the first and the last",
+        "The coloured tiles are gone: white numbers on the glass, and the weekend is a faint white tint",
+        "One colour for the year and today: the year, today's weekday letter and today's square all follow it",
+        "The back arrow on the widget pages is now the same size as the App developer page's"
+      ]
+    },
     {
       "code": 351,
       "ar": [
