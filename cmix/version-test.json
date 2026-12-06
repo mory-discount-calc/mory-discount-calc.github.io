@@ -1,19 +1,28 @@
 {
-  "versionCode": 336,
-  "versionName": "1.336",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v336.apk",
-  "md5": "6669eff9b98a0e20ceae242a4e17093b",
+  "versionCode": 337,
+  "versionName": "1.337",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v337.apk",
+  "md5": "975e78a298c3250f6aa60c08f59798f6",
   "size": 3706380,
-  "notes_ar": "علامة التطبيق اللي بيشغّل بقت تطلع صح بدل المربع الفاضي على كل نسخ أندرويد",
-  "notes_en": "The playing app's mark now shows instead of a blank square on every Android version",
+  "notes_ar": "القلب جنب كل ودجت بقى يتفعّل من أول لمسة",
+  "notes_en": "The heart beside every widget now toggles on the first tap",
   "changes_ar": [
-    "علامة التطبيق اللي بيشغّل (يوتيوب وغيره) بقت تطلع صح بدل المربع الفاضي، على كل نسخ أندرويد من 9"
+    "القلب جنب كل ودجت بقى يتفعّل من أول لمسة، مش لازم تدوس مرتين"
   ],
   "changes_en": [
-    "The playing app's mark (YouTube and others) now shows instead of a blank square, on every Android version from 9"
+    "The heart beside every widget now toggles on the first tap, no second tap needed"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 337,
+      "ar": [
+        "القلب جنب كل ودجت بقى يتفعّل من أول لمسة، مش لازم تدوس مرتين"
+      ],
+      "en": [
+        "The heart beside every widget now toggles on the first tap, no second tap needed"
+      ]
+    },
     {
       "code": 336,
       "ar": [
