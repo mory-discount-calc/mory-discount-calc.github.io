@@ -1,21 +1,32 @@
 {
-  "versionCode": 329,
-  "versionName": "1.329",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v329.apk",
-  "md5": "ee869fae6bf77cbb39a4f75c15d0d606",
+  "versionCode": 330,
+  "versionName": "1.330",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v330.apk",
+  "md5": "e169f881adbbeef64bab89fd337096bb",
   "size": 3739091,
-  "notes_ar": "صور المعاينة بقت صورك، وملف التصدير فيه كل الويدجتات",
-  "notes_en": "Your own preview pictures, and the export carries every widget",
+  "notes_ar": "ألوان أيقونات صفحة المطوّر بقت لون التطبيق في كل الأوضاع، وملف التصدير بقى يرسم كل صورة بثيمها",
+  "notes_en": "The App developer icons take the app colour in every theme, and the export draws each picture in its own theme",
   "changes_ar": [
-    "صور المعاينة بقت صورك للساعة الرقمية والساعة العريضة والتاريخ والتقويم والطقس والطقس العريض",
-    "ملف التصدير بقى فيه الـ15 ويدجت كلهم، 30 صورة بالحجم الكامل، والقائمة اتصلحت"
+    "أيقونة التليجرام وأيقونة تصدير الصور بقوا بلون التطبيق في كل الأوضاع، النهاري والدارك والجلاس",
+    "ملف التصدير بقى كل صورة فيه بثيمها: النهاري لوحده والدارك والجلاس لوحدهم، وأسماء الصور بقت day و night"
   ],
   "changes_en": [
-    "The preview pictures are now your own for the digital clock, clock wide, date, month, weather and weather wide",
-    "The export now carries all 15 widgets, 30 pictures at full size, with a corrected list"
+    "The Telegram and export icons now take the app colour in every theme: day, dark and glass",
+    "The export now draws every picture in its own theme, day alone and dark and glass together, with the names now -day and -night"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 330,
+      "ar": [
+        "أيقونة التليجرام وأيقونة تصدير الصور بقوا بلون التطبيق في كل الأوضاع، النهاري والدارك والجلاس",
+        "ملف التصدير بقى كل صورة فيه بثيمها: النهاري لوحده والدارك والجلاس لوحدهم، وأسماء الصور بقت day و night"
+      ],
+      "en": [
+        "The Telegram and export icons now take the app colour in every theme: day, dark and glass",
+        "The export now draws every picture in its own theme, day alone and dark and glass together, with the names now -day and -night"
+      ]
+    },
     {
       "code": 329,
       "ar": [
