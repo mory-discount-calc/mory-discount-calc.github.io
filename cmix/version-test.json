@@ -1,21 +1,44 @@
 {
-  "versionCode": 332,
-  "versionName": "1.332",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v332.apk",
-  "md5": "6ce0830a8d48026080db1d94c959117c",
+  "versionCode": 333,
+  "versionName": "1.333",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v333.apk",
+  "md5": "28f0469026bade1c2a50071077af41a7",
   "size": 3702284,
-  "notes_ar": "صور التقويم والطقس والطقس العريض ومشغل الوسائط العريض بقت بالتصميم الجديد",
-  "notes_en": "The month, weather, weather wide and media wide add-widget pictures now show the new design",
+  "notes_ar": "إصلاحات اللمس والمعاينة وصور التصدير",
+  "notes_en": "Touch, settings preview and export picture fixes",
   "changes_ar": [
-    "صور التقويم والطقس والطقس العريض ومشغل الوسائط العريض في نافذة الإضافة بقت بالتصميم الجديد",
-    "الصور دي مرسومة بكود التطبيق نفسه، مش صور قديمة محفوظة"
+    "الإعدادات: شريط الخيار بيتفتح من أي حتة فيه، مش من النص بس",
+    "معاينة وضع النهار في الإعدادات بقت بمقاس الكارت الصح",
+    "الصفحات: لمسة واحدة بتوقف السلايد، وقايمة الكروت بتقف أسرع",
+    "صور التصدير: كل ودجت في وضع النهار بقى بصورته الفاتحة",
+    "صورة ميديا وايد: العنوان مبقاش يركب على أزرار التشغيل"
   ],
   "changes_en": [
-    "The month, weather, weather wide and media wide pictures in the add-widget window now show the new design",
-    "Those pictures are drawn by the app's own code, not old saved images"
+    "Settings: a pill opens from a tap anywhere on it, not only on its text",
+    "The day-mode settings preview is measured at the card's real size",
+    "Pages: one touch settles a slide, and the card list stops moving sooner",
+    "Export: every widget's day picture is drawn as its light card",
+    "Media Wide picture: the title no longer runs into the transport buttons"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 333,
+      "ar": [
+        "الإعدادات: شريط الخيار بيتفتح من أي حتة فيه، مش من النص بس",
+        "معاينة وضع النهار في الإعدادات بقت بمقاس الكارت الصح",
+        "الصفحات: لمسة واحدة بتوقف السلايد، وقايمة الكروت بتقف أسرع",
+        "صور التصدير: كل ودجت في وضع النهار بقى بصورته الفاتحة",
+        "صورة ميديا وايد: العنوان مبقاش يركب على أزرار التشغيل"
+      ],
+      "en": [
+        "Settings: a pill opens from a tap anywhere on it, not only on its text",
+        "The day-mode settings preview is measured at the card's real size",
+        "Pages: one touch settles a slide, and the card list stops moving sooner",
+        "Export: every widget's day picture is drawn as its light card",
+        "Media Wide picture: the title no longer runs into the transport buttons"
+      ]
+    },
     {
       "code": 332,
       "ar": [
