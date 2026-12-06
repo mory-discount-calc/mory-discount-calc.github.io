@@ -1,21 +1,28 @@
 {
-  "versionCode": 334,
-  "versionName": "1.334",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v334.apk",
-  "md5": "703893eef4d09c7b366b07a6dc53f058",
+  "versionCode": 335,
+  "versionName": "1.335",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v335.apk",
+  "md5": "fdb88ffa8f3793065f5943e711d0ac02",
   "size": 3702284,
-  "notes_ar": "لمسة أسهل وأيقونة التطبيق في الودجت",
-  "notes_en": "Easier taps and the playing app's mark in the widget",
+  "notes_ar": "علامة التطبيق اللي بيشغّل (يوتيوب وغيره) بقت تطلع صح بدل المربع الفاضي",
+  "notes_en": "The playing app's mark now shows instead of a blank square",
   "changes_ar": [
-    "السهم الرجوع وشرايط الفلاتر والقلوب بقت تتلمس من أول مرة، والشكل زي ما هو",
     "علامة التطبيق اللي بيشغل (يوتيوب وغيره) بقت تطلع صح بدل المربع الفاضي"
   ],
   "changes_en": [
-    "The back arrow, the filter chips and the favourite hearts are easier to hit first time, and nothing looks different",
     "The playing app's mark (YouTube and others) now shows instead of a blank square"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 335,
+      "ar": [
+        "علامة التطبيق اللي بيشغل (يوتيوب وغيره) بقت تطلع صح بدل المربع الفاضي"
+      ],
+      "en": [
+        "The playing app's mark (YouTube and others) now shows instead of a blank square"
+      ]
+    },
     {
       "code": 334,
       "ar": [
