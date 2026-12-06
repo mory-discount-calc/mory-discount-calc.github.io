@@ -1,19 +1,28 @@
 {
-  "versionCode": 335,
-  "versionName": "1.335",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v335.apk",
-  "md5": "fdb88ffa8f3793065f5943e711d0ac02",
-  "size": 3702284,
-  "notes_ar": "علامة التطبيق اللي بيشغّل (يوتيوب وغيره) بقت تطلع صح بدل المربع الفاضي",
-  "notes_en": "The playing app's mark now shows instead of a blank square",
+  "versionCode": 336,
+  "versionName": "1.336",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v336.apk",
+  "md5": "6669eff9b98a0e20ceae242a4e17093b",
+  "size": 3706380,
+  "notes_ar": "علامة التطبيق اللي بيشغّل بقت تطلع صح بدل المربع الفاضي على كل نسخ أندرويد",
+  "notes_en": "The playing app's mark now shows instead of a blank square on every Android version",
   "changes_ar": [
-    "علامة التطبيق اللي بيشغل (يوتيوب وغيره) بقت تطلع صح بدل المربع الفاضي"
+    "علامة التطبيق اللي بيشغّل (يوتيوب وغيره) بقت تطلع صح بدل المربع الفاضي، على كل نسخ أندرويد من 9"
   ],
   "changes_en": [
-    "The playing app's mark (YouTube and others) now shows instead of a blank square"
+    "The playing app's mark (YouTube and others) now shows instead of a blank square, on every Android version from 9"
   ],
   "tabs": [],
   "history": [
+    {
+      "code": 336,
+      "ar": [
+        "علامة التطبيق اللي بيشغّل (يوتيوب وغيره) بقت تطلع صح بدل المربع الفاضي، على كل نسخ أندرويد من 9"
+      ],
+      "en": [
+        "The playing app's mark (YouTube and others) now shows instead of a blank square, on every Android version from 9"
+      ]
+    },
     {
       "code": 335,
       "ar": [
