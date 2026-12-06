@@ -1,27 +1,42 @@
 {
-  "versionCode": 325,
-  "versionName": "1.325",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v325.apk",
-  "md5": "2ea47a5f78c2a2003e35bac8968d24c2",
-  "size": 3689770,
-  "notes_ar": "تحديث 1.325",
-  "notes_en": "CMix 1.325",
+  "versionCode": 326,
+  "versionName": "1.326",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v326.apk",
+  "md5": "081373795131a4858085184ff11d2594",
+  "size": 3706323,
+  "notes_ar": "ويدجت جديد: مشغل وسائط عريض 4x1",
+  "notes_en": "New widget: Media Wide 4x1",
   "changes_ar": [
-    "كتلة التقويم بقت في نص البطاقة فوق وتحت زي الشمال واليمين",
-    "اسم الشهر بقى أكبر شوية من اللي كان",
-    "معاينة الودجت في الإعدادات بقت بنفس حجم معاينة الطقس العريض على كل صفحات 2x4",
-    "عقرب الدقايق بقى بنفس لون عقرب الساعات، والصف بقى اسمه لون العقارب",
-    "نافذة اللون بقت فيها لونين جنب بعض: اللي بتختاره واللي اخترته قبله، ودوس على أي واحد يتطبق فورًا"
+    "ويدجت جديد: مشغل وسائط عريض 4x1، دائرة النوتة والأغنية وأزرار التشغيل على شريط واحد",
+    "كارته في قائمة التطبيق بقت فوق الطقس العريض مباشرة، بنفس شكل الويدجت العريض الرفيع",
+    "إعداداته هي نفس صفحة مشغل الوسائط، بمعاينة على شكل 4x1",
+    "زرّي السابق والتالي بينقلوا للأغنية اللي قبل واللي بعد، مش تقديم وتأخير"
   ],
   "changes_en": [
-    "The calendar block is centred in the card top and bottom as well as left and right",
-    "The month name is a little bigger than before",
-    "Settings previews on the 2x4 widgets are now the same size as the Weather Wide one",
-    "The minute hand is now the same colour as the hour hand, and the row is called Hands color",
-    "The colour window shows two swatches now: the colour you are picking and the one before it, tap either to apply"
+    "New widget: Media Wide, a 4x1 media player with the note circle, the track and the transport buttons on one pill",
+    "Its card in the app list now sits directly above Weather Wide, a wide thin frame on the widget's own shape",
+    "Its settings are the media player's own page, with a 4x1 preview",
+    "Previous and next move to the previous and next track, not seek"
   ],
-  "tabs": [],
+  "tabs": [
+    "widgets"
+  ],
   "history": [
+    {
+      "code": 326,
+      "ar": [
+        "ويدجت جديد: مشغل وسائط عريض 4x1، دائرة النوتة والأغنية وأزرار التشغيل على شريط واحد",
+        "كارته في قائمة التطبيق بقت فوق الطقس العريض مباشرة، بنفس شكل الويدجت العريض الرفيع",
+        "إعداداته هي نفس صفحة مشغل الوسائط، بمعاينة على شكل 4x1",
+        "زرّي السابق والتالي بينقلوا للأغنية اللي قبل واللي بعد، مش تقديم وتأخير"
+      ],
+      "en": [
+        "New widget: Media Wide, a 4x1 media player with the note circle, the track and the transport buttons on one pill",
+        "Its card in the app list now sits directly above Weather Wide, a wide thin frame on the widget's own shape",
+        "Its settings are the media player's own page, with a 4x1 preview",
+        "Previous and next move to the previous and next track, not seek"
+      ]
+    },
     {
       "code": 325,
       "ar": [
