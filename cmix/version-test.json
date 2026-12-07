@@ -1,27 +1,37 @@
 {
-  "versionCode": 359,
-  "versionName": "1.359",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v359.apk",
-  "md5": "aa0d278682f57fe41e90fb8dfe21c26c",
+  "versionCode": 360,
+  "versionName": "1.360",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v360.apk",
+  "md5": "2cdfdad67bd87e49b19957f96f0f62a9",
   "size": 3764727,
-  "notes_ar": "كارت الأيام بقى في نص المربع، ووصف الإعدادات اتغيّر",
-  "notes_en": "The weekdays card is centred in the square, and the Settings subtitle is updated",
+  "notes_ar": "الكارت الأول بقى بعرض الصفحه، وأسماء الكروت كلها بمقاس واحد",
+  "notes_en": "The opening card runs the full width, and every card name is one size",
   "changes_ar": [
-    "الكلام جوه كارت أيام الأسبوع مع مواقيت الصلاة بقى في نص المربع، المسافة فوق زي المسافة تحت",
-    "وصف صفحة الإعدادات بقى: اللغة والمظهر والصلاحيات"
+    "الكارت الأول (الساعة مع مواقيت الصلاة) بقى بعرض الصفحة زي الكروت اللي تحته، والساعة بقت أكبر",
+    "أسماء الكروت كلها بقت بمقاس واحد، نفس مقاس أسماء كروت 2×2"
   ],
   "changes_en": [
-    "The content of the weekdays-with-prayer-times card is centred in the square, the same space above and below",
-    "The Settings page subtitle now reads: Language, theme and permissions"
+    "The opening card (clock with prayer times) now runs the full page width like the cards under it, with a bigger clock",
+    "Every card's name is now one size, the same as the 2x2 cards' names"
   ],
   "tabs": [
-    "widgets",
-    "settings"
+    "widgets"
   ],
-  "delta": 241651,
+  "delta": 241791,
   "deltaText": "236 KB",
-  "deltaOf": 358,
+  "deltaOf": 359,
   "history": [
+    {
+      "code": 360,
+      "ar": [
+        "الكارت الأول (الساعة مع مواقيت الصلاة) بقى بعرض الصفحة زي الكروت اللي تحته، والساعة بقت أكبر",
+        "أسماء الكروت كلها بقت بمقاس واحد، نفس مقاس أسماء كروت 2×2"
+      ],
+      "en": [
+        "The opening card (clock with prayer times) now runs the full page width like the cards under it, with a bigger clock",
+        "Every card's name is now one size, the same as the 2x2 cards' names"
+      ]
+    },
     {
       "code": 359,
       "ar": [
