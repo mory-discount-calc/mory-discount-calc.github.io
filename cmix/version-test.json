@@ -1,30 +1,39 @@
 {
-  "versionCode": 374,
-  "versionName": "1.374",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v374.apk",
-  "md5": "3f4fd1b9d1a430dceff6aa7faf59d0a3",
+  "versionCode": 375,
+  "versionName": "1.375",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v375.apk",
+  "md5": "e96bf51e5b4ab98783178d4a45ad7eda",
   "size": 3764727,
-  "notes_ar": "صفحة المطوّر: الأزرار بقت سطر واحد والرقم بقى مختصر، وكارت أول تشغيل مبقاش يقفل من برة",
-  "notes_en": "Developer page: the buttons are one line each with a short number, and a first-launch card no longer closes from outside",
+  "notes_ar": "أزرار صفحة المطوّر اتظبطت: الأيقونة والكلام على سطر واحد، ورقم التنزيلات بقى بنفس حجم الكلام",
+  "notes_en": "The developer page buttons line up: icon and label on one line, and the downloads number at the label's size",
   "changes_ar": [
-    "أزرار صفحة المطوّر بقت سطر واحد: الأيقونة والكلام، ورقم التنزيلات في آخر الزرار",
-    "رقم التنزيلات بقى مختصر بدل الرقم الطويل: ١ ألف، ١٫٥ ألف، ١٠ ألف، ١ مليون",
-    "عدّاد التنزيلات بقى من الأول، ويقدر يتصفّر في أي وقت",
-    "كارت أول تشغيل مبقاش يقفل لو لمست برة الكارت",
-    "الكتابة الإنجليزية لزرار قناة CMix Hub اتصلحت"
+    "أزرار صفحة المطوّر بقت مظبوطة: الأيقونة والكلام على سطر واحد جوه الزرار",
+    "الأيقونة دخلت جوّه قوس الزرار، والمسافات من الجهتين بقت متساوية",
+    "رقم التنزيلات بقى بنفس حجم كلام الزرار"
   ],
   "changes_en": [
-    "The developer page buttons are one line each now: the icon and the label, with the downloads number at the end of the button",
-    "The downloads number is short now instead of the long one: 1K, 1.5K, 10K, 1M",
-    "The downloads count starts from the beginning again, and it can be reset at any time",
-    "A first-launch card no longer closes when you tap beside it",
-    "The English wording on the CMix Hub channel button is fixed"
+    "The developer page buttons line up now: the icon and the label on one line inside the capsule",
+    "The icon sits inside the capsule's curve, and the spacing is even on both sides",
+    "The downloads number is the same size as the button's label"
   ],
   "tabs": [],
-  "delta": 242996,
+  "delta": 243163,
   "deltaText": "237 KB",
-  "deltaOf": 373,
+  "deltaOf": 374,
   "history": [
+    {
+      "code": 375,
+      "ar": [
+        "أزرار صفحة المطوّر بقت مظبوطة: الأيقونة والكلام على سطر واحد جوه الزرار",
+        "الأيقونة دخلت جوّه قوس الزرار، والمسافات من الجهتين بقت متساوية",
+        "رقم التنزيلات بقى بنفس حجم كلام الزرار"
+      ],
+      "en": [
+        "The developer page buttons line up now: the icon and the label on one line inside the capsule",
+        "The icon sits inside the capsule's curve, and the spacing is even on both sides",
+        "The downloads number is the same size as the button's label"
+      ]
+    },
     {
       "code": 374,
       "ar": [
