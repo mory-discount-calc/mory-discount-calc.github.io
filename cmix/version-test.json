@@ -1,22 +1,39 @@
 {
-  "versionCode": 367,
-  "versionName": "1.367",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v367.apk",
-  "md5": "9df0ebdbaa8556b9dabb88d3ac659ac5",
+  "versionCode": 368,
+  "versionName": "1.368",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v368.apk",
+  "md5": "88bbac7e0bb3ee252aad838bf6dedb04",
   "size": 3764727,
-  "notes_ar": "الزر اللي في صفحة المطوّر بقى مكتوب عليه Join CMix Hub ويفتح قناة CMix Hub",
-  "notes_en": "The channel pill on the App developer page now reads Join CMix Hub and opens the CMix Hub channel",
+  "notes_ar": "تسمية CMix، وكروت الصلاحيات على شكل كارت التحديث، ومفاتيح الإشعارات بقت مش بتعمل حاجة طول ما الإشعارات مقفولة",
+  "notes_en": "CMix naming, the permission cards on the update card frame, and the notification switches inert while notifications are blocked",
   "changes_ar": [
-    "الزر اللي في صفحة المطوّر بقى مكتوب عليه Join CMix Hub ويفتح قناة CMix Hub"
+    "اسم التطبيق بقى CMix في عنوان صفحة الويدجتات وفي كارت الترحيب",
+    "كروت الصلاحيات بقت على نفس شكل كارت التحديث، والمسافات بقت متساوية في العربي والإنجليزي",
+    "في إشعارات التطبيق: طول ما الإشعارات مقفولة من أندرويد، مفاتيح الأنواع بقت مش بتعمل حاجة"
   ],
   "changes_en": [
-    "The channel pill on the App developer page now reads Join CMix Hub and opens the CMix Hub channel"
+    "The app name is now CMix in the Widgets header and on the welcome card",
+    "The permission cards now share the update card's frame, with the same spacing in Arabic and English",
+    "In App notifications, while Android blocks notifications the three kind switches now do nothing at all"
   ],
   "tabs": [],
-  "delta": 241902,
-  "deltaText": "236 KB",
-  "deltaOf": 366,
+  "delta": 242331,
+  "deltaText": "237 KB",
+  "deltaOf": 367,
   "history": [
+    {
+      "code": 368,
+      "ar": [
+        "اسم التطبيق بقى CMix في عنوان صفحة الويدجتات وفي كارت الترحيب",
+        "كروت الصلاحيات بقت على نفس شكل كارت التحديث، والمسافات بقت متساوية في العربي والإنجليزي",
+        "في إشعارات التطبيق: طول ما الإشعارات مقفولة من أندرويد، مفاتيح الأنواع بقت مش بتعمل حاجة"
+      ],
+      "en": [
+        "The app name is now CMix in the Widgets header and on the welcome card",
+        "The permission cards now share the update card's frame, with the same spacing in Arabic and English",
+        "In App notifications, while Android blocks notifications the three kind switches now do nothing at all"
+      ]
+    },
     {
       "code": 367,
       "ar": [
