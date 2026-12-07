@@ -1,24 +1,31 @@
 {
-  "versionCode": 369,
-  "versionName": "1.369",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v369.apk",
-  "md5": "89b2834e1f94c597fd1025a77151aa33",
+  "versionCode": 370,
+  "versionName": "1.370",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v370.apk",
+  "md5": "ca5e7f6248d7ac325b40f16de55de364",
   "size": 3764727,
-  "notes_ar": "كروت الصلاحيات بقت متوسطة صح على الشاشة والمسافة بين زر التفعيل ولاحقًا بقت قريبة، وأول ضغطة على تبويب الإعدادات بقت تنقل على طول",
-  "notes_en": "The permission cards centred correctly on the phone with a tighter pill-to-Later gap, and the first tap on the Settings tab switches straight away",
+  "notes_ar": "المسافة بين زر التفعيل وكلمة لاحقًا بقت 8 في العربي والإنجليزي",
+  "notes_en": "The gap between the Enable pill and Later is now 8 dp in both Arabic and English",
   "changes_ar": [
-    "كروت الصلاحيات بقت متوسطة صح على الشاشة، والمسافة بين زر التفعيل وكلمة لاحقًا بقت قريبة",
-    "أول ضغطة على تبويب الإعدادات بقت تنقل على طول، من غير تعليق"
+    "المسافة بين زر التفعيل وكلمة لاحقًا بقت 8، متساوية في العربي والإنجليزي"
   ],
   "changes_en": [
-    "The permission cards now sit correctly centred on the phone, with the gap between the Enable pill and Later pulled in",
-    "The first tap on the Settings tab now switches straight away, without the stutter"
+    "The gap between the Enable pill and Later is now 8 dp in both Arabic and English, the same in both"
   ],
   "tabs": [],
-  "delta": 243180,
+  "delta": 243176,
   "deltaText": "237 KB",
-  "deltaOf": 368,
+  "deltaOf": 369,
   "history": [
+    {
+      "code": 370,
+      "ar": [
+        "المسافة بين زر التفعيل وكلمة لاحقًا بقت 8، متساوية في العربي والإنجليزي"
+      ],
+      "en": [
+        "The gap between the Enable pill and Later is now 8 dp in both Arabic and English, the same in both"
+      ]
+    },
     {
       "code": 369,
       "ar": [
