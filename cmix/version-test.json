@@ -1,35 +1,28 @@
 {
-  "versionCode": 355,
-  "versionName": "1.355",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v355.apk",
-  "md5": "5af29ccd30198b10e161ba6e414e50a9",
+  "versionCode": 354,
+  "versionName": "1.354",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v354.apk",
+  "md5": "49076d47feab6ea636bcab6c183447d6",
   "size": 4208006,
-  "notes_ar": "التقويم بقى الزجاج الفاتح، وكل ويدجت بقى بيحتفظ بمظهره",
-  "notes_en": "The calendar is now the light glass, and each widget keeps its own look",
+  "notes_ar": "صور الويدجتات بقت زي الأبلكيشن: التقويم زجاج، والساعة حبر لوحده، وكارت التحديث بيعرض الحجم والجديد بس",
+  "notes_en": "Widget pictures now match the app: glass for the calendar, ink alone for the clock, and the update card shows the size and only what is new",
   "changes_ar": [
-    "صورة التقويم في شاشة الإضافة بقت الزجاج الفاتح بتاع الأبلكيشن، في الوضعين النهار والليل",
-    "كل ويدجت بيحتفظ بالمظهر اللي كان عليه وقت ما ضفته، والتغيير بقى من إعدادات الويدجت نفسه بس، مش من مظهر الأبلكيشن"
+    "صورة التقويم في شاشة الإضافة بقت زجاج زي كروت الأبلكيشن، في الوضعين النهار والليل",
+    "صورة الساعة في شاشة الإضافة بقت الحبر لوحده من غير كارت: أبيض في الوضع الغامق وغامق في الوضع الفاتح",
+    "كارت التحديث بقى بيعرض حجم التحديث على سطر لوحده تحت رقم الإصدار",
+    "كارت التحديث بقى بيعرض بس الجديد في التحديث ده، مش اللي فات كله"
   ],
   "changes_en": [
-    "The calendar's picture in the add screen is now the app's light glass, in both modes, day and night",
-    "Each placed widget keeps the look it had when you added it; only that widget's own settings change it now, not the app theme"
+    "The calendar's picture in the add screen is now the app's glass card, in both modes, day and night",
+    "The clock's picture in the add screen is now the ink alone with no card: white in the dark mode, dark in the light mode",
+    "The update card now shows the update size on its own line under the version number",
+    "The update card now lists only what is new in that update, not everything from before"
   ],
   "tabs": [],
-  "delta": 329471,
-  "deltaText": "322 KB",
-  "deltaOf": 354,
+  "delta": 207855,
+  "deltaText": "203 KB",
+  "deltaOf": 353,
   "history": [
-    {
-      "code": 355,
-      "ar": [
-        "صورة التقويم في شاشة الإضافة بقت الزجاج الفاتح بتاع الأبلكيشن، في الوضعين النهار والليل",
-        "كل ويدجت بيحتفظ بالمظهر اللي كان عليه وقت ما ضفته، والتغيير بقى من إعدادات الويدجت نفسه بس، مش من مظهر الأبلكيشن"
-      ],
-      "en": [
-        "The calendar's picture in the add screen is now the app's light glass, in both modes, day and night",
-        "Each placed widget keeps the look it had when you added it; only that widget's own settings change it now, not the app theme"
-      ]
-    },
     {
       "code": 354,
       "ar": [
