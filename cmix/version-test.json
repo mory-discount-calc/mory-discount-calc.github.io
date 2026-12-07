@@ -1,24 +1,33 @@
 {
-  "versionCode": 362,
-  "versionName": "1.362",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v362.apk",
-  "md5": "a9a7f7174f14716943d63c0db43ac355",
+  "versionCode": 363,
+  "versionName": "1.363",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v363.apk",
+  "md5": "70ef908e4782bab29e9187a3fb027446",
   "size": 3764727,
-  "notes_ar": "شريط التبويبات بقى أغمق وأعرض شوية",
-  "notes_en": "The bottom tab bar is a little darker and wider",
+  "notes_ar": "الشريط بقى أقصر شوية",
+  "notes_en": "The bar is a little shorter",
   "changes_ar": [
-    "شريط التبويبات اللي تحت بقى أغمق شوية عشان يمشي مع لون الصفحة، وبقى أعرض شوية بنفس الشكل ونفس التلاتة"
+    "شريط التبويبات اللي تحت بقى أقصر شوية عشان يبان مناسب للي جواه، ولسه بنفس العرض، والكبسولة اللي تحت التبويب المختار بنفس شكلها ومسافتها"
   ],
   "changes_en": [
-    "The bottom tab bar is a little darker so it sits with the page's tone, and a little wider, same shape and same three items"
+    "The bottom tab bar is a little shorter so it sits right for what is inside it, still the same width, with the selected tab's capsule keeping its shape and its gap"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 241830,
+  "delta": 241828,
   "deltaText": "236 KB",
-  "deltaOf": 361,
+  "deltaOf": 362,
   "history": [
+    {
+      "code": 363,
+      "ar": [
+        "شريط التبويبات اللي تحت بقى أقصر شوية عشان يبان مناسب للي جواه، ولسه بنفس العرض، والكبسولة اللي تحت التبويب المختار بنفس شكلها ومسافتها"
+      ],
+      "en": [
+        "The bottom tab bar is a little shorter so it sits right for what is inside it, still the same width, with the selected tab's capsule keeping its shape and its gap"
+      ]
+    },
     {
       "code": 362,
       "ar": [
