@@ -1,36 +1,35 @@
 {
-  "versionCode": 372,
-  "versionName": "1.372",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v372.apk",
-  "md5": "e42e561622bfe8103369ea342cde6b42",
+  "versionCode": 373,
+  "versionName": "1.373",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v373.apk",
+  "md5": "953c42ae098da6f5159c8e4615251dab",
   "size": 3764727,
-  "notes_ar": "إصلاحات الأوديت: كبسولة مظهر الويدجت اتشالت، أسماء الودجتات بقت واحدة، وويدجت الطقس بقى بالعربي",
-  "notes_en": "Audit fixes: the Widget theme capsule is gone, widget names match everywhere, and the Weather widget is named in Arabic",
+  "notes_ar": "إصلاح حركة الشريط السفلي: بقى يعدّي على صفحة الخلفيات بدل ما ينطّ عليها",
+  "notes_en": "Tab bar fix: the highlight now travels across the Wallpapers page instead of jumping over it",
   "changes_ar": [
-    "كبسولة مظهر الويدجت اتشالت من صفحة تخصيص الودجت، والصفحة بقت تبدأ بالحجم",
-    "ويدجت الطقس بقى اسمه بالعربي في قائمة الودجتات",
-    "ويدجت أيام الأسبوع وأوقات الصلاة بقوا يتبعوا لغة التطبيق في التاريخ",
-    "أسماء الودجتات بقت واحدة في القائمة وجوّه التطبيق",
-    "زر تم في اختيار اللون بقى Done، والتأكيد بقى Confirm",
-    "إصلاح كلمة غلط في رسالة تصدير الصور",
-    "الصفوف اللي كانت مقلوبة في الإنجليزي بقت تتبع اللغة",
-    "ألوان التطبيق مابقتش تتغيّر لوحدها بعد ما تفتح إعدادات ودجت"
+    "الشرطة في الشريط السفلي بقت تبدأ مرة واحدة بس، فبقت تعدّي على صفحة الخلفيات بدل ما تنطّ عليها",
+    "صفحة الخلفيات بقت جاهزة قبل ما الشريط يتحرك، فبتظهر في نص الطريق في أول فتحة وفي كل مرة، في الاتجاهين"
   ],
   "changes_en": [
-    "The Widget theme capsule is gone from the Customize page, which now starts at Size",
-    "The Weather widget has an Arabic name in the widget list",
-    "The Weekdays and Prayer Times widgets follow the app language for dates",
-    "Widget names are the same in the list and inside the app",
-    "The colour picker's Done button reads Done, and Confirm is Confirm",
-    "A misspelt word in the export message is fixed",
-    "Two rows that were mirrored in English now follow the language",
-    "The app colours no longer change on their own after opening a widget's settings"
+    "The highlight now starts once per tap, so it travels across the Wallpapers page instead of jumping over it",
+    "The Wallpapers page is ready before the slide starts, so it shows half way through on the first launch and every time, in both directions"
   ],
   "tabs": [],
-  "delta": 259169,
-  "deltaText": "253 KB",
-  "deltaOf": 371,
+  "delta": 243126,
+  "deltaText": "237 KB",
+  "deltaOf": 372,
   "history": [
+    {
+      "code": 373,
+      "ar": [
+        "الشرطة في الشريط السفلي بقت تبدأ مرة واحدة بس، فبقت تعدّي على صفحة الخلفيات بدل ما تنطّ عليها",
+        "صفحة الخلفيات بقت جاهزة قبل ما الشريط يتحرك، فبتظهر في نص الطريق في أول فتحة وفي كل مرة، في الاتجاهين"
+      ],
+      "en": [
+        "The highlight now starts once per tap, so it travels across the Wallpapers page instead of jumping over it",
+        "The Wallpapers page is ready before the slide starts, so it shows half way through on the first launch and every time, in both directions"
+      ]
+    },
     {
       "code": 372,
       "ar": [
