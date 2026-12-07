@@ -1,24 +1,33 @@
 {
-  "versionCode": 365,
-  "versionName": "1.365",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v365.apk",
-  "md5": "75f940aca422c960ae9df18293de4b63",
+  "versionCode": 366,
+  "versionName": "1.366",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v366.apk",
+  "md5": "b0f18dd4afefff3533d99f3728064fac",
   "size": 3764727,
-  "notes_ar": "الكبسولة بقت أضيق شوية",
-  "notes_en": "The selected tab's capsule is a little narrower",
+  "notes_ar": "الحبة رجعت تاني ملزوقة في آخر الكبسولة زي الأول، والأيقونات الثلاثة بقت متباعدة بالتساوي، والأيقونة والاسم في نص الحبة بالظبط",
+  "notes_en": "The selected tab's pill sits against the end of the capsule again and the three tabs are evenly spaced, with the icon and the name exactly centred in the pill",
   "changes_ar": [
-    "كبسولة التبويب المختار بقت أضيق شوية وبقى فيه مسافة واضحة بينها وبين اسم التبويب اللي جنبها، والأيقونة والاسم في نصها بالظبط"
+    "الحبة رجعت تاني ملزوقة في آخر الكبسولة زي الأول، والأيقونات الثلاثة بقت متباعدة بالتساوي، والأيقونة والاسم في نص الحبة بالظبط"
   ],
   "changes_en": [
-    "The selected tab's capsule is a little narrower with clear space to the next tab's label, and the icon and the name sit exactly in its centre"
+    "The selected tab's pill sits against the end of the capsule again and the three tabs are evenly spaced, with the icon and the name exactly centred in the pill"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 241846,
+  "delta": 241911,
   "deltaText": "236 KB",
-  "deltaOf": 364,
+  "deltaOf": 365,
   "history": [
+    {
+      "code": 366,
+      "ar": [
+        "الحبة رجعت تاني ملزوقة في آخر الكبسولة زي الأول، والأيقونات الثلاثة بقت متباعدة بالتساوي، والأيقونة والاسم في نص الحبة بالظبط"
+      ],
+      "en": [
+        "The selected tab's pill sits against the end of the capsule again and the three tabs are evenly spaced, with the icon and the name exactly centred in the pill"
+      ]
+    },
     {
       "code": 365,
       "ar": [
