@@ -1,28 +1,50 @@
 {
-  "versionCode": 354,
-  "versionName": "1.354",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v354.apk",
-  "md5": "49076d47feab6ea636bcab6c183447d6",
-  "size": 4208006,
-  "notes_ar": "صور الويدجتات بقت زي الأبلكيشن: التقويم زجاج، والساعة حبر لوحده، وكارت التحديث بيعرض الحجم والجديد بس",
-  "notes_en": "Widget pictures now match the app: glass for the calendar, ink alone for the clock, and the update card shows the size and only what is new",
+  "versionCode": 356,
+  "versionName": "1.356",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v356.apk",
+  "md5": "31c7305d5ab2c959dbb1a233167ed5ba",
+  "size": 3756535,
+  "notes_ar": "إصلاح فتح صفحة الويدجت، وإزالة الوضع النهاري",
+  "notes_en": "Widget pages open again, day mode removed",
   "changes_ar": [
-    "صورة التقويم في شاشة الإضافة بقت زجاج زي كروت الأبلكيشن، في الوضعين النهار والليل",
-    "صورة الساعة في شاشة الإضافة بقت الحبر لوحده من غير كارت: أبيض في الوضع الغامق وغامق في الوضع الفاتح",
-    "كارت التحديث بقى بيعرض حجم التحديث على سطر لوحده تحت رقم الإصدار",
-    "كارت التحديث بقى بيعرض بس الجديد في التحديث ده، مش اللي فات كله"
+    "صفحة الويدجت بقت تفتح عادي من الشاشة الرئيسية، من غير ما تلف وتقفل",
+    "الوضع النهاري اتشال من التطبيق كله؛ المظهر بقى زجاجي أو ليلي بس، والويدجت اللي كان نهاري اتحوّل لليلي لوحده",
+    "صور الويدجت في قائمة الإضافة بقت كلها على كارت الزجاج، والتقويم بقى زيهم"
   ],
   "changes_en": [
-    "The calendar's picture in the add screen is now the app's glass card, in both modes, day and night",
-    "The clock's picture in the add screen is now the ink alone with no card: white in the dark mode, dark in the light mode",
-    "The update card now shows the update size on its own line under the version number",
-    "The update card now lists only what is new in that update, not everything from before"
+    "Widget pages open again from the home screen instead of looping and closing",
+    "Day mode is gone from the whole app: the theme is glass or dark only, and a widget that was on day moved to dark by itself",
+    "The widget pictures in the add list are all the glass card now, the calendar with them"
   ],
   "tabs": [],
-  "delta": 207855,
-  "deltaText": "203 KB",
-  "deltaOf": 353,
+  "delta": 683924,
+  "deltaText": "668 KB",
+  "deltaOf": 354,
   "history": [
+    {
+      "code": 356,
+      "ar": [
+        "صفحة الويدجت بقت تفتح عادي من الشاشة الرئيسية، من غير ما تلف وتقفل",
+        "الوضع النهاري اتشال من التطبيق كله؛ المظهر بقى زجاجي أو ليلي بس، والويدجت اللي كان نهاري اتحوّل لليلي لوحده",
+        "صور الويدجت في قائمة الإضافة بقت كلها على كارت الزجاج، والتقويم بقى زيهم"
+      ],
+      "en": [
+        "Widget pages open again from the home screen instead of looping and closing",
+        "Day mode is gone from the whole app: the theme is glass or dark only, and a widget that was on day moved to dark by itself",
+        "The widget pictures in the add list are all the glass card now, the calendar with them"
+      ]
+    },
+    {
+      "code": 355,
+      "ar": [
+        "صورة التقويم في شاشة الإضافة بقت الزجاج الفاتح بتاع الأبلكيشن، في الوضعين النهار والليل",
+        "كل ويدجت بيحتفظ بالمظهر اللي كان عليه وقت ما ضفته، والتغيير بقى من إعدادات الويدجت نفسه بس، مش من مظهر الأبلكيشن"
+      ],
+      "en": [
+        "The calendar's picture in the add screen is now the app's light glass, in both modes, day and night",
+        "Each placed widget keeps the look it had when you added it; only that widget's own settings change it now, not the app theme"
+      ]
+    },
     {
       "code": 354,
       "ar": [
