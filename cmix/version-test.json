@@ -1,31 +1,39 @@
 {
-  "versionCode": 352,
-  "versionName": "1.352",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v352.apk",
-  "md5": "aa948c40f98e57206ff9c687b1971ec1",
-  "size": 4248968,
-  "notes_ar": "زجاج مشترك، خط المرجع، الأسهم فوق أعمدة الأرقام، بدون خلايا ملونة، النهارده في مربع أحمر، لون واحد للسنة والنهارده، وسهم الرجوع بنفس حجم صفحة المطوّر",
-  "notes_en": "Shared glass, the reference header, arrows over the number columns, no coloured tiles, today in a red square, one colour for the year and today, and the back arrow now the App developer page's size",
+  "versionCode": 353,
+  "versionName": "1.353",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v353.apk",
+  "md5": "9e5cca84348173fb134f5809b2046fec",
+  "size": 4257102,
+  "notes_ar": "صور الويدجتات بقت زجاج واحد في الوضعين، وكارت التحديث بيعرض الحجم والجديد بس",
+  "notes_en": "One glass picture for both modes, and the update card shows the size and only what is new",
   "changes_ar": [
-    "زجاج التقويم بقى نفس زجاج باقي الويدجتات بالظبط، وشريط الشفافية بيشتغل زي عندهم",
-    "خط الشهر والسنة بقى خط المرجع نفسه: الشهر أبيض والسنة حمرا، والسنة أكبر شوية من الشهر",
-    "أسهم التقويم بقت فوق أعمدة الأرقام، في أول عمود وآخر عمود",
-    "الخلايا الملونة اتشالت: الأرقام بيضا على الزجاج، وعمق الأسبوع بقى لمسة بيضا خفيفة",
-    "لون واحد للسنة والنهارده: السنة، وحرف النهارده، ومربع النهارده، كله في نفس الأحمر",
-    "سهم الرجوع في صفحات تخصيص الويدجت بقى بنفس حجم سهم صفحة مطوّر التطبيق"
+    "صور الويدجتات في شاشة الإضافة بقت زجاج واحد في الوضعين: نفس الصورة في النهار وفي الليل",
+    "كارت التحديث بقى بيعرض حجم التحديث على سطر لوحده تحت رقم الإصدار",
+    "كارت التحديث بقى بيعرض بس الجديد في التحديث ده، مش اللي فات كله"
   ],
   "changes_en": [
-    "The calendar's glass is now exactly the same as the other widgets', and its transparency slider behaves the same way",
-    "The month and year now use the reference's own typeface: month white, year red, the year a little larger than the month",
-    "The calendar arrows now sit over the number columns, on the first and the last",
-    "The coloured tiles are gone: white numbers on the glass, and the weekend is a faint white tint",
-    "One colour for the year and today: the year, today's weekday letter and today's square all follow it",
-    "The back arrow on the widget pages is now the same size as the App developer page's"
+    "The widget pictures in the add screen are now one glass card in both modes: the same picture in day and night",
+    "The update card now shows the update size on its own line under the version number",
+    "The update card now lists only what is new in that update, not everything from before"
   ],
-  "tabs": [
-    "widgets"
-  ],
+  "tabs": [],
+  "delta": 494428,
+  "deltaText": "483 KB",
+  "deltaOf": 352,
   "history": [
+    {
+      "code": 353,
+      "ar": [
+        "صور الويدجتات في شاشة الإضافة بقت زجاج واحد في الوضعين: نفس الصورة في النهار وفي الليل",
+        "كارت التحديث بقى بيعرض حجم التحديث على سطر لوحده تحت رقم الإصدار",
+        "كارت التحديث بقى بيعرض بس الجديد في التحديث ده، مش اللي فات كله"
+      ],
+      "en": [
+        "The widget pictures in the add screen are now one glass card in both modes: the same picture in day and night",
+        "The update card now shows the update size on its own line under the version number",
+        "The update card now lists only what is new in that update, not everything from before"
+      ]
+    },
     {
       "code": 352,
       "ar": [
