@@ -1,24 +1,47 @@
 {
-  "versionCode": 373,
-  "versionName": "1.373",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v373.apk",
-  "md5": "953c42ae098da6f5159c8e4615251dab",
+  "versionCode": 374,
+  "versionName": "1.374",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v374.apk",
+  "md5": "3f4fd1b9d1a430dceff6aa7faf59d0a3",
   "size": 3764727,
-  "notes_ar": "إصلاح حركة الشريط السفلي: بقى يعدّي على صفحة الخلفيات بدل ما ينطّ عليها",
-  "notes_en": "Tab bar fix: the highlight now travels across the Wallpapers page instead of jumping over it",
+  "notes_ar": "صفحة المطوّر: الأزرار بقت سطر واحد والرقم بقى مختصر، وكارت أول تشغيل مبقاش يقفل من برة",
+  "notes_en": "Developer page: the buttons are one line each with a short number, and a first-launch card no longer closes from outside",
   "changes_ar": [
-    "الشرطة في الشريط السفلي بقت تبدأ مرة واحدة بس، فبقت تعدّي على صفحة الخلفيات بدل ما تنطّ عليها",
-    "صفحة الخلفيات بقت جاهزة قبل ما الشريط يتحرك، فبتظهر في نص الطريق في أول فتحة وفي كل مرة، في الاتجاهين"
+    "أزرار صفحة المطوّر بقت سطر واحد: الأيقونة والكلام، ورقم التنزيلات في آخر الزرار",
+    "رقم التنزيلات بقى مختصر بدل الرقم الطويل: ١ ألف، ١٫٥ ألف، ١٠ آلاف، ١ مليون",
+    "عدّاد التنزيلات بقى من الأول، ويقدر يتصفّر في أي وقت",
+    "كارت أول تشغيل مبقاش يقفل لو لمست برة الكارت",
+    "الكتابة الإنجليزية لزرار قناة CMix Hub اتصلحت"
   ],
   "changes_en": [
-    "The highlight now starts once per tap, so it travels across the Wallpapers page instead of jumping over it",
-    "The Wallpapers page is ready before the slide starts, so it shows half way through on the first launch and every time, in both directions"
+    "The developer page buttons are one line each now: the icon and the label, with the downloads number at the end of the button",
+    "The downloads number is short now instead of the long one: 1K, 1.5K, 10K, 1M",
+    "The downloads count starts from the beginning again, and it can be reset at any time",
+    "A first-launch card no longer closes when you tap beside it",
+    "The English wording on the CMix Hub channel button is fixed"
   ],
   "tabs": [],
-  "delta": 243126,
+  "delta": 242996,
   "deltaText": "237 KB",
-  "deltaOf": 372,
+  "deltaOf": 373,
   "history": [
+    {
+      "code": 374,
+      "ar": [
+        "أزرار صفحة المطوّر بقت سطر واحد: الأيقونة والكلام، ورقم التنزيلات في آخر الزرار",
+        "رقم التنزيلات بقى مختصر بدل الرقم الطويل: ١ ألف، ١٫٥ ألف، ١٠ آلاف، ١ مليون",
+        "عدّاد التنزيلات بقى من الأول، ويقدر يتصفّر في أي وقت",
+        "كارت أول تشغيل مبقاش يقفل لو لمست برة الكارت",
+        "الكتابة الإنجليزية لزرار قناة CMix Hub اتصلحت"
+      ],
+      "en": [
+        "The developer page buttons are one line each now: the icon and the label, with the downloads number at the end of the button",
+        "The downloads number is short now instead of the long one: 1K, 1.5K, 10K, 1M",
+        "The downloads count starts from the beginning again, and it can be reset at any time",
+        "A first-launch card no longer closes when you tap beside it",
+        "The English wording on the CMix Hub channel button is fixed"
+      ]
+    },
     {
       "code": 373,
       "ar": [
