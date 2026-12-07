@@ -1,28 +1,41 @@
 {
-  "versionCode": 357,
-  "versionName": "1.357",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v357.apk",
-  "md5": "03a2f3cc1bf1f83b22f29bf2684842e8",
-  "size": 3756535,
-  "notes_ar": "ترتيب الويدجتات بالمقاس، بكبسولة النوع / المقاس",
-  "notes_en": "Sort the widgets by size with the Type / Size capsule",
+  "versionCode": 358,
+  "versionName": "1.358",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v358.apk",
+  "md5": "a0a763d649edc559d7871c08ebbacc2b",
+  "size": 3764727,
+  "notes_ar": "ترتيب الويدجتات رجع ثابت، وكارت الأيام ثابت على الاثنين",
+  "notes_en": "One fixed gallery order, and the weekdays card fixed on Monday",
   "changes_ar": [
-    "تحت شرايط الفلتر بقى فيه كبسولة صغيرة: النوع / المقاس",
-    "اختار المقاس تلاقي الويدجتات متجمعة: الكبيرة 2×4 الأول، بعدها 2×2، وفي الآخر 1×2",
-    "التطبيق بيفتكر اختيارك، والكروت زي ما هي بنفس المقاس والمسافات"
+    "كبسولة النوع / المقاس اتشالت من تحت شرايط الفلتر، ورجعنا لترتيب واحد ثابت",
+    "ترتيب الجالري بقى: الساعة مع مواقيت الصلاة، بعدها الكروت الصغيرة، وبعدها باقي الكروت لحد مشغل الوسائط العريض في الآخر",
+    "كارت أيام الأسبوع في الجالري بقى ثابت على الاثنين"
   ],
   "changes_en": [
-    "A small capsule under the filter chips: Type / Size",
-    "Pick Size and the widgets group themselves: the big 2x4 first, then 2x2, then 1x2",
-    "The app remembers your choice, and every card keeps its size and spacing"
+    "The Type / Size capsule is gone from under the filter chips, back to one fixed order",
+    "The gallery order is now: the clock with prayer times, then the small cards, then the rest, with the wide media strip last",
+    "The weekdays card in the gallery is fixed on Monday"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 242542,
-  "deltaText": "237 KB",
-  "deltaOf": 356,
+  "delta": 290718,
+  "deltaText": "284 KB",
+  "deltaOf": 357,
   "history": [
+    {
+      "code": 358,
+      "ar": [
+        "كبسولة النوع / المقاس اتشالت من تحت شرايط الفلتر، ورجعنا لترتيب واحد ثابت",
+        "ترتيب الجالري بقى: الساعة مع مواقيت الصلاة، بعدها الكروت الصغيرة، وبعدها باقي الكروت لحد مشغل الوسائط العريض في الآخر",
+        "كارت أيام الأسبوع في الجالري بقى ثابت على الاثنين"
+      ],
+      "en": [
+        "The Type / Size capsule is gone from under the filter chips, back to one fixed order",
+        "The gallery order is now: the clock with prayer times, then the small cards, then the rest, with the wide media strip last",
+        "The weekdays card in the gallery is fixed on Monday"
+      ]
+    },
     {
       "code": 357,
       "ar": [
