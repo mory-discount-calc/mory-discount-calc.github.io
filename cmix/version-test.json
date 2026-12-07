@@ -1,24 +1,39 @@
 {
-  "versionCode": 378,
-  "versionName": "1.378",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v378.apk",
-  "md5": "bba799b0a5a7dafa4b0291eed8b55b5b",
+  "versionCode": 379,
+  "versionName": "1.379",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v379.apk",
+  "md5": "cec571ab8d6a0a096d7d638cd0385ef3",
   "size": 3822463,
-  "notes_ar": "بطاريات الأجهزة: الهاتف والساعة والسماعات والعلبة في ويدجت واحد",
-  "notes_en": "Device Batteries: phone, watch, earbuds and case in one widget",
+  "notes_ar": "بطاريات الأجهزة: الكارت بيفتح إعداداته، والأيقونات بقت بيضا، وترتيب الجاليري اتظبط",
+  "notes_en": "Device Batteries: the card opens its settings, the icons are white, and the gallery order is fixed",
   "changes_ar": [
-    "ويدجت جديد: بطاريات الأجهزة، أربع حلقات للهاتف والساعة والسماعات والعلبة",
-    "شكل جديد للبرق على حلقة بطارية الهاتف في ويدجت البطارية"
+    "الضغط على كارت بطاريات الأجهزة في الجاليري بيفتح إعداداته",
+    "أيقونات الكارت بقت بيضا",
+    "ترتيب الجاليري اتغيّر: الميديا جنب الطقس، والبطاريات جنب البطارية، وعدّاد السنة آخر واحد"
   ],
   "changes_en": [
-    "New Device Batteries widget: four rings for the phone, watch, earbuds and case",
-    "New bolt shape on the phone ring of the Battery widget"
+    "Tapping the Device Batteries card in the gallery now opens its settings",
+    "The card's icons are white",
+    "New gallery order: Media Player beside Weather, Device Batteries beside Battery, Year Counter last"
   ],
   "tabs": [],
-  "delta": 357732,
-  "deltaText": "349 KB",
-  "deltaOf": 377,
+  "delta": 248747,
+  "deltaText": "243 KB",
+  "deltaOf": 378,
   "history": [
+    {
+      "code": 379,
+      "ar": [
+        "الضغط على كارت بطاريات الأجهزة في الجاليري بيفتح إعداداته",
+        "أيقونات الكارت بقت بيضا",
+        "ترتيب الجاليري اتغيّر: الميديا جنب الطقس، والبطاريات جنب البطارية، وعدّاد السنة آخر واحد"
+      ],
+      "en": [
+        "Tapping the Device Batteries card in the gallery now opens its settings",
+        "The card's icons are white",
+        "New gallery order: Media Player beside Weather, Device Batteries beside Battery, Year Counter last"
+      ]
+    },
     {
       "code": 378,
       "ar": [
