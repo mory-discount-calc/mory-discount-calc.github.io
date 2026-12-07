@@ -1,8 +1,8 @@
 {
-  "versionCode": 379,
-  "versionName": "1.379",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v379.apk",
-  "md5": "cec571ab8d6a0a096d7d638cd0385ef3",
+  "versionCode": 380,
+  "versionName": "1.380",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v380.apk",
+  "md5": "5a61a82787619f802e46212eaa8b9b7d",
   "size": 3822463,
   "notes_ar": "بطاريات الأجهزة: الكارت بيفتح إعداداته، والأيقونات بقت بيضا، وترتيب الجاليري اتظبط",
   "notes_en": "Device Batteries: the card opens its settings, the icons are white, and the gallery order is fixed",
@@ -17,10 +17,23 @@
     "New gallery order: Media Player beside Weather, Device Batteries beside Battery, Year Counter last"
   ],
   "tabs": [],
-  "delta": 248747,
-  "deltaText": "243 KB",
-  "deltaOf": 378,
+  "delta": 29219,
+  "deltaText": "29 KB",
+  "deltaOf": 379,
   "history": [
+    {
+      "code": 380,
+      "ar": [
+        "الضغط على كارت بطاريات الأجهزة في الجاليري بيفتح إعداداته",
+        "أيقونات الكارت بقت بيضا",
+        "ترتيب الجاليري اتغيّر: الميديا جنب الطقس، والبطاريات جنب البطارية، وعدّاد السنة آخر واحد"
+      ],
+      "en": [
+        "Tapping the Device Batteries card in the gallery now opens its settings",
+        "The card's icons are white",
+        "New gallery order: Media Player beside Weather, Device Batteries beside Battery, Year Counter last"
+      ]
+    },
     {
       "code": 379,
       "ar": [
