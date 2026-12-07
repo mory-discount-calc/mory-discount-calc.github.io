@@ -1,24 +1,33 @@
 {
-  "versionCode": 364,
-  "versionName": "1.364",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v364.apk",
-  "md5": "9ee6eaca916caaf7f1f5de07b066017b",
+  "versionCode": 365,
+  "versionName": "1.365",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v365.apk",
+  "md5": "75f940aca422c960ae9df18293de4b63",
   "size": 3764727,
-  "notes_ar": "الأيقونة والاسم في نص الكبسولة",
-  "notes_en": "The icon and the name are centred in the capsule",
+  "notes_ar": "الكبسولة بقت أضيق شوية",
+  "notes_en": "The selected tab's capsule is a little narrower",
   "changes_ar": [
-    "الأيقونة والاسم جوه كبسولة التبويب بقوا في النص بالظبط"
+    "كبسولة التبويب المختار بقت أضيق شوية وبقى فيه مسافة واضحة بينها وبين اسم التبويب اللي جنبها، والأيقونة والاسم في نصها بالظبط"
   ],
   "changes_en": [
-    "The icon and the name inside the tab's capsule are now exactly centred"
+    "The selected tab's capsule is a little narrower with clear space to the next tab's label, and the icon and the name sit exactly in its centre"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 241824,
+  "delta": 241846,
   "deltaText": "236 KB",
-  "deltaOf": 363,
+  "deltaOf": 364,
   "history": [
+    {
+      "code": 365,
+      "ar": [
+        "كبسولة التبويب المختار بقت أضيق شوية وبقى فيه مسافة واضحة بينها وبين اسم التبويب اللي جنبها، والأيقونة والاسم في نصها بالظبط"
+      ],
+      "en": [
+        "The selected tab's capsule is a little narrower with clear space to the next tab's label, and the icon and the name sit exactly in its centre"
+      ]
+    },
     {
       "code": 364,
       "ar": [
