@@ -1,26 +1,35 @@
 {
-  "versionCode": 368,
-  "versionName": "1.368",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v368.apk",
-  "md5": "88bbac7e0bb3ee252aad838bf6dedb04",
+  "versionCode": 369,
+  "versionName": "1.369",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v369.apk",
+  "md5": "89b2834e1f94c597fd1025a77151aa33",
   "size": 3764727,
-  "notes_ar": "تسمية CMix، وكروت الصلاحيات على شكل كارت التحديث، ومفاتيح الإشعارات بقت مش بتعمل حاجة طول ما الإشعارات مقفولة",
-  "notes_en": "CMix naming, the permission cards on the update card frame, and the notification switches inert while notifications are blocked",
+  "notes_ar": "كروت الصلاحيات بقت متوسطة صح على الشاشة والمسافة بين زر التفعيل ولاحقًا بقت قريبة، وأول ضغطة على تبويب الإعدادات بقت تنقل على طول",
+  "notes_en": "The permission cards centred correctly on the phone with a tighter pill-to-Later gap, and the first tap on the Settings tab switches straight away",
   "changes_ar": [
-    "اسم التطبيق بقى CMix في عنوان صفحة الويدجتات وفي كارت الترحيب",
-    "كروت الصلاحيات بقت على نفس شكل كارت التحديث، والمسافات بقت متساوية في العربي والإنجليزي",
-    "في إشعارات التطبيق: طول ما الإشعارات مقفولة من أندرويد، مفاتيح الأنواع بقت مش بتعمل حاجة"
+    "كروت الصلاحيات بقت متوسطة صح على الشاشة، والمسافة بين زر التفعيل وكلمة لاحقًا بقت قريبة",
+    "أول ضغطة على تبويب الإعدادات بقت تنقل على طول، من غير تعليق"
   ],
   "changes_en": [
-    "The app name is now CMix in the Widgets header and on the welcome card",
-    "The permission cards now share the update card's frame, with the same spacing in Arabic and English",
-    "In App notifications, while Android blocks notifications the three kind switches now do nothing at all"
+    "The permission cards now sit correctly centred on the phone, with the gap between the Enable pill and Later pulled in",
+    "The first tap on the Settings tab now switches straight away, without the stutter"
   ],
   "tabs": [],
-  "delta": 242331,
+  "delta": 243180,
   "deltaText": "237 KB",
-  "deltaOf": 367,
+  "deltaOf": 368,
   "history": [
+    {
+      "code": 369,
+      "ar": [
+        "كروت الصلاحيات بقت متوسطة صح على الشاشة، والمسافة بين زر التفعيل وكلمة لاحقًا بقت قريبة",
+        "أول ضغطة على تبويب الإعدادات بقت تنقل على طول، من غير تعليق"
+      ],
+      "en": [
+        "The permission cards now sit correctly centred on the phone, with the gap between the Enable pill and Later pulled in",
+        "The first tap on the Settings tab now switches straight away, without the stutter"
+      ]
+    },
     {
       "code": 368,
       "ar": [
