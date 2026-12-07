@@ -1,22 +1,35 @@
 {
-  "versionCode": 377,
-  "versionName": "1.377",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v377.apk",
-  "md5": "22548cd39e8e5c408f0de26104389158",
-  "size": 3764727,
-  "notes_ar": "أيقونات صفحة المطوّر بقت كلها بنفس الحجم وعلى سطر واحد",
-  "notes_en": "The developer page icons are all the same size and line up now",
+  "versionCode": 378,
+  "versionName": "1.378",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v378.apk",
+  "md5": "bba799b0a5a7dafa4b0291eed8b55b5b",
+  "size": 3822463,
+  "notes_ar": "بطاريات الأجهزة: الهاتف والساعة والسماعات والعلبة في ويدجت واحد",
+  "notes_en": "Device Batteries: phone, watch, earbuds and case in one widget",
   "changes_ar": [
-    "أيقونات صفحة المطوّر بقت كلها بنفس الحجم وعلى سطر واحد"
+    "ويدجت جديد: بطاريات الأجهزة، أربع حلقات للهاتف والساعة والسماعات والعلبة",
+    "شكل جديد للبرق على حلقة بطارية الهاتف في ويدجت البطارية"
   ],
   "changes_en": [
-    "The developer page icons are all the same size and line up now"
+    "New Device Batteries widget: four rings for the phone, watch, earbuds and case",
+    "New bolt shape on the phone ring of the Battery widget"
   ],
   "tabs": [],
-  "delta": 244294,
-  "deltaText": "239 KB",
-  "deltaOf": 376,
+  "delta": 357732,
+  "deltaText": "349 KB",
+  "deltaOf": 377,
   "history": [
+    {
+      "code": 378,
+      "ar": [
+        "ويدجت جديد: بطاريات الأجهزة، أربع حلقات للهاتف والساعة والسماعات والعلبة",
+        "شكل جديد للبرق على حلقة بطارية الهاتف في ويدجت البطارية"
+      ],
+      "en": [
+        "New Device Batteries widget: four rings for the phone, watch, earbuds and case",
+        "New bolt shape on the phone ring of the Battery widget"
+      ]
+    },
     {
       "code": 377,
       "ar": [
