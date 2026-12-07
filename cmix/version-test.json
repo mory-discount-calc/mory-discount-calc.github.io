@@ -1,24 +1,33 @@
 {
-  "versionCode": 361,
-  "versionName": "1.361",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v361.apk",
-  "md5": "21dafbfba0c5722e3adb6866886f47e0",
+  "versionCode": 362,
+  "versionName": "1.362",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v362.apk",
+  "md5": "a9a7f7174f14716943d63c0db43ac355",
   "size": 3764727,
-  "notes_ar": "الكارت الأول بقى بمقاس أوسط",
-  "notes_en": "The opening card is now a middle size",
+  "notes_ar": "شريط التبويبات بقى أغمق وأعرض شوية",
+  "notes_en": "The bottom tab bar is a little darker and wider",
   "changes_ar": [
-    "حجم الكارت الأول اتظبط: الساعة مع مواقيت الصلاة بقت في النص، أكبر من الأول شوية ومش بعرض الصفحة كله"
+    "شريط التبويبات اللي تحت بقى أغمق شوية عشان يمشي مع لون الصفحة، وبقى أعرض شوية بنفس الشكل ونفس التلاتة"
   ],
   "changes_en": [
-    "The opening card's size is dialled back to a middle: a little bigger than the original, not the full page width"
+    "The bottom tab bar is a little darker so it sits with the page's tone, and a little wider, same shape and same three items"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 241827,
+  "delta": 241830,
   "deltaText": "236 KB",
-  "deltaOf": 360,
+  "deltaOf": 361,
   "history": [
+    {
+      "code": 362,
+      "ar": [
+        "شريط التبويبات اللي تحت بقى أغمق شوية عشان يمشي مع لون الصفحة، وبقى أعرض شوية بنفس الشكل ونفس التلاتة"
+      ],
+      "en": [
+        "The bottom tab bar is a little darker so it sits with the page's tone, and a little wider, same shape and same three items"
+      ]
+    },
     {
       "code": 361,
       "ar": [
