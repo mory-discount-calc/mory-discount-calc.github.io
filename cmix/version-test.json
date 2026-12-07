@@ -1,28 +1,38 @@
 {
-  "versionCode": 358,
-  "versionName": "1.358",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v358.apk",
-  "md5": "a0a763d649edc559d7871c08ebbacc2b",
+  "versionCode": 359,
+  "versionName": "1.359",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v359.apk",
+  "md5": "aa0d278682f57fe41e90fb8dfe21c26c",
   "size": 3764727,
-  "notes_ar": "ترتيب الويدجتات رجع ثابت، وكارت الأيام ثابت على الاثنين",
-  "notes_en": "One fixed gallery order, and the weekdays card fixed on Monday",
+  "notes_ar": "كارت الأيام بقى في نص المربع، ووصف الإعدادات اتغيّر",
+  "notes_en": "The weekdays card is centred in the square, and the Settings subtitle is updated",
   "changes_ar": [
-    "كبسولة النوع / المقاس اتشالت من تحت شرايط الفلتر، ورجعنا لترتيب واحد ثابت",
-    "ترتيب الجالري بقى: الساعة مع مواقيت الصلاة، بعدها الكروت الصغيرة، وبعدها باقي الكروت لحد مشغل الوسائط العريض في الآخر",
-    "كارت أيام الأسبوع في الجالري بقى ثابت على الاثنين"
+    "الكلام جوه كارت أيام الأسبوع مع مواقيت الصلاة بقى في نص المربع، المسافة فوق زي المسافة تحت",
+    "وصف صفحة الإعدادات بقى: اللغة والمظهر والصلاحيات"
   ],
   "changes_en": [
-    "The Type / Size capsule is gone from under the filter chips, back to one fixed order",
-    "The gallery order is now: the clock with prayer times, then the small cards, then the rest, with the wide media strip last",
-    "The weekdays card in the gallery is fixed on Monday"
+    "The content of the weekdays-with-prayer-times card is centred in the square, the same space above and below",
+    "The Settings page subtitle now reads: Language, theme and permissions"
   ],
   "tabs": [
-    "widgets"
+    "widgets",
+    "settings"
   ],
-  "delta": 290718,
-  "deltaText": "284 KB",
-  "deltaOf": 357,
+  "delta": 241651,
+  "deltaText": "236 KB",
+  "deltaOf": 358,
   "history": [
+    {
+      "code": 359,
+      "ar": [
+        "الكلام جوه كارت أيام الأسبوع مع مواقيت الصلاة بقى في نص المربع، المسافة فوق زي المسافة تحت",
+        "وصف صفحة الإعدادات بقى: اللغة والمظهر والصلاحيات"
+      ],
+      "en": [
+        "The content of the weekdays-with-prayer-times card is centred in the square, the same space above and below",
+        "The Settings page subtitle now reads: Language, theme and permissions"
+      ]
+    },
     {
       "code": 358,
       "ar": [
