@@ -1,26 +1,43 @@
 {
-  "versionCode": 353,
-  "versionName": "1.353",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v353.apk",
-  "md5": "9e5cca84348173fb134f5809b2046fec",
-  "size": 4257102,
-  "notes_ar": "صور الويدجتات بقت زجاج واحد في الوضعين، وكارت التحديث بيعرض الحجم والجديد بس",
-  "notes_en": "One glass picture for both modes, and the update card shows the size and only what is new",
+  "versionCode": 354,
+  "versionName": "1.354",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v354.apk",
+  "md5": "49076d47feab6ea636bcab6c183447d6",
+  "size": 4208006,
+  "notes_ar": "صور الويدجتات بقت زي الأبلكيشن: التقويم زجاج، والساعة حبر لوحده، وكارت التحديث بيعرض الحجم والجديد بس",
+  "notes_en": "Widget pictures now match the app: glass for the calendar, ink alone for the clock, and the update card shows the size and only what is new",
   "changes_ar": [
-    "صور الويدجتات في شاشة الإضافة بقت زجاج واحد في الوضعين: نفس الصورة في النهار وفي الليل",
+    "صورة التقويم في شاشة الإضافة بقت زجاج زي كروت الأبلكيشن، في الوضعين النهار والليل",
+    "صورة الساعة في شاشة الإضافة بقت الحبر لوحده من غير كارت: أبيض في الوضع الغامق وغامق في الوضع الفاتح",
     "كارت التحديث بقى بيعرض حجم التحديث على سطر لوحده تحت رقم الإصدار",
     "كارت التحديث بقى بيعرض بس الجديد في التحديث ده، مش اللي فات كله"
   ],
   "changes_en": [
-    "The widget pictures in the add screen are now one glass card in both modes: the same picture in day and night",
+    "The calendar's picture in the add screen is now the app's glass card, in both modes, day and night",
+    "The clock's picture in the add screen is now the ink alone with no card: white in the dark mode, dark in the light mode",
     "The update card now shows the update size on its own line under the version number",
     "The update card now lists only what is new in that update, not everything from before"
   ],
   "tabs": [],
-  "delta": 494428,
-  "deltaText": "483 KB",
-  "deltaOf": 352,
+  "delta": 207855,
+  "deltaText": "203 KB",
+  "deltaOf": 353,
   "history": [
+    {
+      "code": 354,
+      "ar": [
+        "صورة التقويم في شاشة الإضافة بقت زجاج زي كروت الأبلكيشن، في الوضعين النهار والليل",
+        "صورة الساعة في شاشة الإضافة بقت الحبر لوحده من غير كارت: أبيض في الوضع الغامق وغامق في الوضع الفاتح",
+        "كارت التحديث بقى بيعرض حجم التحديث على سطر لوحده تحت رقم الإصدار",
+        "كارت التحديث بقى بيعرض بس الجديد في التحديث ده، مش اللي فات كله"
+      ],
+      "en": [
+        "The calendar's picture in the add screen is now the app's glass card, in both modes, day and night",
+        "The clock's picture in the add screen is now the ink alone with no card: white in the dark mode, dark in the light mode",
+        "The update card now shows the update size on its own line under the version number",
+        "The update card now lists only what is new in that update, not everything from before"
+      ]
+    },
     {
       "code": 353,
       "ar": [
