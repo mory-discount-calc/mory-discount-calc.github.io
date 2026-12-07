@@ -1,26 +1,39 @@
 {
-  "versionCode": 375,
-  "versionName": "1.375",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v375.apk",
-  "md5": "e96bf51e5b4ab98783178d4a45ad7eda",
+  "versionCode": 376,
+  "versionName": "1.376",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v376.apk",
+  "md5": "2acc4554e015b25626f21f16a142c2bf",
   "size": 3764727,
-  "notes_ar": "أزرار صفحة المطوّر اتظبطت: الأيقونة والكلام على سطر واحد، ورقم التنزيلات بقى بنفس حجم الكلام",
-  "notes_en": "The developer page buttons line up: icon and label on one line, and the downloads number at the label's size",
+  "notes_ar": "صفحة المطوّر اتظبطت، وتبديل التابات مبقاش بيتهز، والتطبيق بيفتح أسرع",
+  "notes_en": "Developer page icons lined up, tab switching smooth again, and a faster open",
   "changes_ar": [
-    "أزرار صفحة المطوّر بقت مظبوطة: الأيقونة والكلام على سطر واحد جوه الزرار",
-    "الأيقونة دخلت جوّه قوس الزرار، والمسافات من الجهتين بقت متساوية",
-    "رقم التنزيلات بقى بنفس حجم كلام الزرار"
+    "أيقونات صفحة المطوّر بقت على سطر واحد مع الكلام، والطيّارة بقت مستوية مع السهمين",
+    "تبديل التابات مبقاش بيتهز أول مرة بعد التحديث",
+    "التطبيق بيفتح أسرع لأن صور الودجتات بقت تتحمّل في الخلفية"
   ],
   "changes_en": [
-    "The developer page buttons line up now: the icon and the label on one line inside the capsule",
-    "The icon sits inside the capsule's curve, and the spacing is even on both sides",
-    "The downloads number is the same size as the button's label"
+    "The developer page icons line up with their labels, and the plane sits level with the two arrows",
+    "Switching tabs no longer stutters on the first open after an update",
+    "The app opens faster because the widget previews load in the background"
   ],
   "tabs": [],
-  "delta": 243163,
-  "deltaText": "237 KB",
-  "deltaOf": 374,
+  "delta": 244276,
+  "deltaText": "239 KB",
+  "deltaOf": 375,
   "history": [
+    {
+      "code": 376,
+      "ar": [
+        "أيقونات صفحة المطوّر بقت على سطر واحد مع الكلام، والطيّارة بقت مستوية مع السهمين",
+        "تبديل التابات مبقاش بيتهز أول مرة بعد التحديث",
+        "التطبيق بيفتح أسرع لأن صور الودجتات بقت تتحمّل في الخلفية"
+      ],
+      "en": [
+        "The developer page icons line up with their labels, and the plane sits level with the two arrows",
+        "Switching tabs no longer stutters on the first open after an update",
+        "The app opens faster because the widget previews load in the background"
+      ]
+    },
     {
       "code": 375,
       "ar": [
