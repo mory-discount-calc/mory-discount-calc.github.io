@@ -1,24 +1,33 @@
 {
-  "versionCode": 396,
-  "versionName": "1.396",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v396.apk",
-  "md5": "c9d6b8a554c19d2ca3f32635ab20ff8b",
+  "versionCode": 397,
+  "versionName": "1.397",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v397.apk",
+  "md5": "fe21725962f97b194c2c11be4b46ebeb",
   "size": 3916832,
-  "notes_ar": "علامة الطقس والكلام اللي تحتها نزلوا شوية وبقوا على نفس سطر درجة الحرارة",
-  "notes_en": "The weather mark and the words under it moved down to sit on the temperature's line",
+  "notes_ar": "كارت أيام الأسبوع بالعربي في المعرض: الخط والتاريخ بقوا بنفس حجم اللي جوا كارت أيام الأسبوع مع مواقيت الصلاة",
+  "notes_en": "Gallery: the Arabic Weekdays tile draws its calligraphy and date at the size of the prayer-times card's content",
   "changes_ar": [
-    "علامة الطقس والكلام اللي تحتها نزلوا شوية وبقوا على نفس سطر درجة الحرارة"
+    "كارت أيام الأسبوع بالعربي في المعرض: الخط والتاريخ بقوا بنفس حجم اللي جوا كارت أيام الأسبوع مع مواقيت الصلاة"
   ],
   "changes_en": [
-    "The weather mark and the words under it moved down to sit on the temperature's line"
+    "Gallery: the Arabic Weekdays tile draws its calligraphy and date at the size of the prayer-times card's content"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 252025,
+  "delta": 252110,
   "deltaText": "246 KB",
-  "deltaOf": 395,
+  "deltaOf": 396,
   "history": [
+    {
+      "code": 397,
+      "ar": [
+        "كارت أيام الأسبوع بالعربي في المعرض: الخط والتاريخ بقوا بنفس حجم اللي جوا كارت أيام الأسبوع مع مواقيت الصلاة"
+      ],
+      "en": [
+        "Gallery: the Arabic Weekdays tile draws its calligraphy and date at the size of the prayer-times card's content"
+      ]
+    },
     {
       "code": 396,
       "ar": [
