@@ -1,26 +1,41 @@
 {
-  "versionCode": 387,
-  "versionName": "1.387",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v387.apk",
-  "md5": "3002bef6d07ee693550491e7bed93cc3",
-  "size": 3793791,
-  "notes_ar": "سطر التاريخ بقى عربي في الكارتـين مهما كانت لغة التطبيق",
-  "notes_en": "The date line reads Arabic in both cards, whatever the app language",
+  "versionCode": 388,
+  "versionName": "1.388",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v388.apk",
+  "md5": "7e638218c2ed04ac5672afcffa258f7b",
+  "size": 3810175,
+  "notes_ar": "ودجت بطاريات الأجهزة الجديد، وكارت البطارية بحلقة زي حلقة الموبايل، وتمركز الكارت الوحيد في الصف",
+  "notes_en": "The new Device Batteries widget, the Battery card with the phone ring, and lone cards centred in their row",
   "changes_ar": [
-    "سطر التاريخ في كارت أيام الأسبوع وكارت الصلاة بقى عربي دايمًا مهما كانت لغة التطبيق، والأرقام إنجليزي",
-    "سطر التاريخ في كارت الصلاة رجع لمكانه في النسخة المرجعية: كل قطعة على خط واحد بمركز جسم حروفها"
+    "ودجت بطاريات الأجهزة: أربع حلقات للموبايل والساعة والعلبة والسماعات، مع الشواحن",
+    "كارت البطارية: الحلقة والأيقونة بقوا زي حلقة الموبايل في ودجت البطاريات، والأحمر أحمر أبل",
+    "قاعدة الصف: الودجت اللي لوحده في الصف بقى متمركز في النص، ولما ييجي جنبه ودجت تاني يقفوا جنب بعض"
   ],
   "changes_en": [
-    "The date line in the weekdays card and the prayer card now reads Arabic whatever the app language, with Latin figures",
-    "The prayer card's date line is back to the reference version's own placement, every piece centred on one line by its letter body"
+    "The Device Batteries widget: four rings for the phone, watch, case and earbuds, with chargers",
+    "The Battery card: its ring and icon now match the phone ring in the Batteries widget, in Apple red",
+    "Row rule: a widget alone in its row sits in the middle of the frame, and a second card beside it fills the row"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 249694,
-  "deltaText": "244 KB",
-  "deltaOf": 386,
+  "delta": 342825,
+  "deltaText": "335 KB",
+  "deltaOf": 387,
   "history": [
+    {
+      "code": 388,
+      "ar": [
+        "ودجت بطاريات الأجهزة: أربع حلقات للموبايل والساعة والعلبة والسماعات، مع الشواحن",
+        "كارت البطارية: الحلقة والأيقونة بقوا زي حلقة الموبايل في ودجت البطاريات، والأحمر أحمر أبل",
+        "قاعدة الصف: الودجت اللي لوحده في الصف بقى متمركز في النص، ولما ييجي جنبه ودجت تاني يقفوا جنب بعض"
+      ],
+      "en": [
+        "The Device Batteries widget: four rings for the phone, watch, case and earbuds, with chargers",
+        "The Battery card: its ring and icon now match the phone ring in the Batteries widget, in Apple red",
+        "Row rule: a widget alone in its row sits in the middle of the frame, and a second card beside it fills the row"
+      ]
+    },
     {
       "code": 387,
       "ar": [
