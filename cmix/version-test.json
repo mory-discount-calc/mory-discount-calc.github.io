@@ -1,30 +1,35 @@
 {
-  "versionCode": 381,
-  "versionName": "1.381",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v381.apk",
-  "md5": "7473cc4bf2e12d182e4c36a782df1b0e",
-  "size": 3822463,
-  "notes_ar": "كارتَي البطارية بقوا لون واحد، وحلقة البطارية بقت زي بطاريات الأجهزة",
-  "notes_en": "The two battery cards share one set of colours, and the Battery ring matches the Batteries ring",
+  "versionCode": 382,
+  "versionName": "1.382",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v382.apk",
+  "md5": "33c176bea202f8450c8026226bd5592b",
+  "size": 3806079,
+  "notes_ar": "الكارت اللي لوحده في صف في الجاليري بقى في نص الإطار، ومعاينة الكارت في نافذة \"إضافة إلى الشاشة الرئيسية\" بقت زجاج فاتح زي الجاليري في كل الويدجت",
+  "notes_en": "A widget alone in a gallery row is centred now, and the preview in the Add to Home screen dialog uses the gallery's light glass on every widget",
   "changes_ar": [
-    "الضغط على كارت بطاريات الأجهزة في الجاليري بيفتح إعداداته",
-    "أيقونات الكارت بقت بيضا",
-    "ترتيب الجاليري اتغيّر: الميديا جنب الطقس، والبطاريات جنب البطارية، وعدّاد السنة آخر واحد",
-    "ألوان كارتَي البطارية بقت واحدة: نفس الأخضر ونفس الأحمر ونفس الرمادي",
-    "حلقة البطارية بقت نفس حلقة بطاريات الأجهزة بالظبط"
+    "الكارت اللي يبقى لوحده في صف في الجاليري بقى في نص الإطار",
+    "معاينة الكارت في نافذة \"إضافة إلى الشاشة الرئيسية\" بقت زجاج فاتح زي الجاليري، في كل الويدجت"
   ],
   "changes_en": [
-    "Tapping the Device Batteries card in the gallery now opens its settings",
-    "The card's icons are white",
-    "New gallery order: Media Player beside Weather, Device Batteries beside Battery, Year Counter last",
-    "The two battery cards now share one green, one red and one grey",
-    "The Battery card's ring is now the Batteries card's ring exactly"
+    "A widget alone in a gallery row is now centred in the frame",
+    "The preview card in the Add to Home screen dialog uses the gallery's light glass, on every widget"
   ],
   "tabs": [],
-  "delta": 248738,
-  "deltaText": "243 KB",
-  "deltaOf": 380,
+  "delta": 308381,
+  "deltaText": "301 KB",
+  "deltaOf": 381,
   "history": [
+    {
+      "code": 382,
+      "ar": [
+        "الكارت اللي يبقى لوحده في صف في الجاليري بقى في نص الإطار",
+        "معاينة الكارت في نافذة \"إضافة إلى الشاشة الرئيسية\" بقت زجاج فاتح زي الجاليري، في كل الويدجت"
+      ],
+      "en": [
+        "A widget alone in a gallery row is now centred in the frame",
+        "The preview card in the Add to Home screen dialog uses the gallery's light glass, on every widget"
+      ]
+    },
     {
       "code": 381,
       "ar": [
