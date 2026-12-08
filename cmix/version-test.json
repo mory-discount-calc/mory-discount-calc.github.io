@@ -1,24 +1,31 @@
 {
-  "versionCode": 382,
-  "versionName": "1.382",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v382.apk",
-  "md5": "33c176bea202f8450c8026226bd5592b",
-  "size": 3806079,
-  "notes_ar": "الكارت اللي لوحده في صف في الجاليري بقى في نص الإطار، ومعاينة الكارت في نافذة \"إضافة إلى الشاشة الرئيسية\" بقت زجاج فاتح زي الجاليري في كل الويدجت",
-  "notes_en": "A widget alone in a gallery row is centred now, and the preview in the Add to Home screen dialog uses the gallery's light glass on every widget",
+  "versionCode": 383,
+  "versionName": "1.383",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v383.apk",
+  "md5": "8a12d8335539fd4d20238a2532abd4ea",
+  "size": 3810175,
+  "notes_ar": "معاينة كارت الساعة والصلاة بقت زي الكارت نفسه بالظبط، من غير زجاج",
+  "notes_en": "The Clock and Prayer preview now shows the card as it really is: no glass",
   "changes_ar": [
-    "الكارت اللي يبقى لوحده في صف في الجاليري بقى في نص الإطار",
-    "معاينة الكارت في نافذة \"إضافة إلى الشاشة الرئيسية\" بقت زجاج فاتح زي الجاليري، في كل الويدجت"
+    "معاينة كارت الساعة والصلاة بقت زي الكارت نفسه بالظبط، من غير زجاج"
   ],
   "changes_en": [
-    "A widget alone in a gallery row is now centred in the frame",
-    "The preview card in the Add to Home screen dialog uses the gallery's light glass, on every widget"
+    "The Clock and Prayer preview now shows the card as it really is: no glass"
   ],
   "tabs": [],
-  "delta": 308381,
-  "deltaText": "301 KB",
-  "deltaOf": 381,
+  "delta": 54094,
+  "deltaText": "53 KB",
+  "deltaOf": 382,
   "history": [
+    {
+      "code": 383,
+      "ar": [
+        "معاينة كارت الساعة والصلاة بقت زي الكارت نفسه بالظبط، من غير زجاج"
+      ],
+      "en": [
+        "The Clock and Prayer preview now shows the card as it really is: no glass"
+      ]
+    },
     {
       "code": 382,
       "ar": [
