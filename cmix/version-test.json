@@ -1,26 +1,33 @@
 {
-  "versionCode": 395,
-  "versionName": "1.395",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v395.apk",
-  "md5": "6dd9c95acdd3b5c57c90c80ef2ca5809",
+  "versionCode": 396,
+  "versionName": "1.396",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v396.apk",
+  "md5": "c9d6b8a554c19d2ca3f32635ab20ff8b",
   "size": 3916832,
-  "notes_ar": "معاينة صفحة الإعدادات بقت ثابتة مع الإطار وشفافيته، وحجم المواقيت بقى ١١٠ من الأول",
-  "notes_en": "The settings page preview stays put whatever the frame is doing, and the prayer times size starts at 110",
+  "notes_ar": "علامة الطقس والكلام اللي تحتها نزلوا شوية وبقوا على نفس سطر درجة الحرارة",
+  "notes_en": "The weather mark and the words under it moved down to sit on the temperature's line",
   "changes_ar": [
-    "معاينة صفحة الإعدادات ما بقتش تتكبّر وتصغّر لما تشغّل الإطار أو تظبط شفافيته",
-    "حجم المواقيت بقى ١١٠ من الأول"
+    "علامة الطقس والكلام اللي تحتها نزلوا شوية وبقوا على نفس سطر درجة الحرارة"
   ],
   "changes_en": [
-    "The settings page preview no longer grows or shrinks when the frame is switched on, or when its opacity changes",
-    "The prayer times size starts at 110"
+    "The weather mark and the words under it moved down to sit on the temperature's line"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 252010,
+  "delta": 252025,
   "deltaText": "246 KB",
-  "deltaOf": 394,
+  "deltaOf": 395,
   "history": [
+    {
+      "code": 396,
+      "ar": [
+        "علامة الطقس والكلام اللي تحتها نزلوا شوية وبقوا على نفس سطر درجة الحرارة"
+      ],
+      "en": [
+        "The weather mark and the words under it moved down to sit on the temperature's line"
+      ]
+    },
     {
       "code": 395,
       "ar": [
