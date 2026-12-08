@@ -1,36 +1,49 @@
 {
-  "versionCode": 392,
-  "versionName": "1.392",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v392.apk",
-  "md5": "7c76ec3867647fe71aad7b4106ac17bf",
+  "versionCode": 393,
+  "versionName": "1.393",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v393.apk",
+  "md5": "0a7d01f190913bbca8c0b6a96da830ba",
   "size": 3912736,
-  "notes_ar": "كارت اليوم بقى ٢:١ زي كارت الطقس، والسلايدرز بقت مستقلة",
-  "notes_en": "The day card is now 2:1 like the weather card, and each slider moves only its own element",
+  "notes_ar": "سطر التاريخ والخط بقوا مستقلين، والخط ما بيتحركش لما تخفي تاريخ، والمجموعة نزلت ٣ بكسل",
+  "notes_en": "The date line and the calligraphy are independent now, the calligraphy holds its place when a date is hidden, and the block sits 3 px lower",
   "changes_ar": [
-    "كارت اليوم بقى بنفس شكل كارت الطقس العريض بالظبط",
-    "كارت المعرض بقى يعرض سطر التاريخ العربي الجديد",
-    "صفحة التخصيص بقت تعرض الكارت بمقاسه الحقيقي",
-    "صور المعاينة في قائمة الودجت اتجددت",
     "كل سلايدر بقى يحرك عنصره بس، والكارت بيفضل ٢:١",
-    "لو خفيت واحد من التاريخين، التاني بيفضل بمقاسه",
-    "المجموعة نزلت ٣ بكسل لتحت، ولو خفيت التاريخين الخط بيتوسط الكارت"
+    "لو خفيت واحد من التاريخين، التاني بيفضل بمقاسه والخط ما بيتحركش",
+    "لو خفيت الخط، سطر التاريخ بيتوسط الكارت وبيتحكم فيه سلايدر الحجم",
+    "المجموعة نزلت ٣ بكسل لتحت",
+    "لو خفيت التاريخين، الخط بيتوسط الكارت"
   ],
   "changes_en": [
-    "The day card is now the same shape as the wide weather card",
-    "The gallery card shows the new Arabic date line",
-    "The customize page shows the card at its real size",
-    "The widget picker pictures are redrawn in the new design",
     "Each size slider now moves only its own element, and the card stays 2:1",
-    "Hiding one date leaves the other at its own size",
-    "The block sits 3 px lower, and with both dates hidden the calligraphy is centred in the card"
+    "Hiding one date leaves the other at its own size and the calligraphy stays in place",
+    "With the calligraphy off, the date line centres in the card and follows the Date size slider",
+    "The block sits 3 px lower",
+    "With both dates hidden, the calligraphy is centred in the card"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 351640,
-  "deltaText": "343 KB",
-  "deltaOf": 391,
+  "delta": 251946,
+  "deltaText": "246 KB",
+  "deltaOf": 392,
   "history": [
+    {
+      "code": 393,
+      "ar": [
+        "كل سلايدر بقى يحرك عنصره بس، والكارت بيفضل ٢:١",
+        "لو خفيت واحد من التاريخين، التاني بيفضل بمقاسه والخط ما بيتحركش",
+        "لو خفيت الخط، سطر التاريخ بيتوسط الكارت وبيتحكم فيه سلايدر الحجم",
+        "المجموعة نزلت ٣ بكسل لتحت",
+        "لو خفيت التاريخين، الخط بيتوسط الكارت"
+      ],
+      "en": [
+        "Each size slider now moves only its own element, and the card stays 2:1",
+        "Hiding one date leaves the other at its own size and the calligraphy stays in place",
+        "With the calligraphy off, the date line centres in the card and follows the Date size slider",
+        "The block sits 3 px lower",
+        "With both dates hidden, the calligraphy is centred in the card"
+      ]
+    },
     {
       "code": 392,
       "ar": [
