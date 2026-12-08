@@ -1,24 +1,35 @@
 {
-  "versionCode": 385,
-  "versionName": "1.385",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v385.apk",
-  "md5": "0501368c2330107f3371ef8162c14992",
-  "size": 3810175,
-  "notes_ar": "الضغط على أي ويدجت بقى يفتح إعداداته هو، والرجوع بيرجّعك لشاشة الموبايل الرئيسية",
-  "notes_en": "A tap on any widget now opens its own settings, and back returns you to the phone's home screen",
+  "versionCode": 386,
+  "versionName": "1.386",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v386.apk",
+  "md5": "35a35bd54a0ab368656ef9bb9e30923f",
+  "size": 3793791,
+  "notes_ar": "كارت الصلاة وكارت أيام الأسبوع بقوا بنفس مقاس كارت الطقس، وكل اللي جواهم في النص",
+  "notes_en": "The prayer card and the weekdays card are now the weather card's size, with everything inside centred",
   "changes_ar": [
-    "الضغط على ويدجت الطقس ٤ أيام بقى يفتح إعداداته هو، مش إعدادات كارت الطقس الصغير",
-    "أي ويدجت في الشاشة الرئيسية بيفتح إعداداته هو وبس، والرجوع منها بيرجّعك لشاشة الموبايل الرئيسية"
+    "كارت الصلاة وكارت أيام الأسبوع بقوا بنفس شكل وحجم كارت الطقس (٢ : ١)",
+    "كل اللي مكتوب في الكارتين بقى في نص الكارت بالظبط، مسافة متساوية فوق وتحت وعلى اليمين والشمال"
   ],
   "changes_en": [
-    "Tapping the 4-day weather widget now opens its own settings, not the small weather card's",
-    "Tapping any widget opens that widget's settings only, and back from it returns to the phone's home screen"
+    "The prayer card and the weekdays card now take the weather card's shape and size (2:1)",
+    "Everything inside both cards sits in the exact middle, with the same space above and below and on both sides"
   ],
   "tabs": [],
-  "delta": 249004,
-  "deltaText": "243 KB",
-  "deltaOf": 384,
+  "delta": 329103,
+  "deltaText": "321 KB",
+  "deltaOf": 385,
   "history": [
+    {
+      "code": 386,
+      "ar": [
+        "كارت الصلاة وكارت أيام الأسبوع بقوا بنفس شكل وحجم كارت الطقس (٢ : ١)",
+        "كل اللي مكتوب في الكارتين بقى في نص الكارت بالظبط، مسافة متساوية فوق وتحت وعلى اليمين والشمال"
+      ],
+      "en": [
+        "The prayer card and the weekdays card now take the weather card's shape and size (2:1)",
+        "Everything inside both cards sits in the exact middle, with the same space above and below and on both sides"
+      ]
+    },
     {
       "code": 385,
       "ar": [
