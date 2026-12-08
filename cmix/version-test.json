@@ -1,24 +1,42 @@
 {
-  "versionCode": 398,
-  "versionName": "1.398",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v398.apk",
-  "md5": "24004baca860d69e7e0237e4a2084a0f",
+  "versionCode": 399,
+  "versionName": "1.399",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v399.apk",
+  "md5": "afeb69665e833dd376f0369dc87d19ac",
   "size": 3916832,
-  "notes_ar": "كارت أيام الأسبوع بالعربي في المعرض: الخط والتاريخ بقوا أكبر شوية، 70% من عرض الكارت",
-  "notes_en": "Gallery: the Arabic Weekdays tile's calligraphy and date draw slightly larger, 70% of the card's width",
+  "notes_ar": "الحجم الافتراضي للتاريخ 76، والخط والتاريخ أقرب لبعض وبقوا لتحت شوية في كارت المعرض",
+  "notes_en": "Date size now defaults to 76; the calligraphy and date sit closer and a little lower in the gallery card",
   "changes_ar": [
-    "كارت أيام الأسبوع بالعربي في المعرض: الخط والتاريخ بقوا أكبر شوية، 70% من عرض الكارت"
+    "الحجم الافتراضي للتاريخ بقى 76 بدل 70",
+    "المسافة بين اسم اليوم والتاريخ قلت شوية",
+    "الاسم والتاريخ نزلوا لتحت شوية في كارت أيام الأسبوع في المعرض"
   ],
   "changes_en": [
-    "Gallery: the Arabic Weekdays tile's calligraphy and date draw slightly larger, 70% of the card's width"
+    "Date size now defaults to 76, was 70",
+    "The calligraphy and the date line sit slightly closer",
+    "Both sit a little lower in the Arabic Weekdays gallery card"
   ],
   "tabs": [
-    "widgets"
+    "widgets",
+    "settings"
   ],
-  "delta": 252111,
+  "delta": 252115,
   "deltaText": "246 KB",
-  "deltaOf": 397,
+  "deltaOf": 398,
   "history": [
+    {
+      "code": 399,
+      "ar": [
+        "الحجم الافتراضي للتاريخ بقى 76 بدل 70",
+        "المسافة بين اسم اليوم والتاريخ قلت شوية",
+        "الاسم والتاريخ نزلوا لتحت شوية في كارت أيام الأسبوع في المعرض"
+      ],
+      "en": [
+        "Date size now defaults to 76, was 70",
+        "The calligraphy and the date line sit slightly closer",
+        "Both sit a little lower in the Arabic Weekdays gallery card"
+      ]
+    },
     {
       "code": 398,
       "ar": [
