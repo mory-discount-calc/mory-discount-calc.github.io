@@ -1,32 +1,49 @@
 {
-  "versionCode": 393,
-  "versionName": "1.393",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v393.apk",
-  "md5": "0a7d01f190913bbca8c0b6a96da830ba",
-  "size": 3912736,
-  "notes_ar": "سطر التاريخ والخط بقوا مستقلين، والخط ما بيتحركش لما تخفي تاريخ، والمجموعة نزلت ٣ بكسل",
-  "notes_en": "The date line and the calligraphy are independent now, the calligraphy holds its place when a date is hidden, and the block sits 3 px lower",
+  "versionCode": 394,
+  "versionName": "1.394",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v394.apk",
+  "md5": "ef433b2a57e581ef50ef22ecefc3525a",
+  "size": 3916832,
+  "notes_ar": "كارت أوقات الصلاة بقى بنفس مقاس كارت التاريخ ٢:١، بسطر التاريخ العربي في مكان السطر الإنجليزي، والمجموعة كبرت مع بعض واتوسّطت",
+  "notes_en": "The prayer times card is now the same 2:1 card as the date card, with the Arabic date line where the English one sat, the whole block scaled up together and centred",
   "changes_ar": [
-    "كل سلايدر بقى يحرك عنصره بس، والكارت بيفضل ٢:١",
-    "لو خفيت واحد من التاريخين، التاني بيفضل بمقاسه والخط ما بيتحركش",
-    "لو خفيت الخط، سطر التاريخ بيتوسط الكارت وبيتحكم فيه سلايدر الحجم",
-    "المجموعة نزلت ٣ بكسل لتحت",
-    "لو خفيت التاريخين، الخط بيتوسط الكارت"
+    "كارت أوقات الصلاة بقى بنفس مقاس كارت التاريخ ٢:١",
+    "سطر التاريخ العربي نزل مكان السطر الإنجليزي، بنفس المسافة بينه وبين الساعة",
+    "الخط والساعة والأوقات كبروا مع بعض بمقاس واحد، والمجموعة بقت متوسّطة في الكارت",
+    "أرقام أوقات الصلاة بقت بنفس خط أرقام سطر التاريخ",
+    "صورة الودجت في شاشة الإضافة اترسمت على الكارت الجديد"
   ],
   "changes_en": [
-    "Each size slider now moves only its own element, and the card stays 2:1",
-    "Hiding one date leaves the other at its own size and the calligraphy stays in place",
-    "With the calligraphy off, the date line centres in the card and follows the Date size slider",
-    "The block sits 3 px lower",
-    "With both dates hidden, the calligraphy is centred in the card"
+    "The prayer times card is now the same 2:1 card as the date card",
+    "The Arabic date line takes the English line's place, with the same gap above the clock",
+    "The calligraphy, the clock and the prayer times scale up together as one, and the block is centred in the card",
+    "The prayer times' numbers now use the date line's digits face",
+    "The widget's add-screen picture is redrawn at the new card"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 251946,
-  "deltaText": "246 KB",
-  "deltaOf": 392,
+  "delta": 304091,
+  "deltaText": "297 KB",
+  "deltaOf": 393,
   "history": [
+    {
+      "code": 394,
+      "ar": [
+        "كارت أوقات الصلاة بقى بنفس مقاس كارت التاريخ ٢:١",
+        "سطر التاريخ العربي نزل مكان السطر الإنجليزي، بنفس المسافة بينه وبين الساعة",
+        "الخط والساعة والأوقات كبروا مع بعض بمقاس واحد، والمجموعة بقت متوسّطة في الكارت",
+        "أرقام أوقات الصلاة بقت بنفس خط أرقام سطر التاريخ",
+        "صورة الودجت في شاشة الإضافة اترسمت على الكارت الجديد"
+      ],
+      "en": [
+        "The prayer times card is now the same 2:1 card as the date card",
+        "The Arabic date line takes the English line's place, with the same gap above the clock",
+        "The calligraphy, the clock and the prayer times scale up together as one, and the block is centred in the card",
+        "The prayer times' numbers now use the date line's digits face",
+        "The widget's add-screen picture is redrawn at the new card"
+      ]
+    },
     {
       "code": 393,
       "ar": [
