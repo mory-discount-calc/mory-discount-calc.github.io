@@ -1,24 +1,33 @@
 {
-  "versionCode": 397,
-  "versionName": "1.397",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v397.apk",
-  "md5": "fe21725962f97b194c2c11be4b46ebeb",
+  "versionCode": 398,
+  "versionName": "1.398",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v398.apk",
+  "md5": "24004baca860d69e7e0237e4a2084a0f",
   "size": 3916832,
-  "notes_ar": "كارت أيام الأسبوع بالعربي في المعرض: الخط والتاريخ بقوا بنفس حجم اللي جوا كارت أيام الأسبوع مع مواقيت الصلاة",
-  "notes_en": "Gallery: the Arabic Weekdays tile draws its calligraphy and date at the size of the prayer-times card's content",
+  "notes_ar": "كارت أيام الأسبوع بالعربي في المعرض: الخط والتاريخ بقوا أكبر شوية، 70% من عرض الكارت",
+  "notes_en": "Gallery: the Arabic Weekdays tile's calligraphy and date draw slightly larger, 70% of the card's width",
   "changes_ar": [
-    "كارت أيام الأسبوع بالعربي في المعرض: الخط والتاريخ بقوا بنفس حجم اللي جوا كارت أيام الأسبوع مع مواقيت الصلاة"
+    "كارت أيام الأسبوع بالعربي في المعرض: الخط والتاريخ بقوا أكبر شوية، 70% من عرض الكارت"
   ],
   "changes_en": [
-    "Gallery: the Arabic Weekdays tile draws its calligraphy and date at the size of the prayer-times card's content"
+    "Gallery: the Arabic Weekdays tile's calligraphy and date draw slightly larger, 70% of the card's width"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 252110,
+  "delta": 252111,
   "deltaText": "246 KB",
-  "deltaOf": 396,
+  "deltaOf": 397,
   "history": [
+    {
+      "code": 398,
+      "ar": [
+        "كارت أيام الأسبوع بالعربي في المعرض: الخط والتاريخ بقوا أكبر شوية، 70% من عرض الكارت"
+      ],
+      "en": [
+        "Gallery: the Arabic Weekdays tile's calligraphy and date draw slightly larger, 70% of the card's width"
+      ]
+    },
     {
       "code": 397,
       "ar": [
