@@ -1,24 +1,35 @@
 {
-  "versionCode": 384,
-  "versionName": "1.384",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v384.apk",
-  "md5": "af3099294d91cd84583134af0d4364a0",
+  "versionCode": 385,
+  "versionName": "1.385",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v385.apk",
+  "md5": "0501368c2330107f3371ef8162c14992",
   "size": 3810175,
-  "notes_ar": "الضغط على أي ويدجت بقى يفتح إعداداته هو، والرجوع بيرجّعك للجاليري",
-  "notes_en": "A tap on any widget now opens its own settings, and back returns you to the gallery",
+  "notes_ar": "الضغط على أي ويدجت بقى يفتح إعداداته هو، والرجوع بيرجّعك لشاشة الموبايل الرئيسية",
+  "notes_en": "A tap on any widget now opens its own settings, and back returns you to the phone's home screen",
   "changes_ar": [
     "الضغط على ويدجت الطقس ٤ أيام بقى يفتح إعداداته هو، مش إعدادات كارت الطقس الصغير",
-    "أي ويدجت في الشاشة الرئيسية بيفتح إعداداته هو وبس، والرجوع منها بيرجّعك لصفحة الجاليري"
+    "أي ويدجت في الشاشة الرئيسية بيفتح إعداداته هو وبس، والرجوع منها بيرجّعك لشاشة الموبايل الرئيسية"
   ],
   "changes_en": [
     "Tapping the 4-day weather widget now opens its own settings, not the small weather card's",
-    "Tapping any widget opens that widget's settings only, and back from it returns to the gallery"
+    "Tapping any widget opens that widget's settings only, and back from it returns to the phone's home screen"
   ],
   "tabs": [],
-  "delta": 248968,
+  "delta": 249004,
   "deltaText": "243 KB",
-  "deltaOf": 383,
+  "deltaOf": 384,
   "history": [
+    {
+      "code": 385,
+      "ar": [
+        "الضغط على ويدجت الطقس ٤ أيام بقى يفتح إعداداته هو، مش إعدادات كارت الطقس الصغير",
+        "أي ويدجت في الشاشة الرئيسية بيفتح إعداداته هو وبس، والرجوع منها بيرجّعك لشاشة الموبايل الرئيسية"
+      ],
+      "en": [
+        "Tapping the 4-day weather widget now opens its own settings, not the small weather card's",
+        "Tapping any widget opens that widget's settings only, and back from it returns to the phone's home screen"
+      ]
+    },
     {
       "code": 384,
       "ar": [
