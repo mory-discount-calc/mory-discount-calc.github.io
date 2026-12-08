@@ -1,28 +1,37 @@
 {
-  "versionCode": 388,
-  "versionName": "1.388",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v388.apk",
-  "md5": "7e638218c2ed04ac5672afcffa258f7b",
+  "versionCode": 389,
+  "versionName": "1.389",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v389.apk",
+  "md5": "ae7dff26c897ba407009155b38245873",
   "size": 3810175,
-  "notes_ar": "ودجت بطاريات الأجهزة الجديد، وكارت البطارية بحلقة زي حلقة الموبايل، وتمركز الكارت الوحيد في الصف",
-  "notes_en": "The new Device Batteries widget, the Battery card with the phone ring, and lone cards centred in their row",
+  "notes_ar": "الضغط على أي ودجت في الشاشة الرئيسية بقى يفتح إعداداته هو — والطقس العريض أولهم",
+  "notes_en": "Tapping any widget on the home screen opens its own settings now, the wide weather widget first among them",
   "changes_ar": [
-    "ودجت بطاريات الأجهزة: أربع حلقات للموبايل والساعة والعلبة والسماعات، مع الشواحن",
-    "كارت البطارية: الحلقة والأيقونة بقوا زي حلقة الموبايل في ودجت البطاريات، والأحمر أحمر أبل",
-    "قاعدة الصف: الودجت اللي لوحده في الصف بقى متمركز في النص، ولما ييجي جنبه ودجت تاني يقفوا جنب بعض"
+    "الضغط على أي ودجت في الشاشة الرئيسية بيفتح إعداداته هو وبس",
+    "ودجت الطقس العريض بقى يفتح إعداداته هو، مش إعدادات كارت الطقس الصغير"
   ],
   "changes_en": [
-    "The Device Batteries widget: four rings for the phone, watch, case and earbuds, with chargers",
-    "The Battery card: its ring and icon now match the phone ring in the Batteries widget, in Apple red",
-    "Row rule: a widget alone in its row sits in the middle of the frame, and a second card beside it fills the row"
+    "Tapping any widget on the home screen opens its own settings and nothing else",
+    "The wide weather widget opens its own page now, not the small weather card's"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 342825,
-  "deltaText": "335 KB",
-  "deltaOf": 387,
+  "delta": 249273,
+  "deltaText": "243 KB",
+  "deltaOf": 388,
   "history": [
+    {
+      "code": 389,
+      "ar": [
+        "الضغط على أي ودجت في الشاشة الرئيسية بيفتح إعداداته هو وبس",
+        "ودجت الطقس العريض بقى يفتح إعداداته هو، مش إعدادات كارت الطقس الصغير"
+      ],
+      "en": [
+        "Tapping any widget on the home screen opens its own settings and nothing else",
+        "The wide weather widget opens its own page now, not the small weather card's"
+      ]
+    },
     {
       "code": 388,
       "ar": [
