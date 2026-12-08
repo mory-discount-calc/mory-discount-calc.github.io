@@ -1,24 +1,35 @@
 {
-  "versionCode": 402,
-  "versionName": "1.402",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.402.apk",
-  "md5": "156a345d4b18a237869752d73f93abee",
+  "versionCode": 403,
+  "versionName": "1.403",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.403.apk",
+  "md5": "be2f0bbdfe70d02c818bf2cb2d9b67a9",
   "size": 3916832,
-  "notes_ar": "كارت أيام الأسبوع في صفحة الجاليري بقى بنفس شكل كارت الطقس العريض",
-  "notes_en": "The Arabic Weekdays gallery card now takes the weather wide card's shape",
+  "notes_ar": "صف حواف الويدجت في صفحة أيام الأسبوع بقى زي باقي الصفحات، وكروت الجاليري بقت بنفس تدوير إطار كارت الطقس العريض",
+  "notes_en": "The weekdays corners row now matches every other page, and the gallery cards take the Weather wide card's frame rounding",
   "changes_ar": [
-    "كارت أيام الأسبوع في صفحة الجاليري بقى بنفس شكل كارت الطقس العريض",
-    "الحواف الافتراضية بقت 34 في ودجت أيام الأسبوع وودجت أيام الأسبوع مع مواقيت الصلاة، زي الطقس العريض"
+    "صف «حواف الويدجت» في صفحة تخصيص أيام الأسبوع بقى بيعرض قيمته وبنفس شكل الصف في باقي الصفحات",
+    "كروت الجاليري لأيام الأسبوع وأيام الأسبوع مع مواقيت الصلاة بقى ليها نفس تدوير إطار كارت الطقس العريض"
   ],
   "changes_en": [
-    "The Arabic Weekdays gallery card now takes the weather wide card's shape",
-    "Widget corners now default to 34 on the weekdays widget and the weekdays-with-prayer-times widget, the same as the weather wide card"
+    "The Widget corners row on the weekdays page now shows its value and sits like the same row on every other page",
+    "The gallery cards for Arabic Weekdays and Weekdays with prayer times now have the same frame rounding as the Weather wide card"
   ],
   "tabs": [],
-  "delta": 252649,
+  "delta": 252469,
   "deltaText": "247 KB",
-  "deltaOf": 401,
+  "deltaOf": 402,
   "history": [
+    {
+      "code": 403,
+      "ar": [
+        "صف «حواف الويدجت» في صفحة تخصيص أيام الأسبوع بقى بيعرض قيمته وبنفس شكل الصف في باقي الصفحات",
+        "كروت الجاليري لأيام الأسبوع وأيام الأسبوع مع مواقيت الصلاة بقى ليها نفس تدوير إطار كارت الطقس العريض"
+      ],
+      "en": [
+        "The Widget corners row on the weekdays page now shows its value and sits like the same row on every other page",
+        "The gallery cards for Arabic Weekdays and Weekdays with prayer times now have the same frame rounding as the Weather wide card"
+      ]
+    },
     {
       "code": 402,
       "ar": [
