@@ -1,26 +1,47 @@
 {
-  "versionCode": 380,
-  "versionName": "1.380",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v380.apk",
-  "md5": "5a61a82787619f802e46212eaa8b9b7d",
+  "versionCode": 381,
+  "versionName": "1.381",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v381.apk",
+  "md5": "7473cc4bf2e12d182e4c36a782df1b0e",
   "size": 3822463,
-  "notes_ar": "بطاريات الأجهزة: الكارت بيفتح إعداداته، والأيقونات بقت بيضا، وترتيب الجاليري اتظبط",
-  "notes_en": "Device Batteries: the card opens its settings, the icons are white, and the gallery order is fixed",
+  "notes_ar": "كارتَي البطارية بقوا لون واحد، وحلقة البطارية بقت زي بطاريات الأجهزة",
+  "notes_en": "The two battery cards share one set of colours, and the Battery ring matches the Batteries ring",
   "changes_ar": [
     "الضغط على كارت بطاريات الأجهزة في الجاليري بيفتح إعداداته",
     "أيقونات الكارت بقت بيضا",
-    "ترتيب الجاليري اتغيّر: الميديا جنب الطقس، والبطاريات جنب البطارية، وعدّاد السنة آخر واحد"
+    "ترتيب الجاليري اتغيّر: الميديا جنب الطقس، والبطاريات جنب البطارية، وعدّاد السنة آخر واحد",
+    "ألوان كارتَي البطارية بقت واحدة: نفس الأخضر ونفس الأحمر ونفس الرمادي",
+    "حلقة البطارية بقت نفس حلقة بطاريات الأجهزة بالظبط"
   ],
   "changes_en": [
     "Tapping the Device Batteries card in the gallery now opens its settings",
     "The card's icons are white",
-    "New gallery order: Media Player beside Weather, Device Batteries beside Battery, Year Counter last"
+    "New gallery order: Media Player beside Weather, Device Batteries beside Battery, Year Counter last",
+    "The two battery cards now share one green, one red and one grey",
+    "The Battery card's ring is now the Batteries card's ring exactly"
   ],
   "tabs": [],
-  "delta": 29219,
-  "deltaText": "29 KB",
-  "deltaOf": 379,
+  "delta": 248738,
+  "deltaText": "243 KB",
+  "deltaOf": 380,
   "history": [
+    {
+      "code": 381,
+      "ar": [
+        "الضغط على كارت بطاريات الأجهزة في الجاليري بيفتح إعداداته",
+        "أيقونات الكارت بقت بيضا",
+        "ترتيب الجاليري اتغيّر: الميديا جنب الطقس، والبطاريات جنب البطارية، وعدّاد السنة آخر واحد",
+        "ألوان كارتَي البطارية بقت واحدة: نفس الأخضر ونفس الأحمر ونفس الرمادي",
+        "حلقة البطارية بقت نفس حلقة بطاريات الأجهزة بالظبط"
+      ],
+      "en": [
+        "Tapping the Device Batteries card in the gallery now opens its settings",
+        "The card's icons are white",
+        "New gallery order: Media Player beside Weather, Device Batteries beside Battery, Year Counter last",
+        "The two battery cards now share one green, one red and one grey",
+        "The Battery card's ring is now the Batteries card's ring exactly"
+      ]
+    },
     {
       "code": 380,
       "ar": [
