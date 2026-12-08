@@ -1,24 +1,35 @@
 {
-  "versionCode": 401,
-  "versionName": "1.401",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.401.apk",
-  "md5": "01622b84ef941f75d51e0db75797a7fb",
+  "versionCode": 402,
+  "versionName": "1.402",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.402.apk",
+  "md5": "156a345d4b18a237869752d73f93abee",
   "size": 3916832,
-  "notes_ar": "معاينة أيام الأسبوع ومعاينة أيام الأسبوع مع مواقيت الصلاة بقوا بنفس مقاس معاينة الطقس العريض",
-  "notes_en": "The weekdays preview and the weekdays-with-prayer-times preview are now the same size as the wide weather preview",
+  "notes_ar": "كارت أيام الأسبوع في صفحة الجاليري بقى بنفس شكل كارت الطقس العريض",
+  "notes_en": "The Arabic Weekdays gallery card now takes the weather wide card's shape",
   "changes_ar": [
-    "معاينة أيام الأسبوع ومعاينة أيام الأسبوع مع مواقيت الصلاة بقوا بنفس مقاس معاينة الطقس العريض",
-    "الكارت في الصفحتين زي ما هو، بس بقى في نفس مكان كارت الطقس العريض والسطور اللي تحته اتحركت معاه"
+    "كارت أيام الأسبوع في صفحة الجاليري بقى بنفس شكل كارت الطقس العريض",
+    "الحواف الافتراضية بقت 34 في ودجت أيام الأسبوع وودجت أيام الأسبوع مع مواقيت الصلاة، زي الطقس العريض"
   ],
   "changes_en": [
-    "The weekdays preview and the weekdays-with-prayer-times preview are now the same size as the wide weather preview",
-    "The card itself is unchanged; it now sits where the weather card sits, and the rows below follow it"
+    "The Arabic Weekdays gallery card now takes the weather wide card's shape",
+    "Widget corners now default to 34 on the weekdays widget and the weekdays-with-prayer-times widget, the same as the weather wide card"
   ],
   "tabs": [],
-  "delta": 252605,
+  "delta": 252649,
   "deltaText": "247 KB",
-  "deltaOf": 400,
+  "deltaOf": 401,
   "history": [
+    {
+      "code": 402,
+      "ar": [
+        "كارت أيام الأسبوع في صفحة الجاليري بقى بنفس شكل كارت الطقس العريض",
+        "الحواف الافتراضية بقت 34 في ودجت أيام الأسبوع وودجت أيام الأسبوع مع مواقيت الصلاة، زي الطقس العريض"
+      ],
+      "en": [
+        "The Arabic Weekdays gallery card now takes the weather wide card's shape",
+        "Widget corners now default to 34 on the weekdays widget and the weekdays-with-prayer-times widget, the same as the weather wide card"
+      ]
+    },
     {
       "code": 401,
       "ar": [
