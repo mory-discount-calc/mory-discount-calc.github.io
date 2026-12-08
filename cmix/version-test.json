@@ -1,28 +1,45 @@
 {
-  "versionCode": 388,
-  "versionName": "1.388",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v388.apk",
-  "md5": "7e638218c2ed04ac5672afcffa258f7b",
-  "size": 3810175,
-  "notes_ar": "ودجت بطاريات الأجهزة الجديد، وكارت البطارية بحلقة زي حلقة الموبايل، وتمركز الكارت الوحيد في الصف",
-  "notes_en": "The new Device Batteries widget, the Battery card with the phone ring, and lone cards centred in their row",
+  "versionCode": 390,
+  "versionName": "1.390",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v390.apk",
+  "md5": "f942199c1738a9ca5fe14f76692e0693",
+  "size": 3904544,
+  "notes_ar": "الودجت بقت تفتح إعداداتها، والكارت بقى 4x2، وسطر التاريخ الجديد",
+  "notes_en": "Each widget opens its own settings, the card is 4x2, and the new date line",
   "changes_ar": [
-    "ودجت بطاريات الأجهزة: أربع حلقات للموبايل والساعة والعلبة والسماعات، مع الشواحن",
-    "كارت البطارية: الحلقة والأيقونة بقوا زي حلقة الموبايل في ودجت البطاريات، والأحمر أحمر أبل",
-    "قاعدة الصف: الودجت اللي لوحده في الصف بقى متمركز في النص، ولما ييجي جنبه ودجت تاني يقفوا جنب بعض"
+    "الضغط على أي ودجت في الشاشة الرئيسية بيفتح إعداداته هو وبس",
+    "ودجت الطقس العريض بقى يفتح إعداداته هو، مش إعدادات كارت الطقس الصغير",
+    "كارت اليوم: بقى 4x2 والكلام اللي جوه زي ما هو بنفس الحجم",
+    "سطر التاريخ الجديد تحت الخط العربي، بنفس شكل الصورة اللي بعتها"
   ],
   "changes_en": [
-    "The Device Batteries widget: four rings for the phone, watch, case and earbuds, with chargers",
-    "The Battery card: its ring and icon now match the phone ring in the Batteries widget, in Apple red",
-    "Row rule: a widget alone in its row sits in the middle of the frame, and a second card beside it fills the row"
+    "Tapping any widget on the home screen opens its own settings and nothing else",
+    "The wide weather widget opens its own page now, not the small weather card's",
+    "The day card is 4x2 now, with everything inside it at the same size as before",
+    "The new date line under the Arabic calligraphy, in the shape you sent"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 342825,
-  "deltaText": "335 KB",
-  "deltaOf": 387,
+  "delta": 345561,
+  "deltaText": "337 KB",
+  "deltaOf": 388,
   "history": [
+    {
+      "code": 390,
+      "ar": [
+        "الضغط على أي ودجت في الشاشة الرئيسية بيفتح إعداداته هو وبس",
+        "ودجت الطقس العريض بقى يفتح إعداداته هو، مش إعدادات كارت الطقس الصغير",
+        "كارت اليوم: بقى 4x2 والكلام اللي جوه زي ما هو بنفس الحجم",
+        "سطر التاريخ الجديد تحت الخط العربي، بنفس شكل الصورة اللي بعتها"
+      ],
+      "en": [
+        "Tapping any widget on the home screen opens its own settings and nothing else",
+        "The wide weather widget opens its own page now, not the small weather card's",
+        "The day card is 4x2 now, with everything inside it at the same size as before",
+        "The new date line under the Arabic calligraphy, in the shape you sent"
+      ]
+    },
     {
       "code": 388,
       "ar": [
