@@ -1,29 +1,35 @@
 {
-  "versionCode": 399,
-  "versionName": "1.399",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v399.apk",
-  "md5": "afeb69665e833dd376f0369dc87d19ac",
+  "versionCode": 400,
+  "versionName": "1.400",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v400.apk",
+  "md5": "0d8868337b9250fbe5df1fbf548fcc7b",
   "size": 3916832,
-  "notes_ar": "الحجم الافتراضي للتاريخ 76، والخط والتاريخ أقرب لبعض وبقوا لتحت شوية في كارت المعرض",
-  "notes_en": "Date size now defaults to 76; the calligraphy and date sit closer and a little lower in the gallery card",
+  "notes_ar": "خط التاريخ في كارت أيام الأسبوع في المعرض بقى بنفس حجمه في صفحة التخصيص",
+  "notes_en": "The date line in the Arabic Weekdays gallery card is now the same size as in the Customize preview",
   "changes_ar": [
-    "الحجم الافتراضي للتاريخ بقى 76 بدل 70",
-    "المسافة بين اسم اليوم والتاريخ قلت شوية",
-    "الاسم والتاريخ نزلوا لتحت شوية في كارت أيام الأسبوع في المعرض"
+    "خط التاريخ في كارت أيام الأسبوع في المعرض بقى بنفس حجمه في صفحة التخصيص",
+    "المعاينة في صفحة التخصيص نزلت بنفس مقدار الويدجت على الشاشة وكارت المعرض"
   ],
   "changes_en": [
-    "Date size now defaults to 76, was 70",
-    "The calligraphy and the date line sit slightly closer",
-    "Both sit a little lower in the Arabic Weekdays gallery card"
+    "The date line in the Arabic Weekdays gallery card is now the same size as in the Customize preview",
+    "The Customize preview now goes down by the same amount as the placed widget and the gallery card"
   ],
-  "tabs": [
-    "widgets",
-    "settings"
-  ],
-  "delta": 252115,
+  "tabs": [],
+  "delta": 252315,
   "deltaText": "246 KB",
-  "deltaOf": 398,
+  "deltaOf": 399,
   "history": [
+    {
+      "code": 400,
+      "ar": [
+        "خط التاريخ في كارت أيام الأسبوع في المعرض بقى بنفس حجمه في صفحة التخصيص",
+        "المعاينة في صفحة التخصيص نزلت بنفس مقدار الويدجت على الشاشة وكارت المعرض"
+      ],
+      "en": [
+        "The date line in the Arabic Weekdays gallery card is now the same size as in the Customize preview",
+        "The Customize preview now goes down by the same amount as the placed widget and the gallery card"
+      ]
+    },
     {
       "code": 399,
       "ar": [
