@@ -1,32 +1,37 @@
 {
-  "versionCode": 394,
-  "versionName": "1.394",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v394.apk",
-  "md5": "ef433b2a57e581ef50ef22ecefc3525a",
+  "versionCode": 395,
+  "versionName": "1.395",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v395.apk",
+  "md5": "6dd9c95acdd3b5c57c90c80ef2ca5809",
   "size": 3916832,
-  "notes_ar": "كارت أوقات الصلاة بقى بنفس مقاس كارت التاريخ ٢:١، بسطر التاريخ العربي في مكان السطر الإنجليزي، والمجموعة كبرت مع بعض واتوسّطت",
-  "notes_en": "The prayer times card is now the same 2:1 card as the date card, with the Arabic date line where the English one sat, the whole block scaled up together and centred",
+  "notes_ar": "معاينة صفحة الإعدادات بقت ثابتة مع الإطار وشفافيته، وحجم المواقيت بقى ١١٠ من الأول",
+  "notes_en": "The settings page preview stays put whatever the frame is doing, and the prayer times size starts at 110",
   "changes_ar": [
-    "كارت أوقات الصلاة بقى بنفس مقاس كارت التاريخ ٢:١",
-    "سطر التاريخ العربي نزل مكان السطر الإنجليزي، بنفس المسافة بينه وبين الساعة",
-    "الخط والساعة والأوقات كبروا مع بعض بمقاس واحد، والمجموعة بقت متوسّطة في الكارت",
-    "أرقام أوقات الصلاة بقت بنفس خط أرقام سطر التاريخ",
-    "صورة الودجت في شاشة الإضافة اترسمت على الكارت الجديد"
+    "معاينة صفحة الإعدادات ما بقتش تتكبّر وتصغّر لما تشغّل الإطار أو تظبط شفافيته",
+    "حجم المواقيت بقى ١١٠ من الأول"
   ],
   "changes_en": [
-    "The prayer times card is now the same 2:1 card as the date card",
-    "The Arabic date line takes the English line's place, with the same gap above the clock",
-    "The calligraphy, the clock and the prayer times scale up together as one, and the block is centred in the card",
-    "The prayer times' numbers now use the date line's digits face",
-    "The widget's add-screen picture is redrawn at the new card"
+    "The settings page preview no longer grows or shrinks when the frame is switched on, or when its opacity changes",
+    "The prayer times size starts at 110"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 304091,
-  "deltaText": "297 KB",
-  "deltaOf": 393,
+  "delta": 252010,
+  "deltaText": "246 KB",
+  "deltaOf": 394,
   "history": [
+    {
+      "code": 395,
+      "ar": [
+        "معاينة صفحة الإعدادات ما بقتش تتكبّر وتصغّر لما تشغّل الإطار أو تظبط شفافيته",
+        "حجم المواقيت بقى ١١٠ من الأول"
+      ],
+      "en": [
+        "The settings page preview no longer grows or shrinks when the frame is switched on, or when its opacity changes",
+        "The prayer times size starts at 110"
+      ]
+    },
     {
       "code": 394,
       "ar": [
