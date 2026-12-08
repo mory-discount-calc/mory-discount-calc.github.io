@@ -1,24 +1,37 @@
 {
-  "versionCode": 386,
-  "versionName": "1.386",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v386.apk",
-  "md5": "35a35bd54a0ab368656ef9bb9e30923f",
+  "versionCode": 387,
+  "versionName": "1.387",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v387.apk",
+  "md5": "3002bef6d07ee693550491e7bed93cc3",
   "size": 3793791,
-  "notes_ar": "كارت الصلاة وكارت أيام الأسبوع بقوا بنفس مقاس كارت الطقس، وكل اللي جواهم في النص",
-  "notes_en": "The prayer card and the weekdays card are now the weather card's size, with everything inside centred",
+  "notes_ar": "سطر التاريخ بقى عربي في الكارتـين مهما كانت لغة التطبيق",
+  "notes_en": "The date line reads Arabic in both cards, whatever the app language",
   "changes_ar": [
-    "كارت الصلاة وكارت أيام الأسبوع بقوا بنفس شكل وحجم كارت الطقس (٢ : ١)",
-    "كل اللي مكتوب في الكارتين بقى في نص الكارت بالظبط، مسافة متساوية فوق وتحت وعلى اليمين والشمال"
+    "سطر التاريخ في كارت أيام الأسبوع وكارت الصلاة بقى عربي دايمًا مهما كانت لغة التطبيق، والأرقام إنجليزي",
+    "سطر التاريخ في كارت الصلاة رجع لمكانه في النسخة المرجعية: كل قطعة على خط واحد بمركز جسم حروفها"
   ],
   "changes_en": [
-    "The prayer card and the weekdays card now take the weather card's shape and size (2:1)",
-    "Everything inside both cards sits in the exact middle, with the same space above and below and on both sides"
+    "The date line in the weekdays card and the prayer card now reads Arabic whatever the app language, with Latin figures",
+    "The prayer card's date line is back to the reference version's own placement, every piece centred on one line by its letter body"
   ],
-  "tabs": [],
-  "delta": 329103,
-  "deltaText": "321 KB",
-  "deltaOf": 385,
+  "tabs": [
+    "widgets"
+  ],
+  "delta": 249694,
+  "deltaText": "244 KB",
+  "deltaOf": 386,
   "history": [
+    {
+      "code": 387,
+      "ar": [
+        "سطر التاريخ في كارت أيام الأسبوع وكارت الصلاة بقى عربي دايمًا مهما كانت لغة التطبيق، والأرقام إنجليزي",
+        "سطر التاريخ في كارت الصلاة رجع لمكانه في النسخة المرجعية: كل قطعة على خط واحد بمركز جسم حروفها"
+      ],
+      "en": [
+        "The date line in the weekdays card and the prayer card now reads Arabic whatever the app language, with Latin figures",
+        "The prayer card's date line is back to the reference version's own placement, every piece centred on one line by its letter body"
+      ]
+    },
     {
       "code": 386,
       "ar": [
