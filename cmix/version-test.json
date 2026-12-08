@@ -1,30 +1,45 @@
 {
-  "versionCode": 390,
-  "versionName": "1.390",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v390.apk",
-  "md5": "f942199c1738a9ca5fe14f76692e0693",
-  "size": 3904544,
-  "notes_ar": "الودجت بقت تفتح إعداداتها، والكارت بقى 4x2، وسطر التاريخ الجديد",
-  "notes_en": "Each widget opens its own settings, the card is 4x2, and the new date line",
+  "versionCode": 391,
+  "versionName": "1.391",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v391.apk",
+  "md5": "8eeb1816fde54083dfc97ebb029781eb",
+  "size": 3908640,
+  "notes_ar": "الكارت بقى بنفس شكل كارت الطقس العريض، وسطر التاريخ العربي ظهر في المعرض وفي صفحة التخصيص",
+  "notes_en": "The card now matches the wide weather card's shape, with the Arabic date line in the gallery and the customize page",
   "changes_ar": [
-    "الضغط على أي ودجت في الشاشة الرئيسية بيفتح إعداداته هو وبس",
-    "ودجت الطقس العريض بقى يفتح إعداداته هو، مش إعدادات كارت الطقس الصغير",
-    "كارت اليوم: بقى 4x2 والكلام اللي جوه زي ما هو بنفس الحجم",
-    "سطر التاريخ الجديد تحت الخط العربي، بنفس شكل الصورة اللي بعتها"
+    "كارت اليوم بقى بنفس شكل كارت الطقس العريض بالظبط",
+    "كارت المعرض بقى يعرض سطر التاريخ العربي الجديد",
+    "صفحة التخصيص بقت تعرض الكارت بمقاسه الحقيقي",
+    "صور المعاينة في قائمة الودجت اتجددت بالتصميم الجديد"
   ],
   "changes_en": [
-    "Tapping any widget on the home screen opens its own settings and nothing else",
-    "The wide weather widget opens its own page now, not the small weather card's",
-    "The day card is 4x2 now, with everything inside it at the same size as before",
-    "The new date line under the Arabic calligraphy, in the shape you sent"
+    "The day card is now the same shape as the wide weather card",
+    "The gallery card shows the new Arabic date line",
+    "The customize page shows the card at its real size",
+    "The widget picker pictures are redrawn in the new design"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 345561,
-  "deltaText": "337 KB",
-  "deltaOf": 388,
+  "delta": 348602,
+  "deltaText": "340 KB",
+  "deltaOf": 390,
   "history": [
+    {
+      "code": 391,
+      "ar": [
+        "كارت اليوم بقى بنفس شكل كارت الطقس العريض بالظبط",
+        "كارت المعرض بقى يعرض سطر التاريخ العربي الجديد",
+        "صفحة التخصيص بقت تعرض الكارت بمقاسه الحقيقي",
+        "صور المعاينة في قائمة الودجت اتجددت بالتصميم الجديد"
+      ],
+      "en": [
+        "The day card is now the same shape as the wide weather card",
+        "The gallery card shows the new Arabic date line",
+        "The customize page shows the card at its real size",
+        "The widget picker pictures are redrawn in the new design"
+      ]
+    },
     {
       "code": 390,
       "ar": [
