@@ -1,30 +1,57 @@
 {
-  "versionCode": 391,
-  "versionName": "1.391",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v391.apk",
-  "md5": "8eeb1816fde54083dfc97ebb029781eb",
-  "size": 3908640,
-  "notes_ar": "الكارت بقى بنفس شكل كارت الطقس العريض، وسطر التاريخ العربي ظهر في المعرض وفي صفحة التخصيص",
-  "notes_en": "The card now matches the wide weather card's shape, with the Arabic date line in the gallery and the customize page",
+  "versionCode": 392,
+  "versionName": "1.392",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v392.apk",
+  "md5": "7c76ec3867647fe71aad7b4106ac17bf",
+  "size": 3912736,
+  "notes_ar": "كارت اليوم بقى ٢:١ زي كارت الطقس، والسلايدرز بقت مستقلة",
+  "notes_en": "The day card is now 2:1 like the weather card, and each slider moves only its own element",
   "changes_ar": [
     "كارت اليوم بقى بنفس شكل كارت الطقس العريض بالظبط",
     "كارت المعرض بقى يعرض سطر التاريخ العربي الجديد",
     "صفحة التخصيص بقت تعرض الكارت بمقاسه الحقيقي",
-    "صور المعاينة في قائمة الودجت اتجددت بالتصميم الجديد"
+    "صور المعاينة في قائمة الودجت اتجددت",
+    "كل سلايدر بقى يحرك عنصره بس، والكارت بيفضل ٢:١",
+    "لو خفيت واحد من التاريخين، التاني بيفضل بمقاسه",
+    "المجموعة نزلت ٣ بكسل لتحت، ولو خفيت التاريخين الخط بيتوسط الكارت"
   ],
   "changes_en": [
     "The day card is now the same shape as the wide weather card",
     "The gallery card shows the new Arabic date line",
     "The customize page shows the card at its real size",
-    "The widget picker pictures are redrawn in the new design"
+    "The widget picker pictures are redrawn in the new design",
+    "Each size slider now moves only its own element, and the card stays 2:1",
+    "Hiding one date leaves the other at its own size",
+    "The block sits 3 px lower, and with both dates hidden the calligraphy is centred in the card"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 348602,
-  "deltaText": "340 KB",
-  "deltaOf": 390,
+  "delta": 351640,
+  "deltaText": "343 KB",
+  "deltaOf": 391,
   "history": [
+    {
+      "code": 392,
+      "ar": [
+        "كارت اليوم بقى بنفس شكل كارت الطقس العريض بالظبط",
+        "كارت المعرض بقى يعرض سطر التاريخ العربي الجديد",
+        "صفحة التخصيص بقت تعرض الكارت بمقاسه الحقيقي",
+        "صور المعاينة في قائمة الودجت اتجددت",
+        "كل سلايدر بقى يحرك عنصره بس، والكارت بيفضل ٢:١",
+        "لو خفيت واحد من التاريخين، التاني بيفضل بمقاسه",
+        "المجموعة نزلت ٣ بكسل لتحت، ولو خفيت التاريخين الخط بيتوسط الكارت"
+      ],
+      "en": [
+        "The day card is now the same shape as the wide weather card",
+        "The gallery card shows the new Arabic date line",
+        "The customize page shows the card at its real size",
+        "The widget picker pictures are redrawn in the new design",
+        "Each size slider now moves only its own element, and the card stays 2:1",
+        "Hiding one date leaves the other at its own size",
+        "The block sits 3 px lower, and with both dates hidden the calligraphy is centred in the card"
+      ]
+    },
     {
       "code": 391,
       "ar": [
