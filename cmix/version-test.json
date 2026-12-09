@@ -1,26 +1,31 @@
 {
-  "versionCode": 409,
-  "versionName": "1.409",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.409.apk",
-  "md5": "5f8f802c05e345ae4fbed89f0ecdea65",
+  "versionCode": 410,
+  "versionName": "1.410",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.410.apk",
+  "md5": "665c0f926f83014a20da84bb19e80e67",
   "size": 3916832,
-  "notes_ar": "العربي رجع يتقلب صح زي الأول، وحلقة سهم الرجوع بقت كاملة، ومسافة عنوان الخلفيات ظبطت",
-  "notes_en": "Arabic mirrors again, the back arrow's ring is whole, and the Wallpapers title spacing now matches Appearance",
+  "notes_ar": "المسافة بين عنوان صفحة الخلفيات والسطر اللي تحته بقت زي صفحة الودجتات بالظبط",
+  "notes_en": "The Wallpapers title and the line under it now sit exactly where they sit on the Widgets page",
   "changes_ar": [
-    "العربي رجع يتقلب تاني: الصفحة بتبدأ من اليمين في العربي ومن الشمال في الإنجليزي",
-    "حلقة سهم الرجوع بقت كاملة، كان باين منها حتة مقطوعة تحت في كل هيدر فيه سهم",
-    "المسافة بين عنوان صفحة الخلفيات والسطر اللي تحته بقت زي صفحة المظهر بالظبط"
+    "المسافة بين عنوان صفحة الخلفيات والسطر اللي تحته بقت زي صفحة الودجتات بالظبط"
   ],
   "changes_en": [
-    "Arabic mirrors again: the page runs from the right in Arabic and from the left in English",
-    "The ring around the back arrow is drawn whole; a sliver of it was cut flat at the bottom on every header with an arrow",
-    "The gap between the Wallpapers title and the line under it now matches the Appearance page"
+    "The Wallpapers title and the line under it now sit exactly where they sit on the Widgets page"
   ],
   "tabs": [],
-  "delta": 254137,
+  "delta": 254136,
   "deltaText": "248 KB",
-  "deltaOf": 408,
+  "deltaOf": 409,
   "history": [
+    {
+      "code": 410,
+      "ar": [
+        "المسافة بين عنوان صفحة الخلفيات والسطر اللي تحته بقت زي صفحة الودجتات بالظبط"
+      ],
+      "en": [
+        "The Wallpapers title and the line under it now sit exactly where they sit on the Widgets page"
+      ]
+    },
     {
       "code": 409,
       "ar": [
