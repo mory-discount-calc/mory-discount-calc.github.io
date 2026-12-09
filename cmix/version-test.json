@@ -1,28 +1,43 @@
 {
-  "versionCode": 405,
-  "versionName": "1.405",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.405.apk",
-  "md5": "a53c49d97d10b49bcad1e851b757681b",
+  "versionCode": 406,
+  "versionName": "1.406",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.406.apk",
+  "md5": "793f0d40441eb6e0c5ff905bbc839f28",
   "size": 3920928,
-  "notes_ar": "صفحة «المظهر» الجديدة: اختيار الثيم (ألوان أو غامق) واختيار اللون من كبسولات زجاجية • صفوف صفحة الإعدادات بقت كلها بحجم واحد زي كلمة «اللغة» • نقطة التحديث بقت لازقة في آخر كلمة «Check for updates» • كبسولات الألوان بقت بترجع تترسم صح بعد ما التطبيق يرجع من الخلفية",
-  "notes_en": "New Appearance page: pick the theme (Colors or Dark) and pick the colour from glass capsules • Every Settings row label is now one size, the same as the Language row • The update dot now sits right against the end of its label • The colour capsules now repaint correctly after the app comes back from the background",
+  "notes_ar": "صفحة المظهر: خمس ثيمات ألوان، كبسولات بتعرض تدرّج الثيم، وإطار واحد للكل، وصف App color زي 1.403",
+  "notes_en": "Appearance page: five theme colours with gradient capsules, one ring for all, and the App color row as in 1.403",
   "changes_ar": [
-    "صفحة «المظهر» الجديدة: اختيار الثيم (ألوان أو غامق) واختيار اللون من كبسولات زجاجية",
-    "صفوف صفحة الإعدادات بقت كلها بحجم واحد زي كلمة «اللغة»",
-    "نقطة التحديث بقت لازقة في آخر كلمة «Check for updates»",
-    "كبسولات الألوان بقت بترجع تترسم صح بعد ما التطبيق يرجع من الخلفية"
+    "ألوان الثيمات الخمسة في صفحة المظهر: أزرق غامق، أسود زجاجي، فاتح زجاجي، ودفء شامبانيا",
+    "كل كبسولة بقت بتعرض تدرّج ثيمها، وكل الكبسولات بإطار واحد",
+    "كبسولة اللون بقت بنفس حجم كبسولات الثيمات، وصف «App color» بكلمة واحدة زي 1.403",
+    "كلمة «Themes» رجعت بيضاء بأيقونتها الأصلية زي 1.403"
   ],
   "changes_en": [
-    "New Appearance page: pick the theme (Colors or Dark) and pick the colour from glass capsules",
-    "Every Settings row label is now one size, the same as the Language row",
-    "The update dot now sits right against the end of its label",
-    "The colour capsules now repaint correctly after the app comes back from the background"
+    "Five theme colours on the Appearance page: deep blue, black glass, light glass and a warm champagne",
+    "Every capsule now previews its own theme as a gradient, and all of them carry one ring",
+    "The colour capsule is now the same size as the theme capsules, and the App color row is one label again, as in 1.403",
+    "The Themes word is white again with its original icon, as in 1.403"
   ],
   "tabs": [],
-  "delta": 255722,
+  "delta": 255706,
   "deltaText": "250 KB",
-  "deltaOf": 404,
+  "deltaOf": 405,
   "history": [
+    {
+      "code": 406,
+      "ar": [
+        "ألوان الثيمات الخمسة في صفحة المظهر: أزرق غامق، أسود زجاجي، فاتح زجاجي، ودفء شامبانيا",
+        "كل كبسولة بقت بتعرض تدرّج ثيمها، وكل الكبسولات بإطار واحد",
+        "كبسولة اللون بقت بنفس حجم كبسولات الثيمات، وصف «App color» بكلمة واحدة زي 1.403",
+        "كلمة «Themes» رجعت بيضاء بأيقونتها الأصلية زي 1.403"
+      ],
+      "en": [
+        "Five theme colours on the Appearance page: deep blue, black glass, light glass and a warm champagne",
+        "Every capsule now previews its own theme as a gradient, and all of them carry one ring",
+        "The colour capsule is now the same size as the theme capsules, and the App color row is one label again, as in 1.403",
+        "The Themes word is white again with its original icon, as in 1.403"
+      ]
+    },
     {
       "code": 405,
       "ar": [
