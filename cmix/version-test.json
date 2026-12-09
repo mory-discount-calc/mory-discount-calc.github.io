@@ -1,34 +1,39 @@
 {
-  "versionCode": 408,
-  "versionName": "1.408",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.408.apk",
-  "md5": "cda916e0f543abc7bdb2ed9b5c286d71",
-  "size": 3920928,
-  "notes_ar": "تظبيط الهيدر واللغة: العربي بقى بنفس تخطيط الإنجليزي، وعناوين الهيدر على سن السهم في اللغتين",
-  "notes_en": "Header and language fix: Arabic uses the English layout, and the header titles sit on the arrow line in both languages",
+  "versionCode": 409,
+  "versionName": "1.409",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.409.apk",
+  "md5": "5f8f802c05e345ae4fbed89f0ecdea65",
+  "size": 3916832,
+  "notes_ar": "العربي رجع يتقلب صح زي الأول، وحلقة سهم الرجوع بقت كاملة، ومسافة عنوان الخلفيات ظبطت",
+  "notes_en": "Arabic mirrors again, the back arrow's ring is whole, and the Wallpapers title spacing now matches Appearance",
   "changes_ar": [
-    "العربي بقى بنفس تخطيط الإنجليزي بالظبط، مفيش حاجة بتتقلب",
-    "كلام الصفوف وعناوين الأقسام في الرئيسية والإعدادات بقى على الشمال في العربي زي الإنجليزي",
-    "نقطة البحث عن تحديث بقت قبل الكلمة في العربي، وبعد الكلمة في الإنجليزي",
-    "هيدر App notifications وApp permissions وApp developer وCustomize widget بقوا بنفس الارتفاع في اللغتين",
-    "عنوان الهيدر في العربي بقى متوسّط على وزن الحروف على سن السهم، والاتنين اترفعوا شوية",
-    "سهم الرجوع في صفحة المظهر نزل شوية وبقى في نص العنوان والسطر اللي تحته",
-    "عنوان صفحة المظهر بقى بنفس الحجم في العربي والإنجليزي"
+    "العربي رجع يتقلب تاني: الصفحة بتبدأ من اليمين في العربي ومن الشمال في الإنجليزي",
+    "حلقة سهم الرجوع بقت كاملة، كان باين منها حتة مقطوعة تحت في كل هيدر فيه سهم",
+    "المسافة بين عنوان صفحة الخلفيات والسطر اللي تحته بقت زي صفحة المظهر بالظبط"
   ],
   "changes_en": [
-    "Arabic now uses the English layout exactly; nothing flips sides",
-    "Row words and section titles start at the left edge in Arabic on the Home and Settings pages",
-    "The check-for-updates dot sits before the word in Arabic and after it in English",
-    "The App notifications, App permissions, App developer and Customize widget headers are one height in both languages",
-    "The Arabic header title is centred on the weight of its letters over the arrow's line, and both languages sit a touch higher",
-    "The Appearance page's back arrow sits lower, between the title and the line under it",
-    "The Appearance title is the same size in Arabic and English"
+    "Arabic mirrors again: the page runs from the right in Arabic and from the left in English",
+    "The ring around the back arrow is drawn whole; a sliver of it was cut flat at the bottom on every header with an arrow",
+    "The gap between the Wallpapers title and the line under it now matches the Appearance page"
   ],
   "tabs": [],
-  "delta": 257262,
-  "deltaText": "251 KB",
-  "deltaOf": 407,
+  "delta": 254137,
+  "deltaText": "248 KB",
+  "deltaOf": 408,
   "history": [
+    {
+      "code": 409,
+      "ar": [
+        "العربي رجع يتقلب تاني: الصفحة بتبدأ من اليمين في العربي ومن الشمال في الإنجليزي",
+        "حلقة سهم الرجوع بقت كاملة، كان باين منها حتة مقطوعة تحت في كل هيدر فيه سهم",
+        "المسافة بين عنوان صفحة الخلفيات والسطر اللي تحته بقت زي صفحة المظهر بالظبط"
+      ],
+      "en": [
+        "Arabic mirrors again: the page runs from the right in Arabic and from the left in English",
+        "The ring around the back arrow is drawn whole; a sliver of it was cut flat at the bottom on every header with an arrow",
+        "The gap between the Wallpapers title and the line under it now matches the Appearance page"
+      ]
+    },
     {
       "code": 408,
       "ar": [
