@@ -1,22 +1,31 @@
 {
-  "versionCode": 410,
-  "versionName": "1.410",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.410.apk",
-  "md5": "665c0f926f83014a20da84bb19e80e67",
+  "versionCode": 411,
+  "versionName": "1.411",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.411.apk",
+  "md5": "434b5c91f7984ec66f95c9fa2c17c2f0",
   "size": 3916832,
-  "notes_ar": "المسافة بين عنوان صفحة الخلفيات والسطر اللي تحته بقت زي صفحة الودجتات بالظبط",
-  "notes_en": "The Wallpapers title and the line under it now sit exactly where they sit on the Widgets page",
+  "notes_ar": "سطر التاريخ في ودجتات اليوم بقى بحجم ثابت: اسم الشهر القصير زي رجب مبقاش يكبّر الكلمات",
+  "notes_en": "The date line on the weekdays widgets now holds a steady size: a short month name like Rajab no longer blows the words up",
   "changes_ar": [
-    "المسافة بين عنوان صفحة الخلفيات والسطر اللي تحته بقت زي صفحة الودجتات بالظبط"
+    "سطر التاريخ في ودجتات اليوم بقى بحجم ثابت: اسم الشهر القصير زي رجب مبقاش يكبّر الكلمات"
   ],
   "changes_en": [
-    "The Wallpapers title and the line under it now sit exactly where they sit on the Widgets page"
+    "The date line on the weekdays widgets now holds a steady size: a short month name like Rajab no longer blows the words up"
   ],
   "tabs": [],
-  "delta": 254136,
+  "delta": 254159,
   "deltaText": "248 KB",
-  "deltaOf": 409,
+  "deltaOf": 410,
   "history": [
+    {
+      "code": 411,
+      "ar": [
+        "سطر التاريخ في ودجتات اليوم بقى بحجم ثابت: اسم الشهر القصير زي رجب مبقاش يكبّر الكلمات"
+      ],
+      "en": [
+        "The date line on the weekdays widgets now holds a steady size: a short month name like Rajab no longer blows the words up"
+      ]
+    },
     {
       "code": 410,
       "ar": [
