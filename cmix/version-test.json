@@ -1,28 +1,63 @@
 {
-  "versionCode": 406,
-  "versionName": "1.406",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.406.apk",
-  "md5": "793f0d40441eb6e0c5ff905bbc839f28",
+  "versionCode": 407,
+  "versionName": "1.407",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.407.apk",
+  "md5": "ac13bd08cf952bb10b4e806a25848ce8",
   "size": 3920928,
-  "notes_ar": "صفحة المظهر: خمس ثيمات ألوان، كبسولات بتعرض تدرّج الثيم، وإطار واحد للكل، وصف App color زي 1.403",
-  "notes_en": "Appearance page: five theme colours with gradient capsules, one ring for all, and the App color row as in 1.403",
+  "notes_ar": "تحديث المظهر: ثيم نبيتي، سهم رجوع، كبسولة سودا أكبر، تاب أوضح، رقم إصدار أوضح، توهج بجودة الشاشة",
+  "notes_en": "Appearance update: wine theme, back arrow, bigger black capsule, clearer selected tab, brighter version number, full-resolution glow",
   "changes_ar": [
-    "ألوان الثيمات الخمسة في صفحة المظهر: أزرق غامق، أسود زجاجي، فاتح زجاجي، ودفء شامبانيا",
-    "كل كبسولة بقت بتعرض تدرّج ثيمها، وكل الكبسولات بإطار واحد",
-    "كبسولة اللون بقت بنفس حجم كبسولات الثيمات، وصف «App color» بكلمة واحدة زي 1.403",
-    "كلمة «Themes» رجعت بيضاء بأيقونتها الأصلية زي 1.403"
+    "الثيم الخامس بقى نبيتي غامق بدل الدفء الذهبي، وبتوهجه",
+    "سهم رجوع في صفحة المظهر، بنفس سهم صفحات الإعدادات",
+    "هيدر صفحة المظهر بقى على نفس سطور صفحة App developer",
+    "في العربي، كلمة السمات وكلمة ألوان التطبيق رجعوا جنب أيقوناتهم",
+    "الكبسولة السودا بقت أكبر شوية من الأربعة، وإطارها كامل",
+    "التاب المختار بقى بيبان في الأسود الزجاجي والفاتح الزجاجي والنبيتي",
+    "رقم الإصدار بقى أوضح وبيتقرأ في كل الثيمات",
+    "عدد التحميلات بيظهر آخر رقم معروف على طول بدل الشرطة",
+    "خلفية التوهج بقت بجودة الشاشة الكاملة، والتقطيع اختفى"
   ],
   "changes_en": [
-    "Five theme colours on the Appearance page: deep blue, black glass, light glass and a warm champagne",
-    "Every capsule now previews its own theme as a gradient, and all of them carry one ring",
-    "The colour capsule is now the same size as the theme capsules, and the App color row is one label again, as in 1.403",
-    "The Themes word is white again with its original icon, as in 1.403"
+    "The fifth theme is a deep wine now instead of the warm gold, with its own glow",
+    "A back arrow on the Appearance page, the same one the Settings pages use",
+    "The Appearance header now sits on the App developer page's own lines",
+    "In Arabic the Themes and App color words stand beside their icons again",
+    "The black capsule is a step bigger than the other four, with its ring complete",
+    "The selected tab is visible again in the black glass, the light glass and the wine theme",
+    "The version number is brighter and readable in every theme",
+    "The download count shows the last known number at once instead of a dash",
+    "The background glow is drawn at full screen resolution, so the banding is gone"
   ],
   "tabs": [],
-  "delta": 255706,
+  "delta": 256473,
   "deltaText": "250 KB",
-  "deltaOf": 405,
+  "deltaOf": 406,
   "history": [
+    {
+      "code": 407,
+      "ar": [
+        "الثيم الخامس بقى نبيتي غامق بدل الدفء الذهبي، وبتوهجه",
+        "سهم رجوع في صفحة المظهر، بنفس سهم صفحات الإعدادات",
+        "هيدر صفحة المظهر بقى على نفس سطور صفحة App developer",
+        "في العربي، كلمة السمات وكلمة ألوان التطبيق رجعوا جنب أيقوناتهم",
+        "الكبسولة السودا بقت أكبر شوية من الأربعة، وإطارها كامل",
+        "التاب المختار بقى بيبان في الأسود الزجاجي والفاتح الزجاجي والنبيتي",
+        "رقم الإصدار بقى أوضح وبيتقرأ في كل الثيمات",
+        "عدد التحميلات بيظهر آخر رقم معروف على طول بدل الشرطة",
+        "خلفية التوهج بقت بجودة الشاشة الكاملة، والتقطيع اختفى"
+      ],
+      "en": [
+        "The fifth theme is a deep wine now instead of the warm gold, with its own glow",
+        "A back arrow on the Appearance page, the same one the Settings pages use",
+        "The Appearance header now sits on the App developer page's own lines",
+        "In Arabic the Themes and App color words stand beside their icons again",
+        "The black capsule is a step bigger than the other four, with its ring complete",
+        "The selected tab is visible again in the black glass, the light glass and the wine theme",
+        "The version number is brighter and readable in every theme",
+        "The download count shows the last known number at once instead of a dash",
+        "The background glow is drawn at full screen resolution, so the banding is gone"
+      ]
+    },
     {
       "code": 406,
       "ar": [
