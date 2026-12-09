@@ -1,22 +1,35 @@
 {
-  "versionCode": 411,
-  "versionName": "1.411",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.411.apk",
-  "md5": "434b5c91f7984ec66f95c9fa2c17c2f0",
+  "versionCode": 412,
+  "versionName": "1.412",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.412.apk",
+  "md5": "d642f108bae20d3dd3d0d0291abb561b",
   "size": 3916832,
-  "notes_ar": "سطر التاريخ في ودجتات اليوم بقى بحجم ثابت: اسم الشهر القصير زي رجب مبقاش يكبّر الكلمات",
-  "notes_en": "The date line on the weekdays widgets now holds a steady size: a short month name like Rajab no longer blows the words up",
+  "notes_ar": "سطر التاريخ: الكلمات بمقاس ثابت 1.15 من الأرقام، والكلمتين على خط واحد",
+  "notes_en": "Date line: a fixed 1.15 word ratio, and both words on one line",
   "changes_ar": [
-    "سطر التاريخ في ودجتات اليوم بقى بحجم ثابت: اسم الشهر القصير زي رجب مبقاش يكبّر الكلمات"
+    "سطر التاريخ: الكلمات بقت بمقاس ثابت 1.15 من الأرقام، فمفيش شهر بيكبر والتاني بيصغر",
+    "الكلمتين في سطر التاريخ بقوا على خط واحد"
   ],
   "changes_en": [
-    "The date line on the weekdays widgets now holds a steady size: a short month name like Rajab no longer blows the words up"
+    "Date line: the words are now a fixed 1.15 of the digits, so no month grows while another shrinks",
+    "Both words in the date line now sit on one line"
   ],
   "tabs": [],
-  "delta": 254159,
+  "delta": 254087,
   "deltaText": "248 KB",
-  "deltaOf": 410,
+  "deltaOf": 411,
   "history": [
+    {
+      "code": 412,
+      "ar": [
+        "سطر التاريخ: الكلمات بقت بمقاس ثابت 1.15 من الأرقام، فمفيش شهر بيكبر والتاني بيصغر",
+        "الكلمتين في سطر التاريخ بقوا على خط واحد"
+      ],
+      "en": [
+        "Date line: the words are now a fixed 1.15 of the digits, so no month grows while another shrinks",
+        "Both words in the date line now sit on one line"
+      ]
+    },
     {
       "code": 411,
       "ar": [
