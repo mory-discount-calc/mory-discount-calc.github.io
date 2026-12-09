@@ -1,24 +1,35 @@
 {
-  "versionCode": 412,
-  "versionName": "1.412",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.412.apk",
-  "md5": "d642f108bae20d3dd3d0d0291abb561b",
+  "versionCode": 413,
+  "versionName": "1.413",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.413.apk",
+  "md5": "7e4b46432e3e10a3bf63acf9af4abb60",
   "size": 3916832,
-  "notes_ar": "سطر التاريخ: الكلمات بمقاس ثابت 1.15 من الأرقام، والكلمتين على خط واحد",
-  "notes_en": "Date line: a fixed 1.15 word ratio, and both words on one line",
+  "notes_ar": "ارتفاع كارت ويدجت اليوم مع المواقيت زاد 10%، العرض زي ما هو، وكل حاجة جوه الكارت زي ما هي",
+  "notes_en": "Weekdays with prayer times: card 10% taller, same width, everything inside untouched",
   "changes_ar": [
-    "سطر التاريخ: الكلمات بقت بمقاس ثابت 1.15 من الأرقام، فمفيش شهر بيكبر والتاني بيصغر",
-    "الكلمتين في سطر التاريخ بقوا على خط واحد"
+    "ويدجت اليوم مع مواقيت الصلاة: ارتفاع الكارت زاد 10% وعرضه زي ما هو، فبقى فيه مساحة فوق سطر التاريخ وتحت سطر المواقيت",
+    "مقاسات الخط والأرقام والكلمات ومواضعها كلها زي ما هي بالظبط"
   ],
   "changes_en": [
-    "Date line: the words are now a fixed 1.15 of the digits, so no month grows while another shrinks",
-    "Both words in the date line now sit on one line"
+    "Weekdays with prayer times: the card is 10% taller, same width, so there is air above the date line and below the prayer row",
+    "Every font, digit, word and position inside the card is exactly as it was"
   ],
   "tabs": [],
-  "delta": 254087,
+  "delta": 254053,
   "deltaText": "248 KB",
-  "deltaOf": 411,
+  "deltaOf": 412,
   "history": [
+    {
+      "code": 413,
+      "ar": [
+        "ويدجت اليوم مع مواقيت الصلاة: ارتفاع الكارت زاد 10% وعرضه زي ما هو، فبقى فيه مساحة فوق سطر التاريخ وتحت سطر المواقيت",
+        "مقاسات الخط والأرقام والكلمات ومواضعها كلها زي ما هي بالظبط"
+      ],
+      "en": [
+        "Weekdays with prayer times: the card is 10% taller, same width, so there is air above the date line and below the prayer row",
+        "Every font, digit, word and position inside the card is exactly as it was"
+      ]
+    },
     {
       "code": 412,
       "ar": [
