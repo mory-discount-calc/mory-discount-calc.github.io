@@ -1,30 +1,43 @@
 {
-  "versionCode": 404,
-  "versionName": "1.404",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.404.apk",
-  "md5": "2e65ae8e0fb6ee817fcb605c905ae1ba",
+  "versionCode": 405,
+  "versionName": "1.405",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.405.apk",
+  "md5": "a53c49d97d10b49bcad1e851b757681b",
   "size": 3920928,
-  "notes_ar": "صفحة المظهر الجديدة وخمس سمات، وشريط التنقل يتبع السمة",
-  "notes_en": "New Appearance page with five themes; the bottom bar follows the chosen theme",
+  "notes_ar": "صفحة «المظهر» الجديدة: اختيار الثيم (ألوان أو غامق) واختيار اللون من كبسولات زجاجية • صفوف صفحة الإعدادات بقت كلها بحجم واحد زي كلمة «اللغة» • نقطة التحديث بقت لازقة في آخر كلمة «Check for updates» • كبسولات الألوان بقت بترجع تترسم صح بعد ما التطبيق يرجع من الخلفية",
+  "notes_en": "New Appearance page: pick the theme (Colors or Dark) and pick the colour from glass capsules • Every Settings row label is now one size, the same as the Language row • The update dot now sits right against the end of its label • The colour capsules now repaint correctly after the app comes back from the background",
   "changes_ar": [
-    "صفحة المظهر الجديدة: خمس سمات بألوانها",
-    "شريط التنقل السفلي يتبع السمة المختارة",
-    "إزالة الفواصل من صفحة الإعدادات",
-    "اسم زرار السمة أصبح Colors"
+    "صفحة «المظهر» الجديدة: اختيار الثيم (ألوان أو غامق) واختيار اللون من كبسولات زجاجية",
+    "صفوف صفحة الإعدادات بقت كلها بحجم واحد زي كلمة «اللغة»",
+    "نقطة التحديث بقت لازقة في آخر كلمة «Check for updates»",
+    "كبسولات الألوان بقت بترجع تترسم صح بعد ما التطبيق يرجع من الخلفية"
   ],
   "changes_en": [
-    "New Appearance page with five themes",
-    "The bottom bar follows the chosen theme",
-    "Dividers removed from the Settings page",
-    "The theme switch now reads Colors"
+    "New Appearance page: pick the theme (Colors or Dark) and pick the colour from glass capsules",
+    "Every Settings row label is now one size, the same as the Language row",
+    "The update dot now sits right against the end of its label",
+    "The colour capsules now repaint correctly after the app comes back from the background"
   ],
-  "tabs": [
-    "settings"
-  ],
-  "delta": 255200,
-  "deltaText": "249 KB",
-  "deltaOf": 403,
+  "tabs": [],
+  "delta": 255722,
+  "deltaText": "250 KB",
+  "deltaOf": 404,
   "history": [
+    {
+      "code": 405,
+      "ar": [
+        "صفحة «المظهر» الجديدة: اختيار الثيم (ألوان أو غامق) واختيار اللون من كبسولات زجاجية",
+        "صفوف صفحة الإعدادات بقت كلها بحجم واحد زي كلمة «اللغة»",
+        "نقطة التحديث بقت لازقة في آخر كلمة «Check for updates»",
+        "كبسولات الألوان بقت بترجع تترسم صح بعد ما التطبيق يرجع من الخلفية"
+      ],
+      "en": [
+        "New Appearance page: pick the theme (Colors or Dark) and pick the colour from glass capsules",
+        "Every Settings row label is now one size, the same as the Language row",
+        "The update dot now sits right against the end of its label",
+        "The colour capsules now repaint correctly after the app comes back from the background"
+      ]
+    },
     {
       "code": 404,
       "ar": [
