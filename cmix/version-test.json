@@ -1,38 +1,55 @@
 {
-  "versionCode": 407,
-  "versionName": "1.407",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.407.apk",
-  "md5": "ac13bd08cf952bb10b4e806a25848ce8",
+  "versionCode": 408,
+  "versionName": "1.408",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.408.apk",
+  "md5": "cda916e0f543abc7bdb2ed9b5c286d71",
   "size": 3920928,
-  "notes_ar": "تحديث المظهر: ثيم نبيتي، سهم رجوع، كبسولة سودا أكبر، تاب أوضح، رقم إصدار أوضح، توهج بجودة الشاشة",
-  "notes_en": "Appearance update: wine theme, back arrow, bigger black capsule, clearer selected tab, brighter version number, full-resolution glow",
+  "notes_ar": "تظبيط الهيدر واللغة: العربي بقى بنفس تخطيط الإنجليزي، وعناوين الهيدر على سن السهم في اللغتين",
+  "notes_en": "Header and language fix: Arabic uses the English layout, and the header titles sit on the arrow line in both languages",
   "changes_ar": [
-    "الثيم الخامس بقى نبيتي غامق بدل الدفء الذهبي، وبتوهجه",
-    "سهم رجوع في صفحة المظهر، بنفس سهم صفحات الإعدادات",
-    "هيدر صفحة المظهر بقى على نفس سطور صفحة App developer",
-    "في العربي، كلمة السمات وكلمة ألوان التطبيق رجعوا جنب أيقوناتهم",
-    "الكبسولة السودا بقت أكبر شوية من الأربعة، وإطارها كامل",
-    "التاب المختار بقى بيبان في الأسود الزجاجي والفاتح الزجاجي والنبيتي",
-    "رقم الإصدار بقى أوضح وبيتقرأ في كل الثيمات",
-    "عدد التحميلات بيظهر آخر رقم معروف على طول بدل الشرطة",
-    "خلفية التوهج بقت بجودة الشاشة الكاملة، والتقطيع اختفى"
+    "العربي بقى بنفس تخطيط الإنجليزي بالظبط، مفيش حاجة بتتقلب",
+    "كلام الصفوف وعناوين الأقسام في الرئيسية والإعدادات بقى على الشمال في العربي زي الإنجليزي",
+    "نقطة البحث عن تحديث بقت قبل الكلمة في العربي، وبعد الكلمة في الإنجليزي",
+    "هيدر App notifications وApp permissions وApp developer وCustomize widget بقوا بنفس الارتفاع في اللغتين",
+    "عنوان الهيدر في العربي بقى متوسّط على وزن الحروف على سن السهم، والاتنين اترفعوا شوية",
+    "سهم الرجوع في صفحة المظهر نزل شوية وبقى في نص العنوان والسطر اللي تحته",
+    "عنوان صفحة المظهر بقى بنفس الحجم في العربي والإنجليزي"
   ],
   "changes_en": [
-    "The fifth theme is a deep wine now instead of the warm gold, with its own glow",
-    "A back arrow on the Appearance page, the same one the Settings pages use",
-    "The Appearance header now sits on the App developer page's own lines",
-    "In Arabic the Themes and App color words stand beside their icons again",
-    "The black capsule is a step bigger than the other four, with its ring complete",
-    "The selected tab is visible again in the black glass, the light glass and the wine theme",
-    "The version number is brighter and readable in every theme",
-    "The download count shows the last known number at once instead of a dash",
-    "The background glow is drawn at full screen resolution, so the banding is gone"
+    "Arabic now uses the English layout exactly; nothing flips sides",
+    "Row words and section titles start at the left edge in Arabic on the Home and Settings pages",
+    "The check-for-updates dot sits before the word in Arabic and after it in English",
+    "The App notifications, App permissions, App developer and Customize widget headers are one height in both languages",
+    "The Arabic header title is centred on the weight of its letters over the arrow's line, and both languages sit a touch higher",
+    "The Appearance page's back arrow sits lower, between the title and the line under it",
+    "The Appearance title is the same size in Arabic and English"
   ],
   "tabs": [],
-  "delta": 256473,
-  "deltaText": "250 KB",
-  "deltaOf": 406,
+  "delta": 257262,
+  "deltaText": "251 KB",
+  "deltaOf": 407,
   "history": [
+    {
+      "code": 408,
+      "ar": [
+        "العربي بقى بنفس تخطيط الإنجليزي بالظبط، مفيش حاجة بتتقلب",
+        "كلام الصفوف وعناوين الأقسام في الرئيسية والإعدادات بقى على الشمال في العربي زي الإنجليزي",
+        "نقطة البحث عن تحديث بقت قبل الكلمة في العربي، وبعد الكلمة في الإنجليزي",
+        "هيدر App notifications وApp permissions وApp developer وCustomize widget بقوا بنفس الارتفاع في اللغتين",
+        "عنوان الهيدر في العربي بقى متوسّط على وزن الحروف على سن السهم، والاتنين اترفعوا شوية",
+        "سهم الرجوع في صفحة المظهر نزل شوية وبقى في نص العنوان والسطر اللي تحته",
+        "عنوان صفحة المظهر بقى بنفس الحجم في العربي والإنجليزي"
+      ],
+      "en": [
+        "Arabic now uses the English layout exactly; nothing flips sides",
+        "Row words and section titles start at the left edge in Arabic on the Home and Settings pages",
+        "The check-for-updates dot sits before the word in Arabic and after it in English",
+        "The App notifications, App permissions, App developer and Customize widget headers are one height in both languages",
+        "The Arabic header title is centred on the weight of its letters over the arrow's line, and both languages sit a touch higher",
+        "The Appearance page's back arrow sits lower, between the title and the line under it",
+        "The Appearance title is the same size in Arabic and English"
+      ]
+    },
     {
       "code": 407,
       "ar": [
