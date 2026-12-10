@@ -1,24 +1,35 @@
 {
-  "versionCode": 421,
-  "versionName": "1.421",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.421.apk",
-  "md5": "962849d0bd4653fb82b8a1f3a25c4d33",
+  "versionCode": 422,
+  "versionName": "1.422",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.422.apk",
+  "md5": "f9a07592ebd3a835a3471261ab43b92c",
   "size": 3920928,
-  "notes_ar": "صفحة تخصيص مواقيت الصلاة: المسافة بين الكارت وشريط الحجم بقت زي صفحة أيام الأسبوع، والكارت زي ما هو",
-  "notes_en": "The prayer-week Customize page: the space between the card and the Size capsule now matches the weekday page; the card itself is unchanged",
+  "notes_ar": "صفحة تخصيص ويدجت الوسائط العريض: الشريط بقى بعرض الكابسولة ومتوسط بين العنوان وشريط الحجم، والشريط نفسه زي ما هو",
+  "notes_en": "Wide media widget page: the pill now runs to the capsule width and sits centred between the title and the Size capsule; the pill itself is unchanged",
   "changes_ar": [
-    "صفحة تخصيص ويدجت مواقيت الصلاة: المسافة بين الكارت وشريط الحجم اللي تحته بقت زي صفحة أيام الأسبوع بالظبط",
-    "الكارت ومقاسه وشكله وكل اللي جواه زي ما هم، والباقي من الصفحة نزل مع الشريط"
+    "صفحة تخصيص ويدجت الوسائط العريض (4x1): الشريط بقى بعرض الكابسولة زي باقي الصفحات، والمسافة فوقه وتحته بقت زي صفحة أيام الأسبوع",
+    "الشريط محافظ على شكله وكل اللي جواه زي ما هو، ومفيش صفحة تانية اتلمست"
   ],
   "changes_en": [
-    "The prayer-week Customize page: the space between the card and the Size capsule below it now matches the weekday page exactly",
-    "The card, its size, its shape and everything inside it are as they were, and the rest of the page follows the capsule up"
+    "The wide media widget page (4x1): the pill now runs to the capsule width like the other pages, and the space above and below it matches the weekday page",
+    "The pill keeps its own shape and everything inside it is as it was, and no other page was touched"
   ],
   "tabs": [],
-  "delta": 254973,
+  "delta": 255038,
   "deltaText": "249 KB",
-  "deltaOf": 420,
+  "deltaOf": 421,
   "history": [
+    {
+      "code": 422,
+      "ar": [
+        "صفحة تخصيص ويدجت الوسائط العريض (4x1): الشريط بقى بعرض الكابسولة زي باقي الصفحات، والمسافة فوقه وتحته بقت زي صفحة أيام الأسبوع",
+        "الشريط محافظ على شكله وكل اللي جواه زي ما هو، ومفيش صفحة تانية اتلمست"
+      ],
+      "en": [
+        "The wide media widget page (4x1): the pill now runs to the capsule width like the other pages, and the space above and below it matches the weekday page",
+        "The pill keeps its own shape and everything inside it is as it was, and no other page was touched"
+      ]
+    },
     {
       "code": 421,
       "ar": [
