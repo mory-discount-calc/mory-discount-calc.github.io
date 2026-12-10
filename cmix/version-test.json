@@ -1,28 +1,43 @@
 {
-  "versionCode": 416,
-  "versionName": "1.416",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.416.apk",
-  "md5": "a58337d257c16c9fa6ff927dca05b467",
+  "versionCode": 417,
+  "versionName": "1.417",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.417.apk",
+  "md5": "40e64dc2df2281b12095070412c1117b",
   "size": 3916832,
-  "notes_ar": "كارت المعاينة بقى بعرض شريط الحجم، والويدجت بيفتح من الشريط ويقفل من الهيدر بس، ومقاسات الخط الافتراضية اتظبطت",
-  "notes_en": "Preview card at the capsule width, capsules open from the pill and close from the header only, new default sizes",
+  "notes_ar": "إصلاح فوري: الأشرطة بقت تفتح وتقفل تاني زي الأول، وباقي تعديلات 1.416 زي ما هي",
+  "notes_en": "Hotfix: capsules open and close as before again, everything else from 1.416 stays",
   "changes_ar": [
+    "إصلاح: الأشرطة بقت تفتح وتقفل تاني زي الأول - التعديل اللي كان بيخلي الهيدر بس هو اللي يفتح اتشال",
     "صفحة تخصيص ويدجت أيام الأسبوع مع مواقيت الصلاة: كارت المعاينة بقى بعرض شريط الحجم بالظبط، ومحافظ على شكله فبقى أطول شوية",
-    "الويدجت بيفتح من أي حتة في الشريط، ومبيقفلش غير من الهيدر بتاعه - الضغط جوه الجسم مبيقفلوش خلاص",
     "مقاسات الخط الافتراضية للويدجت ده: خط اليوم 110، الساعة 110، التواريخ 100، المواقيت 110، وحجم الويدجت Large",
     "كارت المعرض وصور المشاركة زي ما هم بالظبط، وكل الويدجتات التانية ما اتلمستش"
   ],
   "changes_en": [
+    "Fix: capsules open and close as they did again - the change that made only the header toggle is removed",
     "Customize page of Weekdays with prayer times: the preview card is now exactly the width of the size capsule and keeps its shape, so it grew a little taller",
-    "A capsule opens from anywhere on the pill and closes only from its header - a tap in the open body no longer closes it",
     "This widget's default sizes: day font 110, clock 110, dates 100, prayer times 110, widget size Large",
     "The gallery card and share pictures are exactly as they were, and no other widget was touched"
   ],
   "tabs": [],
-  "delta": 254619,
-  "deltaText": "249 KB",
-  "deltaOf": 415,
+  "delta": 254363,
+  "deltaText": "248 KB",
+  "deltaOf": 416,
   "history": [
+    {
+      "code": 417,
+      "ar": [
+        "إصلاح: الأشرطة بقت تفتح وتقفل تاني زي الأول - التعديل اللي كان بيخلي الهيدر بس هو اللي يفتح اتشال",
+        "صفحة تخصيص ويدجت أيام الأسبوع مع مواقيت الصلاة: كارت المعاينة بقى بعرض شريط الحجم بالظبط، ومحافظ على شكله فبقى أطول شوية",
+        "مقاسات الخط الافتراضية للويدجت ده: خط اليوم 110، الساعة 110، التواريخ 100، المواقيت 110، وحجم الويدجت Large",
+        "كارت المعرض وصور المشاركة زي ما هم بالظبط، وكل الويدجتات التانية ما اتلمستش"
+      ],
+      "en": [
+        "Fix: capsules open and close as they did again - the change that made only the header toggle is removed",
+        "Customize page of Weekdays with prayer times: the preview card is now exactly the width of the size capsule and keeps its shape, so it grew a little taller",
+        "This widget's default sizes: day font 110, clock 110, dates 100, prayer times 110, widget size Large",
+        "The gallery card and share pictures are exactly as they were, and no other widget was touched"
+      ]
+    },
     {
       "code": 416,
       "ar": [
