@@ -1,22 +1,34 @@
 {
-  "versionCode": 427,
-  "versionName": "1.427",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.427.apk",
-  "md5": "42eb329788f1751df40d5d88a9836588",
+  "versionCode": 428,
+  "versionName": "1.428",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.428.apk",
+  "md5": "ac4d29d1c3d3fa46e729efae543e4c91",
   "size": 3974400,
-  "notes_ar": "أيقونة التطبيق أكبر",
-  "notes_en": "The app icon, bigger",
+  "notes_ar": "لون جديد لإطار الزجاج: بقى تقدر تغيّر لون الإطار من إعدادات تأثير الزجاج في كل ويدجت",
+  "notes_en": "New: pick the colour of the glass frame, per widget, under Glass effect",
   "changes_ar": [
-    "أيقونة التطبيق بقت أكبر، بنفس التصميم وبأعلى جودة"
+    "لون جديد لإطار الزجاج: بقى تقدر تغيّر لون الإطار من إعدادات تأثير الزجاج في كل ويدجت"
   ],
   "changes_en": [
-    "The app icon is bigger now, same design, same full quality"
+    "New: pick the colour of the glass frame, per widget, under Glass effect"
   ],
-  "tabs": [],
-  "delta": 88598,
-  "deltaText": "87 KB",
-  "deltaOf": 426,
+  "tabs": [
+    "widgets",
+    "settings"
+  ],
+  "delta": 256282,
+  "deltaText": "250 KB",
+  "deltaOf": 427,
   "history": [
+    {
+      "code": 428,
+      "ar": [
+        "لون جديد لإطار الزجاج: بقى تقدر تغيّر لون الإطار من إعدادات تأثير الزجاج في كل ويدجت"
+      ],
+      "en": [
+        "New: pick the colour of the glass frame, per widget, under Glass effect"
+      ]
+    },
     {
       "code": 427,
       "ar": [
