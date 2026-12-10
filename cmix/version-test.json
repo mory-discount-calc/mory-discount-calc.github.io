@@ -1,24 +1,35 @@
 {
-  "versionCode": 424,
-  "versionName": "1.424",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.424.apk",
-  "md5": "d260887f86c210ead46a14a9095d8d4d",
+  "versionCode": 425,
+  "versionName": "1.425",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.425.apk",
+  "md5": "f127c668e0cb3f9c40d3a141adfdd301",
   "size": 3920928,
-  "notes_ar": "سماكة الإطار بنص الخطوة، وخط فصل أقصر في الإعدادات",
-  "notes_en": "Frame thickness in half steps, and a shorter divider in Settings",
+  "notes_ar": "سماكة الإطار لحد 3، وخط فصل أقصر في الإعدادات",
+  "notes_en": "Frame thickness up to 3, and a shorter divider in Settings",
   "changes_ar": [
-    "سماكة الإطار بقت بنص الخطوة: 0.5، 1، 1.5، 2 لحد 20، والقيمة المحفوظة عندك زي ما هي بالظبط",
-    "خط الفصل بين «البحث عن تحديث» و«قناة الاختبار» في الإعدادات بقى أقصر شوية من الناحيتين، وكل حاجة تانية زي ما هي"
+    "سماكة الإطار بقت من 0.5 لـ 3 بنص الخطوة، وأي قيمة محفوظة أكبر من 3 بترجع 3",
+    "خط الفصل في الإعدادات بقى أقصر، حوالي نص عرض الكارت، وكل حاجة تانية زي ما هي"
   ],
   "changes_en": [
-    "Frame thickness now steps in halves: 0.5, 1, 1.5, 2 up to 20, and the value you already saved stays exactly as it is",
-    "In Settings the line between Check for updates and the Test channel row is a little shorter at both ends; everything else is as it was"
+    "Frame thickness now runs from 0.5 to 3 in half steps, and anything saved above 3 comes back as 3",
+    "The divider in Settings is shorter, about half the card's width; everything else is as it was"
   ],
   "tabs": [],
-  "delta": 255241,
+  "delta": 255255,
   "deltaText": "249 KB",
-  "deltaOf": 423,
+  "deltaOf": 424,
   "history": [
+    {
+      "code": 425,
+      "ar": [
+        "سماكة الإطار بقت من 0.5 لـ 3 بنص الخطوة، وأي قيمة محفوظة أكبر من 3 بترجع 3",
+        "خط الفصل في الإعدادات بقى أقصر، حوالي نص عرض الكارت، وكل حاجة تانية زي ما هي"
+      ],
+      "en": [
+        "Frame thickness now runs from 0.5 to 3 in half steps, and anything saved above 3 comes back as 3",
+        "The divider in Settings is shorter, about half the card's width; everything else is as it was"
+      ]
+    },
     {
       "code": 424,
       "ar": [
