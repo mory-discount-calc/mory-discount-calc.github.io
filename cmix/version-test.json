@@ -1,24 +1,31 @@
 {
-  "versionCode": 425,
-  "versionName": "1.425",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.425.apk",
-  "md5": "f127c668e0cb3f9c40d3a141adfdd301",
-  "size": 3920928,
-  "notes_ar": "سماكة الإطار لحد 3، وخط فصل أقصر في الإعدادات",
-  "notes_en": "Frame thickness up to 3, and a shorter divider in Settings",
+  "versionCode": 426,
+  "versionName": "1.426",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.426.apk",
+  "md5": "93e2b6db5a3c7023c7bf4865849d7592",
+  "size": 3970304,
+  "notes_ar": "أيقونة التطبيق الجديدة",
+  "notes_en": "The new app icon",
   "changes_ar": [
-    "سماكة الإطار بقت من 0.5 لـ 3 بنص الخطوة، وأي قيمة محفوظة أكبر من 3 بترجع 3",
-    "خط الفصل في الإعدادات بقى أقصر، حوالي نص عرض الكارت، وكل حاجة تانية زي ما هي"
+    "أيقونة التطبيق بقت التصميم الجديد اللي اخترته، بأعلى جودة ومن غير أي بكسلة"
   ],
   "changes_en": [
-    "Frame thickness now runs from 0.5 to 3 in half steps, and anything saved above 3 comes back as 3",
-    "The divider in Settings is shorter, about half the card's width; everything else is as it was"
+    "The app icon is the new design you picked, at full quality with no pixelation"
   ],
   "tabs": [],
-  "delta": 255255,
-  "deltaText": "249 KB",
-  "deltaOf": 424,
+  "delta": 385149,
+  "deltaText": "376 KB",
+  "deltaOf": 425,
   "history": [
+    {
+      "code": 426,
+      "ar": [
+        "أيقونة التطبيق بقت التصميم الجديد اللي اخترته، بأعلى جودة ومن غير أي بكسلة"
+      ],
+      "en": [
+        "The app icon is the new design you picked, at full quality with no pixelation"
+      ]
+    },
     {
       "code": 425,
       "ar": [
