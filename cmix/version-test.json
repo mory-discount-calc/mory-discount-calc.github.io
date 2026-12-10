@@ -1,24 +1,35 @@
 {
-  "versionCode": 422,
-  "versionName": "1.422",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.422.apk",
-  "md5": "f9a07592ebd3a835a3471261ab43b92c",
+  "versionCode": 423,
+  "versionName": "1.423",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.423.apk",
+  "md5": "6bce4924b03b6ff89a84f4618a61e45b",
   "size": 3920928,
-  "notes_ar": "صفحة تخصيص ويدجت الوسائط العريض: الشريط بقى بعرض الكابسولة ومتوسط بين العنوان وشريط الحجم، والشريط نفسه زي ما هو",
-  "notes_en": "Wide media widget page: the pill now runs to the capsule width and sits centred between the title and the Size capsule; the pill itself is unchanged",
+  "notes_ar": "إصلاح: سلايدر حجم الويدجت رجع يشتغل على صفحات الويدجت",
+  "notes_en": "Fix: the Widget size slider works again on the widget pages",
   "changes_ar": [
-    "صفحة تخصيص ويدجت الوسائط العريض (4x1): الشريط بقى بعرض الكابسولة زي باقي الصفحات، والمسافة فوقه وتحته بقت زي صفحة أيام الأسبوع",
-    "الشريط محافظ على شكله وكل اللي جواه زي ما هو، ومفيش صفحة تانية اتلمست"
+    "إصلاح: سلايدر حجم الويدجت رجع يشتغل على صفحات الويدجت (اليوم، الساعة العريضة، الطويل، الزجاجي، التقويم، الطقس) وويدجت الوسائط العريض",
+    "عرض الكارت اللي اتوافق عليه زي ما هو بالظبط، ومفيش أي حاجة تانية اتغيرت"
   ],
   "changes_en": [
-    "The wide media widget page (4x1): the pill now runs to the capsule width like the other pages, and the space above and below it matches the weekday page",
-    "The pill keeps its own shape and everything inside it is as it was, and no other page was touched"
+    "Fix: the Widget size slider works again on the widget pages (day, wide clock, tall, glass, calendar, weather) and the wide media widget",
+    "The card width you approved is exactly as it was, and nothing else was touched"
   ],
   "tabs": [],
-  "delta": 255038,
+  "delta": 255046,
   "deltaText": "249 KB",
-  "deltaOf": 421,
+  "deltaOf": 422,
   "history": [
+    {
+      "code": 423,
+      "ar": [
+        "إصلاح: سلايدر حجم الويدجت رجع يشتغل على صفحات الويدجت (اليوم، الساعة العريضة، الطويل، الزجاجي، التقويم، الطقس) وويدجت الوسائط العريض",
+        "عرض الكارت اللي اتوافق عليه زي ما هو بالظبط، ومفيش أي حاجة تانية اتغيرت"
+      ],
+      "en": [
+        "Fix: the Widget size slider works again on the widget pages (day, wide clock, tall, glass, calendar, weather) and the wide media widget",
+        "The card width you approved is exactly as it was, and nothing else was touched"
+      ]
+    },
     {
       "code": 422,
       "ar": [
