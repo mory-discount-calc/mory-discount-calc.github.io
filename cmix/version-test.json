@@ -1,24 +1,35 @@
 {
-  "versionCode": 419,
-  "versionName": "1.419",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.419.apk",
-  "md5": "38b948ab7bfc50441a89d7e00c5b74aa",
-  "size": 3916832,
-  "notes_ar": "كارت المعاينة في ست صفحات بقى بعرض الكابسولة زي صفحة مواقيت الصلاة، ومفيش أي حاجة جوه الكارت اتغيرت",
-  "notes_en": "The preview card on six pages now runs to the capsule width, like the prayer-week page; nothing inside any card changed",
+  "versionCode": 420,
+  "versionName": "1.420",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.420.apk",
+  "md5": "924407b66873611ef0a2981ed1f91fcd",
+  "size": 3920928,
+  "notes_ar": "صفحة تخصيص مواقيت الصلاة: كارت المعاينة اترفع 15.2 نقطة لفوق فالمسافة اللي فوقه بقت زي صفحة أيام الأسبوع، ومفيش أي حاجة تانية اتغيرت",
+  "notes_en": "The prayer-week Customize page: the preview card sits 15.2 dp higher so the space above it matches the weekday page; nothing else changed",
   "changes_ar": [
-    "كارت المعاينة في ست صفحات (اليوم، كلوك وايد، تال، جلاس، كالندر 2، ويذر 4) بقى بعرض الكابسولة اللي تحته بالظبط، زي صفحة مواقيت الصلاة",
-    "مفيش أي حاجة جوه الكارت اتغيرت: نفس الخطوط ونفس المقاسات ونفس التنسيق، بس أكبر"
+    "صفحة تخصيص ويدجت مواقيت الصلاة: كارت المعاينة اترفع 15.2 نقطة لفوق، فالمسافة اللي فوقه بقت زي صفحة أيام الأسبوع بالظبط",
+    "مفيش أي حاجة تانية اتغيرت: الكارت ومقاسه وشكله وكل اللي جواه زي ما هم، ولا أي صفحة تانية اتلمست"
   ],
   "changes_en": [
-    "The preview card on six widget pages (weekday, clock wide, tall, glass, calendar 2, weather 4) now runs edge to edge with the Size capsule below it, the same as the prayer-week page",
-    "Nothing inside any card changed: same fonts, same sizes, same layout, only bigger"
+    "The prayer-week Customize page: the preview card sits 15.2 dp higher, so the space above it matches the weekday page exactly",
+    "Nothing else changed: the card, its size, its shape and everything inside it are as they were, and no other page was touched"
   ],
   "tabs": [],
-  "delta": 254863,
+  "delta": 254958,
   "deltaText": "249 KB",
-  "deltaOf": 418,
+  "deltaOf": 419,
   "history": [
+    {
+      "code": 420,
+      "ar": [
+        "صفحة تخصيص ويدجت مواقيت الصلاة: كارت المعاينة اترفع 15.2 نقطة لفوق، فالمسافة اللي فوقه بقت زي صفحة أيام الأسبوع بالظبط",
+        "مفيش أي حاجة تانية اتغيرت: الكارت ومقاسه وشكله وكل اللي جواه زي ما هم، ولا أي صفحة تانية اتلمست"
+      ],
+      "en": [
+        "The prayer-week Customize page: the preview card sits 15.2 dp higher, so the space above it matches the weekday page exactly",
+        "Nothing else changed: the card, its size, its shape and everything inside it are as they were, and no other page was touched"
+      ]
+    },
     {
       "code": 419,
       "ar": [
