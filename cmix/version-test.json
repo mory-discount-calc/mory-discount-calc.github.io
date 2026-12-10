@@ -1,24 +1,39 @@
 {
-  "versionCode": 413,
-  "versionName": "1.413",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.413.apk",
-  "md5": "7e4b46432e3e10a3bf63acf9af4abb60",
+  "versionCode": 414,
+  "versionName": "1.414",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.414.apk",
+  "md5": "4c71c4f1624d0667222db4e5ea96f2e6",
   "size": 3916832,
-  "notes_ar": "ارتفاع كارت ويدجت اليوم مع المواقيت زاد 10%، العرض زي ما هو، وكل حاجة جوه الكارت زي ما هي",
-  "notes_en": "Weekdays with prayer times: card 10% taller, same width, everything inside untouched",
+  "notes_ar": "الكارت أطول 10%، وكارت المعرض وصور المشاركة زي ما هم بالظبط",
+  "notes_en": "Card 10% taller; the gallery card and the share pictures exactly as they were",
   "changes_ar": [
     "ويدجت اليوم مع مواقيت الصلاة: ارتفاع الكارت زاد 10% وعرضه زي ما هو، فبقى فيه مساحة فوق سطر التاريخ وتحت سطر المواقيت",
-    "مقاسات الخط والأرقام والكلمات ومواضعها كلها زي ما هي بالظبط"
+    "مقاسات الخط والأرقام والكلمات ومواضعها كلها زي ما هي بالظبط",
+    "كارت المعرض وصور المشاركة زي ما هم بالظبط، من غير أي تغيير"
   ],
   "changes_en": [
     "Weekdays with prayer times: the card is 10% taller, same width, so there is air above the date line and below the prayer row",
-    "Every font, digit, word and position inside the card is exactly as it was"
+    "Every font, digit, word and position inside the card is exactly as it was",
+    "The gallery card and the share pictures are exactly as they were, unchanged"
   ],
   "tabs": [],
-  "delta": 254053,
+  "delta": 254142,
   "deltaText": "248 KB",
-  "deltaOf": 412,
+  "deltaOf": 413,
   "history": [
+    {
+      "code": 414,
+      "ar": [
+        "ويدجت اليوم مع مواقيت الصلاة: ارتفاع الكارت زاد 10% وعرضه زي ما هو، فبقى فيه مساحة فوق سطر التاريخ وتحت سطر المواقيت",
+        "مقاسات الخط والأرقام والكلمات ومواضعها كلها زي ما هي بالظبط",
+        "كارت المعرض وصور المشاركة زي ما هم بالظبط، من غير أي تغيير"
+      ],
+      "en": [
+        "Weekdays with prayer times: the card is 10% taller, same width, so there is air above the date line and below the prayer row",
+        "Every font, digit, word and position inside the card is exactly as it was",
+        "The gallery card and the share pictures are exactly as they were, unchanged"
+      ]
+    },
     {
       "code": 413,
       "ar": [
