@@ -1,24 +1,35 @@
 {
-  "versionCode": 423,
-  "versionName": "1.423",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.423.apk",
-  "md5": "6bce4924b03b6ff89a84f4618a61e45b",
+  "versionCode": 424,
+  "versionName": "1.424",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.424.apk",
+  "md5": "d260887f86c210ead46a14a9095d8d4d",
   "size": 3920928,
-  "notes_ar": "إصلاح: سلايدر حجم الويدجت رجع يشتغل على صفحات الويدجت",
-  "notes_en": "Fix: the Widget size slider works again on the widget pages",
+  "notes_ar": "سماكة الإطار بنص الخطوة، وخط فصل أقصر في الإعدادات",
+  "notes_en": "Frame thickness in half steps, and a shorter divider in Settings",
   "changes_ar": [
-    "إصلاح: سلايدر حجم الويدجت رجع يشتغل على صفحات الويدجت (اليوم، الساعة العريضة، الطويل، الزجاجي، التقويم، الطقس) وويدجت الوسائط العريض",
-    "عرض الكارت اللي اتوافق عليه زي ما هو بالظبط، ومفيش أي حاجة تانية اتغيرت"
+    "سماكة الإطار بقت بنص الخطوة: 0.5، 1، 1.5، 2 لحد 20، والقيمة المحفوظة عندك زي ما هي بالظبط",
+    "خط الفصل بين «البحث عن تحديث» و«قناة الاختبار» في الإعدادات بقى أقصر شوية من الناحيتين، وكل حاجة تانية زي ما هي"
   ],
   "changes_en": [
-    "Fix: the Widget size slider works again on the widget pages (day, wide clock, tall, glass, calendar, weather) and the wide media widget",
-    "The card width you approved is exactly as it was, and nothing else was touched"
+    "Frame thickness now steps in halves: 0.5, 1, 1.5, 2 up to 20, and the value you already saved stays exactly as it is",
+    "In Settings the line between Check for updates and the Test channel row is a little shorter at both ends; everything else is as it was"
   ],
   "tabs": [],
-  "delta": 255046,
+  "delta": 255241,
   "deltaText": "249 KB",
-  "deltaOf": 422,
+  "deltaOf": 423,
   "history": [
+    {
+      "code": 424,
+      "ar": [
+        "سماكة الإطار بقت بنص الخطوة: 0.5، 1، 1.5، 2 لحد 20، والقيمة المحفوظة عندك زي ما هي بالظبط",
+        "خط الفصل بين «البحث عن تحديث» و«قناة الاختبار» في الإعدادات بقى أقصر شوية من الناحيتين، وكل حاجة تانية زي ما هي"
+      ],
+      "en": [
+        "Frame thickness now steps in halves: 0.5, 1, 1.5, 2 up to 20, and the value you already saved stays exactly as it is",
+        "In Settings the line between Check for updates and the Test channel row is a little shorter at both ends; everything else is as it was"
+      ]
+    },
     {
       "code": 423,
       "ar": [
