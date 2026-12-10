@@ -1,22 +1,31 @@
 {
-  "versionCode": 426,
-  "versionName": "1.426",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.426.apk",
-  "md5": "93e2b6db5a3c7023c7bf4865849d7592",
-  "size": 3970304,
-  "notes_ar": "أيقونة التطبيق الجديدة",
-  "notes_en": "The new app icon",
+  "versionCode": 427,
+  "versionName": "1.427",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.427.apk",
+  "md5": "42eb329788f1751df40d5d88a9836588",
+  "size": 3974400,
+  "notes_ar": "أيقونة التطبيق أكبر",
+  "notes_en": "The app icon, bigger",
   "changes_ar": [
-    "أيقونة التطبيق بقت التصميم الجديد اللي اخترته، بأعلى جودة ومن غير أي بكسلة"
+    "أيقونة التطبيق بقت أكبر، بنفس التصميم وبأعلى جودة"
   ],
   "changes_en": [
-    "The app icon is the new design you picked, at full quality with no pixelation"
+    "The app icon is bigger now, same design, same full quality"
   ],
   "tabs": [],
-  "delta": 385149,
-  "deltaText": "376 KB",
-  "deltaOf": 425,
+  "delta": 88598,
+  "deltaText": "87 KB",
+  "deltaOf": 426,
   "history": [
+    {
+      "code": 427,
+      "ar": [
+        "أيقونة التطبيق بقت أكبر، بنفس التصميم وبأعلى جودة"
+      ],
+      "en": [
+        "The app icon is bigger now, same design, same full quality"
+      ]
+    },
     {
       "code": 426,
       "ar": [
