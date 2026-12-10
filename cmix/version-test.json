@@ -1,26 +1,39 @@
 {
-  "versionCode": 414,
-  "versionName": "1.414",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.414.apk",
-  "md5": "4c71c4f1624d0667222db4e5ea96f2e6",
+  "versionCode": 415,
+  "versionName": "1.415",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.415.apk",
+  "md5": "dad1c9f0458ecdd7a8b370ff51e400d8",
   "size": 3916832,
-  "notes_ar": "الكارت أطول 10%، وكارت المعرض وصور المشاركة زي ما هم بالظبط",
-  "notes_en": "Card 10% taller; the gallery card and the share pictures exactly as they were",
+  "notes_ar": "سطر المواقيت نزل لتحت 2%، والمساحة بينه وبين الخط العربي بقت أكبر",
+  "notes_en": "The prayer-times row sits 2% lower, so the gap under the calligraphy is bigger",
   "changes_ar": [
     "ويدجت اليوم مع مواقيت الصلاة: ارتفاع الكارت زاد 10% وعرضه زي ما هو، فبقى فيه مساحة فوق سطر التاريخ وتحت سطر المواقيت",
-    "مقاسات الخط والأرقام والكلمات ومواضعها كلها زي ما هي بالظبط",
-    "كارت المعرض وصور المشاركة زي ما هم بالظبط، من غير أي تغيير"
+    "سطر المواقيت نزل لتحت 2% من ارتفاع الكارت، فالمساحة بينه وبين الخط العربي بقت أكبر",
+    "مقاسات الخط والأرقام والكلمات ومواضعها كلها زي ما هي، وكارت المعرض وصور المشاركة زي ما هم بالظبط"
   ],
   "changes_en": [
     "Weekdays with prayer times: the card is 10% taller, same width, so there is air above the date line and below the prayer row",
-    "Every font, digit, word and position inside the card is exactly as it was",
-    "The gallery card and the share pictures are exactly as they were, unchanged"
+    "The prayer-times row sits 2% of the card height lower, so the gap under the calligraphy is bigger",
+    "Every font, digit, word and size inside the card is as it was, and the gallery card and share pictures are unchanged"
   ],
   "tabs": [],
-  "delta": 254142,
+  "delta": 254129,
   "deltaText": "248 KB",
-  "deltaOf": 413,
+  "deltaOf": 414,
   "history": [
+    {
+      "code": 415,
+      "ar": [
+        "ويدجت اليوم مع مواقيت الصلاة: ارتفاع الكارت زاد 10% وعرضه زي ما هو، فبقى فيه مساحة فوق سطر التاريخ وتحت سطر المواقيت",
+        "سطر المواقيت نزل لتحت 2% من ارتفاع الكارت، فالمساحة بينه وبين الخط العربي بقت أكبر",
+        "مقاسات الخط والأرقام والكلمات ومواضعها كلها زي ما هي، وكارت المعرض وصور المشاركة زي ما هم بالظبط"
+      ],
+      "en": [
+        "Weekdays with prayer times: the card is 10% taller, same width, so there is air above the date line and below the prayer row",
+        "The prayer-times row sits 2% of the card height lower, so the gap under the calligraphy is bigger",
+        "Every font, digit, word and size inside the card is as it was, and the gallery card and share pictures are unchanged"
+      ]
+    },
     {
       "code": 414,
       "ar": [
