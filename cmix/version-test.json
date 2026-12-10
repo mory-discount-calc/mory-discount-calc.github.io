@@ -1,28 +1,35 @@
 {
-  "versionCode": 418,
-  "versionName": "1.418",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.418.apk",
-  "md5": "2e7dd95d51c2f0fae7f9c58156de2637",
+  "versionCode": 419,
+  "versionName": "1.419",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.419.apk",
+  "md5": "38b948ab7bfc50441a89d7e00c5b74aa",
   "size": 3916832,
-  "notes_ar": "الشرايط بقت تفتح من الشريط كله وتقفل من الهيدر بس",
-  "notes_en": "Capsules open from the whole pill and close only from the header",
+  "notes_ar": "كارت المعاينة في ست صفحات بقى بعرض الكابسولة زي صفحة مواقيت الصلاة، ومفيش أي حاجة جوه الكارت اتغيرت",
+  "notes_en": "The preview card on six pages now runs to the capsule width, like the prayer-week page; nothing inside any card changed",
   "changes_ar": [
-    "الشرايط: الفتح من الشريط كله زي الأول، والقفل من الهيدر بس - الضغط جوه الجسم (السلايدرز، الرجوع للوضع الافتراضي، أو أي مساحة فاضية) مبيقفلش الشريط خلاص",
-    "صفحة تخصيص ويدجت أيام الأسبوع مع مواقيت الصلاة: كارت المعاينة بعرض شريط الحجم، ومحافظ على شكله",
-    "مقاسات الخط الافتراضية للويدجت ده: خط اليوم 110، الساعة 110، التواريخ 100، المواقيت 110، وحجم الويدجت Large",
-    "كارت المعرض وصور المشاركة زي ما هم بالظبط، وكل الويدجتات التانية ما اتلمستش"
+    "كارت المعاينة في ست صفحات (اليوم، كلوك وايد، تال، جلاس، كالندر 2، ويذر 4) بقى بعرض الكابسولة اللي تحته بالظبط، زي صفحة مواقيت الصلاة",
+    "مفيش أي حاجة جوه الكارت اتغيرت: نفس الخطوط ونفس المقاسات ونفس التنسيق، بس أكبر"
   ],
   "changes_en": [
-    "Capsules: the whole pill opens, only the header closes - a tap inside the body (sliders, Reset to default, blank space) no longer closes it",
-    "Customize page of weekdays with prayer times: the preview card spans the capsule width and keeps its shape",
-    "This widget's default sizes: day font 110, clock 110, dates 100, prayer times 110, widget size Large",
-    "The gallery card and share pictures are exactly as they were, and no other widget was touched"
+    "The preview card on six widget pages (weekday, clock wide, tall, glass, calendar 2, weather 4) now runs edge to edge with the Size capsule below it, the same as the prayer-week page",
+    "Nothing inside any card changed: same fonts, same sizes, same layout, only bigger"
   ],
   "tabs": [],
-  "delta": 254686,
+  "delta": 254863,
   "deltaText": "249 KB",
-  "deltaOf": 417,
+  "deltaOf": 418,
   "history": [
+    {
+      "code": 419,
+      "ar": [
+        "كارت المعاينة في ست صفحات (اليوم، كلوك وايد، تال، جلاس، كالندر 2، ويذر 4) بقى بعرض الكابسولة اللي تحته بالظبط، زي صفحة مواقيت الصلاة",
+        "مفيش أي حاجة جوه الكارت اتغيرت: نفس الخطوط ونفس المقاسات ونفس التنسيق، بس أكبر"
+      ],
+      "en": [
+        "The preview card on six widget pages (weekday, clock wide, tall, glass, calendar 2, weather 4) now runs edge to edge with the Size capsule below it, the same as the prayer-week page",
+        "Nothing inside any card changed: same fonts, same sizes, same layout, only bigger"
+      ]
+    },
     {
       "code": 418,
       "ar": [
