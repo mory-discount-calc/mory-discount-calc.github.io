@@ -1,22 +1,47 @@
 {
-  "versionCode": 436,
-  "versionName": "1.436",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.436.apk",
-  "md5": "f3a9a11b9dd0bcf97f2d3c700461002e",
+  "versionCode": 437,
+  "versionName": "1.437",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.437.apk",
+  "md5": "787871001a2b7d65e94a5ee4fa1ac11b",
   "size": 4130197,
-  "notes_ar": "الخط اللاتيني في واجهة التطبيق بقى بخط Cairo",
-  "notes_en": "Latin interface text now uses the Cairo typeface",
+  "notes_ar": "تظبيط الخط في الشريط السفلي ومفتاح اللغة والكبسولات وأسماء الودجتات ونافذة الرمز، ورقم الإصدار في وسط الفراغ",
+  "notes_en": "New typeface on the bottom bar, the language toggle, the capsules, the card captions and the code dialog, with every label centred and the version line centred in the gap",
   "changes_ar": [
-    "النص اللاتيني في واجهة التطبيق بقى بخط Cairo"
+    "أسماء الشريط السفلي ومفتاح اللغة بالخط الجديد",
+    "نصوص الصفوف والكبسولات متوسطة على أيقوناتها",
+    "أسماء الودجتات متوسطة على القلب",
+    "نافذة الرمز بالخط الجديد",
+    "رقم الإصدار بالخط الجديد وفي وسط الفراغ تحت الكارت"
   ],
   "changes_en": [
-    "Latin interface text now uses the Cairo typeface"
+    "Bottom bar and language toggle labels in the new typeface",
+    "Row and capsule labels centred on their icons",
+    "Widget card captions centred on the heart",
+    "Code dialog in the new typeface",
+    "Version line in the new typeface, centred in the gap below the card"
   ],
   "tabs": [],
-  "delta": 410703,
-  "deltaText": "401 KB",
-  "deltaOf": 435,
+  "delta": 264453,
+  "deltaText": "258 KB",
+  "deltaOf": 436,
   "history": [
+    {
+      "code": 437,
+      "ar": [
+        "أسماء الشريط السفلي ومفتاح اللغة بالخط الجديد",
+        "نصوص الصفوف والكبسولات متوسطة على أيقوناتها",
+        "أسماء الودجتات متوسطة على القلب",
+        "نافذة الرمز بالخط الجديد",
+        "رقم الإصدار بالخط الجديد وفي وسط الفراغ تحت الكارت"
+      ],
+      "en": [
+        "Bottom bar and language toggle labels in the new typeface",
+        "Row and capsule labels centred on their icons",
+        "Widget card captions centred on the heart",
+        "Code dialog in the new typeface",
+        "Version line in the new typeface, centred in the gap below the card"
+      ]
+    },
     {
       "code": 436,
       "ar": [
