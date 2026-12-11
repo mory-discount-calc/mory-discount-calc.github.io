@@ -1,29 +1,35 @@
 {
-  "versionCode": 449,
-  "versionName": "1.449",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.449.apk",
-  "md5": "3a6559c86a5288cdd43e090788217afe",
+  "versionCode": 450,
+  "versionName": "1.450",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.450.apk",
+  "md5": "353aa4bffb086eeb38b87fda345efe64",
   "size": 4007317,
-  "notes_ar": "كل عنوان إنجليزي بقى بخط Cairo: الكروت والشرح والأقسام وعناوين الصفحات والشريط السفلي\nاسم الويدجت على خط القلب، والسطر اللي تحته اترفع معاه\nسرعة 1.435 زي ما هي",
-  "notes_en": "Every English label is in Cairo: the cards, the descriptions, the chips, the page titles and the bottom tabs\nThe widget name sits on the heart's line, and the line under it rose with it\n1.435's speed is unchanged",
+  "notes_ar": "نفس بناء 1.446 بالظبط، برقم إصدار أحدث عشان يتثبت فوق اللي قبله\nمفيش أي حاجة جديدة",
+  "notes_en": "Exactly the 1.446 build, with a newer version number so it installs over the last one\nNothing new in it",
   "changes_ar": [
-    "كل عنوان إنجليزي بقى بخط Cairo: الكروت والشرح والأقسام وعناوين الصفحات والشريط السفلي",
-    "اسم الويدجت على خط القلب، والسطر اللي تحته اترفع معاه",
-    "سرعة 1.435 زي ما هي"
+    "نفس بناء 1.446 بالظبط، برقم إصدار أحدث عشان يتثبت فوق اللي قبله",
+    "مفيش أي حاجة جديدة"
   ],
   "changes_en": [
-    "Every English label is in Cairo: the cards, the descriptions, the chips, the page titles and the bottom tabs",
-    "The widget name sits on the heart's line, and the line under it rose with it",
-    "1.435's speed is unchanged"
+    "Exactly the 1.446 build, with a newer version number so it installs over the last one",
+    "Nothing new in it"
   ],
-  "tabs": [
-    "widgets",
-    "wallpapers"
-  ],
-  "delta": 259602,
-  "deltaText": "254 KB",
-  "deltaOf": 448,
+  "tabs": [],
+  "delta": 259582,
+  "deltaText": "253 KB",
+  "deltaOf": 449,
   "history": [
+    {
+      "code": 450,
+      "ar": [
+        "نفس بناء 1.446 بالظبط، برقم إصدار أحدث عشان يتثبت فوق اللي قبله",
+        "مفيش أي حاجة جديدة"
+      ],
+      "en": [
+        "Exactly the 1.446 build, with a newer version number so it installs over the last one",
+        "Nothing new in it"
+      ]
+    },
     {
       "code": 449,
       "ar": [
