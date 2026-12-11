@@ -1,24 +1,37 @@
 {
-  "versionCode": 456,
-  "versionName": "1.456",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.456.apk",
-  "md5": "aaaa66f632a84efc8cc8973753ba5810",
-  "size": 3982592,
-  "notes_ar": "رجوع إلى النسخة المرجعية 1.435 زي ما هي\nكل حاجة زي 1.435 بالظبط: نفس الخط ونفس الشاشات",
-  "notes_en": "Back to the reference build 1.435, exactly as it is\nEverything is 1.435: the same faces and the same screens",
+  "versionCode": 457,
+  "versionName": "1.457",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.457.apk",
+  "md5": "2b2f0c670c138ca25a3acdc6bb838501",
+  "size": 3986688,
+  "notes_ar": "صفوف الإعدادات أصبحت أقرب إلى بعضها. سطر الإصدار يبقى في مكانه نفسه سواء كانت قناة التجربة مفعّلة أو مغلقة.",
+  "notes_en": "Settings rows sit closer together. The version line stays in the same place whether Test channel is on or off.",
   "changes_ar": [
-    "رجوع إلى النسخة المرجعية 1.435 زي ما هي",
-    "كل حاجة زي 1.435 بالظبط: نفس الخط ونفس الشاشات"
+    "صفوف الإعدادات أصبحت أقرب إلى بعضها",
+    "سطر الإصدار يبقى في مكانه نفسه سواء كانت قناة التجربة مفعّلة أو مغلقة"
   ],
   "changes_en": [
-    "Back to the reference build 1.435, exactly as it is",
-    "Everything is 1.435: the same faces and the same screens"
+    "Settings rows sit closer together",
+    "The version line stays in the same place whether Test channel is on or off"
   ],
-  "tabs": [],
-  "delta": 497972,
-  "deltaText": "486 KB",
-  "deltaOf": 455,
+  "tabs": [
+    "settings"
+  ],
+  "delta": 261494,
+  "deltaText": "255 KB",
+  "deltaOf": 456,
   "history": [
+    {
+      "code": 457,
+      "ar": [
+        "صفوف الإعدادات أصبحت أقرب إلى بعضها",
+        "سطر الإصدار يبقى في مكانه نفسه سواء كانت قناة التجربة مفعّلة أو مغلقة"
+      ],
+      "en": [
+        "Settings rows sit closer together",
+        "The version line stays in the same place whether Test channel is on or off"
+      ]
+    },
     {
       "code": 456,
       "ar": [
