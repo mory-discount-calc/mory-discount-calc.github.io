@@ -1,26 +1,35 @@
 {
-  "versionCode": 432,
-  "versionName": "1.432",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.432.apk",
-  "md5": "2d683ec8a45a4f5b32b6d93affd2a116",
-  "size": 3974400,
-  "notes_ar": "تحديث 1.432",
-  "notes_en": "Update 1.432",
+  "versionCode": 433,
+  "versionName": "1.433",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.433.apk",
+  "md5": "4bf00cc706cc5fd808e8f41a2e26a567",
+  "size": 3978496,
+  "notes_ar": "ترتيب الأقسام بقى واحد في كل الودجت، وخانة كود اللون في كل مكان بتتغير فيه الألوان",
+  "notes_en": "One section order on every widget, and a colour code field everywhere a colour is changed",
   "changes_ar": [
-    "ويدجت مواقيت الصلاة بقى فيه صف اللون في قسم الزجاج، زي باقي الودجت بالظبط",
-    "زر الرجوع للوضع الافتراضي بيرجّع لون الإطار للأبيض تاني في كل الودجت",
-    "أيقونة الإشعار بقت زي أيقونة الشاشة الرئيسية: الزجاج بيلف حوالين المربع من الأربع جهات"
+    "ترتيب أقسام صفحة التخصيص بقى واحد في كل الودجت: المقاس، اللون، تأثير الزجاج، زوايا الودجت",
+    "خانة كود اللون تحت البيكر: بتعرض كود اللون اللي انت مختاره عشان تنسخه، ولو حطيت كود هناك بيتطبق على طول - في كل مكان في التطبيق بيتغير فيه اللون"
   ],
   "changes_en": [
-    "The prayer-times widget now has the colour row in its glass section, exactly like the other widgets",
-    "Reset to default now puts the frame back to white on every widget",
-    "The notification icon now matches the home-screen icon: the glass wraps the square on all four sides"
+    "The customize page keeps one section order on every widget: Size, Color, Glass effect, Widget corners",
+    "A colour code field under the picker: it shows the code of the colour you picked so you can copy it, and a pasted code applies at once - everywhere in the app a colour is changed"
   ],
   "tabs": [],
-  "delta": 257130,
-  "deltaText": "251 KB",
-  "deltaOf": 431,
+  "delta": 259613,
+  "deltaText": "254 KB",
+  "deltaOf": 432,
   "history": [
+    {
+      "code": 433,
+      "ar": [
+        "ترتيب أقسام صفحة التخصيص بقى واحد في كل الودجت: المقاس، اللون، تأثير الزجاج، زوايا الودجت",
+        "خانة كود اللون تحت البيكر: بتعرض كود اللون اللي انت مختاره عشان تنسخه، ولو حطيت كود هناك بيتطبق على طول - في كل مكان في التطبيق بيتغير فيه اللون"
+      ],
+      "en": [
+        "The customize page keeps one section order on every widget: Size, Color, Glass effect, Widget corners",
+        "A colour code field under the picker: it shows the code of the colour you picked so you can copy it, and a pasted code applies at once - everywhere in the app a colour is changed"
+      ]
+    },
     {
       "code": 432,
       "ar": [
