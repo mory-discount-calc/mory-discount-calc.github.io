@@ -1,22 +1,39 @@
 {
-  "versionCode": 431,
-  "versionName": "1.431",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.431.apk",
-  "md5": "7c9908d2fd62db0bf6ed9e4b57c2be27",
+  "versionCode": 432,
+  "versionName": "1.432",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.432.apk",
+  "md5": "2d683ec8a45a4f5b32b6d93affd2a116",
   "size": 3974400,
-  "notes_ar": "الإطار الملون بقى بياخد نفس إضاءة الإطار الأبيض على طول مساره، وبنفس اللون والتشبع اللي اخترته",
-  "notes_en": "The coloured glass frame now carries the white rim's light along its run, in the hue and saturation you picked",
+  "notes_ar": "تحديث 1.432",
+  "notes_en": "Update 1.432",
   "changes_ar": [
-    "الإطار الملون بقى بياخد نفس إضاءة الإطار الأبيض على طول مساره، وبنفس اللون والتشبع اللي اخترته"
+    "ويدجت مواقيت الصلاة بقى فيه صف اللون في قسم الزجاج، زي باقي الودجت بالظبط",
+    "زر الرجوع للوضع الافتراضي بيرجّع لون الإطار للأبيض تاني في كل الودجت",
+    "أيقونة الإشعار بقت زي أيقونة الشاشة الرئيسية: الزجاج بيلف حوالين المربع من الأربع جهات"
   ],
   "changes_en": [
-    "The coloured glass frame now carries the white rim's light along its run, in the hue and saturation you picked"
+    "The prayer-times widget now has the colour row in its glass section, exactly like the other widgets",
+    "Reset to default now puts the frame back to white on every widget",
+    "The notification icon now matches the home-screen icon: the glass wraps the square on all four sides"
   ],
   "tabs": [],
-  "delta": 256711,
+  "delta": 257130,
   "deltaText": "251 KB",
-  "deltaOf": 430,
+  "deltaOf": 431,
   "history": [
+    {
+      "code": 432,
+      "ar": [
+        "ويدجت مواقيت الصلاة بقى فيه صف اللون في قسم الزجاج، زي باقي الودجت بالظبط",
+        "زر الرجوع للوضع الافتراضي بيرجّع لون الإطار للأبيض تاني في كل الودجت",
+        "أيقونة الإشعار بقت زي أيقونة الشاشة الرئيسية: الزجاج بيلف حوالين المربع من الأربع جهات"
+      ],
+      "en": [
+        "The prayer-times widget now has the colour row in its glass section, exactly like the other widgets",
+        "Reset to default now puts the frame back to white on every widget",
+        "The notification icon now matches the home-screen icon: the glass wraps the square on all four sides"
+      ]
+    },
     {
       "code": 431,
       "ar": [
