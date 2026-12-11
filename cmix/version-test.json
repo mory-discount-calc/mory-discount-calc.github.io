@@ -1,24 +1,33 @@
 {
-  "versionCode": 461,
-  "versionName": "1.461",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.461.apk",
-  "md5": "15e69e154d8acbfe476dcf31485dae72",
+  "versionCode": 462,
+  "versionName": "1.462",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.462.apk",
+  "md5": "4008842119311b5d4a45b81b11d06741",
   "size": 3982592,
-  "notes_ar": "المطور والصفوف أصبحوا بمقاس واحد: الصورة أصغر قليلاً وكل الصفوف بنفس المسافة.",
-  "notes_en": "Developer row and all rows now one size: the photo is slightly smaller and every row has the same spacing.",
+  "notes_ar": "تحديث جديد في صفحة الإعدادات: صورة المطور أصغر شوية",
+  "notes_en": "New in Settings: slightly smaller developer photo",
   "changes_ar": [
-    "المطور والصفوف أصبحوا بمقاس واحد: الصورة أصغر قليلاً وكل الصفوف بنفس المسافة"
+    "صورة المطور بقت أصغر شوية (44 بدل 50) عشان المسافة فوقها وفوق الكلام تبقى زي باقي الصفوف"
   ],
   "changes_en": [
-    "Developer row and all rows now one size: the photo is slightly smaller and every row has the same spacing"
+    "The developer photo is a bit smaller (44 instead of 50) so the space above it and above the text matches the other rows"
   ],
   "tabs": [
     "settings"
   ],
-  "delta": 259221,
+  "delta": 259216,
   "deltaText": "253 KB",
-  "deltaOf": 460,
+  "deltaOf": 461,
   "history": [
+    {
+      "code": 462,
+      "ar": [
+        "صورة المطور بقت أصغر شوية (44 بدل 50) عشان المسافة فوقها وفوق الكلام تبقى زي باقي الصفوف"
+      ],
+      "en": [
+        "The developer photo is a bit smaller (44 instead of 50) so the space above it and above the text matches the other rows"
+      ]
+    },
     {
       "code": 461,
       "ar": [
