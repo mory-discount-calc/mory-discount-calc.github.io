@@ -1,22 +1,31 @@
 {
-  "versionCode": 435,
-  "versionName": "1.435",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.435.apk",
-  "md5": "762c9564fafa9d90abb7f0f646c92d09",
-  "size": 3978496,
-  "notes_ar": "الصفحة بتكتمل أسرع بعد الفتح: الرسم بيبدأ بدري واتنين كارت مع بعض",
-  "notes_en": "The page is whole sooner after opening: drawing starts earlier and two cards go at a time",
+  "versionCode": 436,
+  "versionName": "1.436",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.436.apk",
+  "md5": "f3a9a11b9dd0bcf97f2d3c700461002e",
+  "size": 4130197,
+  "notes_ar": "الخط اللاتيني في واجهة التطبيق بقى بخط Cairo",
+  "notes_en": "Latin interface text now uses the Cairo typeface",
   "changes_ar": [
-    "صفحة الودجتات بتكتمل أسرع لما تفتح التطبيق: كروت اللي تحت بتبدأ تترسم بعد 200 مللي ثانية بدل 700، وبتترسم اتنين مع بعض - نفس الكروت ونفس الشكل"
+    "النص اللاتيني في واجهة التطبيق بقى بخط Cairo"
   ],
   "changes_en": [
-    "The widgets page finishes loading sooner when you open the app: the cards below the fold start drawing after 200 ms instead of 700, and two are drawn at a time - same cards, same look"
+    "Latin interface text now uses the Cairo typeface"
   ],
   "tabs": [],
-  "delta": 259718,
-  "deltaText": "254 KB",
-  "deltaOf": 434,
+  "delta": 410703,
+  "deltaText": "401 KB",
+  "deltaOf": 435,
   "history": [
+    {
+      "code": 436,
+      "ar": [
+        "النص اللاتيني في واجهة التطبيق بقى بخط Cairo"
+      ],
+      "en": [
+        "Latin interface text now uses the Cairo typeface"
+      ]
+    },
     {
       "code": 435,
       "ar": [
