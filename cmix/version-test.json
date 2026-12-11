@@ -1,24 +1,33 @@
 {
-  "versionCode": 466,
-  "versionName": "1.466",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.466.apk",
-  "md5": "1423a9648db83ec898e4c36e768153da",
+  "versionCode": 467,
+  "versionName": "1.467",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.467.apk",
+  "md5": "af044e6d3b618a7bfe06503a1ca41b3b",
   "size": 3982592,
-  "notes_ar": "تحديث: الثيم العنابي ولون التطبيق #0B83FD هما الافتراضي، وزرار الرجوع للافتراضي بقى بيرجّع للون ده",
-  "notes_en": "Burgundy theme and #0B83FD are now the defaults, and Reset to default returns to that colour",
+  "notes_ar": "تحديث: سطر التطوير اتشال من صفحة تخصيص الويدجت",
+  "notes_en": "The credit line is removed from the widget customise page",
   "changes_ar": [
-    "الافتراضي الجديد: الثيم العنابي ولون التطبيق #0B83FD، وزرار الرجوع للوضع الافتراضي في اختيار اللون بقى بيرجّع لنفس اللون"
+    "شيلنا سطر تطوير عمرو مصطفى من تحت زرار إضافة الويدجت في صفحة تخصيص كل الويدجتات"
   ],
   "changes_en": [
-    "New defaults: the burgundy theme and #0B83FD as the app colour, and Reset to default in the colour picker now returns to that colour"
+    "The credit line under the Add widget button is gone from every widget's customise page"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 259218,
+  "delta": 259223,
   "deltaText": "253 KB",
-  "deltaOf": 464,
+  "deltaOf": 466,
   "history": [
+    {
+      "code": 467,
+      "ar": [
+        "شيلنا سطر تطوير عمرو مصطفى من تحت زرار إضافة الويدجت في صفحة تخصيص كل الويدجتات"
+      ],
+      "en": [
+        "The credit line under the Add widget button is gone from every widget's customise page"
+      ]
+    },
     {
       "code": 466,
       "ar": [
