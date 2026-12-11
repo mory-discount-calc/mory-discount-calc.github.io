@@ -1,26 +1,37 @@
 {
-  "versionCode": 458,
-  "versionName": "1.458",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.458.apk",
-  "md5": "e65eb17640efa0b57ff71075c09c1f24",
-  "size": 3986688,
-  "notes_ar": "صفوف الإعدادات أصبحت أقرب إلى بعضها. سطر الإصدار يبقى في مكانه نفسه سواء كانت قناة التجربة مفعّلة أو مغلقة.",
-  "notes_en": "Settings rows sit closer together. The version line stays in the same place whether Test channel is on or off.",
+  "versionCode": 459,
+  "versionName": "1.459",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.459.apk",
+  "md5": "4cdc8b7f16e27b8052751a4841d89cef",
+  "size": 3982592,
+  "notes_ar": "رجوع إلى البناء المستقر السابق - إصلاح مشكلة عدم فتح التطبيق في البناء 458.",
+  "notes_en": "Back to the known-good build - fixes the app not opening in build 458.",
   "changes_ar": [
-    "صفوف الإعدادات أصبحت أقرب إلى بعضها",
-    "سطر الإصدار يبقى في مكانه نفسه سواء كانت قناة التجربة مفعّلة أو مغلقة"
+    "رجوع إلى البناء المستقر السابق",
+    "إصلاح مشكلة عدم فتح التطبيق في البناء 458"
   ],
   "changes_en": [
-    "Settings rows sit closer together",
-    "The version line stays in the same place whether Test channel is on or off"
+    "Back to the known-good build",
+    "Fixes the app not opening in build 458"
   ],
   "tabs": [
     "settings"
   ],
-  "delta": 262360,
-  "deltaText": "256 KB",
-  "deltaOf": 457,
+  "delta": 260467,
+  "deltaText": "254 KB",
+  "deltaOf": 458,
   "history": [
+    {
+      "code": 459,
+      "ar": [
+        "رجوع إلى البناء المستقر السابق",
+        "إصلاح مشكلة عدم فتح التطبيق في البناء 458"
+      ],
+      "en": [
+        "Back to the known-good build",
+        "Fixes the app not opening in build 458"
+      ]
+    },
     {
       "code": 458,
       "ar": [
