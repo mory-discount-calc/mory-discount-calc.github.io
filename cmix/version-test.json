@@ -1,30 +1,43 @@
 {
-  "versionCode": 439,
-  "versionName": "1.439",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.439.apk",
-  "md5": "da30a4ffdd2da945b0febd9ba77c572a",
-  "size": 4142485,
-  "notes_ar": "شاشة البداية أُزيلت - التطبيق يفتح مباشرة على الصفحة الرئيسية\nصف حركة شاشة البداية أُزيل من الإعدادات\nإصلاح: فتح الإعدادات كان يغلق التطبيق ويعيد فتحه كأنه رجع لإصدار سابق\nالإعدادات تحفظ رقم الإصدار فوق الشريط السفلي، في نفس المكان سواء ظهر صف القناة التجريبية أو اختفى",
-  "notes_en": "The splash screen is removed - the app opens straight into the home page again\nThe Splash animation row is gone from Settings\nFixed: opening Settings could close the app and reopen it as if it went back a version\nSettings keeps the version line above the bottom bar, in the same place with the Test channel row on or off",
+  "versionCode": 440,
+  "versionName": "1.435",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.435-rollback.apk",
+  "md5": "cb3ef4b6636ebd027bc98a99b6a5287b",
+  "size": 3982592,
+  "notes_ar": "رجوع إلى 1.435 - النسخة التي كانت سريعة وجيدة\nتغيير الخط وتوسيط النصوص وشاشة البداية كلها خرجت من التطبيق\nلا شيء آخر يختلف عن 1.435: نفس الشاشات ونفس الودجتات ونفس الإعدادات\nودجتاتك وإعداداتك محفوظة - التحديث يُثبَّت عاديًا بدون حذف التطبيق",
+  "notes_en": "Back to 1.435 - the version you called fast and good\nThe typeface change, the centring sweep and the splash are all out of the app again\nNothing else is different from 1.435: same screens, same widgets, same settings\nYour widgets and settings are kept - this installs as a normal update, no uninstall needed",
   "changes_ar": [
-    "شاشة البداية أُزيلت - التطبيق يفتح مباشرة على الصفحة الرئيسية",
-    "صف حركة شاشة البداية أُزيل من الإعدادات",
-    "إصلاح: فتح الإعدادات كان يغلق التطبيق ويعيد فتحه كأنه رجع لإصدار سابق",
-    "الإعدادات تحفظ رقم الإصدار فوق الشريط السفلي، في نفس المكان سواء ظهر صف القناة التجريبية أو اختفى"
+    "رجوع إلى 1.435 - النسخة التي كانت سريعة وجيدة",
+    "تغيير الخط وتوسيط النصوص وشاشة البداية كلها خرجت من التطبيق",
+    "لا شيء آخر يختلف عن 1.435: نفس الشاشات ونفس الودجتات ونفس الإعدادات",
+    "ودجتاتك وإعداداتك محفوظة - التحديث يُثبَّت عاديًا بدون حذف التطبيق"
   ],
   "changes_en": [
-    "The splash screen is removed - the app opens straight into the home page again",
-    "The Splash animation row is gone from Settings",
-    "Fixed: opening Settings could close the app and reopen it as if it went back a version",
-    "Settings keeps the version line above the bottom bar, in the same place with the Test channel row on or off"
+    "Back to 1.435 - the version you called fast and good",
+    "The typeface change, the centring sweep and the splash are all out of the app again",
+    "Nothing else is different from 1.435: same screens, same widgets, same settings",
+    "Your widgets and settings are kept - this installs as a normal update, no uninstall needed"
   ],
-  "tabs": [
-    "settings"
-  ],
-  "delta": 278083,
-  "deltaText": "272 KB",
-  "deltaOf": 438,
+  "tabs": [],
+  "delta": null,
+  "deltaText": "",
+  "deltaOf": 0,
   "history": [
+    {
+      "code": 440,
+      "ar": [
+        "رجوع إلى 1.435 - النسخة التي كانت سريعة وجيدة",
+        "تغيير الخط وتوسيط النصوص وشاشة البداية كلها خرجت من التطبيق",
+        "لا شيء آخر يختلف عن 1.435: نفس الشاشات ونفس الودجتات ونفس الإعدادات",
+        "ودجتاتك وإعداداتك محفوظة - التحديث يُثبَّت عاديًا بدون حذف التطبيق"
+      ],
+      "en": [
+        "Back to 1.435 - the version you called fast and good",
+        "The typeface change, the centring sweep and the splash are all out of the app again",
+        "Nothing else is different from 1.435: same screens, same widgets, same settings",
+        "Your widgets and settings are kept - this installs as a normal update, no uninstall needed"
+      ]
+    },
     {
       "code": 439,
       "ar": [
