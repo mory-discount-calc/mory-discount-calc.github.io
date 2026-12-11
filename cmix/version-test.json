@@ -1,24 +1,33 @@
 {
-  "versionCode": 462,
-  "versionName": "1.462",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.462.apk",
-  "md5": "4008842119311b5d4a45b81b11d06741",
+  "versionCode": 463,
+  "versionName": "1.463",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.463.apk",
+  "md5": "c06f8df751017c47434c17158e5e9821",
   "size": 3982592,
-  "notes_ar": "تحديث جديد في صفحة الإعدادات: صورة المطور أصغر شوية",
-  "notes_en": "New in Settings: slightly smaller developer photo",
+  "notes_ar": "تحديث: صف اللون في تأثير الزجاج بقى متباعد زي باقي الصفوف",
+  "notes_en": "Color row in the Glass effect now spaced like the other rows",
   "changes_ar": [
-    "صورة المطور بقت أصغر شوية (44 بدل 50) عشان المسافة فوقها وفوق الكلام تبقى زي باقي الصفوف"
+    "صف اللون في تأثير الزجاج بقى بنفس المسافة من الصف اللي فوقه زي باقي الصفوف، في كل الويدجتات"
   ],
   "changes_en": [
-    "The developer photo is a bit smaller (44 instead of 50) so the space above it and above the text matches the other rows"
+    "The Color row in the Glass effect now sits the same distance from the row above as every other row, in all widgets"
   ],
   "tabs": [
-    "settings"
+    "widgets"
   ],
-  "delta": 259216,
+  "delta": 259215,
   "deltaText": "253 KB",
-  "deltaOf": 461,
+  "deltaOf": 462,
   "history": [
+    {
+      "code": 463,
+      "ar": [
+        "صف اللون في تأثير الزجاج بقى بنفس المسافة من الصف اللي فوقه زي باقي الصفوف، في كل الويدجتات"
+      ],
+      "en": [
+        "The Color row in the Glass effect now sits the same distance from the row above as every other row, in all widgets"
+      ]
+    },
     {
       "code": 462,
       "ar": [
