@@ -1,22 +1,31 @@
 {
-  "versionCode": 430,
-  "versionName": "1.430",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.430.apk",
-  "md5": "5691574bfc46a1e7b2190bee6b14e408",
+  "versionCode": 431,
+  "versionName": "1.431",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.431.apk",
+  "md5": "7c9908d2fd62db0bf6ed9e4b57c2be27",
   "size": 3974400,
-  "notes_ar": "إصلاح: لما تختار لون لإطار الزجاج، اللون بقى بيتغيّر تاني في كل الودجتات زي الأول",
-  "notes_en": "Fix: picking a colour for the glass frame changes the rim again, in every widget, as before",
+  "notes_ar": "الإطار الملون بقى بياخد نفس إضاءة الإطار الأبيض على طول مساره، وبنفس اللون والتشبع اللي اخترته",
+  "notes_en": "The coloured glass frame now carries the white rim's light along its run, in the hue and saturation you picked",
   "changes_ar": [
-    "إصلاح: لما تختار لون لإطار الزجاج، اللون بقى بيتغيّر تاني في كل الودجتات زي الأول"
+    "الإطار الملون بقى بياخد نفس إضاءة الإطار الأبيض على طول مساره، وبنفس اللون والتشبع اللي اخترته"
   ],
   "changes_en": [
-    "Fix: picking a colour for the glass frame changes the rim again, in every widget, as before"
+    "The coloured glass frame now carries the white rim's light along its run, in the hue and saturation you picked"
   ],
   "tabs": [],
-  "delta": 256284,
-  "deltaText": "250 KB",
-  "deltaOf": 429,
+  "delta": 256711,
+  "deltaText": "251 KB",
+  "deltaOf": 430,
   "history": [
+    {
+      "code": 431,
+      "ar": [
+        "الإطار الملون بقى بياخد نفس إضاءة الإطار الأبيض على طول مساره، وبنفس اللون والتشبع اللي اخترته"
+      ],
+      "en": [
+        "The coloured glass frame now carries the white rim's light along its run, in the hue and saturation you picked"
+      ]
+    },
     {
       "code": 430,
       "ar": [
