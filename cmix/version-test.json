@@ -1,29 +1,42 @@
 {
-  "versionCode": 441,
-  "versionName": "1.441",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.441.apk",
-  "md5": "a283024f33cc3390a728dff791ea8048",
+  "versionCode": 442,
+  "versionName": "1.442",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.442.apk",
+  "md5": "f398d85e8f906f9a520657b07d03d44a",
   "size": 4130197,
-  "notes_ar": "الويدجتات: كل عنوان إنجليزي بقى بخط Cairo، والشريط السفلي كذلك\nاسم الويدجت بقى على منتصف القلب بالظبط، والقلب في مكانه\nالخلفيات: العنوان والسطر تحته ونص الكارت بقوا بخط Cairo",
-  "notes_en": "Widgets: every English label is in Cairo now, the bottom tabs too\nThe widget name now sits on the heart's centre line, the heart has not moved\nWallpapers: the title, the line under it and the card's text are in Cairo",
+  "notes_ar": "اسم الويدجت اترفع شوية كمان بقى على خط القلب بالظبط، والسطر اللي تحته اترفع معاه\nسرعة التطبيق رجعت زي 1.435: فتح التطبيق والتنقل بين الصفحات والضغط على الأقسام\nمفيش أي تغيير تاني في الشكل",
+  "notes_en": "The widget name is a little higher again, level with the heart, and the line under it rose with it\nThe app is back to 1.435 speed: opening it, moving between pages, tapping the chips\nNothing else about the look has changed",
   "changes_ar": [
-    "الويدجتات: كل عنوان إنجليزي بقى بخط Cairo، والشريط السفلي كذلك",
-    "اسم الويدجت بقى على منتصف القلب بالظبط، والقلب في مكانه",
-    "الخلفيات: العنوان والسطر تحته ونص الكارت بقوا بخط Cairo"
+    "اسم الويدجت اترفع شوية كمان بقى على خط القلب بالظبط، والسطر اللي تحته اترفع معاه",
+    "سرعة التطبيق رجعت زي 1.435: فتح التطبيق والتنقل بين الصفحات والضغط على الأقسام",
+    "مفيش أي تغيير تاني في الشكل"
   ],
   "changes_en": [
-    "Widgets: every English label is in Cairo now, the bottom tabs too",
-    "The widget name now sits on the heart's centre line, the heart has not moved",
-    "Wallpapers: the title, the line under it and the card's text are in Cairo"
+    "The widget name is a little higher again, level with the heart, and the line under it rose with it",
+    "The app is back to 1.435 speed: opening it, moving between pages, tapping the chips",
+    "Nothing else about the look has changed"
   ],
   "tabs": [
     "widgets",
     "wallpapers"
   ],
-  "delta": null,
-  "deltaText": "",
-  "deltaOf": 440,
+  "delta": 263097,
+  "deltaText": "257 KB",
+  "deltaOf": 441,
   "history": [
+    {
+      "code": 442,
+      "ar": [
+        "اسم الويدجت اترفع شوية كمان بقى على خط القلب بالظبط، والسطر اللي تحته اترفع معاه",
+        "سرعة التطبيق رجعت زي 1.435: فتح التطبيق والتنقل بين الصفحات والضغط على الأقسام",
+        "مفيش أي تغيير تاني في الشكل"
+      ],
+      "en": [
+        "The widget name is a little higher again, level with the heart, and the line under it rose with it",
+        "The app is back to 1.435 speed: opening it, moving between pages, tapping the chips",
+        "Nothing else about the look has changed"
+      ]
+    },
     {
       "code": 441,
       "ar": [
