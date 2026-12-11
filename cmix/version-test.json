@@ -1,24 +1,42 @@
 {
-  "versionCode": 444,
-  "versionName": "1.444",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.444.apk",
-  "md5": "b6f05f92670b49e5789fb1d05dbe7c29",
-  "size": 3982592,
-  "notes_ar": "بناء مرجعي: نفس 1.435 بالظبط، بدون خط Cairo ولا تعديل الوصف، عشان نقيس سرعة الفتح لوحدها\nمفيش أي تغيير في الشكل عن 1.435",
-  "notes_en": "Control build: the shipped 1.435 exactly, no Cairo and no caption change, so the open speed can be measured on its own\nNothing about the look differs from 1.435",
+  "versionCode": 445,
+  "versionName": "1.445",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.445.apk",
+  "md5": "410a52390a3b2eddc85a74e609099e26",
+  "size": 4007317,
+  "notes_ar": "بناء من نفس كود 1.435 بالحرف: الفتح والتنقل والسلاسة زي 1.435 بالظبط\nاللي اتغير بس: كل عنوان إنجليزي بخط Cairo والشريط السفلي، واسم الويدجت على خط القلب\nملف واحد جديد للخط، والباقي كله نسخة من 1.435",
+  "notes_en": "Built from 1.435's own code: opening, navigation and smoothness exactly as 1.435\nOnly the English labels are in Cairo now, the bottom tabs too, and the widget name sits on the heart's line\nOne new font file; everything else is 1.435's own code",
   "changes_ar": [
-    "بناء مرجعي: نفس 1.435 بالظبط، بدون خط Cairo ولا تعديل الوصف، عشان نقيس سرعة الفتح لوحدها",
-    "مفيش أي تغيير في الشكل عن 1.435"
+    "بناء من نفس كود 1.435 بالحرف: الفتح والتنقل والسلاسة زي 1.435 بالظبط",
+    "اللي اتغير بس: كل عنوان إنجليزي بخط Cairo والشريط السفلي، واسم الويدجت على خط القلب",
+    "ملف واحد جديد للخط، والباقي كله نسخة من 1.435"
   ],
   "changes_en": [
-    "Control build: the shipped 1.435 exactly, no Cairo and no caption change, so the open speed can be measured on its own",
-    "Nothing about the look differs from 1.435"
+    "Built from 1.435's own code: opening, navigation and smoothness exactly as 1.435",
+    "Only the English labels are in Cairo now, the bottom tabs too, and the widget name sits on the heart's line",
+    "One new font file; everything else is 1.435's own code"
   ],
-  "tabs": [],
-  "delta": 260465,
-  "deltaText": "254 KB",
-  "deltaOf": 443,
+  "tabs": [
+    "widgets",
+    "wallpapers"
+  ],
+  "delta": 284826,
+  "deltaText": "278 KB",
+  "deltaOf": 444,
   "history": [
+    {
+      "code": 445,
+      "ar": [
+        "بناء من نفس كود 1.435 بالحرف: الفتح والتنقل والسلاسة زي 1.435 بالظبط",
+        "اللي اتغير بس: كل عنوان إنجليزي بخط Cairo والشريط السفلي، واسم الويدجت على خط القلب",
+        "ملف واحد جديد للخط، والباقي كله نسخة من 1.435"
+      ],
+      "en": [
+        "Built from 1.435's own code: opening, navigation and smoothness exactly as 1.435",
+        "Only the English labels are in Cairo now, the bottom tabs too, and the widget name sits on the heart's line",
+        "One new font file; everything else is 1.435's own code"
+      ]
+    },
     {
       "code": 444,
       "ar": [
