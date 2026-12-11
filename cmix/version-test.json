@@ -1,24 +1,33 @@
 {
-  "versionCode": 467,
-  "versionName": "1.467",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.467.apk",
-  "md5": "af044e6d3b618a7bfe06503a1ca41b3b",
+  "versionCode": 468,
+  "versionName": "1.468",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.468.apk",
+  "md5": "3d1b9afe0457d6c9c647c1883fdb76f8",
   "size": 3982592,
-  "notes_ar": "تحديث: سطر التطوير اتشال من صفحة تخصيص الويدجت",
-  "notes_en": "The credit line is removed from the widget customise page",
+  "notes_ar": "تحديث: أيقونة الإشعار بقت مدوّرة زي أيقونة الشاشة الرئيسية",
+  "notes_en": "The notification icon now matches the home-screen icon's rounding",
   "changes_ar": [
-    "شيلنا سطر تطوير عمرو مصطفى من تحت زرار إضافة الويدجت في صفحة تخصيص كل الويدجتات"
+    "أيقونة الإشعار بقت مدوّرة زي أيقونة التطبيق على الشاشة الرئيسية، والإطار بقى على الحرف مش جوّاه"
   ],
   "changes_en": [
-    "The credit line under the Add widget button is gone from every widget's customise page"
+    "The notification icon is now rounded like the home-screen icon, with the frame on the edge instead of cutting inside"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 259223,
+  "delta": 259263,
   "deltaText": "253 KB",
-  "deltaOf": 466,
+  "deltaOf": 467,
   "history": [
+    {
+      "code": 468,
+      "ar": [
+        "أيقونة الإشعار بقت مدوّرة زي أيقونة التطبيق على الشاشة الرئيسية، والإطار بقى على الحرف مش جوّاه"
+      ],
+      "en": [
+        "The notification icon is now rounded like the home-screen icon, with the frame on the edge instead of cutting inside"
+      ]
+    },
     {
       "code": 467,
       "ar": [
