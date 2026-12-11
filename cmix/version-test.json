@@ -1,24 +1,33 @@
 {
-  "versionCode": 468,
-  "versionName": "1.468",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.468.apk",
-  "md5": "3d1b9afe0457d6c9c647c1883fdb76f8",
+  "versionCode": 469,
+  "versionName": "1.469",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.469.apk",
+  "md5": "e8738713bb272b5516975383985f027e",
   "size": 3982592,
-  "notes_ar": "تحديث: أيقونة الإشعار بقت مدوّرة زي أيقونة الشاشة الرئيسية",
-  "notes_en": "The notification icon now matches the home-screen icon's rounding",
+  "notes_ar": "تحديث: رسالة التحديث بقت تنزل على رقم الإصدار بالظبط",
+  "notes_en": "The update message now lands exactly on the version number",
   "changes_ar": [
-    "أيقونة الإشعار بقت مدوّرة زي أيقونة التطبيق على الشاشة الرئيسية، والإطار بقى على الحرف مش جوّاه"
+    "رسالة \"أنت على أحدث إصدار\" بقت بتنزل بالظبط على مكان رقم الإصدار بدل ما تنزل تحته بشوية"
   ],
   "changes_en": [
-    "The notification icon is now rounded like the home-screen icon, with the frame on the edge instead of cutting inside"
+    "The \"You're up to date\" message now lands exactly on the version number instead of just below it"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 259263,
+  "delta": 259319,
   "deltaText": "253 KB",
-  "deltaOf": 467,
+  "deltaOf": 468,
   "history": [
+    {
+      "code": 469,
+      "ar": [
+        "رسالة \"أنت على أحدث إصدار\" بقت بتنزل بالظبط على مكان رقم الإصدار بدل ما تنزل تحته بشوية"
+      ],
+      "en": [
+        "The \"You're up to date\" message now lands exactly on the version number instead of just below it"
+      ]
+    },
     {
       "code": 468,
       "ar": [
