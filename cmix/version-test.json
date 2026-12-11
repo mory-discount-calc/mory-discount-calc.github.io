@@ -1,24 +1,33 @@
 {
-  "versionCode": 464,
-  "versionName": "1.464",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.464.apk",
-  "md5": "198dba7f8b3ac15010610032e19aabd1",
+  "versionCode": 466,
+  "versionName": "1.466",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.466.apk",
+  "md5": "1423a9648db83ec898e4c36e768153da",
   "size": 3982592,
-  "notes_ar": "تحديث: الثيم الافتراضي بقى العنابي ولون التطبيق #0B83FD",
-  "notes_en": "Defaults: burgundy theme and #0B83FD app colour",
+  "notes_ar": "تحديث: الثيم العنابي ولون التطبيق #0B83FD هما الافتراضي، وزرار الرجوع للافتراضي بقى بيرجّع للون ده",
+  "notes_en": "Burgundy theme and #0B83FD are now the defaults, and Reset to default returns to that colour",
   "changes_ar": [
-    "الوضع الافتراضي لأي تثبيت جديد بقى الثيم العنابي، ولون التطبيق #0B83FD"
+    "الافتراضي الجديد: الثيم العنابي ولون التطبيق #0B83FD، وزرار الرجوع للوضع الافتراضي في اختيار اللون بقى بيرجّع لنفس اللون"
   ],
   "changes_en": [
-    "New installs now start on the burgundy theme with #0B83FD as the app colour"
+    "New defaults: the burgundy theme and #0B83FD as the app colour, and Reset to default in the colour picker now returns to that colour"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 259213,
+  "delta": 259218,
   "deltaText": "253 KB",
-  "deltaOf": 463,
+  "deltaOf": 464,
   "history": [
+    {
+      "code": 466,
+      "ar": [
+        "الافتراضي الجديد: الثيم العنابي ولون التطبيق #0B83FD، وزرار الرجوع للوضع الافتراضي في اختيار اللون بقى بيرجّع لنفس اللون"
+      ],
+      "en": [
+        "New defaults: the burgundy theme and #0B83FD as the app colour, and Reset to default in the colour picker now returns to that colour"
+      ]
+    },
     {
       "code": 464,
       "ar": [
