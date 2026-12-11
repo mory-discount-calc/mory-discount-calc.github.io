@@ -1,24 +1,33 @@
 {
-  "versionCode": 463,
-  "versionName": "1.463",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.463.apk",
-  "md5": "c06f8df751017c47434c17158e5e9821",
+  "versionCode": 464,
+  "versionName": "1.464",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.464.apk",
+  "md5": "198dba7f8b3ac15010610032e19aabd1",
   "size": 3982592,
-  "notes_ar": "تحديث: صف اللون في تأثير الزجاج بقى متباعد زي باقي الصفوف",
-  "notes_en": "Color row in the Glass effect now spaced like the other rows",
+  "notes_ar": "تحديث: الثيم الافتراضي بقى العنابي ولون التطبيق #0B83FD",
+  "notes_en": "Defaults: burgundy theme and #0B83FD app colour",
   "changes_ar": [
-    "صف اللون في تأثير الزجاج بقى بنفس المسافة من الصف اللي فوقه زي باقي الصفوف، في كل الويدجتات"
+    "الوضع الافتراضي لأي تثبيت جديد بقى الثيم العنابي، ولون التطبيق #0B83FD"
   ],
   "changes_en": [
-    "The Color row in the Glass effect now sits the same distance from the row above as every other row, in all widgets"
+    "New installs now start on the burgundy theme with #0B83FD as the app colour"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 259215,
+  "delta": 259213,
   "deltaText": "253 KB",
-  "deltaOf": 462,
+  "deltaOf": 463,
   "history": [
+    {
+      "code": 464,
+      "ar": [
+        "الوضع الافتراضي لأي تثبيت جديد بقى الثيم العنابي، ولون التطبيق #0B83FD"
+      ],
+      "en": [
+        "New installs now start on the burgundy theme with #0B83FD as the app colour"
+      ]
+    },
     {
       "code": 463,
       "ar": [
