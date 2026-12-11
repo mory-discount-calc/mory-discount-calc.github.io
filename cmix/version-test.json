@@ -1,26 +1,33 @@
 {
-  "versionCode": 459,
-  "versionName": "1.459",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.459.apk",
-  "md5": "4cdc8b7f16e27b8052751a4841d89cef",
+  "versionCode": 460,
+  "versionName": "1.460",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.460.apk",
+  "md5": "9cce8031b3ebaa31f6d10cdd05c353db",
   "size": 3982592,
-  "notes_ar": "رجوع إلى البناء المستقر السابق - إصلاح مشكلة عدم فتح التطبيق في البناء 458.",
-  "notes_en": "Back to the known-good build - fixes the app not opening in build 458.",
+  "notes_ar": "صفوف الإعدادات أصبحت أقرب إلى بعضها.",
+  "notes_en": "Settings rows sit closer together.",
   "changes_ar": [
-    "رجوع إلى البناء المستقر السابق",
-    "إصلاح مشكلة عدم فتح التطبيق في البناء 458"
+    "صفوف الإعدادات أصبحت أقرب إلى بعضها"
   ],
   "changes_en": [
-    "Back to the known-good build",
-    "Fixes the app not opening in build 458"
+    "Settings rows sit closer together"
   ],
   "tabs": [
     "settings"
   ],
-  "delta": 260467,
-  "deltaText": "254 KB",
-  "deltaOf": 458,
+  "delta": 259217,
+  "deltaText": "253 KB",
+  "deltaOf": 459,
   "history": [
+    {
+      "code": 460,
+      "ar": [
+        "صفوف الإعدادات أصبحت أقرب إلى بعضها"
+      ],
+      "en": [
+        "Settings rows sit closer together"
+      ]
+    },
     {
       "code": 459,
       "ar": [
