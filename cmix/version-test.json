@@ -1,22 +1,31 @@
 {
-  "versionCode": 434,
-  "versionName": "1.434",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.434.apk",
-  "md5": "9c52c7c2b9ca8922102fe5938d25c6bc",
-  "size": 3982592,
-  "notes_ar": "بناء قياس مؤقت لوقت فتح التطبيق - الأرقام بتظهر في أول صفحة الودجت",
-  "notes_en": "Temporary measurement build for the app's open time - the numbers show at the top of the widgets page",
+  "versionCode": 435,
+  "versionName": "1.435",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.435.apk",
+  "md5": "762c9564fafa9d90abb7f0f646c92d09",
+  "size": 3978496,
+  "notes_ar": "الصفحة بتكتمل أسرع بعد الفتح: الرسم بيبدأ بدري واتنين كارت مع بعض",
+  "notes_en": "The page is whole sooner after opening: drawing starts earlier and two cards go at a time",
   "changes_ar": [
-    "بناء قياس مؤقت: بيقيس وقت فتح التطبيق من أول ما العملية تبدأ، ويعرض الأرقام في أول صفحة الودجت - مش نسخة عادية"
+    "صفحة الودجتات بتكتمل أسرع لما تفتح التطبيق: كروت اللي تحت بتبدأ تترسم بعد 200 مللي ثانية بدل 700، وبتترسم اتنين مع بعض - نفس الكروت ونفس الشكل"
   ],
   "changes_en": [
-    "A temporary measurement build: it times the app's open from the start of the process and shows the numbers at the top of the widgets page - not a normal version"
+    "The widgets page finishes loading sooner when you open the app: the cards below the fold start drawing after 200 ms instead of 700, and two are drawn at a time - same cards, same look"
   ],
   "tabs": [],
-  "delta": 262582,
-  "deltaText": "256 KB",
-  "deltaOf": 433,
+  "delta": 259718,
+  "deltaText": "254 KB",
+  "deltaOf": 434,
   "history": [
+    {
+      "code": 435,
+      "ar": [
+        "صفحة الودجتات بتكتمل أسرع لما تفتح التطبيق: كروت اللي تحت بتبدأ تترسم بعد 200 مللي ثانية بدل 700، وبتترسم اتنين مع بعض - نفس الكروت ونفس الشكل"
+      ],
+      "en": [
+        "The widgets page finishes loading sooner when you open the app: the cards below the fold start drawing after 200 ms instead of 700, and two are drawn at a time - same cards, same look"
+      ]
+    },
     {
       "code": 434,
       "ar": [
