@@ -1,38 +1,45 @@
 {
-  "versionCode": 438,
-  "versionName": "1.438",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.438.apk",
-  "md5": "9d3811dfedf91f7388206d06d6fade3d",
-  "size": 4261337,
-  "notes_ar": "جديد: شاشة البداية - علامة CMix تنزل مربعًا مربعًا ثم الاسم وسطر المطوّر\nجديد: مفتاح حركة شاشة البداية في الإعدادات، مفتوح افتراضيًا، وإغلاقه يعرضها ثابتة\nكل نص لاتيني الآن بالخط الجديد فعلًا، بما فيه الشريط السفلي ومفتاح اللغة\nكبسولات صفحة المطوّر: الأيقونة والكلمات على خط واحد\nكل نصوص الصفوف والكبسولات متوسطة بقاعدة واحدة في التطبيق كله\nرقم الإصدار مثبّت فوق الشريط السفلي، في نفس المكان سواء ظهر صف القناة التجريبية أو اختفى\nالأرقام التي يرسمها التطبيق بنفسه، مثل عدد التنزيلات، بالخط الجديد\nصفحة الإعدادات تتسع للشاشة مع ظهور صف القناة التجريبية بدون تمرير",
-  "notes_en": "New: the splash screen - the CMix mark lands tile by tile, then the name and the developer line\nNew: a Splash animation switch in Settings, on by default; off shows the splash still and static\nEvery Latin label now really is in the new typeface, bottom bar and language toggle included\nApp developer capsules: the icon and the words now share one centre line\nEvery row and capsule label centred by one rule across the app\nVersion line pinned above the bottom bar, in the same place with the Test channel row on or off\nNumbers the app paints itself, such as the download count, in the new typeface\nSettings page fits the screen with the Test channel row showing, no scrolling needed",
+  "versionCode": 439,
+  "versionName": "1.439",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.439.apk",
+  "md5": "da30a4ffdd2da945b0febd9ba77c572a",
+  "size": 4142485,
+  "notes_ar": "شاشة البداية أُزيلت - التطبيق يفتح مباشرة على الصفحة الرئيسية\nصف حركة شاشة البداية أُزيل من الإعدادات\nإصلاح: فتح الإعدادات كان يغلق التطبيق ويعيد فتحه كأنه رجع لإصدار سابق\nالإعدادات تحفظ رقم الإصدار فوق الشريط السفلي، في نفس المكان سواء ظهر صف القناة التجريبية أو اختفى",
+  "notes_en": "The splash screen is removed - the app opens straight into the home page again\nThe Splash animation row is gone from Settings\nFixed: opening Settings could close the app and reopen it as if it went back a version\nSettings keeps the version line above the bottom bar, in the same place with the Test channel row on or off",
   "changes_ar": [
-    "جديد: شاشة البداية - علامة CMix تنزل مربعًا مربعًا ثم الاسم وسطر المطوّر",
-    "جديد: مفتاح حركة شاشة البداية في الإعدادات، مفتوح افتراضيًا، وإغلاقه يعرضها ثابتة",
-    "كل نص لاتيني الآن بالخط الجديد فعلًا، بما فيه الشريط السفلي ومفتاح اللغة",
-    "كبسولات صفحة المطوّر: الأيقونة والكلمات على خط واحد",
-    "كل نصوص الصفوف والكبسولات متوسطة بقاعدة واحدة في التطبيق كله",
-    "رقم الإصدار مثبّت فوق الشريط السفلي، في نفس المكان سواء ظهر صف القناة التجريبية أو اختفى",
-    "الأرقام التي يرسمها التطبيق بنفسه، مثل عدد التنزيلات، بالخط الجديد",
-    "صفحة الإعدادات تتسع للشاشة مع ظهور صف القناة التجريبية بدون تمرير"
+    "شاشة البداية أُزيلت - التطبيق يفتح مباشرة على الصفحة الرئيسية",
+    "صف حركة شاشة البداية أُزيل من الإعدادات",
+    "إصلاح: فتح الإعدادات كان يغلق التطبيق ويعيد فتحه كأنه رجع لإصدار سابق",
+    "الإعدادات تحفظ رقم الإصدار فوق الشريط السفلي، في نفس المكان سواء ظهر صف القناة التجريبية أو اختفى"
   ],
   "changes_en": [
-    "New: the splash screen - the CMix mark lands tile by tile, then the name and the developer line",
-    "New: a Splash animation switch in Settings, on by default; off shows the splash still and static",
-    "Every Latin label now really is in the new typeface, bottom bar and language toggle included",
-    "App developer capsules: the icon and the words now share one centre line",
-    "Every row and capsule label centred by one rule across the app",
-    "Version line pinned above the bottom bar, in the same place with the Test channel row on or off",
-    "Numbers the app paints itself, such as the download count, in the new typeface",
-    "Settings page fits the screen with the Test channel row showing, no scrolling needed"
+    "The splash screen is removed - the app opens straight into the home page again",
+    "The Splash animation row is gone from Settings",
+    "Fixed: opening Settings could close the app and reopen it as if it went back a version",
+    "Settings keeps the version line above the bottom bar, in the same place with the Test channel row on or off"
   ],
   "tabs": [
     "settings"
   ],
-  "delta": 393627,
-  "deltaText": "384 KB",
-  "deltaOf": 437,
+  "delta": 278083,
+  "deltaText": "272 KB",
+  "deltaOf": 438,
   "history": [
+    {
+      "code": 439,
+      "ar": [
+        "شاشة البداية أُزيلت - التطبيق يفتح مباشرة على الصفحة الرئيسية",
+        "صف حركة شاشة البداية أُزيل من الإعدادات",
+        "إصلاح: فتح الإعدادات كان يغلق التطبيق ويعيد فتحه كأنه رجع لإصدار سابق",
+        "الإعدادات تحفظ رقم الإصدار فوق الشريط السفلي، في نفس المكان سواء ظهر صف القناة التجريبية أو اختفى"
+      ],
+      "en": [
+        "The splash screen is removed - the app opens straight into the home page again",
+        "The Splash animation row is gone from Settings",
+        "Fixed: opening Settings could close the app and reopen it as if it went back a version",
+        "Settings keeps the version line above the bottom bar, in the same place with the Test channel row on or off"
+      ]
+    },
     {
       "code": 438,
       "ar": [
