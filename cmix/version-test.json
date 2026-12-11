@@ -1,8 +1,8 @@
 {
-  "versionCode": 457,
-  "versionName": "1.457",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.457.apk",
-  "md5": "2b2f0c670c138ca25a3acdc6bb838501",
+  "versionCode": 458,
+  "versionName": "1.458",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.458.apk",
+  "md5": "e65eb17640efa0b57ff71075c09c1f24",
   "size": 3986688,
   "notes_ar": "صفوف الإعدادات أصبحت أقرب إلى بعضها. سطر الإصدار يبقى في مكانه نفسه سواء كانت قناة التجربة مفعّلة أو مغلقة.",
   "notes_en": "Settings rows sit closer together. The version line stays in the same place whether Test channel is on or off.",
@@ -17,10 +17,21 @@
   "tabs": [
     "settings"
   ],
-  "delta": 261494,
-  "deltaText": "255 KB",
-  "deltaOf": 456,
+  "delta": 262360,
+  "deltaText": "256 KB",
+  "deltaOf": 457,
   "history": [
+    {
+      "code": 458,
+      "ar": [
+        "صفوف الإعدادات أصبحت أقرب إلى بعضها",
+        "سطر الإصدار يبقى في مكانه نفسه سواء كانت قناة التجربة مفعّلة أو مغلقة"
+      ],
+      "en": [
+        "Settings rows sit closer together",
+        "The version line stays in the same place whether Test channel is on or off"
+      ]
+    },
     {
       "code": 457,
       "ar": [
