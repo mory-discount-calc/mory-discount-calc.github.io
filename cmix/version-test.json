@@ -1,24 +1,31 @@
 {
-  "versionCode": 433,
-  "versionName": "1.433",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.433.apk",
-  "md5": "4bf00cc706cc5fd808e8f41a2e26a567",
-  "size": 3978496,
-  "notes_ar": "ترتيب الأقسام بقى واحد في كل الودجت، وخانة كود اللون في كل مكان بتتغير فيه الألوان",
-  "notes_en": "One section order on every widget, and a colour code field everywhere a colour is changed",
+  "versionCode": 434,
+  "versionName": "1.434",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.434.apk",
+  "md5": "9c52c7c2b9ca8922102fe5938d25c6bc",
+  "size": 3982592,
+  "notes_ar": "بناء قياس مؤقت لوقت فتح التطبيق - الأرقام بتظهر في أول صفحة الودجت",
+  "notes_en": "Temporary measurement build for the app's open time - the numbers show at the top of the widgets page",
   "changes_ar": [
-    "ترتيب أقسام صفحة التخصيص بقى واحد في كل الودجت: المقاس، اللون، تأثير الزجاج، زوايا الودجت",
-    "خانة كود اللون تحت البيكر: بتعرض كود اللون اللي انت مختاره عشان تنسخه، ولو حطيت كود هناك بيتطبق على طول - في كل مكان في التطبيق بيتغير فيه اللون"
+    "بناء قياس مؤقت: بيقيس وقت فتح التطبيق من أول ما العملية تبدأ، ويعرض الأرقام في أول صفحة الودجت - مش نسخة عادية"
   ],
   "changes_en": [
-    "The customize page keeps one section order on every widget: Size, Color, Glass effect, Widget corners",
-    "A colour code field under the picker: it shows the code of the colour you picked so you can copy it, and a pasted code applies at once - everywhere in the app a colour is changed"
+    "A temporary measurement build: it times the app's open from the start of the process and shows the numbers at the top of the widgets page - not a normal version"
   ],
   "tabs": [],
-  "delta": 259613,
-  "deltaText": "254 KB",
-  "deltaOf": 432,
+  "delta": 262582,
+  "deltaText": "256 KB",
+  "deltaOf": 433,
   "history": [
+    {
+      "code": 434,
+      "ar": [
+        "بناء قياس مؤقت: بيقيس وقت فتح التطبيق من أول ما العملية تبدأ، ويعرض الأرقام في أول صفحة الودجت - مش نسخة عادية"
+      ],
+      "en": [
+        "A temporary measurement build: it times the app's open from the start of the process and shows the numbers at the top of the widgets page - not a normal version"
+      ]
+    },
     {
       "code": 433,
       "ar": [
