@@ -1,24 +1,42 @@
 {
-  "versionCode": 448,
-  "versionName": "1.448",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.448.apk",
-  "md5": "278000d4cd24cbeabc285e3e0dadb303",
+  "versionCode": 449,
+  "versionName": "1.449",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.449.apk",
+  "md5": "3a6559c86a5288cdd43e090788217afe",
   "size": 4007317,
-  "notes_ar": "نفس بناء 1.445 بالظبط، بس برقم إصدار أحدث عشان يتثبت فوق اللي قبله\nمفيش أي تغيير جديد",
-  "notes_en": "Exactly the 1.445 build, with a newer version number so it installs over the last one\nNothing new in it",
+  "notes_ar": "كل عنوان إنجليزي بقى بخط Cairo: الكروت والشرح والأقسام وعناوين الصفحات والشريط السفلي\nاسم الويدجت على خط القلب، والسطر اللي تحته اترفع معاه\nسرعة 1.435 زي ما هي",
+  "notes_en": "Every English label is in Cairo: the cards, the descriptions, the chips, the page titles and the bottom tabs\nThe widget name sits on the heart's line, and the line under it rose with it\n1.435's speed is unchanged",
   "changes_ar": [
-    "نفس بناء 1.445 بالظبط، بس برقم إصدار أحدث عشان يتثبت فوق اللي قبله",
-    "مفيش أي تغيير جديد"
+    "كل عنوان إنجليزي بقى بخط Cairo: الكروت والشرح والأقسام وعناوين الصفحات والشريط السفلي",
+    "اسم الويدجت على خط القلب، والسطر اللي تحته اترفع معاه",
+    "سرعة 1.435 زي ما هي"
   ],
   "changes_en": [
-    "Exactly the 1.445 build, with a newer version number so it installs over the last one",
-    "Nothing new in it"
+    "Every English label is in Cairo: the cards, the descriptions, the chips, the page titles and the bottom tabs",
+    "The widget name sits on the heart's line, and the line under it rose with it",
+    "1.435's speed is unchanged"
   ],
-  "tabs": [],
-  "delta": 259551,
-  "deltaText": "253 KB",
-  "deltaOf": 447,
+  "tabs": [
+    "widgets",
+    "wallpapers"
+  ],
+  "delta": 259602,
+  "deltaText": "254 KB",
+  "deltaOf": 448,
   "history": [
+    {
+      "code": 449,
+      "ar": [
+        "كل عنوان إنجليزي بقى بخط Cairo: الكروت والشرح والأقسام وعناوين الصفحات والشريط السفلي",
+        "اسم الويدجت على خط القلب، والسطر اللي تحته اترفع معاه",
+        "سرعة 1.435 زي ما هي"
+      ],
+      "en": [
+        "Every English label is in Cairo: the cards, the descriptions, the chips, the page titles and the bottom tabs",
+        "The widget name sits on the heart's line, and the line under it rose with it",
+        "1.435's speed is unchanged"
+      ]
+    },
     {
       "code": 448,
       "ar": [
