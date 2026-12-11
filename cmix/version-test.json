@@ -1,29 +1,35 @@
 {
-  "versionCode": 451,
-  "versionName": "1.451",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.451.apk",
-  "md5": "82e1c270474a7dc83c750405bd08b51a",
-  "size": 4130197,
-  "notes_ar": "الخطوط الكاملة رجعت (نفس ملفات 441) مع تحويل كل العناوين الإنجليزية لخط Cairo\nاسم الويدجت على خط القلب\nسرعة 1.435 زي ما هي",
-  "notes_en": "The full font files are back (the same ones 441 used) with every English label in Cairo\nThe widget name sits on the heart's line\n1.435's speed is unchanged",
+  "versionCode": 452,
+  "versionName": "1.452",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.452.apk",
+  "md5": "6c15fcbba840d53b64b9de71eaabb25f",
+  "size": 3724544,
+  "notes_ar": "الخط بقى Cairo في التطبيق كله، من غير أي تغيير في الكود\nالويدجتات زي ما هي",
+  "notes_en": "The font is Cairo across the app, with no code change at all\nThe widgets are untouched",
   "changes_ar": [
-    "الخطوط الكاملة رجعت (نفس ملفات 441) مع تحويل كل العناوين الإنجليزية لخط Cairo",
-    "اسم الويدجت على خط القلب",
-    "سرعة 1.435 زي ما هي"
+    "الخط بقى Cairo في التطبيق كله، من غير أي تغيير في الكود",
+    "الويدجتات زي ما هي"
   ],
   "changes_en": [
-    "The full font files are back (the same ones 441 used) with every English label in Cairo",
-    "The widget name sits on the heart's line",
-    "1.435's speed is unchanged"
+    "The font is Cairo across the app, with no code change at all",
+    "The widgets are untouched"
   ],
-  "tabs": [
-    "widgets",
-    "wallpapers"
-  ],
-  "delta": 406489,
-  "deltaText": "397 KB",
-  "deltaOf": 450,
+  "tabs": [],
+  "delta": 407339,
+  "deltaText": "398 KB",
+  "deltaOf": 451,
   "history": [
+    {
+      "code": 452,
+      "ar": [
+        "الخط بقى Cairo في التطبيق كله، من غير أي تغيير في الكود",
+        "الويدجتات زي ما هي"
+      ],
+      "en": [
+        "The font is Cairo across the app, with no code change at all",
+        "The widgets are untouched"
+      ]
+    },
     {
       "code": 451,
       "ar": [
