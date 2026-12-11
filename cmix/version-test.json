@@ -1,29 +1,42 @@
 {
-  "versionCode": 445,
-  "versionName": "1.445",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.445.apk",
-  "md5": "410a52390a3b2eddc85a74e609099e26",
+  "versionCode": 446,
+  "versionName": "1.446",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.446.apk",
+  "md5": "923c38e487cbf88fe796f888eb916b31",
   "size": 4007317,
-  "notes_ar": "بناء من نفس كود 1.435 بالحرف: الفتح والتنقل والسلاسة زي 1.435 بالظبط\nاللي اتغير بس: كل عنوان إنجليزي بخط Cairo والشريط السفلي، واسم الويدجت على خط القلب\nملف واحد جديد للخط، والباقي كله نسخة من 1.435",
-  "notes_en": "Built from 1.435's own code: opening, navigation and smoothness exactly as 1.435\nOnly the English labels are in Cairo now, the bottom tabs too, and the widget name sits on the heart's line\nOne new font file; everything else is 1.435's own code",
+  "notes_ar": "الخطوط رجعت تشتغل: كل عنوان إنجليزي بخط Cairo، والشريط السفلي كذلك\nاسم الويدجت على خط القلب\nسرعة 1.435 زي ما هي - نفس كودها بالحرف",
+  "notes_en": "The fonts are working now: the English labels are in Cairo, the bottom tabs too\nThe widget name sits on the heart's line\n1.435's speed is unchanged - it is 1.435's own code",
   "changes_ar": [
-    "بناء من نفس كود 1.435 بالحرف: الفتح والتنقل والسلاسة زي 1.435 بالظبط",
-    "اللي اتغير بس: كل عنوان إنجليزي بخط Cairo والشريط السفلي، واسم الويدجت على خط القلب",
-    "ملف واحد جديد للخط، والباقي كله نسخة من 1.435"
+    "الخطوط رجعت تشتغل: كل عنوان إنجليزي بخط Cairo، والشريط السفلي كذلك",
+    "اسم الويدجت على خط القلب",
+    "سرعة 1.435 زي ما هي - نفس كودها بالحرف"
   ],
   "changes_en": [
-    "Built from 1.435's own code: opening, navigation and smoothness exactly as 1.435",
-    "Only the English labels are in Cairo now, the bottom tabs too, and the widget name sits on the heart's line",
-    "One new font file; everything else is 1.435's own code"
+    "The fonts are working now: the English labels are in Cairo, the bottom tabs too",
+    "The widget name sits on the heart's line",
+    "1.435's speed is unchanged - it is 1.435's own code"
   ],
   "tabs": [
     "widgets",
     "wallpapers"
   ],
-  "delta": 284826,
-  "deltaText": "278 KB",
-  "deltaOf": 444,
+  "delta": 259581,
+  "deltaText": "253 KB",
+  "deltaOf": 445,
   "history": [
+    {
+      "code": 446,
+      "ar": [
+        "الخطوط رجعت تشتغل: كل عنوان إنجليزي بخط Cairo، والشريط السفلي كذلك",
+        "اسم الويدجت على خط القلب",
+        "سرعة 1.435 زي ما هي - نفس كودها بالحرف"
+      ],
+      "en": [
+        "The fonts are working now: the English labels are in Cairo, the bottom tabs too",
+        "The widget name sits on the heart's line",
+        "1.435's speed is unchanged - it is 1.435's own code"
+      ]
+    },
     {
       "code": 445,
       "ar": [
