@@ -1,26 +1,35 @@
 {
-  "versionCode": 455,
-  "versionName": "1.455",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.455.apk",
-  "md5": "790d53685bb557ab73a5a15038d8fdf0",
-  "size": 3712256,
-  "notes_ar": "صفحة تخصيص الويدجت بقت بخط Cairo كمان: العناوين والأرقام\nنفس مقاس الخط الجديد اللي عجبك\nمفيش أي تغيير تاني",
-  "notes_en": "The widget customise page is in Cairo now too: its labels and its numbers\nThe same smaller size you liked\nNothing else changed",
+  "versionCode": 456,
+  "versionName": "1.456",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.456.apk",
+  "md5": "aaaa66f632a84efc8cc8973753ba5810",
+  "size": 3982592,
+  "notes_ar": "رجوع إلى النسخة المرجعية 1.435 زي ما هي\nكل حاجة زي 1.435 بالظبط: نفس الخط ونفس الشاشات",
+  "notes_en": "Back to the reference build 1.435, exactly as it is\nEverything is 1.435: the same faces and the same screens",
   "changes_ar": [
-    "صفحة تخصيص الويدجت بقت بخط Cairo كمان: العناوين والأرقام",
-    "نفس مقاس الخط الجديد اللي عجبك",
-    "مفيش أي تغيير تاني"
+    "رجوع إلى النسخة المرجعية 1.435 زي ما هي",
+    "كل حاجة زي 1.435 بالظبط: نفس الخط ونفس الشاشات"
   ],
   "changes_en": [
-    "The widget customise page is in Cairo now too: its labels and its numbers",
-    "The same smaller size you liked",
-    "Nothing else changed"
+    "Back to the reference build 1.435, exactly as it is",
+    "Everything is 1.435: the same faces and the same screens"
   ],
   "tabs": [],
-  "delta": 76411,
-  "deltaText": "75 KB",
-  "deltaOf": 454,
+  "delta": 497972,
+  "deltaText": "486 KB",
+  "deltaOf": 455,
   "history": [
+    {
+      "code": 456,
+      "ar": [
+        "رجوع إلى النسخة المرجعية 1.435 زي ما هي",
+        "كل حاجة زي 1.435 بالظبط: نفس الخط ونفس الشاشات"
+      ],
+      "en": [
+        "Back to the reference build 1.435, exactly as it is",
+        "Everything is 1.435: the same faces and the same screens"
+      ]
+    },
     {
       "code": 455,
       "ar": [
