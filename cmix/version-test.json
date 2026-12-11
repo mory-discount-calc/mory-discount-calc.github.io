@@ -1,24 +1,35 @@
 {
-  "versionCode": 452,
-  "versionName": "1.452",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.452.apk",
-  "md5": "6c15fcbba840d53b64b9de71eaabb25f",
+  "versionCode": 453,
+  "versionName": "1.453",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.453.apk",
+  "md5": "279a2f637805f4f38dc03da4e5be69db",
   "size": 3724544,
-  "notes_ar": "الخط بقى Cairo في التطبيق كله، من غير أي تغيير في الكود\nالويدجتات زي ما هي",
-  "notes_en": "The font is Cairo across the app, with no code change at all\nThe widgets are untouched",
+  "notes_ar": "الخط بقى أصغر شوية في كل التطبيق، عربي وإنجليزي\nمفيش أي تغيير تاني",
+  "notes_en": "The font is a little smaller across the app, Arabic and English both\nNothing else changed",
   "changes_ar": [
-    "الخط بقى Cairo في التطبيق كله، من غير أي تغيير في الكود",
-    "الويدجتات زي ما هي"
+    "الخط بقى أصغر شوية في كل التطبيق، عربي وإنجليزي",
+    "مفيش أي تغيير تاني"
   ],
   "changes_en": [
-    "The font is Cairo across the app, with no code change at all",
-    "The widgets are untouched"
+    "The font is a little smaller across the app, Arabic and English both",
+    "Nothing else changed"
   ],
   "tabs": [],
-  "delta": 407339,
-  "deltaText": "398 KB",
-  "deltaOf": 451,
+  "delta": 153265,
+  "deltaText": "150 KB",
+  "deltaOf": 452,
   "history": [
+    {
+      "code": 453,
+      "ar": [
+        "الخط بقى أصغر شوية في كل التطبيق، عربي وإنجليزي",
+        "مفيش أي تغيير تاني"
+      ],
+      "en": [
+        "The font is a little smaller across the app, Arabic and English both",
+        "Nothing else changed"
+      ]
+    },
     {
       "code": 452,
       "ar": [
