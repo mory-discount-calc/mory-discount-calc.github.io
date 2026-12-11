@@ -1,22 +1,31 @@
 {
-  "versionCode": 429,
-  "versionName": "1.429",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.429.apk",
-  "md5": "a2ff513d57dbd4ac6f90f5bf14f28eec",
+  "versionCode": 430,
+  "versionName": "1.430",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.430.apk",
+  "md5": "5691574bfc46a1e7b2190bee6b14e408",
   "size": 3974400,
-  "notes_ar": "إطار الزجاج بقى بنفس نور الإطار الأبيض بالظبط لما تغيّر لونه، اللون بس هو اللي بيتغير",
-  "notes_en": "The glass frame keeps the white rim's own light when you pick a colour - only the hue changes",
+  "notes_ar": "إصلاح: لما تختار لون لإطار الزجاج، اللون بقى بيتغيّر تاني في كل الودجتات زي الأول",
+  "notes_en": "Fix: picking a colour for the glass frame changes the rim again, in every widget, as before",
   "changes_ar": [
-    "إطار الزجاج بقى بنفس نور الإطار الأبيض بالظبط لما تغيّر لونه، اللون بس هو اللي بيتغير"
+    "إصلاح: لما تختار لون لإطار الزجاج، اللون بقى بيتغيّر تاني في كل الودجتات زي الأول"
   ],
   "changes_en": [
-    "The glass frame keeps the white rim's own light when you pick a colour - only the hue changes"
+    "Fix: picking a colour for the glass frame changes the rim again, in every widget, as before"
   ],
   "tabs": [],
-  "delta": 256654,
-  "deltaText": "251 KB",
-  "deltaOf": 428,
+  "delta": 256284,
+  "deltaText": "250 KB",
+  "deltaOf": 429,
   "history": [
+    {
+      "code": 430,
+      "ar": [
+        "إصلاح: لما تختار لون لإطار الزجاج، اللون بقى بيتغيّر تاني في كل الودجتات زي الأول"
+      ],
+      "en": [
+        "Fix: picking a colour for the glass frame changes the rim again, in every widget, as before"
+      ]
+    },
     {
       "code": 429,
       "ar": [
