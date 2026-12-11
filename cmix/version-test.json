@@ -1,24 +1,42 @@
 {
-  "versionCode": 450,
-  "versionName": "1.450",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.450.apk",
-  "md5": "353aa4bffb086eeb38b87fda345efe64",
-  "size": 4007317,
-  "notes_ar": "نفس بناء 1.446 بالظبط، برقم إصدار أحدث عشان يتثبت فوق اللي قبله\nمفيش أي حاجة جديدة",
-  "notes_en": "Exactly the 1.446 build, with a newer version number so it installs over the last one\nNothing new in it",
+  "versionCode": 451,
+  "versionName": "1.451",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.451.apk",
+  "md5": "82e1c270474a7dc83c750405bd08b51a",
+  "size": 4130197,
+  "notes_ar": "الخطوط الكاملة رجعت (نفس ملفات 441) مع تحويل كل العناوين الإنجليزية لخط Cairo\nاسم الويدجت على خط القلب\nسرعة 1.435 زي ما هي",
+  "notes_en": "The full font files are back (the same ones 441 used) with every English label in Cairo\nThe widget name sits on the heart's line\n1.435's speed is unchanged",
   "changes_ar": [
-    "نفس بناء 1.446 بالظبط، برقم إصدار أحدث عشان يتثبت فوق اللي قبله",
-    "مفيش أي حاجة جديدة"
+    "الخطوط الكاملة رجعت (نفس ملفات 441) مع تحويل كل العناوين الإنجليزية لخط Cairo",
+    "اسم الويدجت على خط القلب",
+    "سرعة 1.435 زي ما هي"
   ],
   "changes_en": [
-    "Exactly the 1.446 build, with a newer version number so it installs over the last one",
-    "Nothing new in it"
+    "The full font files are back (the same ones 441 used) with every English label in Cairo",
+    "The widget name sits on the heart's line",
+    "1.435's speed is unchanged"
   ],
-  "tabs": [],
-  "delta": 259582,
-  "deltaText": "253 KB",
-  "deltaOf": 449,
+  "tabs": [
+    "widgets",
+    "wallpapers"
+  ],
+  "delta": 406489,
+  "deltaText": "397 KB",
+  "deltaOf": 450,
   "history": [
+    {
+      "code": 451,
+      "ar": [
+        "الخطوط الكاملة رجعت (نفس ملفات 441) مع تحويل كل العناوين الإنجليزية لخط Cairo",
+        "اسم الويدجت على خط القلب",
+        "سرعة 1.435 زي ما هي"
+      ],
+      "en": [
+        "The full font files are back (the same ones 441 used) with every English label in Cairo",
+        "The widget name sits on the heart's line",
+        "1.435's speed is unchanged"
+      ]
+    },
     {
       "code": 450,
       "ar": [
