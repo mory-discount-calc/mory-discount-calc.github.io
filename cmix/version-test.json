@@ -1,30 +1,61 @@
 {
-  "versionCode": 437,
-  "versionName": "1.437",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.437.apk",
-  "md5": "787871001a2b7d65e94a5ee4fa1ac11b",
-  "size": 4130197,
-  "notes_ar": "تظبيط الخط في الشريط السفلي ومفتاح اللغة والكبسولات وأسماء الودجتات ونافذة الرمز، ورقم الإصدار في وسط الفراغ",
-  "notes_en": "New typeface on the bottom bar, the language toggle, the capsules, the card captions and the code dialog, with every label centred and the version line centred in the gap",
+  "versionCode": 438,
+  "versionName": "1.438",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.438.apk",
+  "md5": "9d3811dfedf91f7388206d06d6fade3d",
+  "size": 4261337,
+  "notes_ar": "جديد: شاشة البداية - علامة CMix تنزل مربعًا مربعًا ثم الاسم وسطر المطوّر\nجديد: مفتاح حركة شاشة البداية في الإعدادات، مفتوح افتراضيًا، وإغلاقه يعرضها ثابتة\nكل نص لاتيني الآن بالخط الجديد فعلًا، بما فيه الشريط السفلي ومفتاح اللغة\nكبسولات صفحة المطوّر: الأيقونة والكلمات على خط واحد\nكل نصوص الصفوف والكبسولات متوسطة بقاعدة واحدة في التطبيق كله\nرقم الإصدار مثبّت فوق الشريط السفلي، في نفس المكان سواء ظهر صف القناة التجريبية أو اختفى\nالأرقام التي يرسمها التطبيق بنفسه، مثل عدد التنزيلات، بالخط الجديد\nصفحة الإعدادات تتسع للشاشة مع ظهور صف القناة التجريبية بدون تمرير",
+  "notes_en": "New: the splash screen - the CMix mark lands tile by tile, then the name and the developer line\nNew: a Splash animation switch in Settings, on by default; off shows the splash still and static\nEvery Latin label now really is in the new typeface, bottom bar and language toggle included\nApp developer capsules: the icon and the words now share one centre line\nEvery row and capsule label centred by one rule across the app\nVersion line pinned above the bottom bar, in the same place with the Test channel row on or off\nNumbers the app paints itself, such as the download count, in the new typeface\nSettings page fits the screen with the Test channel row showing, no scrolling needed",
   "changes_ar": [
-    "أسماء الشريط السفلي ومفتاح اللغة بالخط الجديد",
-    "نصوص الصفوف والكبسولات متوسطة على أيقوناتها",
-    "أسماء الودجتات متوسطة على القلب",
-    "نافذة الرمز بالخط الجديد",
-    "رقم الإصدار بالخط الجديد وفي وسط الفراغ تحت الكارت"
+    "جديد: شاشة البداية - علامة CMix تنزل مربعًا مربعًا ثم الاسم وسطر المطوّر",
+    "جديد: مفتاح حركة شاشة البداية في الإعدادات، مفتوح افتراضيًا، وإغلاقه يعرضها ثابتة",
+    "كل نص لاتيني الآن بالخط الجديد فعلًا، بما فيه الشريط السفلي ومفتاح اللغة",
+    "كبسولات صفحة المطوّر: الأيقونة والكلمات على خط واحد",
+    "كل نصوص الصفوف والكبسولات متوسطة بقاعدة واحدة في التطبيق كله",
+    "رقم الإصدار مثبّت فوق الشريط السفلي، في نفس المكان سواء ظهر صف القناة التجريبية أو اختفى",
+    "الأرقام التي يرسمها التطبيق بنفسه، مثل عدد التنزيلات، بالخط الجديد",
+    "صفحة الإعدادات تتسع للشاشة مع ظهور صف القناة التجريبية بدون تمرير"
   ],
   "changes_en": [
-    "Bottom bar and language toggle labels in the new typeface",
-    "Row and capsule labels centred on their icons",
-    "Widget card captions centred on the heart",
-    "Code dialog in the new typeface",
-    "Version line in the new typeface, centred in the gap below the card"
+    "New: the splash screen - the CMix mark lands tile by tile, then the name and the developer line",
+    "New: a Splash animation switch in Settings, on by default; off shows the splash still and static",
+    "Every Latin label now really is in the new typeface, bottom bar and language toggle included",
+    "App developer capsules: the icon and the words now share one centre line",
+    "Every row and capsule label centred by one rule across the app",
+    "Version line pinned above the bottom bar, in the same place with the Test channel row on or off",
+    "Numbers the app paints itself, such as the download count, in the new typeface",
+    "Settings page fits the screen with the Test channel row showing, no scrolling needed"
   ],
-  "tabs": [],
-  "delta": 264453,
-  "deltaText": "258 KB",
-  "deltaOf": 436,
+  "tabs": [
+    "settings"
+  ],
+  "delta": 393627,
+  "deltaText": "384 KB",
+  "deltaOf": 437,
   "history": [
+    {
+      "code": 438,
+      "ar": [
+        "جديد: شاشة البداية - علامة CMix تنزل مربعًا مربعًا ثم الاسم وسطر المطوّر",
+        "جديد: مفتاح حركة شاشة البداية في الإعدادات، مفتوح افتراضيًا، وإغلاقه يعرضها ثابتة",
+        "كل نص لاتيني الآن بالخط الجديد فعلًا، بما فيه الشريط السفلي ومفتاح اللغة",
+        "كبسولات صفحة المطوّر: الأيقونة والكلمات على خط واحد",
+        "كل نصوص الصفوف والكبسولات متوسطة بقاعدة واحدة في التطبيق كله",
+        "رقم الإصدار مثبّت فوق الشريط السفلي، في نفس المكان سواء ظهر صف القناة التجريبية أو اختفى",
+        "الأرقام التي يرسمها التطبيق بنفسه، مثل عدد التنزيلات، بالخط الجديد",
+        "صفحة الإعدادات تتسع للشاشة مع ظهور صف القناة التجريبية بدون تمرير"
+      ],
+      "en": [
+        "New: the splash screen - the CMix mark lands tile by tile, then the name and the developer line",
+        "New: a Splash animation switch in Settings, on by default; off shows the splash still and static",
+        "Every Latin label now really is in the new typeface, bottom bar and language toggle included",
+        "App developer capsules: the icon and the words now share one centre line",
+        "Every row and capsule label centred by one rule across the app",
+        "Version line pinned above the bottom bar, in the same place with the Test channel row on or off",
+        "Numbers the app paints itself, such as the download count, in the new typeface",
+        "Settings page fits the screen with the Test channel row showing, no scrolling needed"
+      ]
+    },
     {
       "code": 437,
       "ar": [
