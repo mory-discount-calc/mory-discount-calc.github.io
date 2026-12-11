@@ -1,24 +1,35 @@
 {
-  "versionCode": 453,
-  "versionName": "1.453",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.453.apk",
-  "md5": "279a2f637805f4f38dc03da4e5be69db",
-  "size": 3724544,
-  "notes_ar": "الخط بقى أصغر شوية في كل التطبيق، عربي وإنجليزي\nمفيش أي تغيير تاني",
-  "notes_en": "The font is a little smaller across the app, Arabic and English both\nNothing else changed",
+  "versionCode": 454,
+  "versionName": "1.454",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.454.apk",
+  "md5": "cf9a7a62d1690beedcaffb971b5f640e",
+  "size": 3757312,
+  "notes_ar": "الخط بقى موحّد كمان في صفحة تخصيص الويدجت: العناوين والأرقام بقت بخط Cairo\nمفيش أي تغيير تاني",
+  "notes_en": "The face is now the same on the widget customise page too: its labels and numbers are Cairo\nNothing else changed",
   "changes_ar": [
-    "الخط بقى أصغر شوية في كل التطبيق، عربي وإنجليزي",
+    "الخط بقى موحّد كمان في صفحة تخصيص الويدجت: العناوين والأرقام بقت بخط Cairo",
     "مفيش أي تغيير تاني"
   ],
   "changes_en": [
-    "The font is a little smaller across the app, Arabic and English both",
+    "The face is now the same on the widget customise page too: its labels and numbers are Cairo",
     "Nothing else changed"
   ],
   "tabs": [],
-  "delta": 153265,
-  "deltaText": "150 KB",
-  "deltaOf": 452,
+  "delta": 79328,
+  "deltaText": "77 KB",
+  "deltaOf": 453,
   "history": [
+    {
+      "code": 454,
+      "ar": [
+        "الخط بقى موحّد كمان في صفحة تخصيص الويدجت: العناوين والأرقام بقت بخط Cairo",
+        "مفيش أي تغيير تاني"
+      ],
+      "en": [
+        "The face is now the same on the widget customise page too: its labels and numbers are Cairo",
+        "Nothing else changed"
+      ]
+    },
     {
       "code": 453,
       "ar": [
