@@ -1,28 +1,42 @@
 {
-  "versionCode": 440,
-  "versionName": "1.435",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.435-rollback.apk",
-  "md5": "cb3ef4b6636ebd027bc98a99b6a5287b",
-  "size": 3982592,
-  "notes_ar": "رجوع إلى 1.435 - النسخة التي كانت سريعة وجيدة\nتغيير الخط وتوسيط النصوص وشاشة البداية كلها خرجت من التطبيق\nلا شيء آخر يختلف عن 1.435: نفس الشاشات ونفس الودجتات ونفس الإعدادات\nودجتاتك وإعداداتك محفوظة - التحديث يُثبَّت عاديًا بدون حذف التطبيق",
-  "notes_en": "Back to 1.435 - the version you called fast and good\nThe typeface change, the centring sweep and the splash are all out of the app again\nNothing else is different from 1.435: same screens, same widgets, same settings\nYour widgets and settings are kept - this installs as a normal update, no uninstall needed",
+  "versionCode": 441,
+  "versionName": "1.441",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.441.apk",
+  "md5": "a283024f33cc3390a728dff791ea8048",
+  "size": 4130197,
+  "notes_ar": "الويدجتات: كل عنوان إنجليزي بقى بخط Cairo، والشريط السفلي كذلك\nاسم الويدجت بقى على منتصف القلب بالظبط، والقلب في مكانه\nالخلفيات: العنوان والسطر تحته ونص الكارت بقوا بخط Cairo",
+  "notes_en": "Widgets: every English label is in Cairo now, the bottom tabs too\nThe widget name now sits on the heart's centre line, the heart has not moved\nWallpapers: the title, the line under it and the card's text are in Cairo",
   "changes_ar": [
-    "رجوع إلى 1.435 - النسخة التي كانت سريعة وجيدة",
-    "تغيير الخط وتوسيط النصوص وشاشة البداية كلها خرجت من التطبيق",
-    "لا شيء آخر يختلف عن 1.435: نفس الشاشات ونفس الودجتات ونفس الإعدادات",
-    "ودجتاتك وإعداداتك محفوظة - التحديث يُثبَّت عاديًا بدون حذف التطبيق"
+    "الويدجتات: كل عنوان إنجليزي بقى بخط Cairo، والشريط السفلي كذلك",
+    "اسم الويدجت بقى على منتصف القلب بالظبط، والقلب في مكانه",
+    "الخلفيات: العنوان والسطر تحته ونص الكارت بقوا بخط Cairo"
   ],
   "changes_en": [
-    "Back to 1.435 - the version you called fast and good",
-    "The typeface change, the centring sweep and the splash are all out of the app again",
-    "Nothing else is different from 1.435: same screens, same widgets, same settings",
-    "Your widgets and settings are kept - this installs as a normal update, no uninstall needed"
+    "Widgets: every English label is in Cairo now, the bottom tabs too",
+    "The widget name now sits on the heart's centre line, the heart has not moved",
+    "Wallpapers: the title, the line under it and the card's text are in Cairo"
   ],
-  "tabs": [],
+  "tabs": [
+    "widgets",
+    "wallpapers"
+  ],
   "delta": null,
   "deltaText": "",
-  "deltaOf": 0,
+  "deltaOf": 440,
   "history": [
+    {
+      "code": 441,
+      "ar": [
+        "الويدجتات: كل عنوان إنجليزي بقى بخط Cairo، والشريط السفلي كذلك",
+        "اسم الويدجت بقى على منتصف القلب بالظبط، والقلب في مكانه",
+        "الخلفيات: العنوان والسطر تحته ونص الكارت بقوا بخط Cairo"
+      ],
+      "en": [
+        "Widgets: every English label is in Cairo now, the bottom tabs too",
+        "The widget name now sits on the heart's centre line, the heart has not moved",
+        "Wallpapers: the title, the line under it and the card's text are in Cairo"
+      ]
+    },
     {
       "code": 440,
       "ar": [
