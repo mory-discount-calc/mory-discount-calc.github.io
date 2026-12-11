@@ -1,29 +1,35 @@
 {
-  "versionCode": 443,
-  "versionName": "1.443",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.443.apk",
-  "md5": "73e83282b02b135e3e57d30a2c13acb3",
-  "size": 4007317,
-  "notes_ar": "الخطوط اللي دخلت في 1.441 اتقلّت لـ 21 كيلو بدل 164، عشان فتح التطبيق يرجع زي 1.435\nالشكل زي ما هو بالظبط: نفس الحروف ونفس المقاسات\nمفيش أي تغيير تاني",
-  "notes_en": "The two font files that came in with 1.441 are cut down to 21 KB each instead of 164, so opening the app goes back to 1.435\nThe look is unchanged: same glyphs, same metrics\nNothing else has changed",
+  "versionCode": 444,
+  "versionName": "1.444",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.444.apk",
+  "md5": "b6f05f92670b49e5789fb1d05dbe7c29",
+  "size": 3982592,
+  "notes_ar": "بناء مرجعي: نفس 1.435 بالظبط، بدون خط Cairo ولا تعديل الوصف، عشان نقيس سرعة الفتح لوحدها\nمفيش أي تغيير في الشكل عن 1.435",
+  "notes_en": "Control build: the shipped 1.435 exactly, no Cairo and no caption change, so the open speed can be measured on its own\nNothing about the look differs from 1.435",
   "changes_ar": [
-    "الخطوط اللي دخلت في 1.441 اتقلّت لـ 21 كيلو بدل 164، عشان فتح التطبيق يرجع زي 1.435",
-    "الشكل زي ما هو بالظبط: نفس الحروف ونفس المقاسات",
-    "مفيش أي تغيير تاني"
+    "بناء مرجعي: نفس 1.435 بالظبط، بدون خط Cairo ولا تعديل الوصف، عشان نقيس سرعة الفتح لوحدها",
+    "مفيش أي تغيير في الشكل عن 1.435"
   ],
   "changes_en": [
-    "The two font files that came in with 1.441 are cut down to 21 KB each instead of 164, so opening the app goes back to 1.435",
-    "The look is unchanged: same glyphs, same metrics",
-    "Nothing else has changed"
+    "Control build: the shipped 1.435 exactly, no Cairo and no caption change, so the open speed can be measured on its own",
+    "Nothing about the look differs from 1.435"
   ],
-  "tabs": [
-    "widgets",
-    "wallpapers"
-  ],
-  "delta": 29345,
-  "deltaText": "29 KB",
-  "deltaOf": 442,
+  "tabs": [],
+  "delta": 260465,
+  "deltaText": "254 KB",
+  "deltaOf": 443,
   "history": [
+    {
+      "code": 444,
+      "ar": [
+        "بناء مرجعي: نفس 1.435 بالظبط، بدون خط Cairo ولا تعديل الوصف، عشان نقيس سرعة الفتح لوحدها",
+        "مفيش أي تغيير في الشكل عن 1.435"
+      ],
+      "en": [
+        "Control build: the shipped 1.435 exactly, no Cairo and no caption change, so the open speed can be measured on its own",
+        "Nothing about the look differs from 1.435"
+      ]
+    },
     {
       "code": 443,
       "ar": [
