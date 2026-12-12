@@ -1,24 +1,45 @@
 {
-  "versionCode": 469,
-  "versionName": "1.469",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.469.apk",
-  "md5": "e8738713bb272b5516975383985f027e",
-  "size": 3982592,
-  "notes_ar": "تحديث: رسالة التحديث بقت تنزل على رقم الإصدار بالظبط",
-  "notes_en": "The update message now lands exactly on the version number",
+  "versionCode": 470,
+  "versionName": "1.470",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.470.apk",
+  "md5": "88f7f3add841b9283b826d68a113f6df",
+  "size": 4015600,
+  "notes_ar": "ويدجت مواقيت الصلاة الجديد",
+  "notes_en": "The new Prayer Times widget",
   "changes_ar": [
-    "رسالة \"أنت على أحدث إصدار\" بقت بتنزل بالظبط على مكان رقم الإصدار بدل ما تنزل تحته بشوية"
+    "ويدجت جديد: مواقيت الصلاة - التاريخ واسم اليوم بالخط العربي وستة مواقيت مع الوقت الباقي للصلاة القادمة",
+    "الويدجت الجديد تحت أيام الأسبوع مع مواقيت الصلاة في صفحة الويدجتات",
+    "المربع المضيء ينتقل إلى الصلاة القادمة بنفسه، والسطر تحته يعدّ لها، وبعد العشاء ينتقل إلى فجر الغد",
+    "إعدادات الويدجت الجديدة هي نفس إعدادات أيام الأسبوع مع مواقيت الصلاة، تحكّم واحد للاثنين"
   ],
   "changes_en": [
-    "The \"You're up to date\" message now lands exactly on the version number instead of just below it"
+    "New widget: Prayer Times - the date, the day-name calligraphy, the six times and the time left before the next prayer",
+    "The new widget sits under Weekdays with prayer times on the widgets page",
+    "The lit box moves to the next prayer by itself, the line under the rule counts to it, and after Isha it moves to tomorrow's Fajr",
+    "Its settings page is the same as the weekdays + prayer times page: one set of controls for both"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 259319,
-  "deltaText": "253 KB",
-  "deltaOf": 468,
+  "delta": 349715,
+  "deltaText": "342 KB",
+  "deltaOf": 469,
   "history": [
+    {
+      "code": 470,
+      "ar": [
+        "ويدجت جديد: مواقيت الصلاة - التاريخ واسم اليوم بالخط العربي وستة مواقيت مع الوقت الباقي للصلاة القادمة",
+        "الويدجت الجديد تحت أيام الأسبوع مع مواقيت الصلاة في صفحة الويدجتات",
+        "المربع المضيء ينتقل إلى الصلاة القادمة بنفسه، والسطر تحته يعدّ لها، وبعد العشاء ينتقل إلى فجر الغد",
+        "إعدادات الويدجت الجديدة هي نفس إعدادات أيام الأسبوع مع مواقيت الصلاة، تحكّم واحد للاثنين"
+      ],
+      "en": [
+        "New widget: Prayer Times - the date, the day-name calligraphy, the six times and the time left before the next prayer",
+        "The new widget sits under Weekdays with prayer times on the widgets page",
+        "The lit box moves to the next prayer by itself, the line under the rule counts to it, and after Isha it moves to tomorrow's Fajr",
+        "Its settings page is the same as the weekdays + prayer times page: one set of controls for both"
+      ]
+    },
     {
       "code": 469,
       "ar": [
