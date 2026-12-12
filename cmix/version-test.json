@@ -1,28 +1,41 @@
 {
-  "versionCode": 473,
-  "versionName": "1.473",
-  "apk": "https://raw.githubusercontent.com/mory-discount-calc/mory-discount-calc.github.io/main/cmix/CMix-v1.473.apk",
-  "md5": "b219b608e8a6254306b8de7ba21ed69d",
+  "versionCode": 474,
+  "versionName": "1.474",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.474.apk",
+  "md5": "e2d0a0b2446d2ef53530f7104ddc356b",
   "size": 4019696,
-  "notes_ar": "الإصدار 1.473: وصف ويدجت مواقيت الصلاة بقى يتبع لغة التطبيق، وسطر الإصدار في منتصف المسافة، وعدد التحميلات بيكمل من آخر رقم",
-  "notes_en": "1.473: the new widget's description follows the app language, the version line sits centred in the gap, and the download count carries on from the last number",
+  "notes_ar": "الإصدار 1.474: إطار ويدجت المواقيت بقى زي باقي الويدجتات، وكبسولة الإضافة رجعت مكانها في صفحتي الطقس وحقوق Open-Meteo تحتها، والويدجت آخر واحد في تبويب عربي",
+  "notes_en": "1.474: the prayer widget's frame now matches the other widgets, the Add-widget capsule is back in place on both weather pages with the Open-Meteo credit below it, and the new widget is last in the Arabic tab",
   "changes_ar": [
-    "وصف ويدجت مواقيت الصلاة في قائمة الويدجتات بقى يتبع لغة التطبيق: إنجليزي مع الإنجليزي وعربي مع العربي",
-    "سطر الإصدار في الإعدادات بقى في منتصف المسافة بين آخر كارت وشريط التنقل بالظبط، ورسالة التحديث بتظهر فوقه مش عليه",
-    "عدد مرات التحميل في صفحة المطوّر بيفتح على آخر رقم معروف وبيكمل منه، من غير شرطة الأول"
+    "إطار الزجاج في ويدجت مواقيت الصلاة بقى بنفس قوة وطول إطار باقي الويدجتات",
+    "في صفحتي إعدادات الطقس، كبسولة «أضف الويدجت» رجعت تحت آخر قسم في مكانها الطبيعي، وحقوق Open-Meteo بقت تحتها في النص",
+    "ويدجت مواقيت الصلاة بقى آخر واحد في تبويب «عربي»"
   ],
   "changes_en": [
-    "The prayer times widget's description in the picker now follows the app language: English with English, Arabic with Arabic",
-    "The version line in Settings now sits exactly in the middle of the gap between the last card and the bottom bar, and the update message appears above it instead of on top of it",
-    "The App downloads count opens on the last known number and counts up from it, with no dash first"
+    "The glass frame on the prayer times widget now runs as far and as bright as every other widget's",
+    "On both weather customize pages the Add-widget capsule is back under the last section where it belongs, with the Open-Meteo credit centred below it",
+    "The prayer times widget is now the last card in the Arabic tab"
   ],
   "tabs": [
-    "settings"
+    "widgets"
   ],
-  "delta": 267100,
+  "delta": 267086,
   "deltaText": "261 KB",
-  "deltaOf": 472,
+  "deltaOf": 473,
   "history": [
+    {
+      "code": 474,
+      "ar": [
+        "إطار الزجاج في ويدجت مواقيت الصلاة بقى بنفس قوة وطول إطار باقي الويدجتات",
+        "في صفحتي إعدادات الطقس، كبسولة «أضف الويدجت» رجعت تحت آخر قسم في مكانها الطبيعي، وحقوق Open-Meteo بقت تحتها في النص",
+        "ويدجت مواقيت الصلاة بقى آخر واحد في تبويب «عربي»"
+      ],
+      "en": [
+        "The glass frame on the prayer times widget now runs as far and as bright as every other widget's",
+        "On both weather customize pages the Add-widget capsule is back under the last section where it belongs, with the Open-Meteo credit centred below it",
+        "The prayer times widget is now the last card in the Arabic tab"
+      ]
+    },
     {
       "code": 473,
       "ar": [
