@@ -1,30 +1,61 @@
 {
-  "versionCode": 470,
-  "versionName": "1.470",
-  "apk": "https://raw.githubusercontent.com/mory-discount-calc/mory-discount-calc.github.io/main/cmix/CMix-v1.470.apk",
-  "md5": "88f7f3add841b9283b826d68a113f6df",
-  "size": 4015600,
-  "notes_ar": "ويدجت مواقيت الصلاة الجديد",
-  "notes_en": "The new Prayer Times widget",
+  "versionCode": 471,
+  "versionName": "1.471",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.471.apk",
+  "md5": "ba184b33f07d3fd49f59b2fe7816991e",
+  "size": 4019696,
+  "notes_ar": "تحديث مواقيت الصلاة: تعديلات الكارت السبعة",
+  "notes_en": "Prayer Times card: the seven edits",
   "changes_ar": [
-    "ويدجت جديد: مواقيت الصلاة - التاريخ واسم اليوم بالخط العربي وستة مواقيت مع الوقت الباقي للصلاة القادمة",
-    "الويدجت الجديد تحت أيام الأسبوع مع مواقيت الصلاة في صفحة الويدجتات",
-    "المربع المضيء ينتقل إلى الصلاة القادمة بنفسه، والسطر تحته يعدّ لها، وبعد العشاء ينتقل إلى فجر الغد",
-    "إعدادات الويدجت الجديدة هي نفس إعدادات أيام الأسبوع مع مواقيت الصلاة، تحكّم واحد للاثنين"
+    "خط اسم اليوم أكبر في ويدجت مواقيت الصلاة، في الويدجت وفي المعاينة وفي بطاقة المعرض",
+    "سطر الوقت المتبقي بقى بنفس حجم سطر التاريخ، وله شريط حجم خاص اسمه حجم الوقت المتبقي",
+    "صفحة إعدادات مواقيت الصلاة: كل أشرطة الحجم بتشتغل، ومعاينتها بنفس مقاس معاينة الطقس العريض",
+    "لون الوقت المتبقي تحت لون مواقيت الصلاة، وقبل الشفافية",
+    "لون إطار الزجاج في مواقيت الصلاة بقى يستجيب زي ويدجت أيام الأسبوع",
+    "إخفاء المواقيت بيوسّط التاريخ واسم اليوم والوقت المتبقي في نص الكارت وبشيل الخط الفاصل",
+    "ترتيب صفحة الويدجتات: أيام الأسبوع مع مواقيت الصلاة، بعده أيام الأسبوع بالعربي، وبعدهما مواقيت الصلاة",
+    "الإنجليزية بقت إنجليزية: عناوين المطوّر والصلاحيات والألوان والسمات"
   ],
   "changes_en": [
-    "New widget: Prayer Times - the date, the day-name calligraphy, the six times and the time left before the next prayer",
-    "The new widget sits under Weekdays with prayer times on the widgets page",
-    "The lit box moves to the next prayer by itself, the line under the rule counts to it, and after Isha it moves to tomorrow's Fajr",
-    "Its settings page is the same as the weekdays + prayer times page: one set of controls for both"
+    "Bigger day-name calligraphy on the prayer-times widget, on the widget, the settings preview and the gallery card",
+    "The remaining-time line now matches the date line, with its own size slider",
+    "Prayer-times settings page: every size slider works, and its preview matches Weather Wide's box",
+    "Remaining time colour sits under Prayer times colour, just before Transparency",
+    "The glass frame colour on the prayer-times widget now responds like the weekdays widget's",
+    "Hiding the prayer times centres the date, calligraphy and remaining time and drops the divider",
+    "Widgets page order: Weekdays with prayer times, then Arabic Weekdays, then Prayer Times",
+    "English stays English: the Developer, Permissions, Colors and Themes headings now read in English"
   ],
   "tabs": [
     "widgets"
   ],
-  "delta": 349715,
-  "deltaText": "342 KB",
-  "deltaOf": 469,
+  "delta": 266455,
+  "deltaText": "260 KB",
+  "deltaOf": 470,
   "history": [
+    {
+      "code": 471,
+      "ar": [
+        "خط اسم اليوم أكبر في ويدجت مواقيت الصلاة، في الويدجت وفي المعاينة وفي بطاقة المعرض",
+        "سطر الوقت المتبقي بقى بنفس حجم سطر التاريخ، وله شريط حجم خاص اسمه حجم الوقت المتبقي",
+        "صفحة إعدادات مواقيت الصلاة: كل أشرطة الحجم بتشتغل، ومعاينتها بنفس مقاس معاينة الطقس العريض",
+        "لون الوقت المتبقي تحت لون مواقيت الصلاة، وقبل الشفافية",
+        "لون إطار الزجاج في مواقيت الصلاة بقى يستجيب زي ويدجت أيام الأسبوع",
+        "إخفاء المواقيت بيوسّط التاريخ واسم اليوم والوقت المتبقي في نص الكارت وبشيل الخط الفاصل",
+        "ترتيب صفحة الويدجتات: أيام الأسبوع مع مواقيت الصلاة، بعده أيام الأسبوع بالعربي، وبعدهما مواقيت الصلاة",
+        "الإنجليزية بقت إنجليزية: عناوين المطوّر والصلاحيات والألوان والسمات"
+      ],
+      "en": [
+        "Bigger day-name calligraphy on the prayer-times widget, on the widget, the settings preview and the gallery card",
+        "The remaining-time line now matches the date line, with its own size slider",
+        "Prayer-times settings page: every size slider works, and its preview matches Weather Wide's box",
+        "Remaining time colour sits under Prayer times colour, just before Transparency",
+        "The glass frame colour on the prayer-times widget now responds like the weekdays widget's",
+        "Hiding the prayer times centres the date, calligraphy and remaining time and drops the divider",
+        "Widgets page order: Weekdays with prayer times, then Arabic Weekdays, then Prayer Times",
+        "English stays English: the Developer, Permissions, Colors and Themes headings now read in English"
+      ]
+    },
     {
       "code": 470,
       "ar": [
