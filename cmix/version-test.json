@@ -1,26 +1,35 @@
 {
-  "versionCode": 475,
-  "versionName": "1.475",
-  "apk": "https://raw.githubusercontent.com/mory-discount-calc/mory-discount-calc.github.io/main/cmix/CMix-v1.475.apk",
-  "md5": "8630e6f797f33b12d5749a1a0cecddce",
+  "versionCode": 476,
+  "versionName": "1.476",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.476.apk",
+  "md5": "f7784caf3f24b049e8e4bac3f63b3f3d",
   "size": 4019696,
-  "notes_ar": "الإصدار 1.475: أيقونة الإشعارات بقت زي أيقونة الشاشة الرئيسية بنفس الحجم، وويدجت المواقيت بيفتح لأول مرة على مقاساتك 100/103/115/115",
-  "notes_en": "1.475: the notification icon now matches the home-screen icon at the same size, and the prayer times widget opens on your sizes 100/103/115/115 for a fresh install",
+  "notes_ar": "الإصدار 1.476: اسم التطبيق بقى CMix_v1.0، وسطر الإصدار في الإعدادات بيعرض v1.0، وعلى قناة التجربة بيعرض v1.0 · 476",
+  "notes_en": "1.476: the app name is now CMix_v1.0, and the Settings version line shows v1.0, or v1.0 · 476 while the Test channel is on",
   "changes_ar": [
-    "أيقونة الإشعارات بقت زي أيقونة التطبيق على الشاشة الرئيسية: الإطار الزجاجي على حواف المربع بنفس الاستدارة، من غير أي تغيير في حجمها",
-    "ويدجت مواقيت الصلاة بيفتح لأي حد بيحمّل التطبيق أول مرة على المقاسات اللي اخترتها: خط اليوم 100%، التواريخ 103%، المواقيت 115%، الوقت المتبقي 115%"
+    "اسم التطبيق بقى CMix_v1.0",
+    "سطر الإصدار في الإعدادات بيعرض v1.0، وعلى قناة التجربة بيعرض v1.0 · 476"
   ],
   "changes_en": [
-    "The notification icon now looks like the app icon on the home screen: the glass frame sits on the tile's edges with the same corner rounding, at exactly the same size as before",
-    "The prayer times widget opens on the sizes you chose for anyone installing the app for the first time: day font 100%, date 103%, prayer times 115%, remaining time 115%"
+    "The app name is now CMix_v1.0",
+    "The Settings version line shows v1.0, and v1.0 · 476 while the Test channel is on"
   ],
-  "tabs": [
-    "widgets"
-  ],
-  "delta": 266936,
-  "deltaText": "261 KB",
-  "deltaOf": 474,
+  "tabs": [],
+  "delta": 284387,
+  "deltaText": "278 KB",
+  "deltaOf": 475,
   "history": [
+    {
+      "code": 476,
+      "ar": [
+        "اسم التطبيق بقى CMix_v1.0",
+        "سطر الإصدار في الإعدادات بيعرض v1.0، وعلى قناة التجربة بيعرض v1.0 · 476"
+      ],
+      "en": [
+        "The app name is now CMix_v1.0",
+        "The Settings version line shows v1.0, and v1.0 · 476 while the Test channel is on"
+      ]
+    },
     {
       "code": 475,
       "ar": [
