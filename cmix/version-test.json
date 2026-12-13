@@ -1,24 +1,35 @@
 {
-  "versionCode": 480,
-  "versionName": "1.480",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.480.apk",
-  "md5": "a10103e5483003513fe2f046dc3e4c98",
-  "size": 4019696,
-  "notes_ar": "الإصدار 1.0: صفحة المطوّر اتظبطت، وكارت الساعة في الجاليري رجع لحجمه",
-  "notes_en": "Version 1.0: the App developer page adjusted, and the gallery's clock card back to its size",
+  "versionCode": 481,
+  "versionName": "1.481",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.481.apk",
+  "md5": "b9056a904715fbb94f68cbc74a3dda09",
+  "size": 4023792,
+  "notes_ar": "نسخة 481: صورة الگلو بقت محفوظة على الجهاز، فالتطبيق بيفتح أسرع من الفتحة التانية بعد التثبيت",
+  "notes_en": "Build 481: the glow picture is cached on disk, so the app opens faster from the second launch after an install",
   "changes_ar": [
-    "صفحة المطوّر: البلوك بقى أقرب تحت الهيدر، زي الشكل اللي اخترته",
-    "كارت الساعة مع المواقيت في الجاليري رجع لحجمه القديم، والويدجت نفسه فضل على الحجم الجديد"
+    "صورة الگلو بقت محفوظة، فالتطبيق بيفتح أسرع من الفتحة التانية بعد التثبيت",
+    "كل الثيمات الخمسة محفوظة، فتغيير الثيم بعد كده بيفتح بنفس السرعة"
   ],
   "changes_en": [
-    "App developer page: the block sits closer under the header, the position you picked",
-    "The gallery's clock-with-prayer-times card is back to its previous size, while the widget keeps the new one"
+    "The glow picture is now kept on disk, so the app opens faster from the second launch after an install",
+    "All five themes are kept, so changing the theme later opens just as fast"
   ],
   "tabs": [],
-  "delta": 267004,
-  "deltaText": "261 KB",
-  "deltaOf": 479,
+  "delta": 267955,
+  "deltaText": "262 KB",
+  "deltaOf": 480,
   "history": [
+    {
+      "code": 481,
+      "ar": [
+        "صورة الگلو بقت محفوظة، فالتطبيق بيفتح أسرع من الفتحة التانية بعد التثبيت",
+        "كل الثيمات الخمسة محفوظة، فتغيير الثيم بعد كده بيفتح بنفس السرعة"
+      ],
+      "en": [
+        "The glow picture is now kept on disk, so the app opens faster from the second launch after an install",
+        "All five themes are kept, so changing the theme later opens just as fast"
+      ]
+    },
     {
       "code": 480,
       "ar": [
