@@ -1,11 +1,11 @@
 {
-  "versionCode": 483,
-  "versionName": "1.483",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.483.apk",
-  "md5": "a70cdba567d6b9464136c9db765157ed",
+  "versionCode": 484,
+  "versionName": "1.484",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.484.apk",
+  "md5": "dac8f24981047afaffe28973f050ec38",
   "size": 4023792,
-  "notes_ar": "نسخة 483: أسرع في الفتح، كارت جديد للوصول للإشعارات، وكروت أول تشغيل مبقتش تتقفل بالرجوع",
-  "notes_en": "Build 483: faster start, a new notification-access card, and first-run cards that can no longer be closed with back",
+  "notes_ar": "نسخة 484: أسرع في الفتح، كارت جديد للوصول للإشعارات، وكروت أول تشغيل مبقتش تتقفل بالرجوع",
+  "notes_en": "Build 484: faster start, a new notification-access card, and first-run cards that can no longer be closed with back",
   "changes_ar": [
     "التطبيق بيفتح أسرع: صورة الخلفية بقت محفوظة بدل ما تترسم كل مرة",
     "كارت جديد في أول تشغيل للوصول للإشعارات، وكارت الإشعارات بقى بيوصف الإشعارات اللي بتوصلك فعلًا",
@@ -17,10 +17,23 @@
     "First-run cards can no longer be closed with the back key or a tap outside them"
   ],
   "tabs": [],
-  "delta": 268642,
+  "delta": 268640,
   "deltaText": "262 KB",
-  "deltaOf": 482,
+  "deltaOf": 483,
   "history": [
+    {
+      "code": 484,
+      "ar": [
+        "التطبيق بيفتح أسرع: صورة الخلفية بقت محفوظة بدل ما تترسم كل مرة",
+        "كارت جديد في أول تشغيل للوصول للإشعارات، وكارت الإشعارات بقى بيوصف الإشعارات اللي بتوصلك فعلًا",
+        "كروت أول تشغيل مبقتش تتقفل بزر الرجوع ولا باللمس بره الكارت"
+      ],
+      "en": [
+        "The app opens faster: the background picture is kept instead of being redrawn every launch",
+        "A new first-run card for notification access, and the Notifications card now describes the notices you actually get",
+        "First-run cards can no longer be closed with the back key or a tap outside them"
+      ]
+    },
     {
       "code": 483,
       "ar": [
