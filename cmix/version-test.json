@@ -1,22 +1,39 @@
 {
-  "versionCode": 478,
-  "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix_v1.0.apk",
-  "md5": "648f80fbda6b2d51a90e7ae6f69fbb40",
+  "versionCode": 479,
+  "versionName": "1.479",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.479.apk",
+  "md5": "28101d75c73889c69c7c43a2908c8ba0",
   "size": 4019696,
-  "notes_ar": "الإصدار 1.0: اسم التطبيق زي ما هو CMix، وسطر الإصدار في الإعدادات بيعرض v1.0، وعلى قناة التجربة بيعرض رقم البناء كمان، وأول ما تقفل القناة الرقم بيرجع يختفي في نفس اللحظة",
-  "notes_en": "Version 1.0: the app keeps its name CMix. The Settings version line reads v1.0, shows the build number while the Test channel is on, and drops it the moment the channel is switched off",
+  "notes_ar": "الإصدار 1.0: السمة الافتراضية، وحجم ويدجت الساعة، وصفحة المطوّر",
+  "notes_en": "Version 1.0: the default theme, the clock widget size, and the App developer page",
   "changes_ar": [
-    "سطر الإصدار بيرجع v1.0 في نفس اللحظة اللي تقفل فيها قناة التجربة، من غير ما تفتح الإعدادات تاني"
+    "السمة الافتراضية بقت أول لون في صفحة المظهر، اللون المتعدد",
+    "ويدجت الساعة مع المواقيت بيفتح على Large، وحجم الساعة والتواريخ والمواقيت ١٠٠٪",
+    "صفحة المطوّر: سطر App developer اتشال، والضغط المطوّل بقى على الاسم، والمحتوى اتوسّط"
   ],
   "changes_en": [
-    "The version line drops the build number the moment the Test channel is switched off, without reopening Settings"
+    "The default theme is the first swatch on the Appearance page, the multicolour one",
+    "The clock with prayer times opens at Large, with clock, date and prayer times at 100%",
+    "App developer page: the line under the name is gone, the press-and-hold is on the name, the content is centred"
   ],
   "tabs": [],
-  "delta": 266958,
-  "deltaText": "261 KB",
-  "deltaOf": 477,
+  "delta": null,
+  "deltaText": "",
+  "deltaOf": 478,
   "history": [
+    {
+      "code": 479,
+      "ar": [
+        "السمة الافتراضية بقت أول لون في صفحة المظهر، اللون المتعدد",
+        "ويدجت الساعة مع المواقيت بيفتح على Large، وحجم الساعة والتواريخ والمواقيت ١٠٠٪",
+        "صفحة المطوّر: سطر App developer اتشال، والضغط المطوّل بقى على الاسم، والمحتوى اتوسّط"
+      ],
+      "en": [
+        "The default theme is the first swatch on the Appearance page, the multicolour one",
+        "The clock with prayer times opens at Large, with clock, date and prayer times at 100%",
+        "App developer page: the line under the name is gone, the press-and-hold is on the name, the content is centred"
+      ]
+    },
     {
       "code": 478,
       "ar": [
