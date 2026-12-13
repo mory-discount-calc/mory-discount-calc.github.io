@@ -1,26 +1,35 @@
 {
-  "versionCode": 479,
-  "versionName": "1.479",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.479.apk",
-  "md5": "28101d75c73889c69c7c43a2908c8ba0",
+  "versionCode": 480,
+  "versionName": "1.480",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.480.apk",
+  "md5": "a10103e5483003513fe2f046dc3e4c98",
   "size": 4019696,
-  "notes_ar": "الإصدار 1.0: السمة الافتراضية، وحجم ويدجت الساعة، وصفحة المطوّر",
-  "notes_en": "Version 1.0: the default theme, the clock widget size, and the App developer page",
+  "notes_ar": "الإصدار 1.0: صفحة المطوّر اتظبطت، وكارت الساعة في الجاليري رجع لحجمه",
+  "notes_en": "Version 1.0: the App developer page adjusted, and the gallery's clock card back to its size",
   "changes_ar": [
-    "السمة الافتراضية بقت أول لون في صفحة المظهر، اللون المتعدد",
-    "ويدجت الساعة مع المواقيت بيفتح على Large، وحجم الساعة والتواريخ والمواقيت ١٠٠٪",
-    "صفحة المطوّر: سطر App developer اتشال، والضغط المطوّل بقى على الاسم، والمحتوى اتوسّط"
+    "صفحة المطوّر: البلوك بقى أقرب تحت الهيدر، زي الشكل اللي اخترته",
+    "كارت الساعة مع المواقيت في الجاليري رجع لحجمه القديم، والويدجت نفسه فضل على الحجم الجديد"
   ],
   "changes_en": [
-    "The default theme is the first swatch on the Appearance page, the multicolour one",
-    "The clock with prayer times opens at Large, with clock, date and prayer times at 100%",
-    "App developer page: the line under the name is gone, the press-and-hold is on the name, the content is centred"
+    "App developer page: the block sits closer under the header, the position you picked",
+    "The gallery's clock-with-prayer-times card is back to its previous size, while the widget keeps the new one"
   ],
   "tabs": [],
-  "delta": null,
-  "deltaText": "",
-  "deltaOf": 478,
+  "delta": 267004,
+  "deltaText": "261 KB",
+  "deltaOf": 479,
   "history": [
+    {
+      "code": 480,
+      "ar": [
+        "صفحة المطوّر: البلوك بقى أقرب تحت الهيدر، زي الشكل اللي اخترته",
+        "كارت الساعة مع المواقيت في الجاليري رجع لحجمه القديم، والويدجت نفسه فضل على الحجم الجديد"
+      ],
+      "en": [
+        "App developer page: the block sits closer under the header, the position you picked",
+        "The gallery's clock-with-prayer-times card is back to its previous size, while the widget keeps the new one"
+      ]
+    },
     {
       "code": 479,
       "ar": [
