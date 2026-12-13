@@ -1,24 +1,35 @@
 {
-  "versionCode": 481,
-  "versionName": "1.481",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.481.apk",
-  "md5": "b9056a904715fbb94f68cbc74a3dda09",
+  "versionCode": 482,
+  "versionName": "1.482",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.482.apk",
+  "md5": "b5431dac0a1822c3cd3f1d1aa05c9e63",
   "size": 4023792,
-  "notes_ar": "نسخة 481: صورة الگلو بقت محفوظة على الجهاز، فالتطبيق بيفتح أسرع من الفتحة التانية بعد التثبيت",
-  "notes_en": "Build 481: the glow picture is cached on disk, so the app opens faster from the second launch after an install",
+  "notes_ar": "نسخة 482: كارت جديد للوصول للإشعارات في أول تشغيل، وكروت أول تشغيل مبقتش تتقفل بالرجوع",
+  "notes_en": "Build 482: a new notification-access card on first run, and first-run cards can no longer be closed with back",
   "changes_ar": [
-    "صورة الگلو بقت محفوظة، فالتطبيق بيفتح أسرع من الفتحة التانية بعد التثبيت",
-    "كل الثيمات الخمسة محفوظة، فتغيير الثيم بعد كده بيفتح بنفس السرعة"
+    "كارت جديد في أول تشغيل للوصول للإشعارات، وكارت الإشعارات بقى بيوصف الإشعارات اللي بتوصلك فعلًا",
+    "كروت أول تشغيل مبقتش تتقفل بزر الرجوع ولا باللمس بره الكارت، لازم تفعيل أو لاحقًا"
   ],
   "changes_en": [
-    "The glow picture is now kept on disk, so the app opens faster from the second launch after an install",
-    "All five themes are kept, so changing the theme later opens just as fast"
+    "A new first-run card for notification access, and the Notifications card now describes the notices you actually get",
+    "First-run cards can no longer be closed with the back key or a tap outside them: Enable or Later"
   ],
   "tabs": [],
-  "delta": 267955,
+  "delta": 268425,
   "deltaText": "262 KB",
-  "deltaOf": 480,
+  "deltaOf": 481,
   "history": [
+    {
+      "code": 482,
+      "ar": [
+        "كارت جديد في أول تشغيل للوصول للإشعارات، وكارت الإشعارات بقى بيوصف الإشعارات اللي بتوصلك فعلًا",
+        "كروت أول تشغيل مبقتش تتقفل بزر الرجوع ولا باللمس بره الكارت، لازم تفعيل أو لاحقًا"
+      ],
+      "en": [
+        "A new first-run card for notification access, and the Notifications card now describes the notices you actually get",
+        "First-run cards can no longer be closed with the back key or a tap outside them: Enable or Later"
+      ]
+    },
     {
       "code": 481,
       "ar": [
