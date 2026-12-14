@@ -1,26 +1,43 @@
 {
-  "versionCode": 484,
-  "versionName": "1.484",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.484.apk",
-  "md5": "dac8f24981047afaffe28973f050ec38",
-  "size": 4023792,
-  "notes_ar": "الإصدار 1.0: أسرع في الفتح، كارت جديد للوصول للإشعارات في أول تشغيل، وكروت أول تشغيل مبقتش تتقفل بالرجوع",
-  "notes_en": "Release 1.0: faster start, a new notification-access card on first run, and first-run cards that can no longer be closed with back",
+  "versionCode": 485,
+  "versionName": "1.0",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.485.apk",
+  "md5": "05873713412748b02bb1f535676726fe",
+  "size": 4056052,
+  "notes_ar": "الإصدار 1.0: ساعة طويلة بقت صورة واحدة والأرقام فيها بخطها الأصلي، والعمود التالت بقى التاريخ، والأرقام في كل الويدجتات بقت إنجليزي مهما كانت لغة الموبايل",
+  "notes_en": "Release 1.0: the tall clock is one picture now with its digits in their own font, its third panel shows the date, and widget numbers stay Western whatever the phone language is",
   "changes_ar": [
-    "التطبيق بيفتح أسرع: صورة الخلفية بقت محفوظة بدل ما تترسم كل مرة",
-    "كارت جديد في أول تشغيل للوصول للإشعارات، وكارت الإشعارات بقى بيوصف الإشعارات اللي بتوصلك فعلًا",
-    "كروت أول تشغيل مبقتش تتقفل بزر الرجوع ولا باللمس بره الكارت"
+    "ساعة طويلة: الكارت واللافتات والأرقام بقوا صورة واحدة، فالأرقام بتظهر بنفس الشكل على كل لانشر",
+    "ساعة طويلة: العمود التالت بقى التاريخ (يوم الشهر) بدل الثواني",
+    "أرقام ويدجتات أيام الأسبوع ومواقيت الصلاة والساعة العريضة بقت إنجليزي (05) مهما كانت لغة الموبايل، والكلام العربي زي ما هو",
+    "إصلاح: التطبيق مبقاش يقفل لو حصل خطأ أثناء رسم معاينة الويدجت"
   ],
   "changes_en": [
-    "The app opens faster: the background picture is kept instead of being redrawn every launch",
-    "A new first-run card for notification access, and the Notifications card now describes the notices you actually get",
-    "First-run cards can no longer be closed with the back key or a tap outside them"
+    "Tall clock: the card, the labels and the digits are one picture now, so the digits look the same on every launcher",
+    "Tall clock: the third panel shows the date, the day of the month, instead of seconds",
+    "Weekday, prayer-times and clock-wide widgets keep Western digits (05) whatever the phone language is, with every Arabic word unchanged",
+    "Fix: the app no longer closes if drawing a widget preview fails"
   ],
   "tabs": [],
-  "delta": null,
+  "delta": 337830,
   "deltaText": "",
-  "deltaOf": 478,
+  "deltaOf": 484,
   "history": [
+    {
+      "code": 485,
+      "ar": [
+        "ساعة طويلة: الكارت واللافتات والأرقام بقوا صورة واحدة، فالأرقام بتظهر بنفس الشكل على كل لانشر",
+        "ساعة طويلة: العمود التالت بقى التاريخ (يوم الشهر) بدل الثواني",
+        "أرقام ويدجتات أيام الأسبوع ومواقيت الصلاة والساعة العريضة بقت إنجليزي (05) مهما كانت لغة الموبايل، والكلام العربي زي ما هو",
+        "إصلاح: التطبيق مبقاش يقفل لو حصل خطأ أثناء رسم معاينة الويدجت"
+      ],
+      "en": [
+        "Tall clock: the card, the labels and the digits are one picture now, so the digits look the same on every launcher",
+        "Tall clock: the third panel shows the date, the day of the month, instead of seconds",
+        "Weekday, prayer-times and clock-wide widgets keep Western digits (05) whatever the phone language is, with every Arabic word unchanged",
+        "Fix: the app no longer closes if drawing a widget preview fails"
+      ]
+    },
     {
       "code": 484,
       "ar": [
