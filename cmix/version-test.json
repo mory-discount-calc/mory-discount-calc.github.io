@@ -1,26 +1,31 @@
 {
-  "versionCode": 486,
-  "versionName": "1.486",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.486.apk",
-  "md5": "fdc86e7938708a429a7cdeec06bef950",
-  "size": 4392345,
-  "notes_ar": "الإصدار 1.486: ويدجت تقويم جديد — التاريخ الهجري والنهارده في دايرة، والشهر كامل في نفس الكارت.",
-  "notes_en": "Release 1.486: a new calendar widget - the Hijri date, today circled, and the whole month in one card.",
+  "versionCode": 487,
+  "versionName": "1.0",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.487.apk",
+  "md5": "0d73b96d74aad2bf830df5ec010bf2df",
+  "size": 4396441,
+  "notes_ar": "الإصدار 1.0: ويدجت التقويم ظاهر في المعرض فوق الطقس العريض، بالإطار واللوحة والخطوط زي التصميم.",
+  "notes_en": "Release 1.0: the calendar widget now appears in the gallery above Weather Wide, with the frame, panel and fonts as designed.",
   "changes_ar": [
-    "ويدجت تقويم جديد فوق الطقس العريض في المعرض",
-    "النهارده في دايرة حمرا، والشهر كامل تحته",
-    "لون اللوحة والتقويم والدايرة ورقمها كل واحد لوحده"
+    "ويدجت التقويم بقى ظاهر في صفحة الويدجتات",
+    "إطار الزجاج أرفع زي التصميم، ولوحة الشمال بحواف مدورة",
+    "التاريخ الهجري في سطر واحد: الشهر والسنة مع بعض"
   ],
   "changes_en": [
-    "New calendar widget, above Weather Wide in the gallery",
-    "Today circled in red, the whole month beside it",
-    "Separate colours for the panel, the grid, the circle and its number"
+    "The calendar widget now appears on the Widgets page",
+    "The glass frame is as thin as the design, and the left panel has its rounded edge",
+    "The Hijri date is one line: month and year together"
   ],
   "tabs": [],
-  "delta": 686377,
+  "delta": 313989,
   "deltaText": "",
-  "deltaOf": 485,
+  "deltaOf": 486,
   "history": [
+    {
+      "code": 487,
+      "ar": "الإصدار 1.0: ويدجت التقويم ظاهر في المعرض فوق الطقس العريض، بالإطار واللوحة والخطوط زي التصميم.",
+      "en": "Release 1.0: the calendar widget now appears in the gallery above Weather Wide, with the frame, panel and fonts as designed."
+    },
     {
       "code": 486,
       "ar": "الإصدار 1.486: ويدجت تقويم جديد — التاريخ الهجري والنهارده في دايرة، والشهر كامل في نفس الكارت.",
