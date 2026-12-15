@@ -1,28 +1,43 @@
 {
-  "versionCode": 485,
+  "versionCode": 505,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.485.apk",
-  "md5": "05873713412748b02bb1f535676726fe",
-  "size": 4056052,
-  "notes_ar": "الإصدار 1.0: ساعة طويلة بقت صورة واحدة والأرقام فيها بخطها الأصلي، والعمود التالت بقى التاريخ، والأرقام في كل الويدجتات بقت إنجليزي مهما كانت لغة الموبايل",
-  "notes_en": "Release 1.0: the tall clock is one picture now with its digits in their own font, its third panel shows the date, and widget numbers stay Western whatever the phone language is",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.505.apk",
+  "md5": "e7d370b23e45ab4d2b0bfcb0b61aa4d8",
+  "size": 4478454,
+  "notes_ar": "الإصدار 1.0: كارت تقويم جديد بالتاريخ الهجري والشهر كامل، والألوان والمظهر بقوا بيتغيروا فورًا على كل حاجة، وحجم خط الموبايل مبقاش بيأثر على التطبيق، وكارت الخلفيات بقى في نص الصفحة",
+  "notes_en": "Release 1.0: a new calendar card with the Hijri date and the whole month, the colour and the theme now change everywhere at once, the phone's font size no longer changes the app's text, and the Wallpapers card sits centred",
   "changes_ar": [
-    "ساعة طويلة: الكارت واللافتات والأرقام بقوا صورة واحدة، فالأرقام بتظهر بنفس الشكل على كل لانشر",
-    "ساعة طويلة: العمود التالت بقى التاريخ (يوم الشهر) بدل الثواني",
-    "أرقام ويدجتات أيام الأسبوع ومواقيت الصلاة والساعة العريضة بقت إنجليزي (05) مهما كانت لغة الموبايل، والكلام العربي زي ما هو",
-    "إصلاح: التطبيق مبقاش يقفل لو حصل خطأ أثناء رسم معاينة الويدجت"
+    "كارت تقويم جديد: التاريخ الهجري والنهارده في دايرة والشهر كامل جنبه، وليه إعدادات للون والحجم",
+    "الألوان والمظهر بقوا بيتغيروا فورًا على الصفحة وشريط التبويب والكبسولات والهيدر مع بعض",
+    "حجم خط الموبايل مبقاش بيأثر على أي نص في التطبيق",
+    "كارت الخلفيات بقى في نص الصفحة بمقاس وخط ثابتين على كل موبايل"
   ],
   "changes_en": [
-    "Tall clock: the card, the labels and the digits are one picture now, so the digits look the same on every launcher",
-    "Tall clock: the third panel shows the date, the day of the month, instead of seconds",
-    "Weekday, prayer-times and clock-wide widgets keep Western digits (05) whatever the phone language is, with every Arabic word unchanged",
-    "Fix: the app no longer closes if drawing a widget preview fails"
+    "A new calendar card: the Hijri date with today circled and the whole month beside it, with its own colour and size settings",
+    "The colour and the theme now change everywhere at once: the page, the bottom bar, the capsules and the header",
+    "The phone's font size no longer changes any text in the app",
+    "The Wallpapers card sits centred in its page, at the same size and type on every phone"
   ],
   "tabs": [],
-  "delta": 337830,
+  "delta": 4478454,
   "deltaText": "",
-  "deltaOf": 484,
+  "deltaOf": 485,
   "history": [
+    {
+      "code": 505,
+      "ar": [
+        "كارت تقويم جديد: التاريخ الهجري والنهارده في دايرة والشهر كامل جنبه، وليه إعدادات للون والحجم",
+        "الألوان والمظهر بقوا بيتغيروا فورًا على الصفحة وشريط التبويب والكبسولات والهيدر مع بعض",
+        "حجم خط الموبايل مبقاش بيأثر على أي نص في التطبيق",
+        "كارت الخلفيات بقى في نص الصفحة بمقاس وخط ثابتين على كل موبايل"
+      ],
+      "en": [
+        "A new calendar card: the Hijri date with today circled and the whole month beside it, with its own colour and size settings",
+        "The colour and the theme now change everywhere at once: the page, the bottom bar, the capsules and the header",
+        "The phone's font size no longer changes any text in the app",
+        "The Wallpapers card sits centred in its page, at the same size and type on every phone"
+      ]
+    },
     {
       "code": 485,
       "ar": [
