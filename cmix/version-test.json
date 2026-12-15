@@ -1,26 +1,31 @@
 {
-  "versionCode": 492,
+  "versionCode": 493,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.492.apk",
-  "md5": "ff05a261826b9db26c8f2d1b2b8aedbe",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.493.apk",
+  "md5": "77f865d69120e46b7682d79dab8a38de",
   "size": 4478454,
-  "notes_ar": "الإصدار 1.0: نص التطبيق كله بقى بحجم ثابت مهما كان حجم الخط أو حجم العرض في إعدادات الموبايل، وشاشات الإعدادات بقت بنفس الشكل على كل الأجهزة، وكارت الخلفيات بقى متوسّط في الصفحة.",
-  "notes_en": "Release 1.0: text in the app now reads at the app own size whatever the phone font size or display size is set to, the settings pages keep the same layout on every device, and the Wallpapers card sits centred in the page.",
+  "notes_ar": "الإصدار 1.0: رجّعنا حجم التطبيق زي ما كان — الويدجتات والخلفيات وشريط التبويب والهيدر — وخلي الصفحات اللي محتاجة ثبات (الخلفيات والإعدادات) ما تتأثرش بحجم العرض أو حجم الخط في إعدادات الموبايل.",
+  "notes_en": "Release 1.0: the app is back to its normal size - the widgets, the gallery, the bottom tab bar and the header - and only the pages that need to hold still (Wallpapers and Settings) ignore the phone display-size and font-size settings.",
   "changes_ar": [
-    "إعداد حجم الخط في الموبايل مبقاش بيأثر على أي نص في التطبيق — كل الشاشات بحجمها الثابت",
-    "شاشات الإعدادات بقت بنفس الشكل مهما كان حجم العرض أو التكبير في إعدادات الموبايل",
-    "كارت الخلفيات بقى متوسّط في الصفحة، أفقي ورأسي"
+    "الويدجتات والخلفيات وشريط التبويب والهيدر رجعوا بحجمهم الطبيعي زي الأول",
+    "صفحة الخلفيات وصفحات الإعدادات مبقوش بيتغيروا مع حجم العرض أو حجم الخط في إعدادات الموبايل",
+    "ده تصحيح للإصدار اللي قبله، ومفيش أي تغيير تاني في التطبيق"
   ],
   "changes_en": [
-    "The phone font size setting no longer changes any text in the app - every screen keeps the app own size",
-    "The settings pages keep the same layout whatever display size or zoom the phone is set to",
-    "The Wallpapers card sits centred in the page, horizontally and vertically"
+    "The widgets, the gallery, the bottom tab bar and the header are back at their normal size",
+    "The Wallpapers page and the settings pages no longer change with the phone display size or font size",
+    "A correction of the previous build; nothing else in the app changed"
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
-  "deltaOf": 490,
+  "deltaOf": 492,
   "history": [
+    {
+      "code": 493,
+      "ar": "الإصدار 1.0: رجّعنا حجم التطبيق زي ما كان — الويدجتات والخلفيات وشريط التبويب والهيدر — وخلي الصفحات اللي محتاجة ثبات (الخلفيات والإعدادات) ما تتأثرش بحجم العرض أو حجم الخط في إعدادات الموبايل.",
+      "en": "Release 1.0: the app is back to its normal size - the widgets, the gallery, the bottom tab bar and the header - and only the pages that need to hold still (Wallpapers and Settings) ignore the phone display-size and font-size settings."
+    },
     {
       "code": 492,
       "ar": "الإصدار 1.0: نص التطبيق كله بقى بحجم ثابت مهما كان حجم الخط أو حجم العرض في إعدادات الموبايل، وشاشات الإعدادات بقت بنفس الشكل على كل الأجهزة، وكارت الخلفيات بقى متوسّط في الصفحة.",
