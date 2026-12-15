@@ -1,26 +1,31 @@
 {
-  "versionCode": 488,
+  "versionCode": 489,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.488.apk",
-  "md5": "668395f20d42203ab75327db852b15c8",
-  "size": 4392345,
-  "notes_ar": "الإصدار 1.0: إطار كارت التقويم بقى من نفس مسار الزجاج بتاع الطقس العريض، والشهر الهجري مكتوب بالتشكيل زي التصميم، والكارت بيفتح صفحته.",
-  "notes_en": "Release 1.0: the calendar card's frame now comes from the same glass path as Weather Wide, the Hijri month is written with its vowel marks as designed, and the card opens its own page.",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.489.apk",
+  "md5": "9948fc05258e766a9cc984b62c388af1",
+  "size": 4478454,
+  "notes_ar": "الإصدار 1.0: كارت التقويم فيه دلوقتي حجم لنص اللوحة، ولغة اللوحة عربي أو إنجليزي، والرقم الكبير متوسّط بين اليوم والهجري، وصورة الويدجت بقت ظاهرة في شاشة الإضافة، وشريط التبويب رجع لونه الصح.",
+  "notes_en": "Release 1.0: the calendar card now has a panel text size and a panel language (Arabic or English), its big day sits centred between the weekday and the Hijri line, its own preview image shows in the add-to-home dialog, and the tab bar keeps its own colour.",
   "changes_ar": [
-    "إطار التقويم من نفس زجاج الطقس العريض: نفس السماكة ونفس الإضاءة، ولو غيّرت لون الإطار الإضاءة بتفضل زي ما هي",
-    "الشهر الهجري بقى مكتوب بالتشكيل زي التصميم",
-    "الضغط على كارت التقويم بيفتح صفحة إعداداته بدل صفحة ويدجت تاني"
+    "كارت التقويم: شريط لحجم نص اللوحة من 70 لـ 112، والافتراضي زي ما هو",
+    "كارت التقويم: لغة اللوحة عربي أو إنجليزي، والكارت مش بيتأثر بلغة الموبايل",
+    "كارت التقويم: صورته بقت ظاهرة في شاشة الإضافة بدل أيقونة التطبيق، وشريط التبويب بلونه الصح"
   ],
   "changes_en": [
-    "The calendar's frame is the Weather Wide glass: same thickness and same light, and changing the frame colour keeps that light",
-    "The Hijri month is written with its vowel marks, as in the design",
-    "Tapping the calendar card opens its own settings page instead of another widget's"
+    "The calendar card has a panel text size slider from 70 to 112, with the default unchanged",
+    "The calendar card's panel language is Arabic or English, and the card ignores the phone's language",
+    "The calendar card now shows its own preview in the add-to-home dialog instead of the app icon, and the tab bar keeps its own colour"
   ],
   "tabs": [],
-  "delta": -4096,
+  "delta": 86109,
   "deltaText": "",
-  "deltaOf": 487,
+  "deltaOf": 488,
   "history": [
+    {
+      "code": 489,
+      "ar": "الإصدار 1.0: كارت التقويم فيه دلوقتي حجم لنص اللوحة، ولغة اللوحة عربي أو إنجليزي، والرقم الكبير متوسّط بين اليوم والهجري، وصورة الويدجت بقت ظاهرة في شاشة الإضافة، وشريط التبويب رجع لونه الصح.",
+      "en": "Release 1.0: the calendar card now has a panel text size and a panel language (Arabic or English), its big day sits centred between the weekday and the Hijri line, its own preview image shows in the add-to-home dialog, and the tab bar keeps its own colour."
+    },
     {
       "code": 488,
       "ar": "الإصدار 1.0: إطار كارت التقويم بقى من نفس مسار الزجاج بتاع الطقس العريض، والشهر الهجري مكتوب بالتشكيل زي التصميم، والكارت بيفتح صفحته.",
