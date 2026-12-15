@@ -1,28 +1,31 @@
 {
-  "versionCode": 502,
+  "versionCode": 504,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.502.apk",
-  "md5": "68471453d930ecc3e357ee65c544f4a0",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.504.apk",
+  "md5": "ec2fa9f3aa224ec8334bf9371fe770f0",
   "size": 4478454,
-  "notes_ar": "الإصدار 1.0: اللون والمظهر بقوا ثابتين على كل حاجة — الصفحة وشريط التبويب والكبسولات والهيدر بيتغيروا مع بعض في نفس اللحظة — وإعداد حجم الخط مش بيأثر على أي نص، وكارت الخلفيات في نص الصفحة، وكارت التقويم الجديد موجود.",
-  "notes_en": "Release 1.0: the colour and theme now hold everywhere - the page, the bottom bar, the capsules and the header change together in the same moment - the phone font-size setting changes no text, the Wallpapers card sits centred, and the new calendar card is here.",
+  "notes_ar": "الإصدار 1.0: كارت التقويم بقى فيه لون جديد في قسم اللون — لون الكتابة في اللوحة — بيتحكم في كتابة اللوحة الشمال لوحدها، ولون اللوحة بيفضل لون الخلفية زي ما هو.",
+  "notes_en": "Release 1.0: the calendar card has a new colour in its Color section - Panel text color - which sets the writing inside the left panel on its own, while Panel color keeps the panel's fill.",
   "changes_ar": [
-    "اللون والمظهر بقوا بيتغيروا مع بعض على كل حاجة: الصفحة وشريط التبويب والكبسولات والهيدر",
-    "اختيار دارك بقى بيظهر على كل حاجة فورًا، من غير تنقل ولا استنى",
-    "إعداد حجم الخط في الموبايل مش بيأثر على أي نص في التطبيق",
-    "كارت الخلفيات في نص الصفحة، وكارت التقويم الجديد زي ما هو"
+    "كارت التقويم: سطر جديد «لون الكتابة في اللوحة» تحت «لون اللوحة» مباشرة",
+    "بيغيّر لون اسم اليوم والتاريخ الهجري والشهر والسطر الميلادي جوه اللوحة الشمال",
+    "لو ما اخترتوش، الكتابة بتفضل ماشية على لون اللوحة زي الأول"
   ],
   "changes_en": [
-    "The colour and the theme now change together on everything: the page, the bottom bar, the capsules and the header",
-    "Picking Dark now shows on everything at once, with no navigation and nothing to wait for",
-    "The phone font-size setting changes no text anywhere in the app",
-    "The Wallpapers card sits centred in its page, and the new calendar card is unchanged"
+    "Calendar card: a new row, Panel text color, directly under Panel color",
+    "It colours the weekday, the Hijri day, the Hijri month and the Gregorian line inside the left panel",
+    "Left unset, the writing keeps following Panel color, so the card looks exactly as before"
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
-  "deltaOf": 500,
+  "deltaOf": 502,
   "history": [
+    {
+      "code": 504,
+      "ar": "الإصدار 1.0: كارت التقويم بقى فيه لون جديد في قسم اللون — لون الكتابة في اللوحة — بيتحكم في كتابة اللوحة الشمال لوحدها، ولون اللوحة بيفضل لون الخلفية زي ما هو.",
+      "en": "Release 1.0: the calendar card has a new colour in its Color section - Panel text color - which sets the writing inside the left panel on its own, while Panel color keeps the panel's fill."
+    },
     {
       "code": 502,
       "ar": "الإصدار 1.0: اللون والمظهر بقوا ثابتين على كل حاجة — الصفحة وشريط التبويب والكبسولات والهيدر بيتغيروا مع بعض في نفس اللحظة — وإعداد حجم الخط مش بيأثر على أي نص، وكارت الخلفيات في نص الصفحة، وكارت التقويم الجديد موجود.",
