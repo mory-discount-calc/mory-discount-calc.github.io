@@ -1,26 +1,31 @@
 {
-  "versionCode": 487,
+  "versionCode": 488,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.487.apk",
-  "md5": "0d73b96d74aad2bf830df5ec010bf2df",
-  "size": 4396441,
-  "notes_ar": "الإصدار 1.0: ويدجت التقويم ظاهر في المعرض فوق الطقس العريض، بالإطار واللوحة والخطوط زي التصميم.",
-  "notes_en": "Release 1.0: the calendar widget now appears in the gallery above Weather Wide, with the frame, panel and fonts as designed.",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.488.apk",
+  "md5": "668395f20d42203ab75327db852b15c8",
+  "size": 4392345,
+  "notes_ar": "الإصدار 1.0: إطار كارت التقويم بقى من نفس مسار الزجاج بتاع الطقس العريض، والشهر الهجري مكتوب بالتشكيل زي التصميم، والكارت بيفتح صفحته.",
+  "notes_en": "Release 1.0: the calendar card's frame now comes from the same glass path as Weather Wide, the Hijri month is written with its vowel marks as designed, and the card opens its own page.",
   "changes_ar": [
-    "ويدجت التقويم بقى ظاهر في صفحة الويدجتات",
-    "إطار الزجاج أرفع زي التصميم، ولوحة الشمال بحواف مدورة",
-    "التاريخ الهجري في سطر واحد: الشهر والسنة مع بعض"
+    "إطار التقويم من نفس زجاج الطقس العريض: نفس السماكة ونفس الإضاءة، ولو غيّرت لون الإطار الإضاءة بتفضل زي ما هي",
+    "الشهر الهجري بقى مكتوب بالتشكيل زي التصميم",
+    "الضغط على كارت التقويم بيفتح صفحة إعداداته بدل صفحة ويدجت تاني"
   ],
   "changes_en": [
-    "The calendar widget now appears on the Widgets page",
-    "The glass frame is as thin as the design, and the left panel has its rounded edge",
-    "The Hijri date is one line: month and year together"
+    "The calendar's frame is the Weather Wide glass: same thickness and same light, and changing the frame colour keeps that light",
+    "The Hijri month is written with its vowel marks, as in the design",
+    "Tapping the calendar card opens its own settings page instead of another widget's"
   ],
   "tabs": [],
-  "delta": 313989,
+  "delta": -4096,
   "deltaText": "",
-  "deltaOf": 486,
+  "deltaOf": 487,
   "history": [
+    {
+      "code": 488,
+      "ar": "الإصدار 1.0: إطار كارت التقويم بقى من نفس مسار الزجاج بتاع الطقس العريض، والشهر الهجري مكتوب بالتشكيل زي التصميم، والكارت بيفتح صفحته.",
+      "en": "Release 1.0: the calendar card's frame now comes from the same glass path as Weather Wide, the Hijri month is written with its vowel marks as designed, and the card opens its own page."
+    },
     {
       "code": 487,
       "ar": "الإصدار 1.0: ويدجت التقويم ظاهر في المعرض فوق الطقس العريض، بالإطار واللوحة والخطوط زي التصميم.",
