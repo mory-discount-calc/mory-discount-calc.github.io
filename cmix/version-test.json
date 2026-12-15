@@ -1,26 +1,31 @@
 {
-  "versionCode": 489,
+  "versionCode": 490,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.489.apk",
-  "md5": "9948fc05258e766a9cc984b62c388af1",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.490.apk",
+  "md5": "801012061b9951eb638f40c41104881e",
   "size": 4478454,
-  "notes_ar": "الإصدار 1.0: كارت التقويم فيه دلوقتي حجم لنص اللوحة، ولغة اللوحة عربي أو إنجليزي، والرقم الكبير متوسّط بين اليوم والهجري، وصورة الويدجت بقت ظاهرة في شاشة الإضافة، وشريط التبويب رجع لونه الصح.",
-  "notes_en": "Release 1.0: the calendar card now has a panel text size and a panel language (Arabic or English), its big day sits centred between the weekday and the Hijri line, its own preview image shows in the add-to-home dialog, and the tab bar keeps its own colour.",
+  "notes_ar": "الإصدار 1.0: أرقام السنة الهجرية بقت بنفس حجم حروف الشهر في العربي والإنجليزي، وكل شهور السنة الهجرية الاثنا عشر بنفس الحجم — الشهر الطويل بيوسّع مش بيصغر.",
+  "notes_en": "Release 1.0: the Hijri year's figures now read at the same size as the month's letters, in Arabic and in English, and all twelve Hijri months are drawn at one size - a long name is wider, not smaller.",
   "changes_ar": [
-    "كارت التقويم: شريط لحجم نص اللوحة من 70 لـ 112، والافتراضي زي ما هو",
-    "كارت التقويم: لغة اللوحة عربي أو إنجليزي، والكارت مش بيتأثر بلغة الموبايل",
-    "كارت التقويم: صورته بقت ظاهرة في شاشة الإضافة بدل أيقونة التطبيق، وشريط التبويب بلونه الصح"
+    "كارت التقويم: أرقام السنة الهجرية بقت بحجم حروف الشهر نفسه، مش أكبر منها",
+    "كارت التقويم: الشهور الهجرية الاثنا عشر كلها بحجم واحد، والشهر الطويل بياخد عرض أكبر بدل ما يصغر",
+    "كارت التقويم: الرقم الكبير بقى يوم الشهر الهجري، وصورة الويدجت في شاشة الإضافة بتتحدّث معاه"
   ],
   "changes_en": [
-    "The calendar card has a panel text size slider from 70 to 112, with the default unchanged",
-    "The calendar card's panel language is Arabic or English, and the card ignores the phone's language",
-    "The calendar card now shows its own preview in the add-to-home dialog instead of the app icon, and the tab bar keeps its own colour"
+    "The calendar card: the Hijri year's figures are now drawn at the month's own letter body, so they no longer read larger than the letters",
+    "The calendar card: all twelve Hijri months are drawn at one size, and a long name takes more width instead of shrinking",
+    "The calendar card: the big number is the Hijri day, and its add-to-home preview follows it"
   ],
   "tabs": [],
-  "delta": 86109,
+  "delta": 0,
   "deltaText": "",
-  "deltaOf": 488,
+  "deltaOf": 489,
   "history": [
+    {
+      "code": 490,
+      "ar": "الإصدار 1.0: السنة الهجرية بقت بنفس حجم حروف الشهر، وكل شهور السنة الهجرية الاثنا عشر بنفس الحجم — الطويلة بتوسّع مش بتصغر.",
+      "en": "Release 1.0: the Hijri year's figures now read at the same size as the month's letters, and all twelve Hijri months are drawn at one size - a long name is wider, not smaller."
+    },
     {
       "code": 489,
       "ar": "الإصدار 1.0: كارت التقويم فيه دلوقتي حجم لنص اللوحة، ولغة اللوحة عربي أو إنجليزي، والرقم الكبير متوسّط بين اليوم والهجري، وصورة الويدجت بقت ظاهرة في شاشة الإضافة، وشريط التبويب رجع لونه الصح.",
