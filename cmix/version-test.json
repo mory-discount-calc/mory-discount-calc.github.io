@@ -1,28 +1,33 @@
 {
-  "versionCode": 497,
+  "versionCode": 500,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.497.apk",
-  "md5": "d60a97dad636e64265b48f38ca7778da",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.500.apk",
+  "md5": "468c38a6730d25aa6652a52eb24c514f",
   "size": 4478454,
-  "notes_ar": "الإصدار 1.0: اللون اللي تختاره من صفحة المظهر بقى ثابت ومش بيتغير لوحده، وإعداد حجم الخط في الموبايل مش بيأثر على أي نص في التطبيق، وكارت الخلفيات في نص الصفحة، وكارت التقويم الجديد موجود في القناة التجريبية.",
-  "notes_en": "Release 1.0: the colour chosen on the Appearance page now holds and no longer changes by itself, the phone font-size setting changes no text in the app, the Wallpapers card sits centred in its page, and the new calendar card is on the test channel.",
+  "notes_ar": "الإصدار 1.0: اللون والمظهر بقوا بيتغيروا فورًا — الصفحة وشريط التبويب وكبسولات الألوان والهيدر كلهم في نفس اللحظة — وإعداد حجم الخط مش بيأثر على أي نص، وكارت الخلفيات في نص الصفحة، وكارت التقويم الجديد موجود.",
+  "notes_en": "Release 1.0: the colour and theme now change at once - the page, the bottom bar, the colour capsules and the header all in the same moment - the phone font-size setting changes no text, the Wallpapers card sits centred, and the new calendar card is here.",
   "changes_ar": [
-    "اللون اللي تختاره من صفحة المظهر بقى ثابت — بيفضل زي ما هو وانت بتتنقل بين الصفحات وترجع تاني",
+    "اللون والمظهر بقوا بيتغيروا فورًا: الصفحة وشريط التبويب وكبسولات الألوان والهيدر في نفس اللحظة",
+    "اختيار دارك بقى بيظهر على كل حاجة في الصفحة فورًا، من غير تنقل",
     "إعداد حجم الخط في الموبايل مش بيأثر على أي نص في التطبيق",
-    "كارت الخلفيات: النص بحجم ثابت ومتوسّط، والكارت في نص الصفحة",
-    "كارت التقويم الجديد زي ما هو — الهجري، والنهارده في دايرة، والشهر كامل"
+    "كارت الخلفيات في نص الصفحة، وكارت التقويم الجديد زي ما هو"
   ],
   "changes_en": [
-    "The colour picked on the Appearance page now holds - it stays exactly as chosen as you move between pages and come back",
+    "The colour and the theme now change at once: the page, the bottom bar, the colour capsules and the header in the same moment",
+    "Picking Dark now shows on everything on the page immediately, with no navigation",
     "The phone font-size setting changes no text anywhere in the app",
-    "The Wallpapers card: fixed-size centred text, with the card centred in its page",
-    "The new calendar card is unchanged - the Hijri date, today circled, the whole month in one card"
+    "The Wallpapers card sits centred in its page, and the new calendar card is unchanged"
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
-  "deltaOf": 496,
+  "deltaOf": 497,
   "history": [
+    {
+      "code": 500,
+      "ar": "الإصدار 1.0: اللون والمظهر بقوا بيتغيروا فورًا — الصفحة وشريط التبويب وكبسولات الألوان والهيدر كلهم في نفس اللحظة — وإعداد حجم الخط مش بيأثر على أي نص، وكارت الخلفيات في نص الصفحة، وكارت التقويم الجديد موجود.",
+      "en": "Release 1.0: the colour and theme now change at once - the page, the bottom bar, the colour capsules and the header all in the same moment - the phone font-size setting changes no text, the Wallpapers card sits centred, and the new calendar card is here."
+    },
     {
       "code": 497,
       "ar": "الإصدار 1.0: اللون اللي تختاره من صفحة المظهر بقى ثابت ومش بيتغير لوحده، وإعداد حجم الخط في الموبايل مش بيأثر على أي نص في التطبيق، وكارت الخلفيات في نص الصفحة، وكارت التقويم الجديد موجود في القناة التجريبية.",
