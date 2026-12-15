@@ -1,28 +1,33 @@
 {
-  "versionCode": 505,
+  "versionCode": 508,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.505.apk",
-  "md5": "e7d370b23e45ab4d2b0bfcb0b61aa4d8",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.508.apk",
+  "md5": "f23f4436cbfb72204b8628786123a67d",
   "size": 4478454,
-  "notes_ar": "الإصدار 1.0: اللوحة الشمال في كارت التقويم بقى ليها لون كتابة لوحدها وشفافية لوحدها، ولون اللوحة بقى بيظهر زي ما هو مختار.",
-  "notes_en": "Release 1.0: the calendar card's left panel now has its own writing colour and its own opacity, and the panel colour you pick is drawn as you picked it.",
+  "notes_ar": "الإصدار 1.0: كارت الخلفيات وكارت مواقيت الصلاة والشرائط والتاب بار اتظبطوا، والشكل بقى واحد على كل الموبايلات والشاشات الضيقة",
+  "notes_en": "Release 1.0: the Wallpapers card, the prayer-times card, the chips and the bottom bar now sit right on every phone, narrow screens included",
   "changes_ar": [
-    "كارت التقويم: سطر جديد «لون الكتابة في اللوحة» تحت «لون اللوحة» مباشرة — الكتابة بقى ليها لون لوحدها ومش بتتغير لما تغيّر لون اللوحة",
-    "سطر جديد «شفافية اللوحة» — بيتحكم في قوة لون اللوحة لوحده، وشريط الشفافية بتاع الكارت مش بيأثر عليه",
-    "لون اللوحة بيظهر باللون اللي اخترته، من غير ما ياخد من شفافية الكارت",
-    "الكتابة جوه اللوحة أبيض افتراضيًا"
+    "كارت الخلفيات بقى مظبوط: في نص الصفحة، والكلام جواه، ونفس الشكل على كل الموبايلات",
+    "الكارت الكبير بتاع مواقيت الصلاة بقى جوه مكانه والتوقيتات كاملة",
+    "شرائط الكل والمفضلة وجديد وعربي بقت كاملة، وأسماء الكروت كمان",
+    "التاب بار بقى مظبوط على الشاشات الضيقة"
   ],
   "changes_en": [
-    "Calendar card: a new row, Panel text color, directly under Panel color - the writing has its own colour and does not move when the panel colour changes",
-    "A new row, Panel opacity - it sets how strong the panel colour is, on its own, and the card's Transparency no longer touches it",
-    "The panel draws in the colour picked, at the strength the new slider sets",
-    "The writing inside the panel is white by default"
+    "The Wallpapers card is right: centred in its page, its text inside it, and the same on every phone",
+    "The big prayer-times card sits inside its place now, with every time showing",
+    "The All, Favourites, New and Arabic chips are complete now, and the card names too",
+    "The bottom bar fits narrow screens now"
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
-  "deltaOf": 504,
+  "deltaOf": 505,
   "history": [
+    {
+      "code": 508,
+      "ar": "الإصدار 1.0: كارت الخلفيات وكارت مواقيت الصلاة والشرائط والتاب بار اتظبطوا، والشكل بقى واحد على كل الموبايلات والشاشات الضيقة",
+      "en": "Release 1.0: the Wallpapers card, the prayer-times card, the chips and the bottom bar now sit right on every phone, narrow screens included"
+    },
     {
       "code": 505,
       "ar": "الإصدار 1.0: اللوحة الشمال في كارت التقويم بقى ليها لون كتابة لوحدها وشفافية لوحدها، ولون اللوحة بقى بيظهر زي ما هو مختار.",
