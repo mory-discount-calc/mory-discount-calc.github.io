@@ -1,26 +1,31 @@
 {
-  "versionCode": 490,
+  "versionCode": 492,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.490.apk",
-  "md5": "801012061b9951eb638f40c41104881e",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.492.apk",
+  "md5": "ff05a261826b9db26c8f2d1b2b8aedbe",
   "size": 4478454,
-  "notes_ar": "الإصدار 1.0: أرقام السنة الهجرية بقت بنفس حجم حروف الشهر في العربي والإنجليزي، وكل شهور السنة الهجرية الاثنا عشر بنفس الحجم — الشهر الطويل بيوسّع مش بيصغر.",
-  "notes_en": "Release 1.0: the Hijri year's figures now read at the same size as the month's letters, in Arabic and in English, and all twelve Hijri months are drawn at one size - a long name is wider, not smaller.",
+  "notes_ar": "الإصدار 1.0: نص التطبيق كله بقى بحجم ثابت مهما كان حجم الخط أو حجم العرض في إعدادات الموبايل، وشاشات الإعدادات بقت بنفس الشكل على كل الأجهزة، وكارت الخلفيات بقى متوسّط في الصفحة.",
+  "notes_en": "Release 1.0: text in the app now reads at the app own size whatever the phone font size or display size is set to, the settings pages keep the same layout on every device, and the Wallpapers card sits centred in the page.",
   "changes_ar": [
-    "كارت التقويم: أرقام السنة الهجرية بقت بحجم حروف الشهر نفسه، مش أكبر منها",
-    "كارت التقويم: الشهور الهجرية الاثنا عشر كلها بحجم واحد، والشهر الطويل بياخد عرض أكبر بدل ما يصغر",
-    "كارت التقويم: الرقم الكبير بقى يوم الشهر الهجري، وصورة الويدجت في شاشة الإضافة بتتحدّث معاه"
+    "إعداد حجم الخط في الموبايل مبقاش بيأثر على أي نص في التطبيق — كل الشاشات بحجمها الثابت",
+    "شاشات الإعدادات بقت بنفس الشكل مهما كان حجم العرض أو التكبير في إعدادات الموبايل",
+    "كارت الخلفيات بقى متوسّط في الصفحة، أفقي ورأسي"
   ],
   "changes_en": [
-    "The calendar card: the Hijri year's figures are now drawn at the month's own letter body, so they no longer read larger than the letters",
-    "The calendar card: all twelve Hijri months are drawn at one size, and a long name takes more width instead of shrinking",
-    "The calendar card: the big number is the Hijri day, and its add-to-home preview follows it"
+    "The phone font size setting no longer changes any text in the app - every screen keeps the app own size",
+    "The settings pages keep the same layout whatever display size or zoom the phone is set to",
+    "The Wallpapers card sits centred in the page, horizontally and vertically"
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
-  "deltaOf": 489,
+  "deltaOf": 490,
   "history": [
+    {
+      "code": 492,
+      "ar": "الإصدار 1.0: نص التطبيق كله بقى بحجم ثابت مهما كان حجم الخط أو حجم العرض في إعدادات الموبايل، وشاشات الإعدادات بقت بنفس الشكل على كل الأجهزة، وكارت الخلفيات بقى متوسّط في الصفحة.",
+      "en": "Release 1.0: text in the app now reads at the app own size whatever the phone font size or display size is set to, the settings pages keep the same layout on every device, and the Wallpapers card sits centred in the page."
+    },
     {
       "code": 490,
       "ar": "الإصدار 1.0: السنة الهجرية بقت بنفس حجم حروف الشهر، وكل شهور السنة الهجرية الاثنا عشر بنفس الحجم — الطويلة بتوسّع مش بتصغر.",
