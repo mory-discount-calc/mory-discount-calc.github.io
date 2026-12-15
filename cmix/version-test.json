@@ -1,28 +1,31 @@
 {
-  "versionCode": 485,
-  "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.485.apk",
-  "md5": "05873713412748b02bb1f535676726fe",
-  "size": 4056052,
-  "notes_ar": "الإصدار 1.0: ساعة طويلة بقت صورة واحدة والأرقام فيها بخطها الأصلي، والعمود التالت بقى التاريخ، والأرقام في كل الويدجتات بقت إنجليزي مهما كانت لغة الموبايل",
-  "notes_en": "Release 1.0: the tall clock is one picture now with its digits in their own font, its third panel shows the date, and widget numbers stay Western whatever the phone language is",
+  "versionCode": 486,
+  "versionName": "1.486",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.486.apk",
+  "md5": "941d146b6db1a4357af6c6407f8147ab",
+  "size": 4392345,
+  "notes_ar": "الإصدار 1.486: ويدجت تقويم جديد — التاريخ الهجري والنهارده في دايرة، والشهر كامل في نفس الكارت.",
+  "notes_en": "Release 1.486: a new calendar widget - the Hijri date, today circled, and the whole month in one card.",
   "changes_ar": [
-    "ساعة طويلة: الكارت واللافتات والأرقام بقوا صورة واحدة، فالأرقام بتظهر بنفس الشكل على كل لانشر",
-    "ساعة طويلة: العمود التالت بقى التاريخ (يوم الشهر) بدل الثواني",
-    "أرقام ويدجتات أيام الأسبوع ومواقيت الصلاة والساعة العريضة بقت إنجليزي (05) مهما كانت لغة الموبايل، والكلام العربي زي ما هو",
-    "إصلاح: التطبيق مبقاش يقفل لو حصل خطأ أثناء رسم معاينة الويدجت"
+    "ويدجت تقويم جديد فوق الطقس العريض في المعرض",
+    "النهارده في دايرة حمرا، والشهر كامل تحته",
+    "لون اللوحة والتقويم والدايرة ورقمها كل واحد لوحده"
   ],
   "changes_en": [
-    "Tall clock: the card, the labels and the digits are one picture now, so the digits look the same on every launcher",
-    "Tall clock: the third panel shows the date, the day of the month, instead of seconds",
-    "Weekday, prayer-times and clock-wide widgets keep Western digits (05) whatever the phone language is, with every Arabic word unchanged",
-    "Fix: the app no longer closes if drawing a widget preview fails"
+    "New calendar widget, above Weather Wide in the gallery",
+    "Today circled in red, the whole month beside it",
+    "Separate colours for the panel, the grid, the circle and its number"
   ],
   "tabs": [],
-  "delta": 337830,
+  "delta": 686377,
   "deltaText": "",
-  "deltaOf": 484,
+  "deltaOf": 485,
   "history": [
+    {
+      "code": 486,
+      "ar": "الإصدار 1.486: ويدجت تقويم جديد — التاريخ الهجري والنهارده في دايرة، والشهر كامل في نفس الكارت.",
+      "en": "Release 1.486: a new calendar widget - the Hijri date, today circled, and the whole month in one card."
+    },
     {
       "code": 485,
       "ar": [
