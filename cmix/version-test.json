@@ -1,26 +1,31 @@
 {
-  "versionCode": 494,
+  "versionCode": 496,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.494.apk",
-  "md5": "99987de0e9b46db5363dfa2d285a16ed",
-  "size": 4478454,
-  "notes_ar": "الإصدار 1.0: كل الشاشات رجعت لحجمها الطبيعي — شلنا تثبيت كثافة الشاشة من التطبيق كله — وإعداد حجم الخط في الموبايل لسه مش بيأثر على أي نص، وكارت الخلفيات زي ما هو.",
-  "notes_en": "Release 1.0: every screen is back to its normal size - the display-density pin is gone from the whole app - the phone font-size setting still changes no text, and the Wallpapers card is unchanged.",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.496.apk",
+  "md5": "ec5e3f366cddca5286b2c13f97c0b62b",
+  "size": 4056052,
+  "notes_ar": "الإصدار 1.0: اللون اللي تختاره من صفحة المظهر بقى ثابت ومش بيتغير لوحده، وإعداد حجم الخط في الموبايل مش بيأثر على أي نص في التطبيق، وكارت الخلفيات في نص الصفحة.",
+  "notes_en": "Release 1.0: the colour chosen on the Appearance page now holds and no longer changes by itself, the phone font-size setting changes no text in the app, and the Wallpapers card sits centred in its page.",
   "changes_ar": [
-    "رجّعنا كل الشاشات لحجمها الطبيعي: شلنا تثبيت كثافة الشاشة من التطبيق كله",
-    "إعداد حجم الخط في الموبايل لسه مش بيأثر على أي نص في التطبيق",
-    "كارت الخلفيات زي ما هو: نص بحجم ثابت ومتوسّط، ومش بيتأثر بحجم خط الموبايل"
+    "اللون اللي تختاره من صفحة المظهر بقى ثابت — بيفضل زي ما هو وانت بتتنقل بين الصفحات وترجع تاني",
+    "إعداد حجم الخط في الموبايل مش بيأثر على أي نص في التطبيق",
+    "كارت الخلفيات: النص بحجم ثابت ومتوسّط، والكارت في نص الصفحة"
   ],
   "changes_en": [
-    "Every screen is back to its normal size: the display-density pin is gone from the whole app",
-    "The phone font-size setting still changes no text anywhere in the app",
-    "The Wallpapers card is unchanged: fixed-size centred text that ignores the phone font setting"
+    "The colour picked on the Appearance page now holds - it stays exactly as chosen as you move between pages and come back",
+    "The phone font-size setting changes no text anywhere in the app",
+    "The Wallpapers card: fixed-size centred text, with the card centred in its page"
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
-  "deltaOf": 493,
+  "deltaOf": 494,
   "history": [
+    {
+      "code": 496,
+      "ar": "الإصدار 1.0: اللون اللي تختاره من صفحة المظهر بقى ثابت ومش بيتغير لوحده، وإعداد حجم الخط في الموبايل مش بيأثر على أي نص في التطبيق، وكارت الخلفيات في نص الصفحة.",
+      "en": "Release 1.0: the colour chosen on the Appearance page now holds and no longer changes by itself, the phone font-size setting changes no text in the app, and the Wallpapers card sits centred in its page."
+    },
     {
       "code": 494,
       "ar": "الإصدار 1.0: كل الشاشات رجعت لحجمها الطبيعي — شلنا تثبيت كثافة الشاشة من التطبيق كله — وإعداد حجم الخط في الموبايل لسه مش بيأثر على أي نص، وكارت الخلفيات زي ما هو.",
