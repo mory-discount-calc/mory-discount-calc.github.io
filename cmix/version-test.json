@@ -1,32 +1,51 @@
 {
-  "versionCode": 577,
+  "versionCode": 578,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.577.apk",
-  "md5": "476893e84c7deed706d0404c40de326b",
-  "size": 5245009,
-  "notes_ar": "الإصدار 1.0: شلنا الخط الفاصل من كارت الساعة، والأرقام بقت أخف ونفس الطول، ولون الزجاج بقى على الحرف بس، والشفافية آخر حاجة في قسم اللون",
-  "notes_en": "Release 1.0: the divider is gone from the clock card, the digits are lighter at the same height, the glass colour tints only the rim, and transparency is the last item in the Color section",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.578.apk",
+  "md5": "1afa8757c0cc7322b9c70ae72ddbc92f",
+  "size": 5294236,
+  "notes_ar": "الإصدار 1.0: أرقام الساعة بخط Barlow Condensed، والطقس بقى حي بيتحدث كل 30 دقيقة، والأيقونة أكبر ومتوسّطة، وقسم تأثير الزجاج بقى زي باقي الويدجتس",
+  "notes_en": "Release 1.0: the clock digits are in Barlow Condensed, the weather is live and refreshes every 30 minutes, the icon is bigger and centred, and the Glass effect section now matches the other widgets",
   "changes_ar": [
-    "الخط الفاصل اللي كان جوه الكارت اتشال بالكامل",
-    "أرقام الساعات والدقايق بقت أخف وأصغر شوية، وبنفس الطول بالظبط",
-    "لون الزجاج بقى بيلوّن حرف الكارت المضيّء بس، واللوحة والبلاطتين فضلوا زجاج أبيض",
-    "سلايدر الشفافية اتنقل لقسم اللون كآخر عنصر فيه، وباسم \"الشفافية\"",
-    "رقم التاريخ في الدايرة الحمرا بقى متوسّط فيها بالظبط بالحبر مش بالمسافات",
-    "أرقام 12 و24 في كبسولة نظام الساعة بقت متوسّطة في مكانها بالظبط"
+    "أرقام الساعة بقت بخط Barlow Condensed SemiBold، والخط نفسه بقى جوه التطبيق، وبنسبه الطبيعية بدون أي شدّ",
+    "الأرقام قعدت تحت ومعاها مسافة أقل تحت HOURS وMINUTES، والاسم والرقم في كل بلاطة بقوا مجموعة واحدة متوسّطة في البلاطة",
+    "البلاكة والبلاطتين بقوا أفتح وأكثر شفافية (46%)، فبقوا متناسقين مع زجاج الويدجت نفسه",
+    "أيقونة الطقس بقت حية: بتتغير مع الطقس الحقيقي وبتتحدث كل 30 دقيقة بأيقونات التطبيق نفسها، ولو مفيش بيانات بتفضل الأيقونة المرسومة",
+    "أيقونة الطقس بقت أكبر، ومقصوصة على شكلها، ومرفوعة شوية عشان تبان متوسّطة في البلاكة",
+    "قسم تأثير الزجاج بقى زي باقي الويدجتس (إطار حول الويدجت، اللون، سماكة الإطار، شفافية الإطار)، وترتيب الصفحة بقى الحجم، اللون، تأثير الزجاج، حواف الويدجت، نظام الساعة، وعناوين الأقسام اتظبطت، وكبسولة 12/24 بقت بكبسولة التطبيق نفسها"
   ],
   "changes_en": [
-    "The divider inside the card is gone completely",
-    "The hour and minute digits are lighter and a little smaller, at exactly the same height",
-    "The glass colour tints only the card's lit rim; the plate and the two tiles stay white glass",
-    "The transparency slider moved to the Color section as its last item, named just \"Transparency\"",
-    "The date number in the red circle is centred on its ink, not on font padding",
-    "The 12 and 24 labels in the hour format capsule are centred exactly in their segments"
+    "The clock digits are now in Barlow Condensed SemiBold, shipped inside the app, at their natural proportions with no stretch",
+    "The digits sit lower with a tighter gap under HOURS and MINUTES, and each tile's label and number are centred as one group",
+    "The pill and the two tiles are lighter and more transparent (46%), so they sit with the widget's own glass",
+    "The weather icon is live: it follows the real weather and refreshes every 30 minutes using the app's own icon set, and falls back to the drawn icon until data arrives",
+    "The weather icon is bigger, trimmed to its shape and lifted a little so it reads centred in the pill",
+    "The Glass effect section matches the other widgets (frame toggle, colour, thickness stepper, opacity), the page order is Size, Color, Glass effect, Widget corners, Hour format, the section titles line up, and the 12/24 capsule is the app's own chip"
   ],
   "tabs": [],
-  "delta": 5245009,
+  "delta": 5294236,
   "deltaText": "",
-  "deltaOf": 576,
+  "deltaOf": 577,
   "history": [
+    {
+      "code": 578,
+      "ar": [
+        "أرقام الساعة بقت بخط Barlow Condensed SemiBold، والخط نفسه بقى جوه التطبيق، وبنسبه الطبيعية بدون أي شدّ",
+        "الأرقام قعدت تحت ومعاها مسافة أقل تحت HOURS وMINUTES، والاسم والرقم في كل بلاطة بقوا مجموعة واحدة متوسّطة في البلاطة",
+        "البلاكة والبلاطتين بقوا أفتح وأكثر شفافية (46%)، فبقوا متناسقين مع زجاج الويدجت نفسه",
+        "أيقونة الطقس بقت حية: بتتغير مع الطقس الحقيقي وبتتحدث كل 30 دقيقة بأيقونات التطبيق نفسها، ولو مفيش بيانات بتفضل الأيقونة المرسومة",
+        "أيقونة الطقس بقت أكبر، ومقصوصة على شكلها، ومرفوعة شوية عشان تبان متوسّطة في البلاكة",
+        "قسم تأثير الزجاج بقى زي باقي الويدجتس (إطار حول الويدجت، اللون، سماكة الإطار، شفافية الإطار)، وترتيب الصفحة بقى الحجم، اللون، تأثير الزجاج، حواف الويدجت، نظام الساعة، وعناوين الأقسام اتظبطت، وكبسولة 12/24 بقت بكبسولة التطبيق نفسها"
+      ],
+      "en": [
+        "The clock digits are now in Barlow Condensed SemiBold, shipped inside the app, at their natural proportions with no stretch",
+        "The digits sit lower with a tighter gap under HOURS and MINUTES, and each tile's label and number are centred as one group",
+        "The pill and the two tiles are lighter and more transparent (46%), so they sit with the widget's own glass",
+        "The weather icon is live: it follows the real weather and refreshes every 30 minutes using the app's own icon set, and falls back to the drawn icon until data arrives",
+        "The weather icon is bigger, trimmed to its shape and lifted a little so it reads centred in the pill",
+        "The Glass effect section matches the other widgets (frame toggle, colour, thickness stepper, opacity), the page order is Size, Color, Glass effect, Widget corners, Hour format, the section titles line up, and the 12/24 capsule is the app's own chip"
+      ]
+    },
     {
       "code": 577,
       "ar": [
