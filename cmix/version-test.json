@@ -1,22 +1,35 @@
 {
-  "versionCode": 572,
+  "versionCode": 573,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.572.apk",
-  "md5": "d14f0d4bfacc00241b6d0a3c9caf2bb2",
-  "size": 5150642,
-  "notes_ar": "الإصدار 1.0: صورة الكارت العريض الافتراضية اترفعت 30 بكسل لتحت فالمسافة تحت لوحة النمرة بقت أقل",
-  "notes_en": "Release 1.0: the wide card's default picture sits 30 px lower, so there is less empty ground under the number plate",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.573.apk",
+  "md5": "e6f417be37ac590268e1e7adf615d155",
+  "size": 5240913,
+  "notes_ar": "الإصدار 1.0: ويدجت ساعة جديد 2x2 بنفس ستايل ويدجت الصورة والزجاج الفاتح، وفيه صفحة إعدادات كاملة: الحجم واللون وتأثير الزجاج وحواف الويدجت وإضافة للشاشة الرئيسية",
+  "notes_en": "Release 1.0: a new 2x2 clock widget in the photo widget's style and light glass, with a full settings page: Size, Color, Glass effect, Widget corners and Add to home screen",
   "changes_ar": [
-    "صورة الكارت العريض الافتراضية بقت أوطى شوية، والمسافة تحت لوحة النمرة قلت"
+    "ويدجت ساعة 2x2 جديد: دايرة التاريخ واسم اليوم وأيقونة الطقس فوق، والساعات والدقايق في بلاطتين زجاجيتين تحت",
+    "صفحة إعدادات: الحجم، اللون (اليوم والوقت، كلمة الساعات والدقايق، دايرة التاريخ، الرقم داخل الدايرة)، تأثير الزجاج، حواف الويدجت، إضافة للشاشة الرئيسية"
   ],
   "changes_en": [
-    "The wide card's default picture sits lower, with less empty ground under the plate"
+    "A new 2x2 clock widget: date circle, weekday and weather icon on top, hours and minutes in two glass tiles below",
+    "A settings page: Size, Color (weekday and time, the HOURS/MINUTES labels, the date circle, the number inside it), Glass effect, Widget corners, Add to home screen"
   ],
   "tabs": [],
-  "delta": 454819,
+  "delta": 170964,
   "deltaText": "",
-  "deltaOf": 571,
+  "deltaOf": 572,
   "history": [
+    {
+      "code": 573,
+      "ar": [
+        "ويدجت ساعة 2x2 جديد: دايرة التاريخ واسم اليوم وأيقونة الطقس فوق، والساعات والدقايق في بلاطتين زجاجيتين تحت",
+        "صفحة إعدادات: الحجم، اللون (اليوم والوقت، كلمة الساعات والدقايق، دايرة التاريخ، الرقم داخل الدايرة)، تأثير الزجاج، حواف الويدجت، إضافة للشاشة الرئيسية"
+      ],
+      "en": [
+        "A new 2x2 clock widget: date circle, weekday and weather icon on top, hours and minutes in two glass tiles below",
+        "A settings page: Size, Color (weekday and time, the HOURS/MINUTES labels, the date circle, the number inside it), Glass effect, Widget corners, Add to home screen"
+      ]
+    },
     {
       "code": 572,
       "ar": [
