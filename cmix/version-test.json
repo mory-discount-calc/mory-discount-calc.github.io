@@ -1,22 +1,31 @@
 {
-  "versionCode": 540,
+  "versionCode": 541,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.540.apk",
-  "md5": "6742fe86db0c98f1e1c569bdf41c9b46",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.541.apk",
+  "md5": "4a6be06a5cfb70ebf29954ac40b6e757",
   "size": 4498992,
   "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
   "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
   "changes_ar": [
-    "الصورة جوه ويدجت الشاشة الرئيسية بقت بنفس القصّة والمقاس اللي في المعاينة بالظبط: الويدجت بقى يرسم نفسه بمقاس الخلية الحقيقي بدل صورة أصغر بتتمدّد عليها"
+    "الصورة جوه ويدجت الشاشة الرئيسية بقت بنفس قصّة المعاينة بالظبط: الكارت بيتـرسم على مربع زي المعاينة وبعدين يتوسّط في مقاس الخلية، فمفيش أي شدّ في الصورة"
   ],
   "changes_en": [
-    "The photo inside the home-screen widget now has the same crop and scale as the preview: the widget draws itself at the exact cell size instead of a smaller bitmap stretched over it"
+    "The picture inside the home-screen widget now matches the preview exactly: the card is drawn on a square canvas like the preview and then centred in the cell, so nothing is stretched"
   ],
   "tabs": [],
   "delta": 8192,
   "deltaText": "4.3 MB",
   "deltaOf": 521,
   "history": [
+    {
+      "code": 540,
+      "ar": [
+        "الصورة جوه ويدجت الشاشة الرئيسية بقت بنفس القصّة والمقاس اللي في المعاينة بالظبط: الويدجت بقى يرسم نفسه بمقاس الخلية الحقيقي بدل صورة أصغر بتتمدّد عليها"
+      ],
+      "en": [
+        "The photo inside the home-screen widget now has the same crop and scale as the preview: the widget draws itself at the exact cell size instead of a smaller bitmap stretched over it"
+      ]
+    },
     {
       "code": 539,
       "ar": [
