@@ -1,24 +1,39 @@
 {
-  "versionCode": 582,
+  "versionCode": 584,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.582.apk",
-  "md5": "cef197a22987fa10156089fba5877916",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.584.apk",
+  "md5": "03812c986bb7ccc38f1a75b76278f26c",
   "size": 5236892,
-  "notes_ar": "الإصدار 1.0: كارت الساعة بقى بيظهر في المفضلة، وتبويب الكل مبقاش يقفل التطبيق",
-  "notes_en": "Release 1.0: the Clock card now shows in Favourites, and the All tab no longer closes the app",
+  "notes_ar": "الإصدار 1.0: التطبيق بيفتح تاني، والقلب بيلوّن الكارت وبيضيفه للمفضلة، وتبويب الكل مبقاش يقفل",
+  "notes_en": "Release 1.0: the app starts again; the heart colours the card and adds it to Favourites, and the All tab no longer closes",
   "changes_ar": [
-    "إصلاح: كارت الساعة بقى بيظهر في تبويب المفضلة زي باقي الكروت، وتبويب \"الكل\" مبقاش يقفل التطبيق لما ترجع له بعد ما تفتح تبويب تاني",
-    "تغييرات 581 زي ما هي: القلب بلون التطبيق، وكارت المعرض الثابت، والبلاكة والبلاطتين على 25%"
+    "إصلاح اللي كان بيقفل التطبيق: الكارت بقى بيتسجّل مع باقي الكروت في تبويب المفضلة، وبيتفصل عن مكانه قبل ما التبويب يتبني من جديد",
+    "القلب بقى بيلوّن بلون التطبيق وبيضيف كارت الساعة للمفضلة زي باقي الكروت",
+    "كارت الساعة في المعرض ثابت مش بيتغير مع الإعدادات، والبلاكة والبلاطتين على 25%"
   ],
   "changes_en": [
-    "Fixed: the Clock card now appears in the Favourites tab like the other cards, and the All tab no longer closes the app when you come back to it after another tab",
-    "The 581 changes are unchanged: the accent-coloured heart, the frozen gallery card, and the pill and tiles at 25%"
+    "Fixed what closed the app: the card is now registered with the other cards in the Favourites tab, and it is detached from its place before a tab is rebuilt",
+    "The heart now takes the app colour and adds the Clock card to Favourites like every other card",
+    "The gallery Clock card is frozen and does not follow the settings, and the pill and tiles are at 25%"
   ],
   "tabs": [],
   "delta": 5236892,
   "deltaText": "",
-  "deltaOf": 581,
+  "deltaOf": 582,
   "history": [
+    {
+      "code": 584,
+      "ar": [
+        "إصلاح اللي كان بيقفل التطبيق: الكارت بقى بيتسجّل مع باقي الكروت في تبويب المفضلة، وبيتفصل عن مكانه قبل ما التبويب يتبني من جديد",
+        "القلب بقى بيلوّن بلون التطبيق وبيضيف كارت الساعة للمفضلة زي باقي الكروت",
+        "كارت الساعة في المعرض ثابت مش بيتغير مع الإعدادات، والبلاكة والبلاطتين على 25%"
+      ],
+      "en": [
+        "Fixed what closed the app: the card is now registered with the other cards in the Favourites tab, and it is detached from its place before a tab is rebuilt",
+        "The heart now takes the app colour and adds the Clock card to Favourites like every other card",
+        "The gallery Clock card is frozen and does not follow the settings, and the pill and tiles are at 25%"
+      ]
+    },
     {
       "code": 582,
       "ar": [
