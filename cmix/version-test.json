@@ -1,30 +1,39 @@
 {
- "versionCode": 534,
+ "versionCode": 535,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.534.apk",
- "md5": "400e0a346040e6d605287be40e97bf14",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.535.apk",
+ "md5": "e525ef92472899ba11f1c00c837fa120",
  "size": 4494896,
  "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
  "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
  "changes_ar": [
-  "معاينة صفحة الصورة بقت بنفس مقاس معاينة صفحة عدّاد السنة بالظبط",
-  "سماكة الإطار بقت بتتغير فعلاً مع زائد وناقص، زي باقي الويدجتات",
-  "كارت ويدجت الصورة في الجاليري بقى ثابت، مش بيتأثر بتغييراتك جوّه الإعدادات",
-  "زر «أضف للشاشة الرئيسية» بقى بيضيف ويدجت الصورة نفسه، وبصورة كارت الصورة في الجاليري",
-  "عدّاد السنة ما اتلمسش"
+  "المعاينة رجعت بتتغيّر مع كل تعديل جوّه صفحة الصورة: الحجم، والسويتش، واللون، والسماكة",
+  "ويدجت الصورة على الشاشة الرئيسية بقى بيتحدّث أول ما تغيّر أي حاجة في إعداداته",
+  "الرجوع لأول تاب في الجاليري مش بيقفل التطبيق خلاص"
  ],
  "changes_en": [
-  "The photo page's preview is now exactly the size of the year counter page's preview",
-  "Frame thickness now actually changes with plus and minus, like the other widgets",
-  "The photo widget's gallery card is now fixed and no longer follows your edits on the settings page",
-  "The Add to home screen button now adds the photo widget itself, with the photo gallery card as its preview",
-  "The year counter is untouched"
+  "The preview changes again with every edit on the photo page: size, switch, colour, thickness",
+  "The photo widget on the home screen now refreshes as soon as a setting changes",
+  "Coming back to the first gallery tab no longer closes the app"
  ],
  "tabs": [],
  "delta": 8192,
  "deltaText": "4.3 MB",
  "deltaOf": 521,
  "history": [
+  {
+   "code": 535,
+   "ar": [
+    "المعاينة رجعت بتتغيّر مع كل تعديل جوّه صفحة الصورة: الحجم، والسويتش، واللون، والسماكة",
+    "ويدجت الصورة على الشاشة الرئيسية بقى بيتحدّث أول ما تغيّر أي حاجة في إعداداته",
+    "الرجوع لأول تاب في الجاليري مش بيقفل التطبيق خلاص"
+   ],
+   "en": [
+    "The preview changes again with every edit on the photo page: size, switch, colour, thickness",
+    "The photo widget on the home screen now refreshes as soon as a setting changes",
+    "Coming back to the first gallery tab no longer closes the app"
+   ]
+  },
   {
    "code": 534,
    "ar": [
