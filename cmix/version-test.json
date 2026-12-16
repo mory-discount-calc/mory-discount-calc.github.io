@@ -1,24 +1,31 @@
 {
-  "versionCode": 570,
+  "versionCode": 571,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.570.apk",
-  "md5": "5e7cfcfe5467e952d286d4f3d5c30e92",
-  "size": 5121970,
-  "notes_ar": "الإصدار 1.0: صورة العربية الافتراضية بقت مرفوعة لفوق شوية في الكارت العريض والمربع، فالأكصدام ولوحة النمرة بقوا داخل الكارت",
-  "notes_en": "Release 1.0: the default car picture sits a little higher in both photo cards, so the bumper and the number plate stay inside the card",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.571.apk",
+  "md5": "0f2ee954962038a482589c53c6b68562",
+  "size": 5142450,
+  "notes_ar": "الإصدار 1.0: صورة العربية الافتراضية في الكارت العريض بقت كاملة من تحت — الأكصدام ولوحة النمرة والأرض تحتهم كلهم داخل الكارت",
+  "notes_en": "Release 1.0: the wide card's default picture is complete at the bottom - the bumper, the number plate and the ground under it all sit inside the card",
   "changes_ar": [
-    "الكارت العريض: الصورة الافتراضية اترفعت لفوق 10% من ارتفاع الكارت",
-    "الكارت المربع: الصورة الافتراضية اترفعت لفوق 6% من ارتفاع الكارت"
+    "صورة الكارت العريض الافتراضية اتغيرت لصورة كاملة من تحت، من غير أي شريط مضاف"
   ],
   "changes_en": [
-    "Wide card: the default picture sits 10% of the card height higher",
-    "Square card: the default picture sits 6% of the card height higher"
+    "The wide card's default picture is the complete frame now, with nothing added under it"
   ],
   "tabs": [],
-  "delta": 385524,
+  "delta": 468982,
   "deltaText": "",
-  "deltaOf": 569,
+  "deltaOf": 570,
   "history": [
+    {
+      "code": 571,
+      "ar": [
+        "صورة الكارت العريض الافتراضية اتغيرت لصورة كاملة من تحت، من غير أي شريط مضاف"
+      ],
+      "en": [
+        "The wide card's default picture is the complete frame now, with nothing added under it"
+      ]
+    },
     {
       "code": 570,
       "ar": [
