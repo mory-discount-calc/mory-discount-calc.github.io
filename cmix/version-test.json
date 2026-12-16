@@ -1,24 +1,39 @@
 {
-  "versionCode": 568,
+  "versionCode": 569,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.568.apk",
-  "md5": "28bf9cfa0696a00e0b4bff0f54a3bafa",
-  "size": 4572970,
-  "notes_ar": "الإصدار 1.0: صفحة تخصيص ويدجت الصورة العريض بقى فيها سطر الرجوع للوضع الافتراضي تحت شريط الحجم زي باقي الويدجتس، وشيلنا سطر بيانات الطقس بتاع Open-Meteo",
-  "notes_en": "Release 1.0: the wide photo widget's page now has the same back-to-default line under the Size bar as the other widgets, and the weather provider credit line is gone",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.569.apk",
+  "md5": "8cb564ef3cb0593c58ecc7c2d75c8760",
+  "size": 5146546,
+  "notes_ar": "الإصدار 1.0: الصورة الافتراضية في ويدجت الصورة (المربع والعريض) بقت صورة العربية الكلاسيكية، وصور المعرض في متجر الويدجتس بقت بنفس شكل الكارت",
+  "notes_en": "Release 1.0: the built-in picture in both photo widgets is now the classic-car photo, and the two picker images show that same card",
   "changes_ar": [
-    "تحت شريط الحجم بقى فيه سطر الرجوع للوضع الافتراضي زي باقي صفحات الويدجتس، بنفس الكلام ونفس المسافات",
-    "شيلنا سطر بيانات الطقس من Open-Meteo من أسفل الصفحة"
+    "الصورة الافتراضية للمربع بقت صورة العربية الكلاسيكية (مقاس مربع 440x440)",
+    "الصورة الافتراضية للعريض بقت نفس صورة العربية بمقاس عريض 1000x440",
+    "صور اختيار الويدجت في المعرض اتعملت من نفس الكارت بالزجاج والحواف"
   ],
   "changes_en": [
-    "The line under the Size bar is there now - the same back-to-default line the other widget pages show, same wording and spacing",
-    "The Open-Meteo weather credit line is removed from the bottom of the page"
+    "The square photo widget default is now the classic-car photo (440x440 crop)",
+    "The wide photo widget default is the same car in its 1000x440 crop",
+    "Both picker images are drawn from that card, glass rim and all"
   ],
   "tabs": [],
-  "delta": 50204,
+  "delta": 707663,
   "deltaText": "",
-  "deltaOf": 567,
+  "deltaOf": 568,
   "history": [
+    {
+      "code": 569,
+      "ar": [
+        "الصورة الافتراضية للمربع بقت صورة العربية الكلاسيكية (مقاس مربع 440x440)",
+        "الصورة الافتراضية للعريض بقت نفس صورة العربية بمقاس عريض 1000x440",
+        "صور اختيار الويدجت في المعرض اتعملت من نفس الكارت بالزجاج والحواف"
+      ],
+      "en": [
+        "The square photo widget default is now the classic-car photo (440x440 crop)",
+        "The wide photo widget default is the same car in its 1000x440 crop",
+        "Both picker images are drawn from that card, glass rim and all"
+      ]
+    },
     {
       "code": 568,
       "ar": [
