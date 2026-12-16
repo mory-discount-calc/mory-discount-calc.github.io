@@ -1,28 +1,47 @@
 {
- "versionCode": 533,
+ "versionCode": 534,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.533.apk",
- "md5": "9b72d64099961f2a3aff21503bf823b7",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.534.apk",
+ "md5": "400e0a346040e6d605287be40e97bf14",
  "size": 4494896,
  "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
  "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
  "changes_ar": [
   "معاينة صفحة الصورة بقت بنفس مقاس معاينة صفحة عدّاد السنة بالظبط",
-  "سماكة الإطار في صفحة الصورة بقت زي باقي الويدجتات: تبدأ من ١ وتتحرك نص درجة",
-  "زر «أضف الويدجت للشاشة الرئيسية» بقى بيضيف ويدجت الصورة نفسه ٢×٢، مش ويدجت تاني",
-  "قلب ويدجت الصورة في الجاليري: أبيض في العادي، وأزرق لما تفضّله، ويرجع أبيض لما تشيله"
+  "سماكة الإطار بقت بتتغير فعلاً مع زائد وناقص، زي باقي الويدجتات",
+  "كارت ويدجت الصورة في الجاليري بقى ثابت، مش بيتأثر بتغييراتك جوّه الإعدادات",
+  "زر «أضف للشاشة الرئيسية» بقى بيضيف ويدجت الصورة نفسه، وبصورة كارت الصورة في الجاليري",
+  "عدّاد السنة ما اتلمسش"
  ],
  "changes_en": [
   "The photo page's preview is now exactly the size of the year counter page's preview",
-  "Frame thickness on the photo page now matches every other widget: starts at 1 and moves in half steps",
-  "The Add widget to home screen button now pins the photo widget itself, 2x2, not another widget",
-  "The photo tile's heart in the gallery: white outline normally, blue when favourited, back to white when removed"
+  "Frame thickness now actually changes with plus and minus, like the other widgets",
+  "The photo widget's gallery card is now fixed and no longer follows your edits on the settings page",
+  "The Add to home screen button now adds the photo widget itself, with the photo gallery card as its preview",
+  "The year counter is untouched"
  ],
  "tabs": [],
  "delta": 8192,
  "deltaText": "4.3 MB",
  "deltaOf": 521,
  "history": [
+  {
+   "code": 534,
+   "ar": [
+    "معاينة صفحة الصورة بقت بنفس مقاس معاينة صفحة عدّاد السنة بالظبط",
+    "سماكة الإطار بقت بتتغير فعلاً مع زائد وناقص، زي باقي الويدجتات",
+    "كارت ويدجت الصورة في الجاليري بقى ثابت، مش بيتأثر بتغييراتك جوّه الإعدادات",
+    "زر «أضف للشاشة الرئيسية» بقى بيضيف ويدجت الصورة نفسه، وبصورة كارت الصورة في الجاليري",
+    "عدّاد السنة ما اتلمسش"
+   ],
+   "en": [
+    "The photo page's preview is now exactly the size of the year counter page's preview",
+    "Frame thickness now actually changes with plus and minus, like the other widgets",
+    "The photo widget's gallery card is now fixed and no longer follows your edits on the settings page",
+    "The Add to home screen button now adds the photo widget itself, with the photo gallery card as its preview",
+    "The year counter is untouched"
+   ]
+  },
   {
    "code": 533,
    "ar": [
