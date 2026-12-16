@@ -1,26 +1,35 @@
 {
-  "versionCode": 567,
+  "versionCode": 568,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.567.apk",
-  "md5": "7c2c1391d3d278ba1c2595b63e5fd4d7",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.568.apk",
+  "md5": "28bf9cfa0696a00e0b4bff0f54a3bafa",
   "size": 4572970,
-  "notes_ar": "الإصدار 1.0: كارت معاينة ويدجت الصورة العريض بقى في نفس مكان وحجم كارت الطقس العريض بالظبط، وشريط الحجم بيكبّر ويصغّر الكارت نفسه مش الشاشة، والكارت في المعرض رجع له نفس إطار الزجاج بتاع كارت الطقس العريض",
-  "notes_en": "Release 1.0: the wide photo widget's preview card now sits in exactly the wide weather card's box, the Size slider scales the card itself instead of the preview view, and the gallery tile has the wide weather tile's own glass rim back",
+  "notes_ar": "الإصدار 1.0: صفحة تخصيص ويدجت الصورة العريض بقى فيها سطر الرجوع للوضع الافتراضي تحت شريط الحجم زي باقي الويدجتس، وشيلنا سطر بيانات الطقس بتاع Open-Meteo",
+  "notes_en": "Release 1.0: the wide photo widget's page now has the same back-to-default line under the Size bar as the other widgets, and the weather provider credit line is gone",
   "changes_ar": [
-    "صفحة التخصيص: الكارت بقى متقاس بنفس مقاسات كارت الطقس العريض (نفس العرض والارتفاع ونفس المسافة من فوق)",
-    "شريط الحجم بقى بيكبّر ويصغّر الكارت جوه المعاينة، مش بيكبّر الشاشة",
-    "كارت الويدجت في المعرض رجع له إطار الزجاج اللي فوق شمال وتحت يمين زي كارت الطقس العريض"
+    "تحت شريط الحجم بقى فيه سطر الرجوع للوضع الافتراضي زي باقي صفحات الويدجتس، بنفس الكلام ونفس المسافات",
+    "شيلنا سطر بيانات الطقس من Open-Meteo من أسفل الصفحة"
   ],
   "changes_en": [
-    "Customize page: the card is now measured with the wide weather card's own numbers (same width, same height, same distance from the top)",
-    "The Size slider now grows and shrinks the card inside the preview instead of scaling the preview itself",
-    "The gallery tile has the glass rim back along the top-left and bottom-right, the wide weather tile's own rim"
+    "The line under the Size bar is there now - the same back-to-default line the other widget pages show, same wording and spacing",
+    "The Open-Meteo weather credit line is removed from the bottom of the page"
   ],
   "tabs": [],
-  "delta": 48784,
+  "delta": 50204,
   "deltaText": "",
-  "deltaOf": 566,
+  "deltaOf": 567,
   "history": [
+    {
+      "code": 568,
+      "ar": [
+        "تحت شريط الحجم بقى فيه سطر الرجوع للوضع الافتراضي زي باقي صفحات الويدجتس، بنفس الكلام ونفس المسافات",
+        "شيلنا سطر بيانات الطقس من Open-Meteo من أسفل الصفحة"
+      ],
+      "en": [
+        "The line under the Size bar is there now - the same back-to-default line the other widget pages show, same wording and spacing",
+        "The Open-Meteo weather credit line is removed from the bottom of the page"
+      ]
+    },
     {
       "code": 567,
       "ar": [
