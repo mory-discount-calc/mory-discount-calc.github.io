@@ -1,24 +1,35 @@
 {
-  "versionCode": 573,
+  "versionCode": 574,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.573.apk",
-  "md5": "e6f417be37ac590268e1e7adf615d155",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.574.apk",
+  "md5": "9f13b9abb729603321ec549fe6a7f6f1",
   "size": 5240913,
-  "notes_ar": "الإصدار 1.0: ويدجت ساعة جديد 2x2 بنفس ستايل ويدجت الصورة والزجاج الفاتح، وفيه صفحة إعدادات كاملة: الحجم واللون وتأثير الزجاج وحواف الويدجت وإضافة للشاشة الرئيسية",
-  "notes_en": "Release 1.0: a new 2x2 clock widget in the photo widget's style and light glass, with a full settings page: Size, Color, Glass effect, Widget corners and Add to home screen",
+  "notes_ar": "الإصدار 1.0: ويدجت الساعة الجديد بقى ظاهر في معرض التطبيقات جنب عداد السنين، وويدجت الصورة نزل تحته",
+  "notes_en": "Release 1.0: the new clock widget now shows in the app gallery next to the year counter, with the photo widget moved below it",
   "changes_ar": [
-    "ويدجت ساعة 2x2 جديد: دايرة التاريخ واسم اليوم وأيقونة الطقس فوق، والساعات والدقايق في بلاطتين زجاجيتين تحت",
-    "صفحة إعدادات: الحجم، اللون (اليوم والوقت، كلمة الساعات والدقايق، دايرة التاريخ، الرقم داخل الدايرة)، تأثير الزجاج، حواف الويدجت، إضافة للشاشة الرئيسية"
+    "ويدجت الساعة بقى في المعرض في مكان ويدجت الصورة 2x2، جنب عداد السنين",
+    "ويدجت الصورة 2x2 نزل صف لتحت"
   ],
   "changes_en": [
-    "A new 2x2 clock widget: date circle, weekday and weather icon on top, hours and minutes in two glass tiles below",
-    "A settings page: Size, Color (weekday and time, the HOURS/MINUTES labels, the date circle, the number inside it), Glass effect, Widget corners, Add to home screen"
+    "The clock widget is in the gallery now, in the slot the 2x2 photo widget had, beside the year counter",
+    "The 2x2 photo widget moved down one row"
   ],
   "tabs": [],
-  "delta": 170964,
+  "delta": 659368,
   "deltaText": "",
-  "deltaOf": 572,
+  "deltaOf": 573,
   "history": [
+    {
+      "code": 574,
+      "ar": [
+        "ويدجت الساعة بقى في المعرض في مكان ويدجت الصورة 2x2، جنب عداد السنين",
+        "ويدجت الصورة 2x2 نزل صف لتحت"
+      ],
+      "en": [
+        "The clock widget is in the gallery now, in the slot the 2x2 photo widget had, beside the year counter",
+        "The 2x2 photo widget moved down one row"
+      ]
+    },
     {
       "code": 573,
       "ar": [
