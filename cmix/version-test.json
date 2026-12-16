@@ -1,26 +1,35 @@
 {
-  "versionCode": 569,
+  "versionCode": 570,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.569.apk",
-  "md5": "8cb564ef3cb0593c58ecc7c2d75c8760",
-  "size": 5146546,
-  "notes_ar": "الإصدار 1.0: الصورة الافتراضية في ويدجت الصورة (المربع والعريض) بقت صورة العربية الكلاسيكية، وصور المعرض في متجر الويدجتس بقت بنفس شكل الكارت",
-  "notes_en": "Release 1.0: the built-in picture in both photo widgets is now the classic-car photo, and the two picker images show that same card",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.570.apk",
+  "md5": "5e7cfcfe5467e952d286d4f3d5c30e92",
+  "size": 5121970,
+  "notes_ar": "الإصدار 1.0: صورة العربية الافتراضية بقت مرفوعة لفوق شوية في الكارت العريض والمربع، فالأكصدام ولوحة النمرة بقوا داخل الكارت",
+  "notes_en": "Release 1.0: the default car picture sits a little higher in both photo cards, so the bumper and the number plate stay inside the card",
   "changes_ar": [
-    "الصورة الافتراضية للمربع بقت صورة العربية الكلاسيكية (مقاس مربع 440x440)",
-    "الصورة الافتراضية للعريض بقت نفس صورة العربية بمقاس عريض 1000x440",
-    "صور اختيار الويدجت في المعرض اتعملت من نفس الكارت بالزجاج والحواف"
+    "الكارت العريض: الصورة الافتراضية اترفعت لفوق 10% من ارتفاع الكارت",
+    "الكارت المربع: الصورة الافتراضية اترفعت لفوق 6% من ارتفاع الكارت"
   ],
   "changes_en": [
-    "The square photo widget default is now the classic-car photo (440x440 crop)",
-    "The wide photo widget default is the same car in its 1000x440 crop",
-    "Both picker images are drawn from that card, glass rim and all"
+    "Wide card: the default picture sits 10% of the card height higher",
+    "Square card: the default picture sits 6% of the card height higher"
   ],
   "tabs": [],
-  "delta": 707663,
+  "delta": 385524,
   "deltaText": "",
-  "deltaOf": 568,
+  "deltaOf": 569,
   "history": [
+    {
+      "code": 570,
+      "ar": [
+        "الكارت العريض: الصورة الافتراضية اترفعت لفوق 10% من ارتفاع الكارت",
+        "الكارت المربع: الصورة الافتراضية اترفعت لفوق 6% من ارتفاع الكارت"
+      ],
+      "en": [
+        "Wide card: the default picture sits 10% of the card height higher",
+        "Square card: the default picture sits 6% of the card height higher"
+      ]
+    },
     {
       "code": 569,
       "ar": [
