@@ -1,29 +1,41 @@
 {
-  "versionCode": 564,
+  "versionCode": 565,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.564.apk",
-  "md5": "8979464bea040aea17b084017c6939f9",
-  "size": 4577066,
-  "notes_ar": "الإصدار 1.0: ويدجت الصورة بقى ليه نسخة عريضة (4×2) — نفس الإعدادات ونفس الصورة، والكارت بعرض الويدجت العريض",
-  "notes_en": "Release 1.0: the photo widget now has a wide 4x2 version - same settings, same picture, on the wide widget's card",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.565.apk",
+  "md5": "648ba5ca62be6c9d662b8f90ac5b7f34",
+  "size": 4572970,
+  "notes_ar": "الإصدار 1.0: ويدجت الصورة العريض بقى اسمه بلغة التطبيق، وارتفاعه وحوافه في صفحة التخصيص زي ويدجت الطقس العريض بالظبط",
+  "notes_en": "Release 1.0: the wide photo widget's name follows the app language, and its height and its customize-page preview now match the wide weather widget exactly",
   "changes_ar": [
-    "ويدجت الصورة العريض (4×2) اتضاف في التطبيق جنب ويدجت الصورة المربع، بنفس إعداداته: الحجم، الصورة، الإطار، اللون، السماكة، الشفافية والحواف"
+    "اسم ويدجت الصورة العريض بقى بيتغيّر مع لغة التطبيق: \"صورة عريضة\" بالعربي و\"Photo Wide\" بالإنجليزي",
+    "ارتفاع ويدجت الصورة العريض على الشاشة بقى زي ويدجت الطقس العريض بالظبط",
+    "معاينة صفحة التخصيص بقت بنفس مقاس وهوامش ويدجت الطقس العريض",
+    "صورة المعاينة اللي بتظهر في نافذة الإضافة بقت بمقاس الويدجت العريض ومرسومة بكود الكارت نفسه"
   ],
   "changes_en": [
-    "A wide 4x2 photo widget is now in the app next to the square photo widget, with the same settings: size, picture, frame, colour, thickness, transparency and corners"
+    "The wide photo widget's name follows the app language: \"Photo Wide\" in English and \"صورة عريضة\" in Arabic",
+    "The wide photo widget is the same height on the home screen as the wide weather widget",
+    "Its customize page preview now has the wide weather widget's size, margins and gap",
+    "The preview image in the Add to Home screen dialog is at the wide size and drawn by the card's own code"
   ],
   "tabs": [],
-  "delta": 704307,
+  "delta": 699483,
   "deltaText": "",
-  "deltaOf": 563,
+  "deltaOf": 564,
   "history": [
     {
-      "code": 564,
+      "code": 565,
       "ar": [
-        "ويدجت الصورة العريض (4×2) اتضاف في التطبيق جنب ويدجت الصورة المربع، بنفس إعداداته"
+        "اسم ويدجت الصورة العريض بقى بيتغيّر مع لغة التطبيق: \"صورة عريضة\" بالعربي و\"Photo Wide\" بالإنجليزي",
+        "ارتفاع ويدجت الصورة العريض على الشاشة بقى زي ويدجت الطقس العريض بالظبط",
+        "معاينة صفحة التخصيص بقت بنفس مقاس وهوامش ويدجت الطقس العريض",
+        "صورة المعاينة اللي بتظهر في نافذة الإضافة بقت بمقاس الويدجت العريض ومرسومة بكود الكارت نفسه"
       ],
       "en": [
-        "A wide 4x2 photo widget is now in the app next to the square photo widget, with the same settings"
+        "The wide photo widget's name follows the app language: \"Photo Wide\" in English and \"صورة عريضة\" in Arabic",
+        "The wide photo widget is the same height on the home screen as the wide weather widget",
+        "Its customize page preview now has the wide weather widget's size, margins and gap",
+        "The preview image in the Add to Home screen dialog is at the wide size and drawn by the card's own code"
       ]
     },
     {
