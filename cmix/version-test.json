@@ -1,28 +1,51 @@
 {
-  "versionCode": 575,
+  "versionCode": 576,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.575.apk",
-  "md5": "85257f2d0322997c4e3b77160327d189",
-  "size": 5240913,
-  "notes_ar": "الإصدار 1.0: أرقام الساعة نزلت في نص البلاطة والخط الفاصل بيعدي في نصها، وكارت المعرض بقى بيفتح الإعدادات ويعرض 03 / 33، والافتراضي نظام 12 ساعة",
-  "notes_en": "Release 1.0: the clock digits sit centred in their tiles with the divider crossing them, the gallery card opens its settings and shows 03 / 33, and the default is 12-hour",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.576.apk",
+  "md5": "c3538ebcf08b33f256141af0fb2eaad1",
+  "size": 5249105,
+  "notes_ar": "الإصدار 1.0: أرقام الساعة بقت في وزن أخف وأطول شوية وواقفة على الخط الفاصل، والكارت بقى إنجليزي في كل اللغات، وصفحة الإعدادات بقت بتتبع لغة التطبيق وفيها لون الزجاج",
+  "notes_en": "Release 1.0: the clock digits are lighter and taller on the divider line, the card stays English in every app language, and the settings page follows the app language with a glass colour control",
   "changes_ar": [
-    "أرقام الساعات والدقايق نزلت في نص البلاطة، والخط الفاصل بيعدي في نصها زي الصورة المرجعية",
-    "الضغط على كارت الساعة في المعرض بيفتح صفحة الإعدادات بدل ما التطبيق يقفل",
-    "كارت الساعة في المعرض بيعرض 03 / 33 الثابتة زي باقي الويدجتس، والويدجت على الشاشة الرئيسية لسه حي",
-    "نظام الساعة الافتراضي بقى 12 ساعة، و24 ساعة من الكبسولة"
+    "أرقام الساعات والدقايق بقت في وزن أخف من نفس الخط، وأطول 30%، وواقفة على الخط الفاصل اللي نزل معاها",
+    "اسم اليوم بقى أقرب للرقم في الدايرة ومتوسّط فيها بالظبط",
+    "كارت الساعة إنجليزي بالكامل في كل اللغات: اسم اليوم و HOURS و MINUTES",
+    "صفحة الإعدادات بقت بتتبع لغة التطبيق، وفيها تحكم لون الزجاج في قسم تأثير الزجاج",
+    "نظام الساعة الافتراضي 12 ساعة، و24 من الكبسولة",
+    "كارت المعرض بيعرض 03 / 33 الثابتة زي باقي الويدجتس"
   ],
   "changes_en": [
-    "The hour and minute digits now sit centred in their tiles, with the divider crossing them through their middle, as in his reference",
-    "Tapping the clock card in the gallery opens its settings page instead of closing the app",
-    "The gallery card shows the frozen 03 / 33 like the other widgets; the home-screen widget stays live",
-    "The default is 12-hour mode; 24-hour is a tap on the capsule"
+    "The hour and minute digits are one weight lighter in the same face, 30% taller, sitting on the divider which moved down with them",
+    "The weekday name sits closer to the date number and is centred in the circle",
+    "The clock card is English in every app language: the weekday name, HOURS and MINUTES",
+    "The settings page follows the app language and has a glass colour control in the Glass effect section",
+    "The default hour format is 12-hour; 24-hour is a tap on the capsule",
+    "The gallery card shows the frozen 03 / 33 like the other widgets"
   ],
   "tabs": [],
-  "delta": 741670,
+  "delta": 153071,
   "deltaText": "",
-  "deltaOf": 574,
+  "deltaOf": 575,
   "history": [
+    {
+      "code": 576,
+      "ar": [
+        "أرقام الساعات والدقايق بقت في وزن أخف من نفس الخط، وأطول 30%، وواقفة على الخط الفاصل اللي نزل معاها",
+        "اسم اليوم بقى أقرب للرقم في الدايرة ومتوسّط فيها بالظبط",
+        "كارت الساعة إنجليزي بالكامل في كل اللغات: اسم اليوم و HOURS و MINUTES",
+        "صفحة الإعدادات بقت بتتبع لغة التطبيق، وفيها تحكم لون الزجاج في قسم تأثير الزجاج",
+        "نظام الساعة الافتراضي 12 ساعة، و24 من الكبسولة",
+        "كارت المعرض بيعرض 03 / 33 الثابتة زي باقي الويدجتس"
+      ],
+      "en": [
+        "The hour and minute digits are one weight lighter in the same face, 30% taller, sitting on the divider which moved down with them",
+        "The weekday name sits closer to the date number and is centred in the circle",
+        "The clock card is English in every app language: the weekday name, HOURS and MINUTES",
+        "The settings page follows the app language and has a glass colour control in the Glass effect section",
+        "The default hour format is 12-hour; 24-hour is a tap on the capsule",
+        "The gallery card shows the frozen 03 / 33 like the other widgets"
+      ]
+    },
     {
       "code": 575,
       "ar": [
