@@ -1,26 +1,43 @@
 {
- "versionCode": 526,
+ "versionCode": 527,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.526.apk",
- "md5": "3f891ccd9e9d41d130f4957ee3b78cad",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.527.apk",
+ "md5": "c79c2e10cfc2447b64171755a44b9958",
  "size": 4494896,
- "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. بقى ظاهر جوه التطبيق مع ويدجتات 2×2",
- "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It now appears inside the app with the 2x2 widgets",
+ "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
+ "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
  "changes_ar": [
   "ويدجت صورة جديد: الصورة تملأ الكارت المربع بزواياه وإطاره الزجاجي",
-  "من إعدادات الويدجت: اختار صورة من المعرض، وحجم الويدجت، وتأثير الزجاج، وحواف الويدجت",
-  "الويدجت ظاهر جوه التطبيق في قسم المربعات مع باقي ويدجتات 2×2"
+  "الويدجت جوه التطبيق في قسم المربعات جنب عدّاد السنة",
+  "إعداداته: اختار صورة من المعرض، حجم الويدجت، تأثير الزجاج، حواف الويدجت",
+  "معاينة الصفحة بتوريك الكارت بصورة، والويدجت نفسه بيفضل فاضي لحد ما تختار صورتك"
  ],
  "changes_en": [
   "A new photo widget: the picture fills the square card, with our glass frame",
-  "In its settings: pick a photo from the gallery, widget size, glass effect, and widget corners",
-  "The widget now shows inside the app, in the 2x2 section with the other 2x2 widgets"
+  "It sits inside the app in the 2x2 grid, next to the year counter",
+  "Its settings: pick a photo from the gallery, widget size, glass effect, widget corners",
+  "The page preview shows the card with a picture; the widget itself stays empty until you pick yours"
  ],
  "tabs": [],
  "delta": 8192,
  "deltaText": "4.3 MB",
  "deltaOf": 521,
  "history": [
+  {
+   "code": 527,
+   "ar": [
+    "ويدجت صورة جديد: الصورة تملأ الكارت المربع بزواياه وإطاره الزجاجي",
+    "الويدجت جوه التطبيق في قسم المربعات جنب عدّاد السنة",
+    "إعداداته: اختار صورة من المعرض، حجم الويدجت، تأثير الزجاج، حواف الويدجت",
+    "معاينة الصفحة بتوريك الكارت بصورة، والويدجت نفسه بيفضل فاضي لحد ما تختار صورتك"
+   ],
+   "en": [
+    "A new photo widget: the picture fills the square card, with our glass frame",
+    "It sits inside the app in the 2x2 grid, next to the year counter",
+    "Its settings: pick a photo from the gallery, widget size, glass effect, widget corners",
+    "The page preview shows the card with a picture; the widget itself stays empty until you pick yours"
+   ]
+  },
   {
    "code": 526,
    "ar": [
