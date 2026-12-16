@@ -1,22 +1,31 @@
 {
-  "versionCode": 561,
+  "versionCode": 562,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.561.apk",
-  "md5": "4481a9abd532a3ab337a2c302e893d27",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.562.apk",
+  "md5": "6c3feb4c50ea2f26f6f8904663f2f509",
   "size": 4539985,
   "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
   "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
   "changes_ar": [
-    "ويدجت الصورة بقى ليه صورته في ملف تصدير المعاينات (cmix-previews.zip) زي باقي الودجتس، مرسومة بنفس راسم الودجت"
+    "زر \"تصدير صور الودجت\" اتشال من صفحة مطوّر التطبيق. الزرّين التانيين زي ما هما"
   ],
   "changes_en": [
-    "The photo widget now has its own images in the preview export (cmix-previews.zip) like the other widgets, drawn by the widget's own renderer"
+    "The \"Export widget previews\" button is gone from the App developer page. The other two buttons are unchanged"
   ],
   "tabs": [],
   "delta": 8192,
   "deltaText": "4.3 MB",
   "deltaOf": 521,
   "history": [
+    {
+      "code": 561,
+      "ar": [
+        "ويدجت الصورة بقى ليه صورته في ملف تصدير المعاينات (cmix-previews.zip) زي باقي الودجتس، مرسومة بنفس راسم الودجت"
+      ],
+      "en": [
+        "The photo widget now has its own images in the preview export (cmix-previews.zip) like the other widgets, drawn by the widget's own renderer"
+      ]
+    },
     {
       "code": 560,
       "ar": [
@@ -3057,4 +3066,4 @@
       ]
     }
   ]
-    }
+}
