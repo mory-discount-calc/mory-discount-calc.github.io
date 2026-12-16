@@ -1,28 +1,47 @@
 {
- "versionCode": 528,
+ "versionCode": 529,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.528.apk",
- "md5": "a1da424922e5010fb82aa39bc3174e9e",
- "size": 4494896,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.529.apk",
+ "md5": "27d779932ea549510e33dfa7e9d4c6de",
+ "size": 4498992,
  "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
  "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
  "changes_ar": [
   "ويدجت صورة جديد: الصورة تملأ الكارت المربع بزواياه وإطاره الزجاجي",
-  "الويدجت جوه التطبيق في قسم المربعات جنب عدّاد السنة",
-  "إعداداته بنفس ترتيب عدّاد السنة: الحجم، اختيار الصورة مكان اللون، تأثير الزجاج (الإطار، لونه، سماكته، شفافيته)، حواف الويدجت",
-  "معاينة الصفحة بتوريك الكارت بصورة، والويدجت نفسه بيفضل فاضي لحد ما تختار صورتك"
+  "الويدجت جوه التطبيق في قسم المربعات جنب عدّاد السنة، وقلبه بيثبت في المفضلة",
+  "إعداداته بترتيب عدّاد السنة: الحجم، اختيار الصورة مكان اللون، تأثير الزجاج (الإطار، لونه، سماكته، شفافيته)، حواف الويدجت، وزرار الرجوع للصورة الافتراضية",
+  "أول 24 ساعة بعد التحديث بيظهر في تبويب الجديد مع النقطة، وبعدها بيخرج من الجديد ويفضل في الكل",
+  "زرار أضف الويدجت للشاشة الرئيسية زي باقي الويدجتات"
  ],
  "changes_en": [
   "A new photo widget: the picture fills the square card, with our glass frame",
-  "It sits inside the app in the 2x2 grid, next to the year counter",
-  "Its settings follow the year counter's order: Size, the photo picker where Color sits, Glass effect (frame, its colour, thickness, opacity), Widget corners",
-  "The page preview shows the card with a picture; the widget itself stays empty until you pick yours"
+  "It sits inside the app next to the year counter, and its heart saves it to Favourites",
+  "Its settings follow the year counter's order: Size, the photo picker where Color sits, Glass effect (frame, colour, thickness, opacity), Widget corners, and a reset back to the default picture",
+  "For 24 hours after the update it shows in the New tab with its dot, then leaves New and stays in All",
+  "The add-to-home-screen button is there like every other widget"
  ],
  "tabs": [],
- "delta": 8192,
+ "delta": 12288,
  "deltaText": "4.3 MB",
  "deltaOf": 521,
  "history": [
+  {
+   "code": 529,
+   "ar": [
+    "ويدجت صورة جديد: الصورة تملأ الكارت المربع بزواياه وإطاره الزجاجي",
+    "الويدجت جوه التطبيق في قسم المربعات جنب عدّاد السنة، وقلبه بيثبت في المفضلة",
+    "إعداداته بترتيب عدّاد السنة: الحجم، اختيار الصورة مكان اللون، تأثير الزجاج (الإطار، لونه، سماكته، شفافيته)، حواف الويدجت، وزرار الرجوع للصورة الافتراضية",
+    "أول 24 ساعة بعد التحديث بيظهر في تبويب الجديد مع النقطة، وبعدها بيخرج من الجديد ويفضل في الكل",
+    "زرار أضف الويدجت للشاشة الرئيسية زي باقي الويدجتات"
+   ],
+   "en": [
+    "A new photo widget: the picture fills the square card, with our glass frame",
+    "It sits inside the app next to the year counter, and its heart saves it to Favourites",
+    "Its settings follow the year counter's order: Size, the photo picker where Color sits, Glass effect (frame, colour, thickness, opacity), Widget corners, and a reset back to the default picture",
+    "For 24 hours after the update it shows in the New tab with its dot, then leaves New and stays in All",
+    "The add-to-home-screen button is there like every other widget"
+   ]
+  },
   {
    "code": 528,
    "ar": [
