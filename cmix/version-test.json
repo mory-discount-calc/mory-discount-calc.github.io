@@ -1,22 +1,31 @@
 {
-  "versionCode": 563,
+  "versionCode": 564,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.563.apk",
-  "md5": "5d402d52651dd2c5bc02867dc258f0ce",
-  "size": 4531793,
-  "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
-  "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.564.apk",
+  "md5": "8979464bea040aea17b084017c6939f9",
+  "size": 4577066,
+  "notes_ar": "الإصدار 1.0: ويدجت الصورة بقى ليه نسخة عريضة (4×2) — نفس الإعدادات ونفس الصورة، والكارت بعرض الويدجت العريض",
+  "notes_en": "Release 1.0: the photo widget now has a wide 4x2 version - same settings, same picture, on the wide widget's card",
   "changes_ar": [
-    "كارت صورة الويدجت في نافذة الإضافة بقى هو الصورة نفسها بحواف مدوّرة، من غير أي إطار أو خلفية زيادة"
+    "ويدجت الصورة العريض (4×2) اتضاف في التطبيق جنب ويدجت الصورة المربع، بنفس إعداداته: الحجم، الصورة، الإطار، اللون، السماكة، الشفافية والحواف"
   ],
   "changes_en": [
-    "The photo widget's card in the Add to Home screen dialog is now the picture itself with rounded corners, with no frame or extra background"
+    "A wide 4x2 photo widget is now in the app next to the square photo widget, with the same settings: size, picture, frame, colour, thickness, transparency and corners"
   ],
   "tabs": [],
-  "delta": 8192,
-  "deltaText": "4.3 MB",
-  "deltaOf": 521,
+  "delta": 704307,
+  "deltaText": "",
+  "deltaOf": 563,
   "history": [
+    {
+      "code": 564,
+      "ar": [
+        "ويدجت الصورة العريض (4×2) اتضاف في التطبيق جنب ويدجت الصورة المربع، بنفس إعداداته"
+      ],
+      "en": [
+        "A wide 4x2 photo widget is now in the app next to the square photo widget, with the same settings"
+      ]
+    },
     {
       "code": 562,
       "ar": [
