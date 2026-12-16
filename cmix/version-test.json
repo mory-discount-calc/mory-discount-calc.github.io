@@ -1,22 +1,31 @@
 {
-  "versionCode": 546,
+  "versionCode": 547,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.546.apk",
-  "md5": "776421836d6301de9773dae94e8f86eb",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.547.apk",
+  "md5": "efb792a3adb8afc4a108263c3e47ea88",
   "size": 4498992,
   "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
   "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
   "changes_ar": [
-    "زرار \"Reset to default\" في قسم تأثير الزجاج بقى يرجّع كل حاجة زي ما كانت: الإطار شغال، اللون الافتراضي، سمك الإطار ورقمه اللي بين + و -، والشفافية — والرقم اللي بتشوفه هو نفس اللي محفوظ"
+    "القلب اللي جنب اسم \"صورة\" في صفحة الودجت بقى يحفظ: تدوس عليه يضيف ويدجت الصورة للمفضلة، وتدوس عليه تاني يشيله"
   ],
   "changes_en": [
-    "Reset to default in the Glass effect section now restores every control: the frame back on, the default colour, the frame thickness and its number between + and -, and the opacity - and the number shown is the value actually saved"
+    "The heart next to \"Photo\" on the widgets page now saves: tap it to put the photo widget in Favourites, tap it again to remove it"
   ],
   "tabs": [],
   "delta": 8192,
   "deltaText": "4.3 MB",
   "deltaOf": 521,
   "history": [
+    {
+      "code": 546,
+      "ar": [
+        "زرار \"Reset to default\" في قسم تأثير الزجاج بقى يرجّع كل حاجة زي ما كانت: الإطار شغال، اللون الافتراضي، سمك الإطار ورقمه اللي بين + و -، والشفافية — والرقم اللي بتشوفه هو نفس اللي محفوظ"
+      ],
+      "en": [
+        "Reset to default in the Glass effect section now restores every control: the frame back on, the default colour, the frame thickness and its number between + and -, and the opacity - and the number shown is the value actually saved"
+      ]
+    },
     {
       "code": 544,
       "ar": [
