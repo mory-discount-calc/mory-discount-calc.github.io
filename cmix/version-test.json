@@ -1,30 +1,39 @@
 {
- "versionCode": 530,
+ "versionCode": 531,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.530.apk",
- "md5": "aa5f2d9a165b7192141f9e4229d09a6e",
- "size": 4498992,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.531.apk",
+ "md5": "e7f9e0e392fadff64de9c419230c5a61",
+ "size": 4494896,
  "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
  "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
  "changes_ar": [
   "ويدجت صورة جديد: الصورة تملأ الكارت المربع بزواياه وإطاره الزجاجي",
-  "الويدجت جوه التطبيق في قسم المربعات جنب عدّاد السنة، وقلبه بيثبت في المفضلة",
-  "إعداداته بترتيب عدّاد السنة: الحجم، اختيار الصورة مكان اللون، تأثير الزجاج (الإطار، لونه، سماكته، شفافيته)، حواف الويدجت، وزرار الرجوع للصورة الافتراضية",
-  "أول 24 ساعة بعد التحديث بيظهر في تبويب الجديد مع النقطة، وبعدها بيخرج من الجديد ويفضل في الكل",
-  "زرار أضف الويدجت للشاشة الرئيسية زي باقي الويدجتات"
+  "إعداداته: الحجم، اختيار الصورة مكان اللون، تأثير الزجاج، حواف الويدجت",
+  "هذا الإصدار هو نفس البناء اللي شغّال، برقم إصدار أعلى بس"
  ],
  "changes_en": [
   "A new photo widget: the picture fills the square card, with our glass frame",
-  "It sits inside the app next to the year counter, and its heart saves it to Favourites",
-  "Its settings follow the year counter's order: Size, the photo picker where Color sits, Glass effect (frame, colour, thickness, opacity), Widget corners, and a reset back to the default picture",
-  "For 24 hours after the update it shows in the New tab with its dot, then leaves New and stays in All",
-  "The add-to-home-screen button is there like every other widget"
+  "Its settings: Size, the photo picker where Color sits, Glass effect, Widget corners",
+  "This build is the same one that worked, with only the version number raised"
  ],
  "tabs": [],
- "delta": 12288,
+ "delta": 8192,
  "deltaText": "4.3 MB",
  "deltaOf": 521,
  "history": [
+  {
+   "code": 531,
+   "ar": [
+    "ويدجت صورة جديد: الصورة تملأ الكارت المربع بزواياه وإطاره الزجاجي",
+    "إعداداته: الحجم، اختيار الصورة مكان اللون، تأثير الزجاج، حواف الويدجت",
+    "هذا الإصدار هو نفس البناء اللي شغّال، برقم إصدار أعلى بس"
+   ],
+   "en": [
+    "A new photo widget: the picture fills the square card, with our glass frame",
+    "Its settings: Size, the photo picker where Color sits, Glass effect, Widget corners",
+    "This build is the same one that worked, with only the version number raised"
+   ]
+  },
   {
    "code": 530,
    "ar": [
