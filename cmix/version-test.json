@@ -1,22 +1,31 @@
 {
-  "versionCode": 547,
+  "versionCode": 549,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.547.apk",
-  "md5": "efb792a3adb8afc4a108263c3e47ea88",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.549.apk",
+  "md5": "0869e9816f1a16f44fbe55c8c2193e55",
   "size": 4498992,
   "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
   "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
   "changes_ar": [
-    "القلب اللي جنب اسم \"صورة\" في صفحة الودجت بقى يحفظ: تدوس عليه يضيف ويدجت الصورة للمفضلة، وتدوس عليه تاني يشيله"
+    "صورة الويدجت في نافذة \"إضافة إلى الشاشة الرئيسية\" بقت زي كارت صفحة الودجت بالظبط: نفس الإطار ونفس اللون ونفس الحواف، ومش مقطوعة"
   ],
   "changes_en": [
-    "The heart next to \"Photo\" on the widgets page now saves: tap it to put the photo widget in Favourites, tap it again to remove it"
+    "The photo widget's thumbnail in the Add to Home screen dialog now matches the gallery card exactly: same frame, same fill, same corners, and not cropped"
   ],
   "tabs": [],
   "delta": 8192,
   "deltaText": "4.3 MB",
   "deltaOf": 521,
   "history": [
+    {
+      "code": 547,
+      "ar": [
+        "القلب اللي جنب اسم \"صورة\" في صفحة الودجت بقى يحفظ: تدوس عليه يضيف ويدجت الصورة للمفضلة، وتدوس عليه تاني يشيله"
+      ],
+      "en": [
+        "The heart next to \"Photo\" on the widgets page now saves: tap it to put the photo widget in Favourites, tap it again to remove it"
+      ]
+    },
     {
       "code": 546,
       "ar": [
