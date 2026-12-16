@@ -1,24 +1,35 @@
 {
- "versionCode": 521,
+ "versionCode": 525,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.521.apk",
- "md5": "787b9023bf1dd21e940836b59af0582f",
- "size": 4486704,
- "notes_ar": "الإصدار 1.0: ويدجت البطارية بقى بيوري التلات دواير — الساعة والجراب والسماعات — بتنوّر أول ما تتوصل وبتطفي أول ما تتفصل",
- "notes_en": "Release 1.0: the battery widget now shows all three rings - watch, case and earbuds - lighting up when they connect and going dark when they disconnect",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.525.apk",
+ "md5": "6ced75407451a67b3922c0891c93b4d9",
+ "size": 4494896,
+ "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تغيّر الصورة من إعدادات الويدجت",
+ "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings",
  "changes_ar": [
-  "ويدجت البطارية: دايرة الساعة بتنوّر وتطفي مع الاتصال والفصل زي الجراب والسماعات",
-  "الجراب والسماعات بقوا بينوّروا ويطفوا مع الاتصال والفصل، حتى على الموبايلات اللي مش بتقرا نسبة بطاريتهم"
+  "ويدجت صورة جديد: الصورة تملأ الكارت المربع بزواياه وإطاره الزجاجي",
+  "من إعدادات الويدجت: اختار صورة من المعرض، ومعاها الحجم والإطار ولون الإطار وحواف الويدجت"
  ],
  "changes_en": [
-  "Battery widget: the watch ring now lights on connect and goes dark on disconnect, like the case and the earbuds",
-  "The case and earbuds rings light up and go dark on connect and disconnect, even on phones that cannot read their battery level"
+  "A new photo widget: the picture fills the square card, with our glass frame",
+  "In its settings: pick a photo from the gallery, with size, frame, frame colour and widget corners"
  ],
  "tabs": [],
- "delta": 33174,
+ "delta": 39375,
  "deltaText": "",
- "deltaOf": 508,
+ "deltaOf": 521,
  "history": [
+  {
+   "code": 525,
+   "ar": [
+    "ويدجت صورة جديد: الصورة تملأ الكارت المربع بزواياه وإطاره الزجاجي",
+    "من إعدادات الويدجت: اختار صورة من المعرض، ومعاها الحجم والإطار ولون الإطار وحواف الويدجت"
+   ],
+   "en": [
+    "A new photo widget: the picture fills the square card, with our glass frame",
+    "In its settings: pick a photo from the gallery, with size, frame, frame colour and widget corners"
+   ]
+  },
   {
    "code": 521,
    "ar": [
