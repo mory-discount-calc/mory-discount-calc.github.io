@@ -1,22 +1,31 @@
 {
-  "versionCode": 541,
+  "versionCode": 542,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.541.apk",
-  "md5": "4a6be06a5cfb70ebf29954ac40b6e757",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.542.apk",
+  "md5": "d5ea834210428a05aec0d02e2e0db221",
   "size": 4498992,
   "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
   "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
   "changes_ar": [
-    "الصورة جوه ويدجت الشاشة الرئيسية بقت بنفس قصّة المعاينة بالظبط: الكارت بيتـرسم على مربع زي المعاينة وبعدين يتوسّط في مقاس الخلية، فمفيش أي شدّ في الصورة"
+    "صفحة الصورة بقت بنفس مسافات صفحة عدّاد السنة: نفس المسافة فوق الكارت من عند Customize widget، ونفس المسافة تحت الكارت قبل أول كبسولة، ومن اليمين والشمال زي ما هي"
   ],
   "changes_en": [
-    "The picture inside the home-screen widget now matches the preview exactly: the card is drawn on a square canvas like the preview and then centred in the cell, so nothing is stretched"
+    "The photo page now has the year page's spacing: the same gap above the card from Customize widget, the same gap below the card before the first capsule, and the same left and right insets"
   ],
   "tabs": [],
   "delta": 8192,
   "deltaText": "4.3 MB",
   "deltaOf": 521,
   "history": [
+    {
+      "code": 541,
+      "ar": [
+        "الصورة جوه ويدجت الشاشة الرئيسية بقت بنفس قصّة المعاينة بالظبط: الكارت بيتـرسم على مربع زي المعاينة وبعدين يتوسّط في مقاس الخلية، فمفيش أي شدّ في الصورة"
+      ],
+      "en": [
+        "The picture inside the home-screen widget now matches the preview exactly: the card is drawn on a square canvas like the preview and then centred in the cell, so nothing is stretched"
+      ]
+    },
     {
       "code": 540,
       "ar": [
