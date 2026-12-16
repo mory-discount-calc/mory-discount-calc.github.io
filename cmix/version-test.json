@@ -1,22 +1,31 @@
 {
-  "versionCode": 558,
+  "versionCode": 559,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.558.apk",
-  "md5": "47403a1f3fc199b14e9d64bc6f3e8bf8",
-  "size": 4548177,
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.559.apk",
+  "md5": "cf7e249f954a89caa71c4ac1593a76aa",
+  "size": 4539985,
   "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
   "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
   "changes_ar": [
-    "كارت صورة الويدجت في نافذة الإضافة بقى بنفس مقاس وحواف كل ويدجت 2x2 تاني، ومفيش أي جزء مقصوص"
+    "إطار كارت صورة الويدجت في نافذة الإضافة بقى رفيع وخفيف زي إطار الكارت في صفحة الودجت، والخلفية ورا الصورة بقت بنفس لون الكارت"
   ],
   "changes_en": [
-    "The photo widget's card in the Add to Home screen dialog now matches the size and corners of every other 2x2 widget, with nothing cropped"
+    "The photo widget's card in the Add to Home screen dialog now has the same thin, subtle rim and the same card fill as the card on the widget page"
   ],
   "tabs": [],
   "delta": 8192,
   "deltaText": "4.3 MB",
   "deltaOf": 521,
   "history": [
+    {
+      "code": 558,
+      "ar": [
+        "كارت صورة الويدجت في نافذة الإضافة بقى بنفس مقاس وحواف كل ويدجت 2x2 تاني، ومفيش أي جزء مقصوص"
+      ],
+      "en": [
+        "The photo widget's card in the Add to Home screen dialog now matches the size and corners of every other 2x2 widget, with nothing cropped"
+      ]
+    },
     {
       "code": 556,
       "ar": [
