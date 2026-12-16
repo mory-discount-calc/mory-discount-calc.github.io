@@ -1,22 +1,31 @@
 {
-  "versionCode": 571,
+  "versionCode": 572,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.571.apk",
-  "md5": "0f2ee954962038a482589c53c6b68562",
-  "size": 5142450,
-  "notes_ar": "الإصدار 1.0: صورة العربية الافتراضية في الكارت العريض بقت كاملة من تحت — الأكصدام ولوحة النمرة والأرض تحتهم كلهم داخل الكارت",
-  "notes_en": "Release 1.0: the wide card's default picture is complete at the bottom - the bumper, the number plate and the ground under it all sit inside the card",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.572.apk",
+  "md5": "d14f0d4bfacc00241b6d0a3c9caf2bb2",
+  "size": 5150642,
+  "notes_ar": "الإصدار 1.0: صورة الكارت العريض الافتراضية اترفعت 30 بكسل لتحت فالمسافة تحت لوحة النمرة بقت أقل",
+  "notes_en": "Release 1.0: the wide card's default picture sits 30 px lower, so there is less empty ground under the number plate",
   "changes_ar": [
-    "صورة الكارت العريض الافتراضية اتغيرت لصورة كاملة من تحت، من غير أي شريط مضاف"
+    "صورة الكارت العريض الافتراضية بقت أوطى شوية، والمسافة تحت لوحة النمرة قلت"
   ],
   "changes_en": [
-    "The wide card's default picture is the complete frame now, with nothing added under it"
+    "The wide card's default picture sits lower, with less empty ground under the plate"
   ],
   "tabs": [],
-  "delta": 468982,
+  "delta": 454819,
   "deltaText": "",
-  "deltaOf": 570,
+  "deltaOf": 571,
   "history": [
+    {
+      "code": 572,
+      "ar": [
+        "صورة الكارت العريض الافتراضية بقت أوطى شوية، والمسافة تحت لوحة النمرة قلت"
+      ],
+      "en": [
+        "The wide card's default picture sits lower, with less empty ground under the plate"
+      ]
+    },
     {
       "code": 571,
       "ar": [
