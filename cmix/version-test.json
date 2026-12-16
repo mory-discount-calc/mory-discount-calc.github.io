@@ -1,22 +1,31 @@
 {
-  "versionCode": 542,
+  "versionCode": 543,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.542.apk",
-  "md5": "d5ea834210428a05aec0d02e2e0db221",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.543.apk",
+  "md5": "b45bbe142de8928ca7a6a5f3219596d6",
   "size": 4498992,
   "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
   "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
   "changes_ar": [
-    "صفحة الصورة بقت بنفس مسافات صفحة عدّاد السنة: نفس المسافة فوق الكارت من عند Customize widget، ونفس المسافة تحت الكارت قبل أول كبسولة، ومن اليمين والشمال زي ما هي"
+    "صفحة إعدادات الصورة بقت تفتح تاني من غير ما التطبيق يخرج (542 كانت بتقفل التطبيق لما تفتحها)، ونفس مسافات صفحة عدّاد السنة زي ما هي"
   ],
   "changes_en": [
-    "The photo page now has the year page's spacing: the same gap above the card from Customize widget, the same gap below the card before the first capsule, and the same left and right insets"
+    "The photo settings page opens again instead of closing the app (542 crashed on open), with the same spacing as the year page"
   ],
   "tabs": [],
   "delta": 8192,
   "deltaText": "4.3 MB",
   "deltaOf": 521,
   "history": [
+    {
+      "code": 542,
+      "ar": [
+        "صفحة الصورة بقت بنفس مسافات صفحة عدّاد السنة: نفس المسافة فوق الكارت من عند Customize widget، ونفس المسافة تحت الكارت قبل أول كبسولة، ومن اليمين والشمال زي ما هي"
+      ],
+      "en": [
+        "The photo page now has the year page's spacing: the same gap above the card from Customize widget, the same gap below the card before the first capsule, and the same left and right insets"
+      ]
+    },
     {
       "code": 541,
       "ar": [
