@@ -1,18 +1,16 @@
 {
-  "versionCode": 536,
+  "versionCode": 537,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.536.apk",
-  "md5": "e088b089d58393102febbac3f452437e",
-  "size": 4498992,
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.537.apk",
+  "md5": "eca925ddc87b209cc26cb33217552f1b",
+  "size": 4494896,
   "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
   "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
   "changes_ar": [
-    "سماكة الإطار بقت بتتغيّر قدامك في المعاينة: كل ضغطة على زائد أو ناقص بتخلي الإطار أوضح",
-    "صورة الودجت في نافذة التثبيت بقت بنفس شكل الكارت المجمّد في الجاليري بالظبط"
+    "الإطار بقى باين على الكارد من كل الجهات، مش خط رفيع في الأركان بس، وكل درجة في السماكة بقت باينة قدامك"
   ],
   "changes_en": [
-    "Frame thickness now visibly changes in the preview: every tap on plus or minus makes the frame clearly thicker or thinner",
-    "The widget picture in the pin dialog now matches the frozen gallery card exactly"
+    "The frame now shows along every edge of the card, not just a hairline at the corners, and every thickness step is clearly visible"
   ],
   "tabs": [],
   "delta": 8192,
