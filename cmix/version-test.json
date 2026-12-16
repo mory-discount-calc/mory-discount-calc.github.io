@@ -1,8 +1,8 @@
 {
- "versionCode": 527,
+ "versionCode": 528,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.527.apk",
- "md5": "4cd0d21d9b8d8215d634876cf92e3cd0",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.528.apk",
+ "md5": "a1da424922e5010fb82aa39bc3174e9e",
  "size": 4494896,
  "notes_ar": "الإصدار 1.0: ويدجت صورة جديد — كارت مربع بزجاجنا وإطاره، والصورة جواه، وتقدر تختار الصورة من إعدادات الويدجت. موجود جوه التطبيق جنب عدّاد السنة",
  "notes_en": "Release 1.0: a new photo widget - our square glass card with its frame, the picture inside it, and the photo can be changed from the widget's settings. It sits inside the app next to the year counter",
@@ -23,6 +23,21 @@
  "deltaText": "4.3 MB",
  "deltaOf": 521,
  "history": [
+  {
+   "code": 528,
+   "ar": [
+    "ويدجت صورة جديد: الصورة تملأ الكارت المربع بزواياه وإطاره الزجاجي",
+    "الويدجت جوه التطبيق في قسم المربعات جنب عدّاد السنة",
+    "إعداداته بنفس ترتيب عدّاد السنة: الحجم، اختيار الصورة مكان اللون، تأثير الزجاج (الإطار، لونه، سماكته، شفافيته)، حواف الويدجت",
+    "معاينة الصفحة بتوريك الكارت بصورة، والويدجت نفسه بيفضل فاضي لحد ما تختار صورتك"
+   ],
+   "en": [
+    "A new photo widget: the picture fills the square card, with our glass frame",
+    "It sits inside the app in the 2x2 grid, next to the year counter",
+    "Its settings follow the year counter's order: Size, the photo picker where Color sits, Glass effect (frame, its colour, thickness, opacity), Widget corners",
+    "The page preview shows the card with a picture; the widget itself stays empty until you pick yours"
+   ]
+  },
   {
    "code": 527,
    "ar": [
