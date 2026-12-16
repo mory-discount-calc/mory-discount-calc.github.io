@@ -1,28 +1,39 @@
 {
-  "versionCode": 565,
+  "versionCode": 566,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.565.apk",
-  "md5": "648ba5ca62be6c9d662b8f90ac5b7f34",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.566.apk",
+  "md5": "32f5c85b9d04ef47b40c8a91d9ceced7",
   "size": 4572970,
-  "notes_ar": "الإصدار 1.0: ويدجت الصورة العريض بقى اسمه بلغة التطبيق، وارتفاعه وحوافه في صفحة التخصيص زي ويدجت الطقس العريض بالظبط",
-  "notes_en": "Release 1.0: the wide photo widget's name follows the app language, and its height and its customize-page preview now match the wide weather widget exactly",
+  "notes_ar": "الإصدار 1.0: كارت ويدجت الصورة العريض بقى بنفس مقاس كارت الطقس العريض في صفحة التخصيص وفي المعرض، وشريط الحجم بقى بيكبّر ويصغّر الكارت في المعاينة على طول",
+  "notes_en": "Release 1.0: the wide photo widget's card now matches the wide weather widget's card on its customize page and in the gallery, and the Size slider scales the card in the preview straight away",
   "changes_ar": [
-    "اسم ويدجت الصورة العريض بقى بيتغيّر مع لغة التطبيق: \"صورة عريضة\" بالعربي و\"Photo Wide\" بالإنجليزي",
-    "ارتفاع ويدجت الصورة العريض على الشاشة بقى زي ويدجت الطقس العريض بالظبط",
-    "معاينة صفحة التخصيص بقت بنفس مقاس وهوامش ويدجت الطقس العريض",
-    "صورة المعاينة اللي بتظهر في نافذة الإضافة بقت بمقاس الويدجت العريض ومرسومة بكود الكارت نفسه"
+    "كارت المعاينة في صفحة التخصيص بقى بنفس مقاس كارت الطقس العريض، وبنفس الهوامش والمسافات",
+    "شريط الحجم بقى بيكبّر ويصغّر الكارت في المعاينة فورًا زي المربع",
+    "كارت الويدجت في صفحة المعرض بقى بنفس مقاس كارت الطقس العريض"
   ],
   "changes_en": [
-    "The wide photo widget's name follows the app language: \"Photo Wide\" in English and \"صورة عريضة\" in Arabic",
-    "The wide photo widget is the same height on the home screen as the wide weather widget",
-    "Its customize page preview now has the wide weather widget's size, margins and gap",
-    "The preview image in the Add to Home screen dialog is at the wide size and drawn by the card's own code"
+    "The customize page's preview card is now the same size as the wide weather widget's, with the same margins and gaps",
+    "The Size slider now scales the card in the preview immediately",
+    "The widget's card in the gallery is now the same size as the wide weather widget's card"
   ],
   "tabs": [],
-  "delta": 699483,
+  "delta": 645044,
   "deltaText": "",
-  "deltaOf": 564,
+  "deltaOf": 565,
   "history": [
+    {
+      "code": 566,
+      "ar": [
+        "كارت المعاينة في صفحة التخصيص بقى بنفس مقاس كارت الطقس العريض، وبنفس الهوامش والمسافات",
+        "شريط الحجم بقى بيكبّر ويصغّر الكارت في المعاينة فورًا زي المربع",
+        "كارت الويدجت في صفحة المعرض بقى بنفس مقاس كارت الطقس العريض"
+      ],
+      "en": [
+        "The customize page's preview card is now the same size as the wide weather widget's, with the same margins and gaps",
+        "The Size slider now scales the card in the preview immediately",
+        "The widget's card in the gallery is now the same size as the wide weather widget's card"
+      ]
+    },
     {
       "code": 565,
       "ar": [
