@@ -1,32 +1,51 @@
 {
-  "versionCode": 576,
+  "versionCode": 577,
   "versionName": "1.0",
   "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.576.apk",
-  "md5": "c3538ebcf08b33f256141af0fb2eaad1",
-  "size": 5249105,
-  "notes_ar": "الإصدار 1.0: أرقام الساعة بقت في وزن أخف وأطول شوية وواقفة على الخط الفاصل، والكارت بقى إنجليزي في كل اللغات، وصفحة الإعدادات بقت بتتبع لغة التطبيق وفيها لون الزجاج",
-  "notes_en": "Release 1.0: the clock digits are lighter and taller on the divider line, the card stays English in every app language, and the settings page follows the app language with a glass colour control",
+  "md5": "476893e84c7deed706d0404c40de326b",
+  "size": 5245009,
+  "notes_ar": "الإصدار 1.0: شلنا الخط الفاصل من كارت الساعة، والأرقام بقت أخف ونفس الطول، ولون الزجاج بقى على الحرف بس، والشفافية آخر حاجة في قسم اللون",
+  "notes_en": "Release 1.0: the divider is gone from the clock card, the digits are lighter at the same height, the glass colour tints only the rim, and transparency is the last item in the Color section",
   "changes_ar": [
-    "أرقام الساعات والدقايق بقت في وزن أخف من نفس الخط، وأطول 30%، وواقفة على الخط الفاصل اللي نزل معاها",
-    "اسم اليوم بقى أقرب للرقم في الدايرة ومتوسّط فيها بالظبط",
-    "كارت الساعة إنجليزي بالكامل في كل اللغات: اسم اليوم و HOURS و MINUTES",
-    "صفحة الإعدادات بقت بتتبع لغة التطبيق، وفيها تحكم لون الزجاج في قسم تأثير الزجاج",
-    "نظام الساعة الافتراضي 12 ساعة، و24 من الكبسولة",
-    "كارت المعرض بيعرض 03 / 33 الثابتة زي باقي الويدجتس"
+    "الخط الفاصل اللي كان جوه الكارت اتشال بالكامل",
+    "أرقام الساعات والدقايق بقت أخف وأصغر شوية، وبنفس الطول بالظبط",
+    "لون الزجاج بقى بيلوّن حرف الكارت المضيّء بس، واللوحة والبلاطتين فضلوا زجاج أبيض",
+    "سلايدر الشفافية اتنقل لقسم اللون كآخر عنصر فيه، وباسم \"الشفافية\"",
+    "رقم التاريخ في الدايرة الحمرا بقى متوسّط فيها بالظبط بالحبر مش بالمسافات",
+    "أرقام 12 و24 في كبسولة نظام الساعة بقت متوسّطة في مكانها بالظبط"
   ],
   "changes_en": [
-    "The hour and minute digits are one weight lighter in the same face, 30% taller, sitting on the divider which moved down with them",
-    "The weekday name sits closer to the date number and is centred in the circle",
-    "The clock card is English in every app language: the weekday name, HOURS and MINUTES",
-    "The settings page follows the app language and has a glass colour control in the Glass effect section",
-    "The default hour format is 12-hour; 24-hour is a tap on the capsule",
-    "The gallery card shows the frozen 03 / 33 like the other widgets"
+    "The divider inside the card is gone completely",
+    "The hour and minute digits are lighter and a little smaller, at exactly the same height",
+    "The glass colour tints only the card's lit rim; the plate and the two tiles stay white glass",
+    "The transparency slider moved to the Color section as its last item, named just \"Transparency\"",
+    "The date number in the red circle is centred on its ink, not on font padding",
+    "The 12 and 24 labels in the hour format capsule are centred exactly in their segments"
   ],
   "tabs": [],
-  "delta": 153071,
+  "delta": 149299,
   "deltaText": "",
-  "deltaOf": 575,
+  "deltaOf": 576,
   "history": [
+    {
+      "code": 577,
+      "ar": [
+        "الخط الفاصل اللي كان جوه الكارت اتشال بالكامل",
+        "أرقام الساعات والدقايق بقت أخف وأصغر شوية، وبنفس الطول بالظبط",
+        "لون الزجاج بقى بيلوّن حرف الكارت المضيّء بس، واللوحة والبلاطتين فضلوا زجاج أبيض",
+        "سلايدر الشفافية اتنقل لقسم اللون كآخر عنصر فيه، وباسم \"الشفافية\"",
+        "رقم التاريخ في الدايرة الحمرا بقى متوسّط فيها بالظبط بالحبر مش بالمسافات",
+        "أرقام 12 و24 في كبسولة نظام الساعة بقت متوسّطة في مكانها بالظبط"
+      ],
+      "en": [
+        "The divider inside the card is gone completely",
+        "The hour and minute digits are lighter and a little smaller, at exactly the same height",
+        "The glass colour tints only the card's lit rim; the plate and the two tiles stay white glass",
+        "The transparency slider moved to the Color section as its last item, named just \"Transparency\"",
+        "The date number in the red circle is centred on its ink, not on font padding",
+        "The 12 and 24 labels in the hour format capsule are centred exactly in their segments"
+      ]
+    },
     {
       "code": 576,
       "ar": [
