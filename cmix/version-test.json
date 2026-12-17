@@ -1,26 +1,35 @@
 {
-  "versionCode": 584,
+  "versionCode": 585,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.584.apk",
-  "md5": "03812c986bb7ccc38f1a75b76278f26c",
-  "size": 5236892,
-  "notes_ar": "الإصدار 1.0: التطبيق بيفتح تاني، والقلب بيلوّن الكارت وبيضيفه للمفضلة، وتبويب الكل مبقاش يقفل",
-  "notes_en": "Release 1.0: the app starts again; the heart colours the card and adds it to Favourites, and the All tab no longer closes",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.585.apk",
+  "md5": "1ad0e2413021571b1e55a78fa6ae43ef",
+  "size": 5240988,
+  "notes_ar": "الإصدار 1.0: صورة الويدجت في نافذة الإضافة بقت من رسم الكارت نفسه على خلفية شفافة زي باقي الويدجتس",
+  "notes_en": "Release 1.0: the widget's picture in the add-to-home window is now the card's own drawing on a transparent field, like every other widget",
   "changes_ar": [
-    "إصلاح اللي كان بيقفل التطبيق: الكارت بقى بيتسجّل مع باقي الكروت في تبويب المفضلة، وبيتفصل عن مكانه قبل ما التبويب يتبني من جديد",
-    "القلب بقى بيلوّن بلون التطبيق وبيضيف كارت الساعة للمفضلة زي باقي الكروت",
-    "كارت الساعة في المعرض ثابت مش بيتغير مع الإعدادات، والبلاكة والبلاطتين على 25%"
+    "صورة كارت الساعة في نافذة الإضافة بقت من رسم الكارت نفسه على خلفية شفافة، فالبلاكة والبلاطتين بيظهروا بنفس شفافيتهم بدل ما يبانوا فاتحين على مربع فاتح",
+    "كل حاجة تانية زي 584: القلب بلون التطبيق، المفضلة شغالة، تبويب الكل مبيقلبش، الكارت ثابت في المعرض، والأشكال على 25%"
   ],
   "changes_en": [
-    "Fixed what closed the app: the card is now registered with the other cards in the Favourites tab, and it is detached from its place before a tab is rebuilt",
-    "The heart now takes the app colour and adds the Clock card to Favourites like every other card",
-    "The gallery Clock card is frozen and does not follow the settings, and the pill and tiles are at 25%"
+    "The Clock card's picture in the add-to-home window is now the card's own drawing on a transparent field, so the pill and tiles show their real transparency instead of sitting on a pale square",
+    "Everything else is as in 584: the accent-coloured heart, working favourites, no All-tab crash, the frozen gallery card, and the shapes at 25%"
   ],
   "tabs": [],
-  "delta": 5236892,
+  "delta": 5240988,
   "deltaText": "",
-  "deltaOf": 582,
+  "deltaOf": 584,
   "history": [
+    {
+      "code": 585,
+      "ar": [
+        "صورة كارت الساعة في نافذة الإضافة بقت من رسم الكارت نفسه على خلفية شفافة، فالبلاكة والبلاطتين بيظهروا بنفس شفافيتهم بدل ما يبانوا فاتحين على مربع فاتح",
+        "كل حاجة تانية زي 584: القلب بلون التطبيق، المفضلة شغالة، تبويب الكل مبيقلبش، الكارت ثابت في المعرض، والأشكال على 25%"
+      ],
+      "en": [
+        "The Clock card's picture in the add-to-home window is now the card's own drawing on a transparent field, so the pill and tiles show their real transparency instead of sitting on a pale square",
+        "Everything else is as in 584: the accent-coloured heart, working favourites, no All-tab crash, the frozen gallery card, and the shapes at 25%"
+      ]
+    },
     {
       "code": 584,
       "ar": [
