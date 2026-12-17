@@ -1,24 +1,39 @@
 {
-  "versionCode": 585,
+  "versionCode": 586,
   "versionName": "1.0",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.585.apk",
-  "md5": "1ad0e2413021571b1e55a78fa6ae43ef",
-  "size": 5240988,
-  "notes_ar": "الإصدار 1.0: صورة الويدجت في نافذة الإضافة بقت من رسم الكارت نفسه على خلفية شفافة زي باقي الويدجتس",
-  "notes_en": "Release 1.0: the widget's picture in the add-to-home window is now the card's own drawing on a transparent field, like every other widget",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.586.apk",
+  "md5": "4ad9fdd0db7a7883558d16593a405f1f",
+  "size": 5273756,
+  "notes_ar": "الإصدار 1.0: صورة النمر الجديدة للويدجتس الصور، من غير الإطار، ومضغوطة عشان حجم التطبيق ميكبرش",
+  "notes_en": "Release 1.0: the new tiger picture for the photo widgets, frame removed and compressed",
   "changes_ar": [
-    "صورة كارت الساعة في نافذة الإضافة بقت من رسم الكارت نفسه على خلفية شفافة، فالبلاكة والبلاطتين بيظهروا بنفس شفافيتهم بدل ما يبانوا فاتحين على مربع فاتح",
-    "كل حاجة تانية زي 584: القلب بلون التطبيق، المفضلة شغالة، تبويب الكل مبيقلبش، الكارت ثابت في المعرض، والأشكال على 25%"
+    "ويدجت الصورة العريض (4x2) وويدجت الصورة المربع (2x2) بقى فيهم صورة النمر الجديدة",
+    "اتشال الإطار الفاتح والهالة والهامش الأسود، والصورة اتضغطت فحجمها بقى 132 كيلوبايت بدل 436",
+    "كل حاجة تانية زي 585: القلب بلون التطبيق، المفضلة، كارت الساعة الثابت، الأشكال على 25%، وصورة الويدجت في نافذة الإضافة"
   ],
   "changes_en": [
-    "The Clock card's picture in the add-to-home window is now the card's own drawing on a transparent field, so the pill and tiles show their real transparency instead of sitting on a pale square",
-    "Everything else is as in 584: the accent-coloured heart, working favourites, no All-tab crash, the frozen gallery card, and the shapes at 25%"
+    "The 4x2 and 2x2 photo widgets now carry the new tiger picture",
+    "The light frame, its glow and the black margin are gone, and the picture is compressed to 132 KB from 436 KB",
+    "Everything else is as in 585: the accent-coloured heart, favourites, the frozen clock card, the shapes at 25%, and the widget picture in the add-to-home window"
   ],
   "tabs": [],
-  "delta": 5240988,
+  "delta": 5273756,
   "deltaText": "",
-  "deltaOf": 584,
+  "deltaOf": 585,
   "history": [
+    {
+      "code": 586,
+      "ar": [
+        "ويدجت الصورة العريض (4x2) وويدجت الصورة المربع (2x2) بقى فيهم صورة النمر الجديدة",
+        "اتشال الإطار الفاتح والهالة والهامش الأسود، والصورة اتضغطت فحجمها بقى 132 كيلوبايت بدل 436",
+        "كل حاجة تانية زي 585: القلب بلون التطبيق، المفضلة، كارت الساعة الثابت، الأشكال على 25%، وصورة الويدجت في نافذة الإضافة"
+      ],
+      "en": [
+        "The 4x2 and 2x2 photo widgets now carry the new tiger picture",
+        "The light frame, its glow and the black margin are gone, and the picture is compressed to 132 KB from 436 KB",
+        "Everything else is as in 585: the accent-coloured heart, favourites, the frozen clock card, the shapes at 25%, and the widget picture in the add-to-home window"
+      ]
+    },
     {
       "code": 585,
       "ar": [
