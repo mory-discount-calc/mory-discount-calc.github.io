@@ -1,24 +1,63 @@
 {
- "versionCode": 521,
+ "versionCode": 596,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.521.apk",
- "md5": "787b9023bf1dd21e940836b59af0582f",
- "size": 4486704,
- "notes_ar": "الإصدار 1.0: ويدجت البطارية بقى بيوري التلات دواير — الساعة والجراب والسماعات — بتنوّر أول ما تتوصل وبتطفي أول ما تتفصل",
- "notes_en": "Release 1.0: the battery widget now shows all three rings - watch, case and earbuds - lighting up when they connect and going dark when they disconnect",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.596.apk",
+ "md5": "dc6659c4fc9e8378cc36ee4af20fd576",
+ "size": 5306681,
+ "notes_ar": "الإصدار 1.0: أربع ويدجتات جديدة — صورة، صورة عريضة، ساعة، وتاريخ هجري — وكلهم مع التقويم في تاب «جديد» بلمبة",
+ "notes_en": "Release 1.0: four new widgets - Photo, Photo Wide, Clock and Hijri date - gathered with the Calendar card in a New tab with a lamp",
  "changes_ar": [
-  "ويدجت البطارية: دايرة الساعة بتنوّر وتطفي مع الاتصال والفصل زي الجراب والسماعات",
-  "الجراب والسماعات بقوا بينوّروا ويطفوا مع الاتصال والفصل، حتى على الموبايلات اللي مش بتقرا نسبة بطاريتهم"
+  "ويدجت صورة 2×2 جديد: صورتك تملأ الكارت بزواياه وإطاره الزجاجي، تختارها من المعرض وتظبط الحجم والزجاج والحواف",
+  "ويدجت صورة عريضة 4×2: نفس الفكرة بارتفاع ويدجت الطقس العريض",
+  "ويدجت ساعة 2×2 جديد: دايرة فيها اليوم والتاريخ وأيقونة الطقس، والساعات والدقايق في بلاطتين، بتخصيص كامل للحجم والألوان والشفافية",
+  "ويدجت تاريخ هجري 2×2 جديد: يوم الأسبوع ورقم اليوم الهجري الكبير والشهر والسنة، والسطر الميلادي تحته، عربي أو إنجليزي من إعداداته",
+  "أسماء الشهور الهجرية بقت مكتوبة بالتشكيل: رَجَب، شَعْبَان، رَمَضَان، ذُو الْحِجَّة",
+  "تاب «جديد» بيجمع آخر خمس ويدجتات في مكان واحد، وعليه لمبة بتنوّر لما يكون في جديد وبتطفي أول ما تفتحه",
+  "الويدجتات الجديدة بتحفظ في المفضلة بقلبها، وصفحات تخصيصها زي باقي الويدجتات: الحجم واللون والزجاج ورجوع للافتراضي",
+  "صورة النمر بقت الصورة الافتراضية لويدجتات الصورة",
+  "قلب كارت التقويم في الجاليري بقى شغال: بيتنوّر ويحفظ الكارت في المفضلة"
  ],
  "changes_en": [
-  "Battery widget: the watch ring now lights on connect and goes dark on disconnect, like the case and the earbuds",
-  "The case and earbuds rings light up and go dark on connect and disconnect, even on phones that cannot read their battery level"
+  "New 2x2 Photo widget: your picture fills the card with its own corners and glass frame - pick it from the gallery and set the size, glass and edges",
+  "New 4x2 Photo Wide widget: the same idea at the height of the wide weather widget",
+  "New 2x2 Clock widget: a circle with the day, the date and a weather icon, and hours and minutes in two tiles, with full control of size, colours and transparency",
+  "New 2x2 Hijri date widget: the weekday, the big Hijri day number, the month and year, and the Gregorian line under it - Arabic or English from its own settings",
+  "Hijri month names are written with their vowel marks now: رَجَب، شَعْبَان، رَمَضَان، ذُو الْحِجَّة",
+  "A New tab gathers the five newest widgets in one place, with a lamp that lights when there is something new and goes out the moment you open it",
+  "The new widgets save to Favorites with their heart, and their settings pages work like the rest: size, colour, glass, and back to default",
+  "The tiger photo is now the default picture for the photo widgets",
+  "The Calendar card's heart in the gallery works now: it lights and saves the card to Favorites"
  ],
  "tabs": [],
- "delta": 33174,
+ "delta": 5306681,
  "deltaText": "",
- "deltaOf": 508,
+ "deltaOf": 521,
  "history": [
+  {
+   "code": 596,
+   "ar": [
+    "ويدجت صورة 2×2 جديد: صورتك تملأ الكارت بزواياه وإطاره الزجاجي، تختارها من المعرض وتظبط الحجم والزجاج والحواف",
+    "ويدجت صورة عريضة 4×2: نفس الفكرة بارتفاع ويدجت الطقس العريض",
+    "ويدجت ساعة 2×2 جديد: دايرة فيها اليوم والتاريخ وأيقونة الطقس، والساعات والدقايق في بلاطتين، بتخصيص كامل للحجم والألوان والشفافية",
+    "ويدجت تاريخ هجري 2×2 جديد: يوم الأسبوع ورقم اليوم الهجري الكبير والشهر والسنة، والسطر الميلادي تحته، عربي أو إنجليزي من إعداداته",
+    "أسماء الشهور الهجرية بقت مكتوبة بالتشكيل: رَجَب، شَعْبَان، رَمَضَان، ذُو الْحِجَّة",
+    "تاب «جديد» بيجمع آخر خمس ويدجتات في مكان واحد، وعليه لمبة بتنوّر لما يكون في جديد وبتطفي أول ما تفتحه",
+    "الويدجتات الجديدة بتحفظ في المفضلة بقلبها، وصفحات تخصيصها زي باقي الويدجتات: الحجم واللون والزجاج ورجوع للافتراضي",
+    "صورة النمر بقت الصورة الافتراضية لويدجتات الصورة",
+    "قلب كارت التقويم في الجاليري بقى شغال: بيتنوّر ويحفظ الكارت في المفضلة"
+   ],
+   "en": [
+    "New 2x2 Photo widget: your picture fills the card with its own corners and glass frame - pick it from the gallery and set the size, glass and edges",
+    "New 4x2 Photo Wide widget: the same idea at the height of the wide weather widget",
+    "New 2x2 Clock widget: a circle with the day, the date and a weather icon, and hours and minutes in two tiles, with full control of size, colours and transparency",
+    "New 2x2 Hijri date widget: the weekday, the big Hijri day number, the month and year, and the Gregorian line under it - Arabic or English from its own settings",
+    "Hijri month names are written with their vowel marks now: رَجَب، شَعْبَان، رَمَضَان، ذُو الْحِجَّة",
+    "A New tab gathers the five newest widgets in one place, with a lamp that lights when there is something new and goes out the moment you open it",
+    "The new widgets save to Favorites with their heart, and their settings pages work like the rest: size, colour, glass, and back to default",
+    "The tiger photo is now the default picture for the photo widgets",
+    "The Calendar card's heart in the gallery works now: it lights and saves the card to Favorites"
+   ]
+  },
   {
    "code": 521,
    "ar": [
