@@ -1,24 +1,39 @@
 {
- "versionCode": 612,
+ "versionCode": 613,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.612.apk",
- "md5": "ccb194225d126ca288442dc8229b8290",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.613.apk",
+ "md5": "ef8347af9757fe4d4c69b0eab73082f2",
  "size": 6449656,
- "notes_ar": "الإصدار 1.1: علامة الاختيار بقت بتظهر على كل صف فيه اختيار، وكارت المواقيت أوضح",
- "notes_en": "Release 1.1: the selection tick now draws on every row that has one, and the sheets are clearer",
+ "notes_ar": "الإصدار 1.1: ودجت الساعة مبقتش تتأخر، وبتظبط نفسها لوحدها بعد النوم أو تغيير الوقت",
+ "notes_en": "Release 1.1: the clock widgets stay on time, and fix themselves after sleep or a time change",
  "changes_ar": [
-  "شيتات مواقيت الصلاة الأربعة بقت بنفس لون كارت التحديث اللي في التطبيق، زي بعضه في كل الثيمات",
-  "كل حاجة تانية زي 607"
+  "ساعة الودجت مبقتش تتأخر بعد ما الموبايل ينام: التحديث كل دقيقة بقى بيستخدم تنبيه بيصحّي الجهاز، وبيعيد تسليح نفسه",
+  "فتح الموبايل، أو تغيير الوقت أو المنطقة الزمنية، بيعيد رسم الودجت ويشغّل سلسلة الدقايق تاني، فمش ممكن الدقايق تفضل واقفة لحد ما تعمل ريستارت",
+  "الشكل زي ما هو بالظبط: كل عقرب ولون وحجم وخط وتنسيق زي 612"
  ],
  "changes_en": [
-  "The four Prayer times sheets now use the same fixed card surface as the in-app update card, identical in every theme",
-  "Everything else is the same as 607"
+  "The clock widgets no longer fall behind after the phone sleeps: the per-minute refresh uses an alarm that wakes the device, and it re-arms itself",
+  "Unlocking the phone, or a clock or timezone change, redraws the widgets and restarts the minute chain, so a missed tick can no longer leave the clock stuck until a reboot",
+  "Nothing looks different: every hand, colour, size, font and layout is exactly as in 612"
  ],
  "tabs": [],
  "delta": 6449656,
  "deltaText": "",
- "deltaOf": 611,
+ "deltaOf": 612,
  "history": [
+  {
+   "code": 613,
+   "ar": [
+    "ساعة الودجت مبقتش تتأخر بعد ما الموبايل ينام: التحديث كل دقيقة بقى بيستخدم تنبيه بيصحّي الجهاز، وبيعيد تسليح نفسه",
+    "فتح الموبايل، أو تغيير الوقت أو المنطقة الزمنية، بيعيد رسم الودجت ويشغّل سلسلة الدقايق تاني، فمش ممكن الدقايق تفضل واقفة لحد ما تعمل ريستارت",
+    "الشكل زي ما هو بالظبط: كل عقرب ولون وحجم وخط وتنسيق زي 612"
+   ],
+   "en": [
+    "The clock widgets no longer fall behind after the phone sleeps: the per-minute refresh uses an alarm that wakes the device, and it re-arms itself",
+    "Unlocking the phone, or a clock or timezone change, redraws the widgets and restarts the minute chain, so a missed tick can no longer leave the clock stuck until a reboot",
+    "Nothing looks different: every hand, colour, size, font and layout is exactly as in 612"
+   ]
+  },
   {
    "code": 607,
    "ar": [
