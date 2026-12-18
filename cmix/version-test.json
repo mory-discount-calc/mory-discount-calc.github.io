@@ -1,11 +1,11 @@
 {
- "versionCode": 608,
+ "versionCode": 609,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.608.apk",
- "md5": "7138dfcd9468fb3c72103bb9c4e5757f",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.609.apk",
+ "md5": "ae8ed33279e80e904d86c44a5f043236",
  "size": 6449656,
- "notes_ar": "الإصدار 1.1: شيتات المواقيت بلون كارت التحديث، علامة صح واحدة في شيت المدينة، ومربع البحث أظبط",
- "notes_en": "Release 1.1: the Prayer times sheets use the update card surface, one tick in the City sheet, and a tidier search box",
+ "notes_ar": "الإصدار 1.1: شيتات المواقيت بنفس مادة كارت التحديث، علامة صح واحدة في شيت المدينة، ومربع البحث أظبط",
+ "notes_en": "Release 1.1: the Prayer times sheets draw the update card surface, one tick in the City sheet, and a tidier search box",
  "changes_ar": [
   "شيتات مواقيت الصلاة الأربعة بقت بنفس لون كارت التحديث اللي في التطبيق، زي بعضه في كل الثيمات",
   "كل حاجة تانية زي 607"
@@ -17,8 +17,19 @@
  "tabs": [],
  "delta": 6449656,
  "deltaText": "",
- "deltaOf": 607,
+ "deltaOf": 608,
  "history": [
+  {
+   "code": 607,
+   "ar": [
+    "شيتات مواقيت الصلاة الأربعة بقت بنفس لون كارت التحديث اللي في التطبيق، زي بعضه في كل الثيمات",
+    "كل حاجة تانية زي 607"
+   ],
+   "en": [
+    "The four Prayer times sheets now use the same fixed card surface as the in-app update card, identical in every theme",
+    "Everything else is the same as 607"
+   ]
+  },
   {
    "code": 607,
    "ar": [
