@@ -1,30 +1,43 @@
 {
- "versionCode": 618,
- "versionName": "1.618",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.618.apk",
- "md5": "7e0987684dda562eda19ff7e187d8b31",
- "size": 5544629,
- "notes_ar": "الإصدار 1.618: تاب الخلفيات شغال - شبكة بثلاثة أعمدة، عدّاد مشاهدات ولايكات، مفضلة، وتعيين على الشاشة الرئيسية أو القفل",
- "notes_en": "Release 1.618: the wallpapers tab works - a three-column grid, view and like counts, favourites, and apply to the home or lock screen",
+ "versionCode": 619,
+ "versionName": "1.619",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.619.apk",
+ "md5": "174501557634facfe2f899f4a7f4a404",
+ "size": 5552821,
+ "notes_ar": "الإصدار 1.619: تاب الخلفيات بقى بالإنجليزي لما التطبيق إنجليزي، والصور بتظهر، والعدّادات بتتحدّث",
+ "notes_en": "Release 1.619: the wallpapers tab follows the app language, the pictures show, and the counters update",
  "changes_ar": [
-  "تاب الخلفيات بقى شغال: شبكة خلفيات بثلاثة أعمدة، كل صورة عليها علامة معاينة وعدّاد مشاهدات",
-  "اضغط أي خلفية تفتحها على الشاشة الكاملة: تعيين، تحميل، مفضلة، ولايك - واللايك مرة واحدة على كل موبايل",
-  "تعيين الخلفية بيسألك: الشاشة الرئيسية، شاشة القفل، ولا الاتنين",
-  "المفضلة ورا القلب اللي في رأس الصفحة، ولو مفيش حاجة فيها بتقولك كده",
-  "الخلفيات بتتحمل من الإنترنت، فتقدر تتغير من غير ما تنزّل تحديث"
+  "شاشة الخلفيات بقت بتتكلم لغة التطبيق: عربي مع العربي وإنجليزي مع الإنجليزي، من الزراير لحد الرسائل",
+  "الصور بتتحمل في الخلفية، فالشبكة والشاشة الكاملة بقوا بيوروا الخلفية نفسها",
+  "عدّاد المشاهدات بقى بيتحدّث على طول، ورقم اللايك بيتقري من السيرفر",
+  "شيلنا شريط الصور الصغيرة من تحت الشاشة الكاملة"
  ],
  "changes_en": [
-  "The wallpapers tab is live: a three-column grid, each picture tagged as a preview with its own view count",
-  "Tap any wallpaper to open it full screen: apply, download, favourite and like - one like per phone",
-  "Apply asks whether you want it on the home screen, the lock screen, or both",
-  "Favourites sit behind the heart in the page header, and an empty list says so",
-  "Wallpapers are downloaded, so they can change without a new build"
+  "The wallpapers screens follow the app language now: Arabic with Arabic, English with English, from the buttons to the messages",
+  "Pictures load in the background, so the grid and the full screen show the wallpaper itself",
+  "The view count updates straight away, and the like number is read back from the server",
+  "The row of small pictures is gone from the full screen"
  ],
  "tabs": [],
- "delta": 5544629,
+ "delta": 5552821,
  "deltaText": "",
- "deltaOf": 617,
+ "deltaOf": 618,
  "history": [
+  {
+   "code": 619,
+   "ar": [
+    "شاشة الخلفيات بقت بتتكلم لغة التطبيق: عربي مع العربي وإنجليزي مع الإنجليزي، من الزراير لحد الرسائل",
+    "الصور بتتحمل في الخلفية، فالشبكة والشاشة الكاملة بقوا بيوروا الخلفية نفسها",
+    "عدّاد المشاهدات بقى بيتحدّث على طول، ورقم اللايك بيتقري من السيرفر",
+    "شيلنا شريط الصور الصغيرة من تحت الشاشة الكاملة"
+   ],
+   "en": [
+    "The wallpapers screens follow the app language now: Arabic with Arabic, English with English, from the buttons to the messages",
+    "Pictures load in the background, so the grid and the full screen show the wallpaper itself",
+    "The view count updates straight away, and the like number is read back from the server",
+    "The row of small pictures is gone from the full screen"
+   ]
+  },
   {
    "code": 618,
    "ar": [
