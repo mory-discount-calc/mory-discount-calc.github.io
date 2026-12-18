@@ -1,9 +1,9 @@
 {
- "versionCode": 616,
+ "versionCode": 617,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.616.apk",
- "md5": "e2e4e309de9d29528d88eee0c84c3b73",
- "size": 5503553,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.617.apk",
+ "md5": "05f68d3b4d402768e0eeb7d295d2f72e",
+ "size": 5507707,
  "notes_ar": "الإصدار 1.1: كل ودجتات الساعة مبقتش تتأخر، وبتظبط نفسها لوحدها بعد النوم أو تغيير الوقت",
  "notes_en": "Release 1.1: every clock widget stays on time, and fixes itself after sleep or a time change",
  "changes_ar": [
@@ -17,7 +17,7 @@
   "Nothing looks different: every hand, colour, size, font and layout is exactly as in 612"
  ],
  "tabs": [],
- "delta": 5503553,
+ "delta": 5507707,
  "deltaText": "",
  "deltaOf": 615,
  "history": [
