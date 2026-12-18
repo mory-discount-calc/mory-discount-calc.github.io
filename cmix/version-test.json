@@ -1,28 +1,43 @@
 {
- "versionCode": 600,
+ "versionCode": 601,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.600.apk",
- "md5": "de4eaa9b09c1c269ff0d0a46c46ca8de",
- "size": 6404600,
- "notes_ar": "الإصدار 1.0: صفحة مواقيت الصلاة في الإعدادات، والمدينة بقت بتتحدد لوحدها أول مرة (من موقعك أو من توقيت الجهاز) فمفيش شرطة ولا إحداثيات صفر",
- "notes_en": "Release 1.0: a Prayer times page in Settings, and the city now resolves itself the first time (from your location or the device time zone), so there is no dash and no zero coordinates",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.601.apk",
+ "md5": "28eb9ca83ec61dc9e1bae5e82eb70d04",
+ "size": 6408696,
+ "notes_ar": "الإصدار 1.0: البحث في ورقة المدينة بقى ما بيعلّقش التطبيق — قاعدة المدن بتتحمّل مرة واحدة في الخلفية، والبحث بيبدأ بعد ما توقف الكتابة، والنتايج لسه صح بالعربي والإنجليزي",
+ "notes_en": "Release 1.0: searching in the city sheet no longer freezes the app - the city database loads once in the background, the search starts after you stop typing, and the results are still correct in Arabic and English",
  "changes_ar": [
-  "المدينة في صفحة مواقيت الصلاة بقت بتتحدد لوحدها أول ما تفتح الصفحة: من آخر موقع معروف لو فيه إذن، وإلا من مدينة توقيت الجهاز (أفريقيا/القاهرة ← القاهرة)، وبتتخزن فالصفحة بتوري المدينة وإحداثياتها على طول",
-  "لو مفيش أي حاجة تتحدد، الصفحة بتقول \"اختر مدينة\" والمواقيت بتتحسب من مدينة التوقيت بدل أصفار",
-  "صف \"تلقائي حسب موقعي\" في ورقة المدينة بقى بيوري المدينة برضه من غير إذن موقع، وويدجتات الصلاة بتوري مواقيت حقيقية على تثبيت جديد",
-  "كل حاجة تانية زي 599"
+  "ورقة المدينة بقت تفتح على طول بالمدينة الحالية وقايمة المدن القريبة، وقاعدة المدن (34,295 مدينة) بتتحمّل وتتفهرس مرة واحدة في الخلفية مش على الـ UI thread",
+  "الكتابة في خانة البحث بقت مؤجلة: البحث بيبدأ بعد لحظة من آخر حرف، وكل حرف بيلغي البحث اللي قبله، فمفيش أي تعليق أثناء الكتابة",
+  "البحث بقى مطابقة سريعة على فهرس جاهز في الذاكرة بدل تحليل 663 كيلوبايت مع كل حرف، والنتايج زي ما هي: \"Mansou\" ← المنصورة/مصر، \"المنصورة\" ← نفس النتيجة، وكل ده أوفلاين",
+  "كل حاجة تانية زي 600"
  ],
  "changes_en": [
-  "The city in the Prayer times page now resolves itself the first time the page opens: from the last known location when the permission is there, otherwise from the device time-zone city (Africa/Cairo -> Cairo), and it is stored, so the row always shows the city and its real coordinates",
-  "If nothing can be resolved the row says \"Choose a city\" and the times fall back to the time-zone city instead of zeros",
-  "The \"Auto from my location\" row in the city sheet shows that city too, without any location permission, and the prayer widgets show real times on a fresh install",
-  "Everything else is the same as 599"
+  "The city sheet now opens immediately with the current city and the nearby list, and the 34,295 city database loads and indexes once in the background instead of on the UI thread",
+  "Typing is debounced: the search starts a moment after the last character and every keystroke cancels the previous search, so typing never blocks",
+  "The search is a fast match over an in-memory index built once instead of parsing the 663 KB file on every character, and the results are unchanged: \"Mansou\" -> Mansoura/Egypt, \"المنصورة\" -> the same row, all offline",
+  "Everything else is the same as 600"
  ],
  "tabs": [],
- "delta": 6404600,
+ "delta": 6408696,
  "deltaText": "",
- "deltaOf": 599,
+ "deltaOf": 600,
  "history": [
+  {
+   "code": 601,
+   "ar": [
+    "ورقة المدينة بقت تفتح على طول بالمدينة الحالية وقايمة المدن القريبة، وقاعدة المدن (34,295 مدينة) بتتحمّل وتتفهرس مرة واحدة في الخلفية مش على الـ UI thread",
+    "الكتابة في خانة البحث بقت مؤجلة: البحث بيبدأ بعد لحظة من آخر حرف، وكل حرف بيلغي البحث اللي قبله، فمفيش أي تعليق أثناء الكتابة",
+    "البحث بقى مطابقة سريعة على فهرس جاهز في الذاكرة بدل تحليل 663 كيلوبايت مع كل حرف، والنتايج زي ما هي: \"Mansou\" ← المنصورة/مصر، \"المنصورة\" ← نفس النتيجة، وكل ده أوفلاين",
+    "كل حاجة تانية زي 600"
+   ],
+   "en": [
+    "The city sheet now opens immediately with the current city and the nearby list, and the 34,295 city database loads and indexes once in the background instead of on the UI thread",
+    "Typing is debounced: the search starts a moment after the last character and every keystroke cancels the previous search, so typing never blocks",
+    "The search is a fast match over an in-memory index built once instead of parsing the 663 KB file on every character, and the results are unchanged: \"Mansou\" -> Mansoura/Egypt, \"المنصورة\" -> the same row, all offline",
+    "Everything else is the same as 600"
+   ]
+  },
   {
    "code": 600,
    "ar": [
