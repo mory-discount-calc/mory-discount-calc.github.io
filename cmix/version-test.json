@@ -1,26 +1,47 @@
 {
- "versionCode": 603,
+ "versionCode": 604,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.603.apk",
- "md5": "5d0cf94ffc5f86bf6b19b22dd396d69f",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.604.apk",
+ "md5": "2a88e521d7291810110bd53fb68af2ed",
  "size": 6449656,
- "notes_ar": "الإصدار 1.0: ويدجتات الصلاة بقت تتبع إعدادات مواقيت الصلاة على طول — المدينة وطريقة الحساب ومذهب العصر وتعديل الدقائق وصيغة الوقت",
- "notes_en": "Release 1.0: the prayer widgets now follow the Prayer times settings immediately - city, calculation method, asr school, minute adjustments and time format",
+ "notes_ar": "الإصدار 1.0: صفحة مواقيت الصلاة وشيت تعديل الدقائق بقوا أنضف وأقرب — من غير فواصل، وصفوف أقصر، والمدينة في سطر واحد",
+ "notes_en": "Release 1.0: the Prayer times page and the minute adjustments sheet are cleaner and tighter - no dividers, shorter rows, and the city on one line",
  "changes_ar": [
-  "أي تغيير في إعدادات مواقيت الصلاة (المدينة، طريقة الحساب، مذهب العصر، تعديل الدقائق، خطوط العرض العالية، صيغة الوقت) بقى بيحدّث ويدجتات الساعة بمواقيت الصلاة وأيام الأسبوع بمواقيت الصلاة وبطاقة المواقيت على طول",
-  "الويدجتات بقت بتحسب من مدينة الإعدادات ومن الإعدادات الحالية نفسها مش من نسخة قديمة محفوظة، وصيغة الوقت (12 أو 24 ساعة) بقت بتتطبق على الويدجت زي الصفحة",
-  "كل حاجة تانية زي 602"
+  "صف المدينة في صفحة مواقيت الصلاة بقى من غير سطر الإحداثيات، واسم المدينة بقى في نص الصف",
+  "في تعديل الدقائق، الناقص والزائد قربوا من الرقم والرقم بقى في النص بينهم وعلى نفس السطر",
+  "صفوف تعديل الدقائق بقت أقصر (من 192 لـ 150 بكسل)",
+  "صفحة مواقيت الصلاة بقت من غير الخطوط البيضاء الفاصلة بين الصفوف، والصفوف بقت أقصر (من 198 لـ 150 بكسل)، والكارت بقى أقصر مع المحتوى بحوالي 20% وبنفس الحواف والإطار",
+  "كل حاجة تانية زي 603"
  ],
  "changes_en": [
-  "Any change in the Prayer times settings (city, calculation method, asr school, minute adjustments, high latitudes, time format) now refreshes the Clock with Prayer Times, Weekdays with prayer times and Prayer Times widgets immediately",
-  "The widgets compute from the settings city and from the current settings rather than a cached copy, and the time format (12 or 24 hour) now applies to the widgets as well as the page",
-  "Everything else is the same as 602"
+  "The City row on the Prayer times page no longer shows the coordinates line, and the city name sits centred on its row",
+  "In Minute adjustments the minus and plus sit closer to the number, with the number centred between them on the same line",
+  "The Minute adjustments rows are shorter (192px to 150px pitch)",
+  "The Prayer times page has no white divider lines between its rows, the rows are shorter (198px to 150px pitch), and the card shrinks with its content, about 20% shorter, same corners and border",
+  "Everything else is the same as 603"
  ],
  "tabs": [],
  "delta": 6449656,
  "deltaText": "",
- "deltaOf": 602,
+ "deltaOf": 603,
  "history": [
+  {
+   "code": 604,
+   "ar": [
+    "صف المدينة في صفحة مواقيت الصلاة بقى من غير سطر الإحداثيات، واسم المدينة بقى في نص الصف",
+    "في تعديل الدقائق، الناقص والزائد قربوا من الرقم والرقم بقى في النص بينهم وعلى نفس السطر",
+    "صفوف تعديل الدقائق بقت أقصر (من 192 لـ 150 بكسل)",
+    "صفحة مواقيت الصلاة بقت من غير الخطوط البيضاء الفاصلة بين الصفوف، والصفوف بقت أقصر (من 198 لـ 150 بكسل)، والكارت بقى أقصر مع المحتوى بحوالي 20% وبنفس الحواف والإطار",
+    "كل حاجة تانية زي 603"
+   ],
+   "en": [
+    "The City row on the Prayer times page no longer shows the coordinates line, and the city name sits centred on its row",
+    "In Minute adjustments the minus and plus sit closer to the number, with the number centred between them on the same line",
+    "The Minute adjustments rows are shorter (192px to 150px pitch)",
+    "The Prayer times page has no white divider lines between its rows, the rows are shorter (198px to 150px pitch), and the card shrinks with its content, about 20% shorter, same corners and border",
+    "Everything else is the same as 603"
+   ]
+  },
   {
    "code": 603,
    "ar": [
