@@ -1,26 +1,43 @@
 {
- "versionCode": 599,
+ "versionCode": 600,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.599.apk",
- "md5": "0650324cee1e4fa6146bce743371b7e4",
- "size": 6400504,
- "notes_ar": "الإصدار 1.0: صفحة مواقيت الصلاة في الإعدادات (المدينة، طريقة الحساب، مذهب العصر، تعديل الدقائق، خطوط العرض العالية، صيغة الوقت)، وويدجتات الصلاة التلاتة بقت تاخد طريقة الحساب من التطبيق",
- "notes_en": "Release 1.0: a Prayer times page in Settings (city, calculation method, asr school, minute adjustments, high latitudes, time format), and the three prayer widgets now take the calculation method from the app",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.600.apk",
+ "md5": "de4eaa9b09c1c269ff0d0a46c46ca8de",
+ "size": 6404600,
+ "notes_ar": "الإصدار 1.0: صفحة مواقيت الصلاة في الإعدادات، والمدينة بقت بتتحدد لوحدها أول مرة (من موقعك أو من توقيت الجهاز) فمفيش شرطة ولا إحداثيات صفر",
+ "notes_en": "Release 1.0: a Prayer times page in Settings, and the city now resolves itself the first time (from your location or the device time zone), so there is no dash and no zero coordinates",
  "changes_ar": [
-  "صفحة جديدة \"مواقيت الصلاة\" في الإعدادات تحت المظهر: المدينة (بحث في 34,295 مدينة أوفلاين بالعربي والإنجليزي، أو تلقائي حسب موقعك)، طريقة الحساب (تلقائي حسب البلد أو واحدة من خمس طرق)، مذهب العصر (شافعي/حنفي)، تعديل الدقائق لكل صلاة، خطوط العرض العالية، وصيغة الوقت (12 أو 24 ساعة)",
-  "ويدجتات الساعة بمواقيت الصلاة وأيام الأسبوع بمواقيت الصلاة وبطاقة المواقيت بقت تاخد طريقة الحساب من إعدادات التطبيق، وشيلنا شرائح طريقة الحساب من صفحات تخصيصهم",
-  "المواقيت بقت تتحسب على الجهاز بالإعدادات الجديدة، وكل حاجة تانية زي 598"
+  "المدينة في صفحة مواقيت الصلاة بقت بتتحدد لوحدها أول ما تفتح الصفحة: من آخر موقع معروف لو فيه إذن، وإلا من مدينة توقيت الجهاز (أفريقيا/القاهرة ← القاهرة)، وبتتخزن فالصفحة بتوري المدينة وإحداثياتها على طول",
+  "لو مفيش أي حاجة تتحدد، الصفحة بتقول \"اختر مدينة\" والمواقيت بتتحسب من مدينة التوقيت بدل أصفار",
+  "صف \"تلقائي حسب موقعي\" في ورقة المدينة بقى بيوري المدينة برضه من غير إذن موقع، وويدجتات الصلاة بتوري مواقيت حقيقية على تثبيت جديد",
+  "كل حاجة تانية زي 599"
  ],
  "changes_en": [
-  "A new Prayer times page in Settings, under Appearance: city (offline search across 34,295 cities in Arabic and English, or auto from your location), calculation method (auto by country or one of five named methods), asr school (Shafi'i/Hanafi), minute adjustments per prayer, high latitudes, and time format (12 or 24 hour)",
-  "The Clock with Prayer Times, Weekdays with prayer times and Prayer Times widgets now take the calculation method from the app settings, and the method chips are gone from their customize sheets",
-  "Times are computed on the device with the new settings; everything else is the same as 598"
+  "The city in the Prayer times page now resolves itself the first time the page opens: from the last known location when the permission is there, otherwise from the device time-zone city (Africa/Cairo -> Cairo), and it is stored, so the row always shows the city and its real coordinates",
+  "If nothing can be resolved the row says \"Choose a city\" and the times fall back to the time-zone city instead of zeros",
+  "The \"Auto from my location\" row in the city sheet shows that city too, without any location permission, and the prayer widgets show real times on a fresh install",
+  "Everything else is the same as 599"
  ],
  "tabs": [],
- "delta": 6400504,
+ "delta": 6404600,
  "deltaText": "",
- "deltaOf": 598,
+ "deltaOf": 599,
  "history": [
+  {
+   "code": 600,
+   "ar": [
+    "المدينة في صفحة مواقيت الصلاة بقت بتتحدد لوحدها أول ما تفتح الصفحة: من آخر موقع معروف لو فيه إذن، وإلا من مدينة توقيت الجهاز (أفريقيا/القاهرة ← القاهرة)، وبتتخزن فالصفحة بتوري المدينة وإحداثياتها على طول",
+    "لو مفيش أي حاجة تتحدد، الصفحة بتقول \"اختر مدينة\" والمواقيت بتتحسب من مدينة التوقيت بدل أصفار",
+    "صف \"تلقائي حسب موقعي\" في ورقة المدينة بقى بيوري المدينة برضه من غير إذن موقع، وويدجتات الصلاة بتوري مواقيت حقيقية على تثبيت جديد",
+    "كل حاجة تانية زي 599"
+   ],
+   "en": [
+    "The city in the Prayer times page now resolves itself the first time the page opens: from the last known location when the permission is there, otherwise from the device time-zone city (Africa/Cairo -> Cairo), and it is stored, so the row always shows the city and its real coordinates",
+    "If nothing can be resolved the row says \"Choose a city\" and the times fall back to the time-zone city instead of zeros",
+    "The \"Auto from my location\" row in the city sheet shows that city too, without any location permission, and the prayer widgets show real times on a fresh install",
+    "Everything else is the same as 599"
+   ]
+  },
   {
    "code": 599,
    "ar": [
