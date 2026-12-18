@@ -1,11 +1,11 @@
 {
- "versionCode": 611,
+ "versionCode": 612,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.611.apk",
- "md5": "d7accd65616f150c05eddb31b14f9921",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.612.apk",
+ "md5": "ccb194225d126ca288442dc8229b8290",
  "size": 6449656,
- "notes_ar": "الإصدار 1.1: شيتات المواقيت أوضح، والشيك الأبيض الرفيع في التلات شيتات",
- "notes_en": "Release 1.1: the Prayer times sheets are clearer, and the thin white check is on all three sheets",
+ "notes_ar": "الإصدار 1.1: علامة الاختيار بقت بتظهر على كل صف فيه اختيار، وكارت المواقيت أوضح",
+ "notes_en": "Release 1.1: the selection tick now draws on every row that has one, and the sheets are clearer",
  "changes_ar": [
   "شيتات مواقيت الصلاة الأربعة بقت بنفس لون كارت التحديث اللي في التطبيق، زي بعضه في كل الثيمات",
   "كل حاجة تانية زي 607"
@@ -17,8 +17,19 @@
  "tabs": [],
  "delta": 6449656,
  "deltaText": "",
- "deltaOf": 610,
+ "deltaOf": 611,
  "history": [
+  {
+   "code": 607,
+   "ar": [
+    "شيتات مواقيت الصلاة الأربعة بقت بنفس لون كارت التحديث اللي في التطبيق، زي بعضه في كل الثيمات",
+    "كل حاجة تانية زي 607"
+   ],
+   "en": [
+    "The four Prayer times sheets now use the same fixed card surface as the in-app update card, identical in every theme",
+    "Everything else is the same as 607"
+   ]
+  },
   {
    "code": 607,
    "ar": [
