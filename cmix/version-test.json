@@ -1,28 +1,39 @@
 {
- "versionCode": 598,
+ "versionCode": 599,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.598.apk",
- "md5": "797a079571ac8aba77ed2e43af6795f3",
- "size": 5691705,
- "notes_ar": "الإصدار 1.0: سطر الحقوق بقى ظاهر فعلاً تحت رقم الإصدار في الإعدادات، وويدجتات الصورة بقى فيها صورة النمر الافتراضية، وصفحات التخصيص بقت تتبع ثيم التطبيق",
- "notes_en": "Release 1.0: the copyright line now actually shows under the version number in Settings, the tiger is the photo widgets' default, and the customize pages follow the app theme",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.599.apk",
+ "md5": "0650324cee1e4fa6146bce743371b7e4",
+ "size": 6400504,
+ "notes_ar": "الإصدار 1.0: صفحة مواقيت الصلاة في الإعدادات (المدينة، طريقة الحساب، مذهب العصر، تعديل الدقائق، خطوط العرض العالية، صيغة الوقت)، وويدجتات الصلاة التلاتة بقت تاخد طريقة الحساب من التطبيق",
+ "notes_en": "Release 1.0: a Prayer times page in Settings (city, calculation method, asr school, minute adjustments, high latitudes, time format), and the three prayer widgets now take the calculation method from the app",
  "changes_ar": [
-  "سطر الحقوق بقى ظاهر تحت رقم الإصدار في صفحة الإعدادات: © 2026 3Mr Moustafa · CMix — جميع الحقوق محفوظة (الإصدار اللي فات كان السطر متضاف في شاشة تانية مش اللي بتظهر)",
-  "ويدجت الصورة الصغير 2×2 والعريض 4×2 بقى بيوروا صورة النمر الافتراضية أول ما تضيفهم على الشاشة الرئيسية",
-  "صفحة تخصيص ويدجت الساعة الصغير 2×2 وويدجت التاريخ الهجري 2×2 بقت تتبع ثيم التطبيق زي باقي الويدجتات",
-  "كل حاجة تانية زي 597"
+  "صفحة جديدة \"مواقيت الصلاة\" في الإعدادات تحت المظهر: المدينة (بحث في 34,295 مدينة أوفلاين بالعربي والإنجليزي، أو تلقائي حسب موقعك)، طريقة الحساب (تلقائي حسب البلد أو واحدة من خمس طرق)، مذهب العصر (شافعي/حنفي)، تعديل الدقائق لكل صلاة، خطوط العرض العالية، وصيغة الوقت (12 أو 24 ساعة)",
+  "ويدجتات الساعة بمواقيت الصلاة وأيام الأسبوع بمواقيت الصلاة وبطاقة المواقيت بقت تاخد طريقة الحساب من إعدادات التطبيق، وشيلنا شرائح طريقة الحساب من صفحات تخصيصهم",
+  "المواقيت بقت تتحسب على الجهاز بالإعدادات الجديدة، وكل حاجة تانية زي 598"
  ],
  "changes_en": [
-  "The copyright line now shows under the version number on the Settings screen: © 2026 3Mr Moustafa · CMix — All rights reserved (the previous build added it to a screen the app does not show)",
-  "The small 2x2 photo widget and the wide 4x2 one show the tiger default image as soon as they are added to the home screen",
-  "The customize pages of the small 2x2 clock and the small 2x2 Hijri date widget now follow the app theme like every other widget",
-  "Everything else is the same as 597"
+  "A new Prayer times page in Settings, under Appearance: city (offline search across 34,295 cities in Arabic and English, or auto from your location), calculation method (auto by country or one of five named methods), asr school (Shafi'i/Hanafi), minute adjustments per prayer, high latitudes, and time format (12 or 24 hour)",
+  "The Clock with Prayer Times, Weekdays with prayer times and Prayer Times widgets now take the calculation method from the app settings, and the method chips are gone from their customize sheets",
+  "Times are computed on the device with the new settings; everything else is the same as 598"
  ],
  "tabs": [],
- "delta": 5691705,
+ "delta": 6400504,
  "deltaText": "",
- "deltaOf": 597,
+ "deltaOf": 598,
  "history": [
+  {
+   "code": 599,
+   "ar": [
+    "صفحة جديدة \"مواقيت الصلاة\" في الإعدادات تحت المظهر: المدينة (بحث في 34,295 مدينة أوفلاين بالعربي والإنجليزي، أو تلقائي حسب موقعك)، طريقة الحساب (تلقائي حسب البلد أو واحدة من خمس طرق)، مذهب العصر (شافعي/حنفي)، تعديل الدقائق لكل صلاة، خطوط العرض العالية، وصيغة الوقت (12 أو 24 ساعة)",
+    "ويدجتات الساعة بمواقيت الصلاة وأيام الأسبوع بمواقيت الصلاة وبطاقة المواقيت بقت تاخد طريقة الحساب من إعدادات التطبيق، وشيلنا شرائح طريقة الحساب من صفحات تخصيصهم",
+    "المواقيت بقت تتحسب على الجهاز بالإعدادات الجديدة، وكل حاجة تانية زي 598"
+   ],
+   "en": [
+    "A new Prayer times page in Settings, under Appearance: city (offline search across 34,295 cities in Arabic and English, or auto from your location), calculation method (auto by country or one of five named methods), asr school (Shafi'i/Hanafi), minute adjustments per prayer, high latitudes, and time format (12 or 24 hour)",
+    "The Clock with Prayer Times, Weekdays with prayer times and Prayer Times widgets now take the calculation method from the app settings, and the method chips are gone from their customize sheets",
+    "Times are computed on the device with the new settings; everything else is the same as 598"
+   ]
+  },
   {
    "code": 598,
    "ar": [
