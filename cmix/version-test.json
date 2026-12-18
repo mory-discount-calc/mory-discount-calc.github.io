@@ -1,28 +1,39 @@
 {
- "versionCode": 601,
+ "versionCode": 602,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.601.apk",
- "md5": "28eb9ca83ec61dc9e1bae5e82eb70d04",
- "size": 6408696,
- "notes_ar": "الإصدار 1.0: البحث في ورقة المدينة بقى ما بيعلّقش التطبيق — قاعدة المدن بتتحمّل مرة واحدة في الخلفية، والبحث بيبدأ بعد ما توقف الكتابة، والنتايج لسه صح بالعربي والإنجليزي",
- "notes_en": "Release 1.0: searching in the city sheet no longer freezes the app - the city database loads once in the background, the search starts after you stop typing, and the results are still correct in Arabic and English",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.602.apk",
+ "md5": "7f53d4aa69d9ea9572dc80b34334669d",
+ "size": 6445560,
+ "notes_ar": "الإصدار 1.0: صفحة مواقيت الصلاة بقت تفتح على طول من غير ما تحمّل قاعدة المدن، والمدينة بتتحدد فورًا من توقيت الجهاز، وقاعدة المدن بتتحمّل في الخلفية أول ما تفتح ورقة المدينة",
+ "notes_en": "Release 1.0: the Prayer times page now opens without loading the city database, the city resolves instantly from the device time zone, and the database loads in the background the first time the city sheet opens",
  "changes_ar": [
-  "ورقة المدينة بقت تفتح على طول بالمدينة الحالية وقايمة المدن القريبة، وقاعدة المدن (34,295 مدينة) بتتحمّل وتتفهرس مرة واحدة في الخلفية مش على الـ UI thread",
-  "الكتابة في خانة البحث بقت مؤجلة: البحث بيبدأ بعد لحظة من آخر حرف، وكل حرف بيلغي البحث اللي قبله، فمفيش أي تعليق أثناء الكتابة",
-  "البحث بقى مطابقة سريعة على فهرس جاهز في الذاكرة بدل تحليل 663 كيلوبايت مع كل حرف، والنتايج زي ما هي: \"Mansou\" ← المنصورة/مصر، \"المنصورة\" ← نفس النتيجة، وكل ده أوفلاين",
-  "كل حاجة تانية زي 600"
+  "صفحة مواقيت الصلاة بقت ما بتلمسش قاعدة المدن خالص: المدينة بتتحدد فورًا من جدول توقيتات الجهاز (أفريقيا/القاهرة ← القاهرة، مصر) مع إحداثياتها، والتطبيق مش بيعمل أي تحميل أو فهرسة على الـ UI thread",
+  "قاعدة المدن (34,295 مدينة) بقت بتتحمّل وتتفهرس مرة واحدة في الخلفية أول ما تفتح ورقة المدينة، والورقة بتفتح على طول ومعاها مؤشر تحميل والمدينة الحالية",
+  "البحث في ورقة المدينة زي 601 (مؤجل وبعيد عن الـ UI thread)، وكل حاجة تانية زي 601"
  ],
  "changes_en": [
-  "The city sheet now opens immediately with the current city and the nearby list, and the 34,295 city database loads and indexes once in the background instead of on the UI thread",
-  "Typing is debounced: the search starts a moment after the last character and every keystroke cancels the previous search, so typing never blocks",
-  "The search is a fast match over an in-memory index built once instead of parsing the 663 KB file on every character, and the results are unchanged: \"Mansou\" -> Mansoura/Egypt, \"المنصورة\" -> the same row, all offline",
-  "Everything else is the same as 600"
+  "The Prayer times page no longer touches the city database at all: the city resolves instantly from a built-in time-zone table (Africa/Cairo -> Cairo, Egypt) with its coordinates, and nothing is loaded or indexed on the UI thread",
+  "The 34,295 city database now loads and indexes once in the background the first time the city sheet opens; the sheet opens immediately with a loading indicator and the current city",
+  "Searching in the city sheet works as in 601 (debounced, off the UI thread), and everything else is the same as 601"
  ],
  "tabs": [],
- "delta": 6408696,
+ "delta": 6445560,
  "deltaText": "",
- "deltaOf": 600,
+ "deltaOf": 601,
  "history": [
+  {
+   "code": 602,
+   "ar": [
+    "صفحة مواقيت الصلاة بقت ما بتلمسش قاعدة المدن خالص: المدينة بتتحدد فورًا من جدول توقيتات الجهاز (أفريقيا/القاهرة ← القاهرة، مصر) مع إحداثياتها، والتطبيق مش بيعمل أي تحميل أو فهرسة على الـ UI thread",
+    "قاعدة المدن (34,295 مدينة) بقت بتتحمّل وتتفهرس مرة واحدة في الخلفية أول ما تفتح ورقة المدينة، والورقة بتفتح على طول ومعاها مؤشر تحميل والمدينة الحالية",
+    "البحث في ورقة المدينة زي 601 (مؤجل وبعيد عن الـ UI thread)، وكل حاجة تانية زي 601"
+   ],
+   "en": [
+    "The Prayer times page no longer touches the city database at all: the city resolves instantly from a built-in time-zone table (Africa/Cairo -> Cairo, Egypt) with its coordinates, and nothing is loaded or indexed on the UI thread",
+    "The 34,295 city database now loads and indexes once in the background the first time the city sheet opens; the sheet opens immediately with a loading indicator and the current city",
+    "Searching in the city sheet works as in 601 (debounced, off the UI thread), and everything else is the same as 601"
+   ]
+  },
   {
    "code": 601,
    "ar": [
