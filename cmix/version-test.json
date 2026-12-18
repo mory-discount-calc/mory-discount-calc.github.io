@@ -1,26 +1,43 @@
 {
- "versionCode": 613,
+ "versionCode": 614,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.613.apk",
- "md5": "ef8347af9757fe4d4c69b0eab73082f2",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.614.apk",
+ "md5": "73cbde7a552b01a6e697c92228fb17d9",
  "size": 6449656,
- "notes_ar": "الإصدار 1.1: ودجت الساعة مبقتش تتأخر، وبتظبط نفسها لوحدها بعد النوم أو تغيير الوقت",
- "notes_en": "Release 1.1: the clock widgets stay on time, and fix themselves after sleep or a time change",
+ "notes_ar": "الإصدار 1.1: كل ودجتات الساعة مبقتش تتأخر، وبتظبط نفسها لوحدها بعد النوم أو تغيير الوقت",
+ "notes_en": "Release 1.1: every clock widget stays on time, and fixes itself after sleep or a time change",
  "changes_ar": [
-  "ساعة الودجت مبقتش تتأخر بعد ما الموبايل ينام: التحديث كل دقيقة بقى بيستخدم تنبيه بيصحّي الجهاز، وبيعيد تسليح نفسه",
-  "فتح الموبايل، أو تغيير الوقت أو المنطقة الزمنية، بيعيد رسم الودجت ويشغّل سلسلة الدقايق تاني، فمش ممكن الدقايق تفضل واقفة لحد ما تعمل ريستارت",
+  "كل ودجت ساعة في التطبيق بقى بياخد نفس المعالجة: الساعة العادية، الديجيتال، الساعة مع مواقيت الصلاة، Clock Wide، Tall Clock، وساعة الجلاس",
+  "تحديثهم كل دقيقة بقى بتنبيه بيصحّي الجهاز من النوم، وبيعيد تسليح نفسه لما تفتح الموبايل أو يتغير الوقت أو المنطقة الزمنية، ومش ممكن دقيقة تفوت فتوقف الساعة لحد ما تعمل ريستارت",
+  "كارت المواقيت وودجت الأيام مع المواقيت بيستخدموا نفس تحديث الدقيقة واتعملهم نفس الإصلاح",
   "الشكل زي ما هو بالظبط: كل عقرب ولون وحجم وخط وتنسيق زي 612"
  ],
  "changes_en": [
-  "The clock widgets no longer fall behind after the phone sleeps: the per-minute refresh uses an alarm that wakes the device, and it re-arms itself",
-  "Unlocking the phone, or a clock or timezone change, redraws the widgets and restarts the minute chain, so a missed tick can no longer leave the clock stuck until a reboot",
+  "Every clock widget in the app now gets the same treatment: the analog clock, the digital clock, the clock with prayer times, Clock Wide, Tall Clock and the glass clock",
+  "Their per-minute refresh uses an alarm that survives Doze, it re-arms itself on unlock and on a clock or timezone change, and a missed tick can no longer leave a clock stuck until a reboot",
+  "The prayer card and the weekdays-with-prayer-times widget use the same minute refresh and got the same fix",
   "Nothing looks different: every hand, colour, size, font and layout is exactly as in 612"
  ],
  "tabs": [],
  "delta": 6449656,
  "deltaText": "",
- "deltaOf": 612,
+ "deltaOf": 613,
  "history": [
+  {
+   "code": 614,
+   "ar": [
+    "كل ودجت ساعة في التطبيق بقى بياخد نفس المعالجة: الساعة العادية، الديجيتال، الساعة مع مواقيت الصلاة، Clock Wide، Tall Clock، وساعة الجلاس",
+    "تحديثهم كل دقيقة بقى بتنبيه بيصحّي الجهاز من النوم، وبيعيد تسليح نفسه لما تفتح الموبايل أو يتغير الوقت أو المنطقة الزمنية، ومش ممكن دقيقة تفوت فتوقف الساعة لحد ما تعمل ريستارت",
+    "كارت المواقيت وودجت الأيام مع المواقيت بيستخدموا نفس تحديث الدقيقة واتعملهم نفس الإصلاح",
+    "الشكل زي ما هو بالظبط: كل عقرب ولون وحجم وخط وتنسيق زي 612"
+   ],
+   "en": [
+    "Every clock widget in the app now gets the same treatment: the analog clock, the digital clock, the clock with prayer times, Clock Wide, Tall Clock and the glass clock",
+    "Their per-minute refresh uses an alarm that survives Doze, it re-arms itself on unlock and on a clock or timezone change, and a missed tick can no longer leave a clock stuck until a reboot",
+    "The prayer card and the weekdays-with-prayer-times widget use the same minute refresh and got the same fix",
+    "Nothing looks different: every hand, colour, size, font and layout is exactly as in 612"
+   ]
+  },
   {
    "code": 613,
    "ar": [
