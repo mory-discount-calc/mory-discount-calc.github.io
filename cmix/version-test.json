@@ -1,26 +1,47 @@
 {
- "versionCode": 617,
- "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.617.apk",
- "md5": "05f68d3b4d402768e0eeb7d295d2f72e",
- "size": 5507707,
- "notes_ar": "الإصدار 1.1: كل ودجتات الساعة مبقتش تتأخر، وبتظبط نفسها لوحدها بعد النوم أو تغيير الوقت",
- "notes_en": "Release 1.1: every clock widget stays on time, and fixes itself after sleep or a time change",
+ "versionCode": 618,
+ "versionName": "1.618",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.618.apk",
+ "md5": "7e0987684dda562eda19ff7e187d8b31",
+ "size": 5544629,
+ "notes_ar": "الإصدار 1.618: تاب الخلفيات شغال - شبكة بثلاثة أعمدة، عدّاد مشاهدات ولايكات، مفضلة، وتعيين على الشاشة الرئيسية أو القفل",
+ "notes_en": "Release 1.618: the wallpapers tab works - a three-column grid, view and like counts, favourites, and apply to the home or lock screen",
  "changes_ar": [
-  "كل ودجت ساعة في التطبيق بقى بياخد نفس المعالجة: الساعة العادية، الديجيتال، الساعة مع مواقيت الصلاة، Clock Wide، Tall Clock، وساعة الجلاس",
-  "تحديثهم كل دقيقة بقى بتنبيه بيصحّي الجهاز من النوم، وبيعيد تسليح نفسه لما تفتح الموبايل أو يتغير الوقت أو المنطقة الزمنية، ومش ممكن دقيقة تفوت فتوقف الساعة لحد ما تعمل ريستارت",
-  "الشكل زي ما هو بالظبط: كل عقرب ولون وحجم وخط وتنسيق زي 612"
+  "تاب الخلفيات بقى شغال: شبكة خلفيات بثلاثة أعمدة، كل صورة عليها علامة معاينة وعدّاد مشاهدات",
+  "اضغط أي خلفية تفتحها على الشاشة الكاملة: تعيين، تحميل، مفضلة، ولايك - واللايك مرة واحدة على كل موبايل",
+  "تعيين الخلفية بيسألك: الشاشة الرئيسية، شاشة القفل، ولا الاتنين",
+  "المفضلة ورا القلب اللي في رأس الصفحة، ولو مفيش حاجة فيها بتقولك كده",
+  "الخلفيات بتتحمل من الإنترنت، فتقدر تتغير من غير ما تنزّل تحديث"
  ],
  "changes_en": [
-  "Every clock widget in the app now gets the same treatment: the analog clock, the digital clock, the clock with prayer times, Clock Wide, Tall Clock and the glass clock",
-  "Their per-minute refresh uses an alarm that survives Doze, it re-arms itself on unlock and on a clock or timezone change, and a missed tick can no longer leave a clock stuck until a reboot",
-  "Nothing looks different: every hand, colour, size, font and layout is exactly as in 612"
+  "The wallpapers tab is live: a three-column grid, each picture tagged as a preview with its own view count",
+  "Tap any wallpaper to open it full screen: apply, download, favourite and like - one like per phone",
+  "Apply asks whether you want it on the home screen, the lock screen, or both",
+  "Favourites sit behind the heart in the page header, and an empty list says so",
+  "Wallpapers are downloaded, so they can change without a new build"
  ],
  "tabs": [],
- "delta": 5507707,
+ "delta": 5544629,
  "deltaText": "",
- "deltaOf": 615,
+ "deltaOf": 617,
  "history": [
+  {
+   "code": 618,
+   "ar": [
+    "تاب الخلفيات بقى شغال: شبكة خلفيات بثلاثة أعمدة، كل صورة عليها علامة معاينة وعدّاد مشاهدات",
+    "اضغط أي خلفية تفتحها على الشاشة الكاملة: تعيين، تحميل، مفضلة، ولايك - واللايك مرة واحدة على كل موبايل",
+    "تعيين الخلفية بيسألك: الشاشة الرئيسية، شاشة القفل، ولا الاتنين",
+    "المفضلة ورا القلب اللي في رأس الصفحة، ولو مفيش حاجة فيها بتقولك كده",
+    "الخلفيات بتتحمل من الإنترنت، فتقدر تتغير من غير ما تنزّل تحديث"
+   ],
+   "en": [
+    "The wallpapers tab is live: a three-column grid, each picture tagged as a preview with its own view count",
+    "Tap any wallpaper to open it full screen: apply, download, favourite and like - one like per phone",
+    "Apply asks whether you want it on the home screen, the lock screen, or both",
+    "Favourites sit behind the heart in the page header, and an empty list says so",
+    "Wallpapers are downloaded, so they can change without a new build"
+   ]
+  },
   {
    "code": 614,
    "ar": [
