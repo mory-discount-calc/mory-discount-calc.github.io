@@ -1,26 +1,39 @@
 {
- "versionCode": 602,
+ "versionCode": 603,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.602.apk",
- "md5": "7f53d4aa69d9ea9572dc80b34334669d",
- "size": 6445560,
- "notes_ar": "الإصدار 1.0: صفحة مواقيت الصلاة بقت تفتح على طول من غير ما تحمّل قاعدة المدن، والمدينة بتتحدد فورًا من توقيت الجهاز، وقاعدة المدن بتتحمّل في الخلفية أول ما تفتح ورقة المدينة",
- "notes_en": "Release 1.0: the Prayer times page now opens without loading the city database, the city resolves instantly from the device time zone, and the database loads in the background the first time the city sheet opens",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.603.apk",
+ "md5": "5d0cf94ffc5f86bf6b19b22dd396d69f",
+ "size": 6449656,
+ "notes_ar": "الإصدار 1.0: ويدجتات الصلاة بقت تتبع إعدادات مواقيت الصلاة على طول — المدينة وطريقة الحساب ومذهب العصر وتعديل الدقائق وصيغة الوقت",
+ "notes_en": "Release 1.0: the prayer widgets now follow the Prayer times settings immediately - city, calculation method, asr school, minute adjustments and time format",
  "changes_ar": [
-  "صفحة مواقيت الصلاة بقت ما بتلمسش قاعدة المدن خالص: المدينة بتتحدد فورًا من جدول توقيتات الجهاز (أفريقيا/القاهرة ← القاهرة، مصر) مع إحداثياتها، والتطبيق مش بيعمل أي تحميل أو فهرسة على الـ UI thread",
-  "قاعدة المدن (34,295 مدينة) بقت بتتحمّل وتتفهرس مرة واحدة في الخلفية أول ما تفتح ورقة المدينة، والورقة بتفتح على طول ومعاها مؤشر تحميل والمدينة الحالية",
-  "البحث في ورقة المدينة زي 601 (مؤجل وبعيد عن الـ UI thread)، وكل حاجة تانية زي 601"
+  "أي تغيير في إعدادات مواقيت الصلاة (المدينة، طريقة الحساب، مذهب العصر، تعديل الدقائق، خطوط العرض العالية، صيغة الوقت) بقى بيحدّث ويدجتات الساعة بمواقيت الصلاة وأيام الأسبوع بمواقيت الصلاة وبطاقة المواقيت على طول",
+  "الويدجتات بقت بتحسب من مدينة الإعدادات ومن الإعدادات الحالية نفسها مش من نسخة قديمة محفوظة، وصيغة الوقت (12 أو 24 ساعة) بقت بتتطبق على الويدجت زي الصفحة",
+  "كل حاجة تانية زي 602"
  ],
  "changes_en": [
-  "The Prayer times page no longer touches the city database at all: the city resolves instantly from a built-in time-zone table (Africa/Cairo -> Cairo, Egypt) with its coordinates, and nothing is loaded or indexed on the UI thread",
-  "The 34,295 city database now loads and indexes once in the background the first time the city sheet opens; the sheet opens immediately with a loading indicator and the current city",
-  "Searching in the city sheet works as in 601 (debounced, off the UI thread), and everything else is the same as 601"
+  "Any change in the Prayer times settings (city, calculation method, asr school, minute adjustments, high latitudes, time format) now refreshes the Clock with Prayer Times, Weekdays with prayer times and Prayer Times widgets immediately",
+  "The widgets compute from the settings city and from the current settings rather than a cached copy, and the time format (12 or 24 hour) now applies to the widgets as well as the page",
+  "Everything else is the same as 602"
  ],
  "tabs": [],
- "delta": 6445560,
+ "delta": 6449656,
  "deltaText": "",
- "deltaOf": 601,
+ "deltaOf": 602,
  "history": [
+  {
+   "code": 603,
+   "ar": [
+    "أي تغيير في إعدادات مواقيت الصلاة (المدينة، طريقة الحساب، مذهب العصر، تعديل الدقائق، خطوط العرض العالية، صيغة الوقت) بقى بيحدّث ويدجتات الساعة بمواقيت الصلاة وأيام الأسبوع بمواقيت الصلاة وبطاقة المواقيت على طول",
+    "الويدجتات بقت بتحسب من مدينة الإعدادات ومن الإعدادات الحالية نفسها مش من نسخة قديمة محفوظة، وصيغة الوقت (12 أو 24 ساعة) بقت بتتطبق على الويدجت زي الصفحة",
+    "كل حاجة تانية زي 602"
+   ],
+   "en": [
+    "Any change in the Prayer times settings (city, calculation method, asr school, minute adjustments, high latitudes, time format) now refreshes the Clock with Prayer Times, Weekdays with prayer times and Prayer Times widgets immediately",
+    "The widgets compute from the settings city and from the current settings rather than a cached copy, and the time format (12 or 24 hour) now applies to the widgets as well as the page",
+    "Everything else is the same as 602"
+   ]
+  },
   {
    "code": 602,
    "ar": [
