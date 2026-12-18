@@ -1,30 +1,35 @@
 {
- "versionCode": 607,
+ "versionCode": 608,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.607.apk",
- "md5": "79c646b7cd460f91b39d50691ff28679",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.608.apk",
+ "md5": "7138dfcd9468fb3c72103bb9c4e5757f",
  "size": 6449656,
- "notes_ar": "الإصدار 1.1: شيتات المواقيت بلون الثيم، علامة صح واحدة في شيت المدينة، ومربع البحث أظبط",
- "notes_en": "Release 1.1: the Prayer times sheets take the theme colour, one tick in the City sheet, and a tidier search box",
+ "notes_ar": "الإصدار 1.1: شيتات المواقيت بلون كارت التحديث، علامة صح واحدة في شيت المدينة، ومربع البحث أظبط",
+ "notes_en": "Release 1.1: the Prayer times sheets use the update card surface, one tick in the City sheet, and a tidier search box",
  "changes_ar": [
-  "اسم الإصدار بقى 1.1",
-  "شيتات صفحة مواقيت الصلاة بقت بتاخد لون الثيم المختار بدل لون غامق ثابت",
-  "شيت المدينة بقى فيه علامة صح واحدة: على تلقائي طول ما هو شغال، وعلى المدينة نفسها أول ما يختار مدينة",
-  "مربع البحث في شيت المدينة بقى أقصر والكلام في نصه",
-  "كل حاجة تانية زي 605"
+  "شيتات مواقيت الصلاة الأربعة بقت بنفس لون كارت التحديث اللي في التطبيق، زي بعضه في كل الثيمات",
+  "كل حاجة تانية زي 607"
  ],
  "changes_en": [
-  "Version name is now 1.1",
-  "The sheets that open from the Prayer times page take the colour of the selected theme instead of one fixed dark colour",
-  "The City sheet shows a single tick: Auto while Auto is on, the city itself once a city is picked",
-  "The City sheet search box is shorter and its placeholder is centred",
-  "Everything else is the same as 605"
+  "The four Prayer times sheets now use the same fixed card surface as the in-app update card, identical in every theme",
+  "Everything else is the same as 607"
  ],
  "tabs": [],
  "delta": 6449656,
  "deltaText": "",
- "deltaOf": 606,
+ "deltaOf": 607,
  "history": [
+  {
+   "code": 607,
+   "ar": [
+    "شيتات مواقيت الصلاة الأربعة بقت بنفس لون كارت التحديث اللي في التطبيق، زي بعضه في كل الثيمات",
+    "كل حاجة تانية زي 607"
+   ],
+   "en": [
+    "The four Prayer times sheets now use the same fixed card surface as the in-app update card, identical in every theme",
+    "Everything else is the same as 607"
+   ]
+  },
   {
    "code": 607,
    "ar": [
