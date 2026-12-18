@@ -1,30 +1,39 @@
 {
- "versionCode": 604,
+ "versionCode": 605,
  "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.604.apk",
- "md5": "2a88e521d7291810110bd53fb68af2ed",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.605.apk",
+ "md5": "29f4f11199e1ca39691010a2e091e1b1",
  "size": 6449656,
- "notes_ar": "الإصدار 1.0: صفحة مواقيت الصلاة وشيت تعديل الدقائق بقوا أنضف وأقرب — من غير فواصل، وصفوف أقصر، والمدينة في سطر واحد",
- "notes_en": "Release 1.0: the Prayer times page and the minute adjustments sheet are cleaner and tighter - no dividers, shorter rows, and the city on one line",
+ "notes_ar": "الإصدار 1.0: صفحة المواقيت بقت أوسع شوية والمسافة تحت زي فوق، والشيتات بقت بلون الثيم",
+ "notes_en": "Release 1.0: the Prayer times page breathes a little more with equal space top and bottom, and the sheets take the theme colour",
  "changes_ar": [
-  "صف المدينة في صفحة مواقيت الصلاة بقى من غير سطر الإحداثيات، واسم المدينة بقى في نص الصف",
-  "في تعديل الدقائق، الناقص والزائد قربوا من الرقم والرقم بقى في النص بينهم وعلى نفس السطر",
-  "صفوف تعديل الدقائق بقت أقصر (من 192 لـ 150 بكسل)",
-  "صفحة مواقيت الصلاة بقت من غير الخطوط البيضاء الفاصلة بين الصفوف، والصفوف بقت أقصر (من 198 لـ 150 بكسل)، والكارت بقى أقصر مع المحتوى بحوالي 20% وبنفس الحواف والإطار",
-  "كل حاجة تانية زي 603"
+  "صفوف صفحة مواقيت الصلاة بقت أوسع شوية، والكارت بقى ليه نفس المسافة تحت آخر صف زي فوق أول صف",
+  "شيت المدينة وشيت تعديل الدقائق وباقي شيتات مواقيت الصلاة بقت بتاخد لون الثيم بدل الأزرق الثابت، ومعاهم المقبض والخطوط الفاصلة",
+  "كل حاجة تانية زي 604"
  ],
  "changes_en": [
-  "The City row on the Prayer times page no longer shows the coordinates line, and the city name sits centred on its row",
-  "In Minute adjustments the minus and plus sit closer to the number, with the number centred between them on the same line",
-  "The Minute adjustments rows are shorter (192px to 150px pitch)",
-  "The Prayer times page has no white divider lines between its rows, the rows are shorter (198px to 150px pitch), and the card shrinks with its content, about 20% shorter, same corners and border",
-  "Everything else is the same as 603"
+  "The Prayer times page rows sit further apart and the card now has the same space under the last row as above the first one",
+  "The City sheet, the Minute adjustments sheet and the other Prayer times sheets take the app theme colour instead of a fixed blue, handle and hairlines included",
+  "Everything else is the same as 604"
  ],
  "tabs": [],
  "delta": 6449656,
  "deltaText": "",
- "deltaOf": 603,
+ "deltaOf": 604,
  "history": [
+  {
+   "code": 605,
+   "ar": [
+    "صفوف صفحة مواقيت الصلاة بقت أوسع شوية، والكارت بقى ليه نفس المسافة تحت آخر صف زي فوق أول صف",
+    "شيت المدينة وشيت تعديل الدقائق وباقي شيتات مواقيت الصلاة بقت بتاخد لون الثيم بدل الأزرق الثابت، ومعاهم المقبض والخطوط الفاصلة",
+    "كل حاجة تانية زي 604"
+   ],
+   "en": [
+    "The Prayer times page rows sit further apart and the card now has the same space under the last row as above the first one",
+    "The City sheet, the Minute adjustments sheet and the other Prayer times sheets take the app theme colour instead of a fixed blue, handle and hairlines included",
+    "Everything else is the same as 604"
+   ]
+  },
   {
    "code": 604,
    "ar": [
