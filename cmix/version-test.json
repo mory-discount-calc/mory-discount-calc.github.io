@@ -1,24 +1,47 @@
 {
- "versionCode": 606,
- "versionName": "1.0",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.606.apk",
- "md5": "2841969dcd8b16c7fa18983b3a505aea",
+ "versionCode": 607,
+ "versionName": "1.1",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.607.apk",
+ "md5": "79c646b7cd460f91b39d50691ff28679",
  "size": 6449656,
- "notes_ar": "الإصدار 1.0: شيتات مواقيت الصلاة بقت بلون الثيم اللي مختاره",
- "notes_en": "Release 1.0: the Prayer times sheets take the colour of the theme you picked",
+ "notes_ar": "الإصدار 1.1: شيتات المواقيت بلون الثيم، علامة صح واحدة في شيت المدينة، ومربع البحث أظبط",
+ "notes_en": "Release 1.1: the Prayer times sheets take the theme colour, one tick in the City sheet, and a tidier search box",
  "changes_ar": [
-  "الشيتات اللي بتفتح من صفحة مواقيت الصلاة (المدينة، طريقة الحساب، تعديل الدقائق، خطوط العرض العالية) بقت بتاخد لون الثيم المختار بدل لون غامق ثابت",
+  "اسم الإصدار بقى 1.1",
+  "شيتات صفحة مواقيت الصلاة بقت بتاخد لون الثيم المختار بدل لون غامق ثابت",
+  "شيت المدينة بقى فيه علامة صح واحدة: على تلقائي طول ما هو شغال، وعلى المدينة نفسها أول ما يختار مدينة",
+  "مربع البحث في شيت المدينة بقى أقصر والكلام في نصه",
   "كل حاجة تانية زي 605"
  ],
  "changes_en": [
-  "The sheets that open from the Prayer times page (city, calculation method, minute adjustments, high latitudes) now take the colour of the selected theme instead of one fixed dark colour",
+  "Version name is now 1.1",
+  "The sheets that open from the Prayer times page take the colour of the selected theme instead of one fixed dark colour",
+  "The City sheet shows a single tick: Auto while Auto is on, the city itself once a city is picked",
+  "The City sheet search box is shorter and its placeholder is centred",
   "Everything else is the same as 605"
  ],
  "tabs": [],
  "delta": 6449656,
  "deltaText": "",
- "deltaOf": 605,
+ "deltaOf": 606,
  "history": [
+  {
+   "code": 607,
+   "ar": [
+    "اسم الإصدار بقى 1.1",
+    "شيتات صفحة مواقيت الصلاة بقت بتاخد لون الثيم المختار بدل لون غامق ثابت",
+    "شيت المدينة بقى فيه علامة صح واحدة: على تلقائي طول ما هو شغال، وعلى المدينة نفسها أول ما يختار مدينة",
+    "مربع البحث في شيت المدينة بقى أقصر والكلام في نصه",
+    "كل حاجة تانية زي 605"
+   ],
+   "en": [
+    "Version name is now 1.1",
+    "The sheets that open from the Prayer times page take the colour of the selected theme instead of one fixed dark colour",
+    "The City sheet shows a single tick: Auto while Auto is on, the city itself once a city is picked",
+    "The City sheet search box is shorter and its placeholder is centred",
+    "Everything else is the same as 605"
+   ]
+  },
   {
    "code": 606,
    "ar": [
