@@ -1,25 +1,25 @@
 {
- "versionCode": 657,
- "versionName": "1.657",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.657.apk",
- "md5": "cffaf9b90559a81cd8b0fb7cc3841131",
+ "versionCode": 658,
+ "versionName": "1.658",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.658.apk",
+ "md5": "325b12e8e7a54e51c9a0002d5f6b4df0",
  "size": 5597877,
- "notes_ar": "الإصدار 1.657: الصور بتتحمل بس اللي على الشاشة، والعدادات بتتقرا للصور اللي بتشوفها بس، ومجلد الصور المصغرة بقى ليه حد 60 ميجا",
- "notes_en": "Release 1.657: only the pictures on screen are loaded, the counters are read only for the pictures you see, and the thumbnail folder has a 60 MB ceiling",
+ "notes_ar": "الإصدار 1.658: تبويب الخلفيات بيفتح في لحظة مهما كان عدد الخلفيات، لأن الصفوف اللي تحت الشاشة مبتتبنيش غير لما تقرب منها",
+ "notes_en": "Release 1.658: the wallpapers tab opens instantly however many wallpapers there are, because the rows below the screen are built only when they come near",
  "changes_ar": [
-  "الصور البعيدة عن الشاشة بتتشال من الذاكرة، فعدد الخلفيات مش بيأثر على التطبيق",
-  "عدادات المشاهدات والإعجابات بتتقرا للصور اللي على الشاشة بس، مش لكل الخلفيات في كل مرة",
-  "مجلد الصور المصغرة بقى ليه حد 60 ميجا، والأقدم استخدامًا هو اللي بيتشال"
+  "شبكة الخلفيات بقت بتبني الصفوف اللي على الشاشة بس، والباقي صفوف فاضية بنفس الطول بتتملى لما تنزل ناحيتها",
+  "الفتح بقى بنفس السرعة عند 12 خلفية وعند 1000، مش بيتقل مع العدد",
+  "التمرير والرمي والتنقل بين التابات زي ما هو: الصور بتظهر في مكانها، ومفيش دايرة تحميل بتفضل شغالة"
  ],
  "changes_en": [
-  "Pictures away from the screen are released from memory, so the number of wallpapers no longer affects the app",
-  "View and like counts are read only for the pictures on screen, not for every wallpaper on every start",
-  "The thumbnail folder has a 60 MB ceiling, and the least recently used is the one removed"
+  "The grid builds only the rows on screen; the rest are empty rows of the same height, filled in as you scroll toward them",
+  "Opening is the same speed at 12 wallpapers and at 1000, instead of growing with the count",
+  "Scrolling, flinging and switching tabs behave as before: pictures appear in place and no loading ring stays spinning"
  ],
  "tabs": [],
  "delta": 5597877,
  "deltaText": "",
- "deltaOf": 656,
+ "deltaOf": 657,
  "history": [
   {
    "code": 649,
