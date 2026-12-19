@@ -1,28 +1,47 @@
 {
- "versionCode": 620,
- "versionName": "1.620",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.620.apk",
- "md5": "97077b047415520186f260ba1858acc9",
- "size": 5552821,
- "notes_ar": "الإصدار 1.620: عدّادات الخلفيات ثابتة، والشبكة مبقتش ترجف، والخلفيات بدأت من صفر",
- "notes_en": "Release 1.620: wallpaper counters hold their numbers, the grid stays still, and the wallpapers start from zero",
+ "versionCode": 621,
+ "versionName": "1.621",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.621.apk",
+ "md5": "ed746fb01730001ed8d1fbe370d2838e",
+ "size": 5556917,
+ "notes_ar": "الإصدار 1.621: تابات للخلفيات، وتاب تدرج الألوان فيه 38 تدرج بيتولد جوه التطبيق على مقاس شاشتك، ومن غير فلاش أسود",
+ "notes_en": "Release 1.621: tabs for the wallpapers screen, a Gradients tab with 38 gradients drawn on your own screen, and no black flash",
  "changes_ar": [
-  "عدّادات الخلفيات بقت ثابتة: آخر رقم التطبيق قراه بيفضل معروض على طول، مش بيرجع صفر لما تفتح التطبيق",
-  "الرقم بيزيد بس لما حد يفتح خلفية فعلاً، وبيفضل زي ما هو لحد ساعتها",
-  "الشبكة بقت ثابتة: مفيش رجفة ولا إعادة رسم لما ترجع من شاشة الخلفية",
-  "الخلفيات الستة بدأت من صفر بعدّادات جديدة"
+  "الخلفيات بقت تابات فوق: الخلفيات، المفضلة، تدرج الألوان - والقلب اللي كان فوق اتشال",
+  "تاب تدرج الألوان فيه 38 تدرج، كل واحد بيتولد جوه التطبيق على مقاس شاشتك بالظبط، من غير صور ولا بكسلة",
+  "العدّاد واللايك والمفضلة شغالين على كل تدرج زي الخلفيات",
+  "مفيش فلاش أسود: التنقل بين التابات مش بيعيد بناء الشبكة، والشاشة الكاملة بتفتح على طول، والقلب واللايك بيغيروا نفسهم بس",
+  "تاب الخلفيات فاضي دلوقتي لحد ما الخلفيات بتاعتك توصل، ومكتوب فيه كده"
  ],
  "changes_en": [
-  "Wallpaper counters hold their number now: the last count the app read stays on screen instead of dropping to zero when the app opens",
-  "A count only goes up when someone actually opens a wallpaper, and it holds at the last known number until then",
-  "The grid stays still: no shake or redraw when you come back from a wallpaper",
-  "The six wallpapers start from zero, with fresh counters"
+  "The wallpapers screen has tabs now: Wallpapers, Favorites, Gradients - and the heart at the top is gone",
+  "The Gradients tab holds 38 gradients, each drawn inside the app at your screen's own size, with no pictures and no pixelation",
+  "The view count, the like and the favourite work on every gradient just like on a wallpaper",
+  "No black flash: switching tabs never rebuilds the grid, the full screen opens straight away, and the heart and like redraw only themselves",
+  "The Wallpapers tab is empty until your own wallpapers arrive, and it says so"
  ],
  "tabs": [],
- "delta": 5552821,
+ "delta": 5556917,
  "deltaText": "",
- "deltaOf": 619,
+ "deltaOf": 620,
  "history": [
+  {
+   "code": 621,
+   "ar": [
+    "الخلفيات بقت تابات فوق: الخلفيات، المفضلة، تدرج الألوان - والقلب اللي كان فوق اتشال",
+    "تاب تدرج الألوان فيه 38 تدرج، كل واحد بيتولد جوه التطبيق على مقاس شاشتك بالظبط، من غير صور ولا بكسلة",
+    "العدّاد واللايك والمفضلة شغالين على كل تدرج زي الخلفيات",
+    "مفيش فلاش أسود: التنقل بين التابات مش بيعيد بناء الشبكة، والشاشة الكاملة بتفتح على طول، والقلب واللايك بيغيروا نفسهم بس",
+    "تاب الخلفيات فاضي دلوقتي لحد ما الخلفيات بتاعتك توصل، ومكتوب فيه كده"
+   ],
+   "en": [
+    "The wallpapers screen has tabs now: Wallpapers, Favorites, Gradients - and the heart at the top is gone",
+    "The Gradients tab holds 38 gradients, each drawn inside the app at your screen's own size, with no pictures and no pixelation",
+    "The view count, the like and the favourite work on every gradient just like on a wallpaper",
+    "No black flash: switching tabs never rebuilds the grid, the full screen opens straight away, and the heart and like redraw only themselves",
+    "The Wallpapers tab is empty until your own wallpapers arrive, and it says so"
+   ]
+  },
   {
    "code": 620,
    "ar": [
