@@ -1,23 +1,25 @@
 {
- "versionCode": 654,
- "versionName": "1.654",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.654.apk",
- "md5": "911c2aa354f6663715d11f39d74be26b",
- "size": 5589685,
- "notes_ar": "الإصدار 1.654: رسالة \"مفيش خلفيات لسه\" مش هتظهر تاني قبل ما التطبيق يقرا القائمة المحفوظة",
- "notes_en": "Release 1.654: the \"no wallpapers yet\" message no longer appears before the saved list is read",
+ "versionCode": 655,
+ "versionName": "1.655",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.655.apk",
+ "md5": "747a05adb9afb28cc8c49216b044508a",
+ "size": 5593781,
+ "notes_ar": "الإصدار 1.655: الصور بقت متخزنة في مكان التطبيق، فتقدر تحمّل وتعين الخلفية من غير نت، وعداد المشاهدات بقى يزيد فعلاً",
+ "notes_en": "Release 1.655: the pictures are kept in the app storage, so saving and setting a wallpaper work with no internet, and the view count actually goes up",
  "changes_ar": [
-  "رسالة \"مفيش خلفيات لسه\" مش هتظهر غير لما التطبيق يقرا القائمة المحفوظة والتحديث يرجع",
-  "الصفحة بتفتح على الصور المحفوظة على طول، ومفيش رسالة فاضية في النص"
+  "الصور الكبيرة بقت في مكان التطبيق مش في الكاش، فلو النت قطع تقدر تحمّل الصورة وتعينها خلفية لو فتحتها قبل كده",
+  "عداد المشاهدات بقى يزيد واحد كل مرة تفتح الصورة، وبيفضل زي ما هو بعد ما تقفل التطبيق",
+  "عداد الإعجابات بيظهر صح، والقلب بيفضل مضيء للصورة اللي عملت لها إعجاب"
  ],
  "changes_en": [
-  "The \"no wallpapers yet\" message only appears after the saved list has been read and the refresh has answered",
-  "The page opens straight onto the saved pictures, with no empty message in between"
+  "Full pictures are kept in the app storage instead of the cache, so with no internet you can still save and set a picture you have opened before",
+  "The view count goes up by one each time you open a picture, and it stays after the app is closed",
+  "The like count shows right, and the heart stays lit on a picture you liked"
  ],
  "tabs": [],
- "delta": 5589685,
+ "delta": 5593781,
  "deltaText": "",
- "deltaOf": 653,
+ "deltaOf": 654,
  "history": [
   {
    "code": 649,
