@@ -1,26 +1,43 @@
 {
- "versionCode": 635,
+ "versionCode": 636,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.635.apk",
- "md5": "ef7a08b562bf038732151c058c52aef1",
- "size": 5569205,
- "notes_ar": "الإصدار 1.635: الإعجاب مرة واحدة وباقي على طول",
- "notes_en": "Release 1.635: the download saves the original picture, untouched",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.636.apk",
+ "md5": "f4bc7be05b0276d8116acc33cf93f8c0",
+ "size": 5573301,
+ "notes_ar": "الإصدار 1.636: التحميل بيبان من أول الضغطة، زرار التطبيق اتظبط، والعدّادات بدأت من الصفر",
+ "notes_en": "Release 1.636: the download shows it is working, the Apply button is sized right, and the counters start from zero",
  "changes_ar": [
-  "التحميل بيحفظ الصورة الأصلية زي ما هي، من غير أي ضغط",
-  "الإعجاب بقى مرة واحدة: تدوس تحب، وتدوس تاني يقولك انت معجب بالصورة دي خلاص",
-  "الخلفيات بتظهر على طول والعدّاد مظبوط"
+  "سهم التحميل بيضيء أول ما تدوس عليه ويفضل منور لحد ما الصورة تتحفظ",
+  "زرار التطبيق بقى كبسولة متظبطة مع الدواير اللي تحتها",
+  "عدّادات المشاهدة والإعجاب بتبدأ من الصفر من جديد",
+  "الإعجاب مرة واحدة وباقي على طول"
  ],
  "changes_en": [
-  "The download saves the original picture exactly as it was uploaded, with no re-compress",
-  "The like is one-way: press to like, press again and it tells you that you already liked this picture",
-  "Wallpapers appear instantly and the counters are right"
+  "The download arrow lights the moment you press it and stays lit until the picture is saved",
+  "The Apply button is a capsule lined up with the two outer circles below it",
+  "The view and like counters start from zero again",
+  "The like is one-way and stays"
  ],
  "tabs": [],
- "delta": 5569205,
+ "delta": 5573301,
  "deltaText": "",
- "deltaOf": 634,
+ "deltaOf": 635,
  "history": [
+  {
+   "code": 636,
+   "ar": [
+    "سهم التحميل بيضيء أول ما تدوس عليه ويفضل منور لحد ما الصورة تتحفظ",
+    "زرار التطبيق بقى كبسولة متظبطة مع الدواير اللي تحتها",
+    "عدّادات المشاهدة والإعجاب بتبدأ من الصفر من جديد",
+    "الإعجاب مرة واحدة وباقي على طول"
+   ],
+   "en": [
+    "The download arrow lights the moment you press it and stays lit until the picture is saved",
+    "The Apply button is a capsule lined up with the two outer circles below it",
+    "The view and like counters start from zero again",
+    "The like is one-way and stays"
+   ]
+  },
   {
    "code": 635,
    "ar": [
