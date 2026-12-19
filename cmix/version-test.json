@@ -2,19 +2,19 @@
  "versionCode": 633,
  "versionName": "1.1",
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.633.apk",
- "md5": "a440e52236c07ef53d660fe3785e667a",
+ "md5": "cf194acec6b0dc653b1c8561c1c99312",
  "size": 5569205,
  "notes_ar": "الإصدار 1.633: الخلفيات بتظهر على طول، العدّاد مظبوط، والتحميل بيشتغل",
  "notes_en": "Release 1.633: wallpapers appear instantly, the counter is right, download works",
  "changes_ar": [
-  "الخلفيات بتظهر على طول من غير تحميل ظاهر لما تفتح التطبيق من جديد",
-  "عدّاد المشاهدة بيزيد أول ما تفتح الخلفية، ومش بيرجع لورا",
-  "زرار التحميل بيحفظ الصورة في معرض الصور، وبعدها العلامة بتتحول لصح"
+  "زرار التحميل بيحفظ الصورة في المعرض، والعلامة بتتحول لصح لما تتحفظ",
+  "زرار الإعجاب بقى بيشتغل زي ما هو: تدوس تحب، تدوس تاني تشيل الإعجاب",
+  "الخلفيات بتظهر على طول والعدّاد مظبوط"
  ],
  "changes_en": [
-  "Wallpapers appear instantly instead of reloading on a cold start",
-  "The view count goes up the moment a wallpaper opens and never goes backwards",
-  "The download button saves the picture to the gallery and the arrow turns into a check"
+  "The download button saves to the gallery and the arrow turns into a check",
+  "The like button toggles: press to like, press again to undo",
+  "Wallpapers appear instantly and the counters are right"
  ],
  "tabs": [],
  "delta": 5569205,
@@ -24,14 +24,14 @@
   {
    "code": 633,
    "ar": [
-    "الخلفيات بتظهر على طول من غير تحميل ظاهر لما تفتح التطبيق من جديد",
-    "عدّاد المشاهدة بيزيد أول ما تفتح الخلفية، ومش بيرجع لورا",
-    "زرار التحميل بيحفظ الصورة في معرض الصور، وبعدها العلامة بتتحول لصح"
+    "زرار التحميل بيحفظ الصورة في المعرض، والعلامة بتتحول لصح لما تتحفظ",
+    "زرار الإعجاب بقى بيشتغل زي ما هو: تدوس تحب، تدوس تاني تشيل الإعجاب",
+    "الخلفيات بتظهر على طول والعدّاد مظبوط"
    ],
    "en": [
-    "Wallpapers appear instantly instead of reloading on a cold start",
-    "The view count goes up the moment a wallpaper opens and never goes backwards",
-    "The download button saves the picture to the gallery and the arrow turns into a check"
+    "The download button saves to the gallery and the arrow turns into a check",
+    "The like button toggles: press to like, press again to undo",
+    "Wallpapers appear instantly and the counters are right"
    ]
   },
   {
