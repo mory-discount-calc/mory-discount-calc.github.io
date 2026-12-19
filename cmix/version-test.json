@@ -1,24 +1,39 @@
 {
- "versionCode": 648,
+ "versionCode": 649,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.648.apk",
- "md5": "45cd4949ada2afc55c4e26d39d787c26",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.649.apk",
+ "md5": "1c9bb0926e411b9e80995e12dd5d76f4",
  "size": 5581493,
- "notes_ar": "الإصدار 1.648: إحساس الدوس بقى واحد في كل الأزرار، ودوس شاشة التعيين بقى يوصل",
- "notes_en": "Release 1.648: one press feel on every control, and taps in the set-wallpaper sheet now land",
+ "notes_ar": "الإصدار 1.649: ترتيب التابات بقى خلفيات، تدرج الألوان، المفضلة",
+ "notes_en": "Release 1.649: the top tabs now read Wallpapers, Gradients, Favorites",
  "changes_ar": [
-  "كل زرار في الكارت وفي شاشة التعيين بقى ينزل لجوه ويطلع لما تدوس عليه، بإحساس واحد في التمانية",
-  "الدوس في شاشة التعيين بقى يوصل للزرار صح: المربع يزرق من أول دوسة، وزرار تعيين يشتغل"
+  "ترتيب التابات فوق بقى: خلفيات، تدرج الألوان، المفضلة - يعني درج الألوان قبل المفضلة",
+  "في العربي التابات بتمشي من اليمين للشمال: خلفيات على اليمين، وبعدها تدرج الألوان، والمفضلة على الشمال",
+  "كلمة تدرج الألوان رجعت لمقاس 15 زي 624، والتانيتين 17، عشان تبان كلها بنفس الحجم"
  ],
  "changes_en": [
-  "Every control on the card and in the set-wallpaper sheet now dips in and comes back out when pressed, the same on all of them",
-  "Taps inside the set-wallpaper sheet now land: the tile turns blue on the first press, and SET applies"
+  "The top tabs now read Wallpapers, Gradients, Favorites - Gradients before Favorites",
+  "In Arabic the row runs right to left: خلفيات at the right, then تدرج الألوان, then المفضلة at the left",
+  "The gradients word is back at 15sp as in 624 and the other two at 17sp, so the three read the same size"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 647,
+ "deltaOf": 648,
  "history": [
+  {
+   "code": 649,
+   "ar": [
+    "ترتيب التابات فوق بقى: خلفيات، تدرج الألوان، المفضلة - يعني درج الألوان قبل المفضلة",
+    "في العربي التابات بتمشي من اليمين للشمال: خلفيات على اليمين، وبعدها تدرج الألوان، والمفضلة على الشمال",
+    "كلمة تدرج الألوان رجعت لمقاس 15 زي 624، والتانيتين 17، عشان تبان كلها بنفس الحجم"
+   ],
+   "en": [
+    "The top tabs now read Wallpapers, Gradients, Favorites - Gradients before Favorites",
+    "In Arabic the row runs right to left: خلفيات at the right, then تدرج الألوان, then المفضلة at the left",
+    "The gradients word is back at 15sp as in 624 and the other two at 17sp, so the three read the same size"
+   ]
+  },
   {
    "code": 648,
    "ar": [
