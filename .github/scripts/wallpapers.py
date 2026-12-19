@@ -2,9 +2,10 @@
 """Keep cmix/wallpapers.json in step with the pictures in cmix/walls.
 
 Runs on every push that touches cmix/walls/**. For each wallpaper picture that has no
-entry yet it makes a 600px-wide thumbnail next to it and appends an entry. Existing
-entries are never touched, so ids stay stable and view counters and favourites survive.
-If there is nothing new, nothing is written and nothing is committed.
+entry yet it makes a 600px-wide thumbnail next to it and appends an entry. A picture that
+was deleted from cmix/walls loses its entry, its thumbnail goes with it, and the rest are
+renumbered so the list is always w1..wN with no gaps, in the same order. Renumbering is
+idempotent: when nothing changed, nothing is written and nothing is committed.
 """
 import json
 import os
@@ -68,6 +69,30 @@ def main():
     pictures = [f for f in files
                 if os.path.splitext(f)[1].lower() in IMAGE_EXTS and not is_thumb(f)]
 
+    # 0. a picture deleted from cmix/walls loses its entry, and its thumbnail goes with it
+    on_disk = {url_for(f) for f in pictures}
+    kept = [it for it in items if not isinstance(it, dict) or it.get('full') in on_disk]
+    gone = [it for it in items if isinstance(it, dict) and it.get('full') not in on_disk]
+    dropped_thumbs = set()
+    for it in gone:
+        print('dropped entry %s: %s is no longer in %s' % (it.get('id'), it.get('full'), WALLS))
+    still_used = {k.get('thumb') for k in kept}
+    for it in gone:
+        thumb = it.get('thumb')
+        if not thumb or thumb in still_used:
+            continue
+        from urllib.parse import unquote
+        name = unquote(thumb.rsplit('/', 1)[-1])
+        path = os.path.join(WALLS, name)
+        if os.path.exists(path):
+            try:
+                os.remove(path)
+                dropped_thumbs.add(name)
+                print('removed its thumbnail %s' % name)
+            except OSError as e:
+                print('could not remove %s: %s' % (name, e))
+    items = kept
+
     # 1. repair a missing thumbnail for any entry that is already listed
     for it in items:
         if not isinstance(it, dict) or not it.get('thumb'):
@@ -89,15 +114,12 @@ def main():
                 print('could not make a thumbnail for %s: %s' % (full_name, e))
 
     # 2. append entries for pictures that have none
+    known = {it.get('full') for it in items if isinstance(it, dict)}
     new = [f for f in pictures if url_for(f) not in known]
     new.sort(key=lambda f: (added_at(os.path.join(WALLS, f)), f))
 
     if not new:
         print('nothing new in %s' % WALLS)
-        return 0
-
-    used = [int(m.group(1)) for m in (ID_RE.match(str(it.get('id', ''))) for it in items) if m]
-    next_id = (max(used) if used else 0) + 1
 
     for name in new:
         stem = os.path.splitext(name)[0]
@@ -110,12 +132,24 @@ def main():
                 print('could not read %s, skipped: %s' % (name, e))
                 continue
         items.append({
-            'id': 'w%d' % next_id,
+            'id': '',
             'thumb': url_for(thumb_name),
             'full': url_for(name),
         })
-        print('added %s -> %s' % (name, 'w%d' % next_id))
-        next_id += 1
+        print('added %s' % name)
+
+    # 3. renumber so the list is w1..wN with no gaps, in the order it already has
+    changed = bool(new) or bool(gone) or bool(dropped_thumbs)
+    for i, it in enumerate(items):
+        want = 'w%d' % (i + 1)
+        if it.get('id') != want:
+            print('renumbered %s -> %s' % (it.get('id'), want))
+            it['id'] = want
+            changed = True
+
+    if not changed:
+        print('%s is already up to date' % JSON_PATH)
+        return 0
 
     doc['items'] = items
     with open(JSON_PATH, 'w', encoding='utf-8') as fh:
