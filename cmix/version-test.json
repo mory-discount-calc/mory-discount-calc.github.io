@@ -1,24 +1,39 @@
 {
- "versionCode": 627,
- "versionName": "1.627",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.627.apk",
- "md5": "532f0083da6bcd2c677a49da64be400b",
- "size": 5561013,
- "notes_ar": "الإصدار 1.627: رجوع كامل لنسخة 1.624",
- "notes_en": "Release 1.627: a full rollback to 1.624",
+ "versionCode": 628,
+ "versionName": "1.628",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.628.apk",
+ "md5": "5e36aef26d8e3a30af597f6591d353b3",
+ "size": 5556917,
+ "notes_ar": "الإصدار 1.628: كارت الهجري الصغير وكارت الساعة الصغير ثابتين على صورة العرض",
+ "notes_en": "Release 1.628: the small Hijri card and the small clock card hold fixed sample pictures",
  "changes_ar": [
-  "التطبيق رجع لنسخة ١.٦٢٤ بالظبط، عشان المشكلة اللي ظهرت في ١.٦٢٦",
-  "كروت الجاليري زي ما كانت قبل التغيير"
+  "كارت الهجري الصغير (المربع) ثابت على السبت ١٩ ديسمبر ٢٠٢٦ / ١٠ رجب ١٤٤٨",
+  "كارت الساعة الصغير (المربع) ثابت على ١٠:٣٤",
+  "باقي الكروت والتبويبات والخلفيات زي ما هي"
  ],
  "changes_en": [
-  "The app is back to exactly what 1.624 was, after the startup crash in 1.626",
-  "The gallery cards are as they were before the change"
+  "The small square Hijri card holds Saturday 19 December 2026 / 10 Rajab 1448",
+  "The small square clock card holds 10:34",
+  "Every other card, the tabs and the wallpapers are unchanged"
  ],
  "tabs": [],
- "delta": 5561013,
+ "delta": 5556917,
  "deltaText": "",
- "deltaOf": 624,
+ "deltaOf": 627,
  "history": [
+  {
+   "code": 628,
+   "ar": [
+    "كارت الهجري الصغير (المربع) ثابت على السبت ١٩ ديسمبر ٢٠٢٦ / ١٠ رجب ١٤٤٨",
+    "كارت الساعة الصغير (المربع) ثابت على ١٠:٣٤",
+    "باقي الكروت والتبويبات والخلفيات زي ما هي"
+   ],
+   "en": [
+    "The small square Hijri card holds Saturday 19 December 2026 / 10 Rajab 1448",
+    "The small square clock card holds 10:34",
+    "Every other card, the tabs and the wallpapers are unchanged"
+   ]
+  },
   {
    "code": 627,
    "ar": [
