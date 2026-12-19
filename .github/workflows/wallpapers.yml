@@ -1,0 +1,29 @@
+name: Wallpapers
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cmix/walls/**'
+permissions:
+  contents: write
+concurrency:
+  group: wallpapers
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --quiet pillow pillow-heif
+      - run: python3 .github/scripts/wallpapers.py
+      - run: |
+          git config user.name  "cmix-wallpapers"
+          git config user.email "cmix-wallpapers@users.noreply.github.com"
+          git add cmix/walls cmix/wallpapers.json
+          if git diff --cached --quiet; then echo "nothing to commit"; else
+            git commit -m "Wallpapers: add new pictures"; git push; fi
