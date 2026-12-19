@@ -2,8 +2,8 @@
 """Keep cmix/wallpapers.json in step with the pictures in cmix/walls.
 
 Runs on every push that touches cmix/walls/**. For each wallpaper picture that has no
-entry yet it makes a 1080px-wide thumbnail next to it and appends an entry, and it re-makes
-any thumbnail that is still the old 600px size. A picture that
+entry yet it makes a 1440px-wide thumbnail next to it and appends an entry, and it re-makes
+any thumbnail that is narrower than the size it now makes. A picture that
 was deleted from cmix/walls loses its entry, its thumbnail goes with it, and the rest are
 renumbered so the list is always w1..wN with no gaps, in the same order. Renumbering is
 idempotent: when nothing changed, nothing is written and nothing is committed.
@@ -25,7 +25,7 @@ except Exception:  # pragma: no cover - the workflow installs it, this is only a
 WALLS = 'cmix/walls'
 JSON_PATH = 'cmix/wallpapers.json'
 BASE = 'https://mory-discount-calc.github.io/cmix/walls/'
-THUMB_WIDTH = 1080
+THUMB_WIDTH = 1440
 IMAGE_EXTS = {'.jpg', '.jpeg', '.png', '.webp', '.heic', '.heif'}
 ID_RE = re.compile(r'^w(\d+)$')
 
@@ -165,8 +165,9 @@ def main():
 
 
 def make_thumb(src, dst):
-    """A preview the size of the phone's screen: 1080 wide, so an opened wallpaper is sharp at once
-    instead of an upscaled 600px picture. The uploaded file itself is never touched."""
+    """A preview the size of a wide phone's screen: 1440 wide, so an opened wallpaper is drawn at its
+    own size on a 1440-wide screen instead of being stretched up from 1080. The uploaded file itself
+    is never touched, and a picture narrower than 1440 is only ever left at its own width."""
     im = Image.open(src)
     if im.mode not in ('RGB', 'L'):
         im = im.convert('RGB')
@@ -177,7 +178,7 @@ def make_thumb(src, dst):
 
 
 def thumb_too_small(dst):
-    """True when the thumbnail on disk is not the size this script now makes (an older 600px one)."""
+    """True when the thumbnail on disk is narrower than the size this script now makes."""
     try:
         with Image.open(dst) as im:
             return im.width < THUMB_WIDTH
