@@ -1,28 +1,43 @@
 {
- "versionCode": 619,
- "versionName": "1.619",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.619.apk",
- "md5": "174501557634facfe2f899f4a7f4a404",
+ "versionCode": 620,
+ "versionName": "1.620",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.620.apk",
+ "md5": "97077b047415520186f260ba1858acc9",
  "size": 5552821,
- "notes_ar": "الإصدار 1.619: تاب الخلفيات بقى بالإنجليزي لما التطبيق إنجليزي، والصور بتظهر، والعدّادات بتتحدّث",
- "notes_en": "Release 1.619: the wallpapers tab follows the app language, the pictures show, and the counters update",
+ "notes_ar": "الإصدار 1.620: عدّادات الخلفيات ثابتة، والشبكة مبقتش ترجف، والخلفيات بدأت من صفر",
+ "notes_en": "Release 1.620: wallpaper counters hold their numbers, the grid stays still, and the wallpapers start from zero",
  "changes_ar": [
-  "شاشة الخلفيات بقت بتتكلم لغة التطبيق: عربي مع العربي وإنجليزي مع الإنجليزي، من الزراير لحد الرسائل",
-  "الصور بتتحمل في الخلفية، فالشبكة والشاشة الكاملة بقوا بيوروا الخلفية نفسها",
-  "عدّاد المشاهدات بقى بيتحدّث على طول، ورقم اللايك بيتقري من السيرفر",
-  "شيلنا شريط الصور الصغيرة من تحت الشاشة الكاملة"
+  "عدّادات الخلفيات بقت ثابتة: آخر رقم التطبيق قراه بيفضل معروض على طول، مش بيرجع صفر لما تفتح التطبيق",
+  "الرقم بيزيد بس لما حد يفتح خلفية فعلاً، وبيفضل زي ما هو لحد ساعتها",
+  "الشبكة بقت ثابتة: مفيش رجفة ولا إعادة رسم لما ترجع من شاشة الخلفية",
+  "الخلفيات الستة بدأت من صفر بعدّادات جديدة"
  ],
  "changes_en": [
-  "The wallpapers screens follow the app language now: Arabic with Arabic, English with English, from the buttons to the messages",
-  "Pictures load in the background, so the grid and the full screen show the wallpaper itself",
-  "The view count updates straight away, and the like number is read back from the server",
-  "The row of small pictures is gone from the full screen"
+  "Wallpaper counters hold their number now: the last count the app read stays on screen instead of dropping to zero when the app opens",
+  "A count only goes up when someone actually opens a wallpaper, and it holds at the last known number until then",
+  "The grid stays still: no shake or redraw when you come back from a wallpaper",
+  "The six wallpapers start from zero, with fresh counters"
  ],
  "tabs": [],
  "delta": 5552821,
  "deltaText": "",
- "deltaOf": 618,
+ "deltaOf": 619,
  "history": [
+  {
+   "code": 620,
+   "ar": [
+    "عدّادات الخلفيات بقت ثابتة: آخر رقم التطبيق قراه بيفضل معروض على طول، مش بيرجع صفر لما تفتح التطبيق",
+    "الرقم بيزيد بس لما حد يفتح خلفية فعلاً، وبيفضل زي ما هو لحد ساعتها",
+    "الشبكة بقت ثابتة: مفيش رجفة ولا إعادة رسم لما ترجع من شاشة الخلفية",
+    "الخلفيات الستة بدأت من صفر بعدّادات جديدة"
+   ],
+   "en": [
+    "Wallpaper counters hold their number now: the last count the app read stays on screen instead of dropping to zero when the app opens",
+    "A count only goes up when someone actually opens a wallpaper, and it holds at the last known number until then",
+    "The grid stays still: no shake or redraw when you come back from a wallpaper",
+    "The six wallpapers start from zero, with fresh counters"
+   ]
+  },
   {
    "code": 619,
    "ar": [
