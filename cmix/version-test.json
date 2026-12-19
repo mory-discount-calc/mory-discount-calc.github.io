@@ -1,30 +1,47 @@
 {
- "versionCode": 621,
- "versionName": "1.621",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.621.apk",
- "md5": "ed746fb01730001ed8d1fbe370d2838e",
- "size": 5556917,
- "notes_ar": "الإصدار 1.621: تابات للخلفيات، وتاب تدرج الألوان فيه 38 تدرج بيتولد جوه التطبيق على مقاس شاشتك، ومن غير فلاش أسود",
- "notes_en": "Release 1.621: tabs for the wallpapers screen, a Gradients tab with 38 gradients drawn on your own screen, and no black flash",
+ "versionCode": 622,
+ "versionName": "1.622",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.622.apk",
+ "md5": "203848975d249a3d90aac82186bd6d7a",
+ "size": 5561013,
+ "notes_ar": "الإصدار 1.622: سطر الفاضي بيظهر للتاب اللي انت عليه بس، وشريط التابات في النص وبيتحرك بنعومة وبنفس شكل شريط التنقل، والتدرجات كلها مختلفة",
+ "notes_en": "Release 1.622: the empty line shows only on the tab you are on, the tab capsule is centred and slides like the bottom navigation, and all 38 gradients are distinct",
  "changes_ar": [
-  "الخلفيات بقت تابات فوق: الخلفيات، المفضلة، تدرج الألوان - والقلب اللي كان فوق اتشال",
-  "تاب تدرج الألوان فيه 38 تدرج، كل واحد بيتولد جوه التطبيق على مقاس شاشتك بالظبط، من غير صور ولا بكسلة",
-  "العدّاد واللايك والمفضلة شغالين على كل تدرج زي الخلفيات",
-  "مفيش فلاش أسود: التنقل بين التابات مش بيعيد بناء الشبكة، والشاشة الكاملة بتفتح على طول، والقلب واللايك بيغيروا نفسهم بس",
-  "تاب الخلفيات فاضي دلوقتي لحد ما الخلفيات بتاعتك توصل، ومكتوب فيه كده"
+  "التاب اللي انت عليه بس هو اللي بيبان فيه سطر إنه فاضي - مفيش سطر تاب تاني بيظهر تحته",
+  "شريط التابات في النص على الصفحة، بنفس مقاسه",
+  "المربع اللي ورا التاب المختار بيتحرك مع التاب اللي انت عليه، وبينزلق بنعومة بين التابات",
+  "شريط التابات بقى هو نفسه شريط التنقل اللي تحت: نفس لون الكبسولة ونفس لون المربع المختار، وبيتغيروا مع الثيم زي اللي تحت",
+  "راجعت الـ38 تدرج: مفيش اتنين متطابقين ولا قريبين من بعض، و7 منهم اتغيروا لألوان في ناحية تانية من الطيف"
  ],
  "changes_en": [
-  "The wallpapers screen has tabs now: Wallpapers, Favorites, Gradients - and the heart at the top is gone",
-  "The Gradients tab holds 38 gradients, each drawn inside the app at your screen's own size, with no pictures and no pixelation",
-  "The view count, the like and the favourite work on every gradient just like on a wallpaper",
-  "No black flash: switching tabs never rebuilds the grid, the full screen opens straight away, and the heart and like redraw only themselves",
-  "The Wallpapers tab is empty until your own wallpapers arrive, and it says so"
+  "Only the tab you are on shows an empty line - no other tab's empty state appears under it",
+  "The tab capsule sits centred on the page, at the same size it is now",
+  "The solid pill follows the tab you are on and slides smoothly between tabs",
+  "The tab capsule is now the same control as the bottom navigation: same capsule colour and same solid pill colour, both changing with the theme exactly as the bottom one does",
+  "Audited all 38 gradients: no two are the same or close enough to look alike, and 7 of them moved to a different part of the spectrum"
  ],
  "tabs": [],
- "delta": 5556917,
+ "delta": 5561013,
  "deltaText": "",
- "deltaOf": 620,
+ "deltaOf": 621,
  "history": [
+  {
+   "code": 622,
+   "ar": [
+    "التاب اللي انت عليه بس هو اللي بيبان فيه سطر إنه فاضي - مفيش سطر تاب تاني بيظهر تحته",
+    "شريط التابات في النص على الصفحة، بنفس مقاسه",
+    "المربع اللي ورا التاب المختار بيتحرك مع التاب اللي انت عليه، وبينزلق بنعومة بين التابات",
+    "شريط التابات بقى هو نفسه شريط التنقل اللي تحت: نفس لون الكبسولة ونفس لون المربع المختار، وبيتغيروا مع الثيم زي اللي تحت",
+    "راجعت الـ38 تدرج: مفيش اتنين متطابقين ولا قريبين من بعض، و7 منهم اتغيروا لألوان في ناحية تانية من الطيف"
+   ],
+   "en": [
+    "Only the tab you are on shows an empty line - no other tab's empty state appears under it",
+    "The tab capsule sits centred on the page, at the same size it is now",
+    "The solid pill follows the tab you are on and slides smoothly between tabs",
+    "The tab capsule is now the same control as the bottom navigation: same capsule colour and same solid pill colour, both changing with the theme exactly as the bottom one does",
+    "Audited all 38 gradients: no two are the same or close enough to look alike, and 7 of them moved to a different part of the spectrum"
+   ]
+  },
   {
    "code": 621,
    "ar": [
