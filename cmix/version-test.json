@@ -1,30 +1,35 @@
 {
- "versionCode": 646,
+ "versionCode": 647,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.646.apk",
- "md5": "65a6c126794be395cd34f02fd3d9880c",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.647.apk",
+ "md5": "7fa5fd6fc4e805f44e224048628a5bb3",
  "size": 5581493,
- "notes_ar": "الإصدار 1.646: إصلاحات في شاشة عرض الخلفية وشاشة التعيين",
- "notes_en": "Release 1.646: fixes to the wallpaper screen and the set-wallpaper sheet",
+ "notes_ar": "الإصدار 1.647: لمعان الصورة الحقيقي، وتأثير دوس واضح في شاشة التعيين",
+ "notes_en": "Release 1.647: the preview at its true brightness, and a visible press effect in the sheet",
  "changes_ar": [
-  "دوس مفضلة أو الإعجاب أو التحميل بقى بيتحدث في مكانه فورًا، من غير ما تخرج من الشاشة وترجع",
-  "صورة الخلفية في شاشة العرض بقت بلمعانها الحقيقي، شيلنا الطبقة اللي كانت بتغمقها",
-  "شاشة تعيين الخلفية بتفتح من غير ما يكون فيه اختيار، والتلاتة بيض، واللي تدوس عليه هو اللي يزرق، ولو دوست تعيين من غير اختيار بيتعين على الاتنين",
-  "أيقونة الاتنين بقت بيت وصندوق جانب بعض بمقاس واحد، بدل ما كانوا فوق بعض",
-  "كل حاجة في شاشة التعيين بقت بتدي نفس تأثير الدوس بتاع الكارت"
+  "صورة الخلفية في شاشة العرض بقت بلمعانها الحقيقي زي ماهي، حتى وشاشة التعيين مفتوحة",
+  "كل مربع في شاشة التعيين وزرار تعيين بقوا بيدوا تأثير دوس واضح تحت الصباع، زي مربعات الكارت"
  ],
  "changes_en": [
-  "Tapping Favorite, Like or Download now updates that tile on the spot, with no need to leave the screen and come back",
-  "The wallpaper preview now shows the picture at its true brightness - the dark layer over it is gone",
-  "The set-wallpaper sheet opens with nothing chosen and all three white; the one tapped turns blue, and SET with nothing chosen applies to both",
-  "The Both tile's house and lock now sit side by side at the same size instead of stacked",
-  "Every control in the set-wallpaper sheet now gives the same press feedback as the card's"
+  "The preview keeps the picture's own brightness, even with the set-wallpaper sheet open",
+  "Every tile in the sheet and the set bar now show a clear press shade under the finger, the same as the card's tiles"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 645,
+ "deltaOf": 646,
  "history": [
+  {
+   "code": 647,
+   "ar": [
+    "صورة الخلفية في شاشة العرض بقت بلمعانها الحقيقي زي ماهي، حتى وشاشة التعيين مفتوحة",
+    "كل مربع في شاشة التعيين وزرار تعيين بقوا بيدوا تأثير دوس واضح تحت الصباع، زي مربعات الكارت"
+   ],
+   "en": [
+    "The preview keeps the picture's own brightness, even with the set-wallpaper sheet open",
+    "Every tile in the sheet and the set bar now show a clear press shade under the finger, the same as the card's tiles"
+   ]
+  },
   {
    "code": 646,
    "ar": [
