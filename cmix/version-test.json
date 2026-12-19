@@ -1,22 +1,31 @@
 {
- "versionCode": 642,
+ "versionCode": 643,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.642.apk",
- "md5": "485db24e82c51ac4f347e356ac603a1e",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.643.apk",
+ "md5": "f6d521c36cda2176e13c6cf684e3b2ff",
  "size": 5573301,
- "notes_ar": "الإصدار 1.642: الصور بتتحفظ باسم CMix_1 و CMix_2 بترتيب التحميل",
- "notes_en": "Release 1.642: saved pictures are CMix_1, CMix_2 in the order he saves them",
+ "notes_ar": "الإصدار 1.643: w1 بتتحفظ CMix_1 و w2 بتتحفظ CMix_2",
+ "notes_en": "Release 1.643: w1 saves as CMix_1, w2 as CMix_2",
  "changes_ar": [
-  "الصورة المحفوظة بقت باسم CMix_1 و CMix_2 و CMix_3 بترتيب التحميل، مش باسم الملف اللي اترفع"
+  "الصورة المحفوظة بقت باسم رقم الخلفية نفسها: w1 بتتحفظ CMix_1 و w2 بتتحفظ CMix_2"
  ],
  "changes_en": [
-  "Saved pictures are named CMix_1, CMix_2, CMix_3 in the order he saves them, not after the uploaded file"
+  "Saved pictures take the wallpaper's own number: w1 saves as CMix_1, w2 as CMix_2"
  ],
  "tabs": [],
  "delta": 5573301,
  "deltaText": "",
- "deltaOf": 641,
+ "deltaOf": 642,
  "history": [
+  {
+   "code": 643,
+   "ar": [
+    "الصورة المحفوظة بقت باسم رقم الخلفية نفسها: w1 بتتحفظ CMix_1 و w2 بتتحفظ CMix_2"
+   ],
+   "en": [
+    "Saved pictures take the wallpaper's own number: w1 saves as CMix_1, w2 as CMix_2"
+   ]
+  },
   {
    "code": 642,
    "ar": [
