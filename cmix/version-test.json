@@ -1,25 +1,25 @@
 {
- "versionCode": 651,
- "versionName": "1.651",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.651.apk",
- "md5": "1091d787335ed74bc9b8407c79c0e8a8",
+ "versionCode": 652,
+ "versionName": "1.652",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.652.apk",
+ "md5": "d423a91d58c44ed0e6c8a01c22ceedc1",
  "size": 5589685,
- "notes_ar": "الإصدار 1.651: الصور بقت تفضل محفوظة على الموبايل، الشبكة بقت بتفتح من غير ما تنزّل تاني",
- "notes_en": "Release 1.651: the pictures stay on the phone, so the grid opens without downloading them again",
+ "notes_ar": "الإصدار 1.652: الشبكة بقت بتفتح على طول من الصور المحفوظة على الموبايل، مش بتستنى التحميل",
+ "notes_en": "Release 1.652: the grid opens from the pictures kept on the phone, without waiting for downloads",
  "changes_ar": [
-  "الشبكة بقت بتفتح من غير ما تنزّل الصور تاني: الصورة اللي نزلت مرة بتفضل على الموبايل",
-  "لو تحميل صورة فشل مرة، التطبيق بيحاول تاني مرتين بدل ما يفضل يدور على الفاضي",
-  "تنزيل الصور الكبيرة في الخلفية بقى على مساره لوحده، فمش بيبطّأ مربعات الشبكة"
+  "مربعات الشبكة بقى ليها مسارها لوحدها، فمش بتستنى عدادات ولا تحميل صور تانية",
+  "قراءة العدادات بقت على مسار لوحدها",
+  "لو تحميل صورة فشل أو حصل خطأ، التطبيق بيعرف وبيحاول تاني بدل ما يفضل يدور"
  ],
  "changes_en": [
-  "The grid opens without downloading the pictures again: a picture that has arrived once stays on the phone",
-  "A tile whose picture fails to load tries twice more instead of spinning forever",
-  "Fetching the full-size pictures in the background now runs on its own thread, so it never slows the grid tiles"
+  "The grid tiles have their own path now, so they never wait behind counters or another picture download",
+  "Reading the counters runs on its own thread",
+  "If a picture fails or throws, the app hears about it and tries again instead of spinning"
  ],
  "tabs": [],
  "delta": 5589685,
  "deltaText": "",
- "deltaOf": 650,
+ "deltaOf": 651,
  "history": [
   {
    "code": 649,
