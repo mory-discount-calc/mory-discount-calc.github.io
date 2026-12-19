@@ -1,26 +1,39 @@
 {
- "versionCode": 625,
- "versionName": "1.625",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.625.apk",
- "md5": "fa7a3c1460f8380d77bc98e0532c5703",
- "size": 5458613,
- "notes_ar": "الإصدار 1.625: كارت الهجري الصغير وكارت الساعة الصغير بقوا ثابتين على صورة العرض",
- "notes_en": "Release 1.625: the small Hijri card and the small clock card now hold fixed showcase pictures",
+ "versionCode": 626,
+ "versionName": "1.626",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.626.apk",
+ "md5": "42110532620dd35a5ba3e73df2c18f43",
+ "size": 5561013,
+ "notes_ar": "الإصدار 1.626: نفس تغييرات 1.625 مع تصليح تعبئة الملف عشان يتثبت على الموبايل",
+ "notes_en": "Release 1.626: the same card changes as 1.625, with the package layout fixed so it installs",
  "changes_ar": [
-  "كارت الهجري الصغير (المربع) بقى ثابت على السبت ١٩ ديسمبر ٢٠٢٦ / ١٠ رجب ١٤٤٨، مش بيتحرك مع تاريخ الموبايل",
-  "كارت الساعة الصغير (المربع) بقى ثابت على ١٠:٣٤ زي كارت الساعة الكبير",
+  "كارت الهجري الصغير (المربع) ثابت على السبت ١٩ ديسمبر ٢٠٢٦ / ١٠ رجب ١٤٤٨، مش بيتحرك مع تاريخ الموبايل",
+  "كارت الساعة الصغير (المربع) ثابت على ١٠:٣٤ زي كارت الساعة الكبير",
   "باقي الكروت كلها زي ما هي، مفيش أي تغيير تاني"
  ],
  "changes_en": [
-  "The small square Hijri card now holds Saturday 19 December 2026 / 10 Rajab 1448 instead of following the phone's date",
-  "The small square clock card now holds 10:34, the same time as the wide clock card",
+  "The small square Hijri card holds Saturday 19 December 2026 / 10 Rajab 1448 instead of following the phone's date",
+  "The small square clock card holds 10:34, the same time as the wide clock card",
   "Every other card is unchanged"
  ],
  "tabs": [],
- "delta": 5458613,
+ "delta": 5561013,
  "deltaText": "",
- "deltaOf": 624,
+ "deltaOf": 625,
  "history": [
+  {
+   "code": 626,
+   "ar": [
+    "كارت الهجري الصغير (المربع) ثابت على السبت ١٩ ديسمبر ٢٠٢٦ / ١٠ رجب ١٤٤٨، مش بيتحرك مع تاريخ الموبايل",
+    "كارت الساعة الصغير (المربع) ثابت على ١٠:٣٤ زي كارت الساعة الكبير",
+    "باقي الكروت كلها زي ما هي، مفيش أي تغيير تاني"
+   ],
+   "en": [
+    "The small square Hijri card holds Saturday 19 December 2026 / 10 Rajab 1448 instead of following the phone's date",
+    "The small square clock card holds 10:34, the same time as the wide clock card",
+    "Every other card is unchanged"
+   ]
+  },
   {
    "code": 625,
    "ar": [
