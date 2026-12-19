@@ -1,26 +1,39 @@
 {
- "versionCode": 632,
+ "versionCode": 633,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.632.apk",
- "md5": "1a52ee1754e2dc71f5abd4af0e5607ae",
- "size": 5565109,
- "notes_ar": "الإصدار 1.632: الكارتين الصغيرين ثابتين على ١٧ ديسمبر ٢٠٢٦ / ٠٣:٣٣",
- "notes_en": "Release 1.632: both small cards hold 17 December 2026 / 03:33",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.633.apk",
+ "md5": "a440e52236c07ef53d660fe3785e667a",
+ "size": 5569205,
+ "notes_ar": "الإصدار 1.633: الخلفيات بتظهر على طول، العدّاد مظبوط، والتحميل بيشتغل",
+ "notes_en": "Release 1.633: wallpapers appear instantly, the counter is right, download works",
  "changes_ar": [
-  "كارت الهجري الصغير ثابت على الخميس ١٧ ديسمبر ٢٠٢٦ / ٨ رجب ١٤٤٨",
-  "كارت الساعة الصغير ثابت على ٠٣:٣٣",
-  "صور الكروت في شاشة الإضافة زي ما كانت في ١.٦٣٠"
+  "الخلفيات بتظهر على طول من غير تحميل ظاهر لما تفتح التطبيق من جديد",
+  "عدّاد المشاهدة بيزيد أول ما تفتح الخلفية، ومش بيرجع لورا",
+  "زرار التحميل بيحفظ الصورة في معرض الصور، وبعدها العلامة بتتحول لصح"
  ],
  "changes_en": [
-  "The small Hijri card holds Thursday 17 December 2026 / 8 Rajab 1448",
-  "The small clock card holds 03:33",
-  "The picker pictures are the ones from 1.630"
+  "Wallpapers appear instantly instead of reloading on a cold start",
+  "The view count goes up the moment a wallpaper opens and never goes backwards",
+  "The download button saves the picture to the gallery and the arrow turns into a check"
  ],
  "tabs": [],
- "delta": 5565109,
+ "delta": 5569205,
  "deltaText": "",
- "deltaOf": 630,
+ "deltaOf": 632,
  "history": [
+  {
+   "code": 633,
+   "ar": [
+    "الخلفيات بتظهر على طول من غير تحميل ظاهر لما تفتح التطبيق من جديد",
+    "عدّاد المشاهدة بيزيد أول ما تفتح الخلفية، ومش بيرجع لورا",
+    "زرار التحميل بيحفظ الصورة في معرض الصور، وبعدها العلامة بتتحول لصح"
+   ],
+   "en": [
+    "Wallpapers appear instantly instead of reloading on a cold start",
+    "The view count goes up the moment a wallpaper opens and never goes backwards",
+    "The download button saves the picture to the gallery and the arrow turns into a check"
+   ]
+  },
   {
    "code": 632,
    "ar": [
