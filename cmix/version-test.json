@@ -1,25 +1,31 @@
 {
- "versionCode": 649,
- "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.649.apk",
- "md5": "1c9bb0926e411b9e80995e12dd5d76f4",
- "size": 5581493,
- "notes_ar": "الإصدار 1.649: ترتيب التابات بقى خلفيات، تدرج الألوان، المفضلة",
- "notes_en": "Release 1.649: the top tabs now read Wallpapers, Gradients, Favorites",
+ "versionCode": 650,
+ "versionName": "1.650",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.650.apk",
+ "md5": "da2d28e54fe2f4542c07336130eba470",
+ "size": 5589685,
+ "notes_ar": "الإصدار 1.650: احتفال لما تحمّل خلفية، أسماء ملفات على اسم الخلفية، الخلفية بتفتح على صورتها على طول، العدادات من صفر",
+ "notes_en": "Release 1.650: a celebration when a wallpaper saves, files named after the wallpaper, the picture on screen at once, counters start at zero",
  "changes_ar": [
-  "ترتيب التابات فوق بقى: خلفيات، تدرج الألوان، المفضلة - يعني درج الألوان قبل المفضلة",
-  "في العربي التابات بتمشي من اليمين للشمال: خلفيات على اليمين، وبعدها تدرج الألوان، والمفضلة على الشمال",
-  "كلمة تدرج الألوان رجعت لمقاس 15 زي 624، والتانيتين 17، عشان تبان كلها بنفس الحجم"
+  "احتفال فوق الصورة لما التحميل يخلص: شرارات زرقاء وموف قصيرة، حوالي ثانية وأربعين",
+  "الصور بتتحفظ باسم الخلفية نفسها: cmix_w1 للصور و cmix_g1 للتدرجات، فمش بيتلخبطوا في الجاليري",
+  "الخلفية بتفتح على صورتها على طول بدل ما تفضل سودة لحد ما تنزل",
+  "الصور الكبيرة اللي كانت بتطلع سودة بقت تفتح، وبنتفك بحجم الموبايل يقدر عليه",
+  "كل العدادات بتبدأ من صفر، والإعجاب رجع يشتغل",
+  "المصغرات بقت بعرض الشاشة، فالمعاينة بقت أوضح"
  ],
  "changes_en": [
-  "The top tabs now read Wallpapers, Gradients, Favorites - Gradients before Favorites",
-  "In Arabic the row runs right to left: خلفيات at the right, then تدرج الألوان, then المفضلة at the left",
-  "The gradients word is back at 15sp as in 624 and the other two at 17sp, so the three read the same size"
+  "A celebration over the picture when a save finishes: short blue and magenta bursts, about 1.4 seconds",
+  "Saved files are named after the wallpaper itself: cmix_w1 for pictures, cmix_g1 for gradients, so they never clash in the gallery",
+  "A wallpaper opens on its picture at once instead of staying black until it downloads",
+  "The big uploads that came up black now open: the picture is decoded at a size the phone can hold",
+  "All counters start at zero, and liking works again",
+  "Thumbnails are screen width, so the preview is sharp"
  ],
  "tabs": [],
- "delta": 0,
+ "delta": 5589685,
  "deltaText": "",
- "deltaOf": 648,
+ "deltaOf": 649,
  "history": [
   {
    "code": 649,
