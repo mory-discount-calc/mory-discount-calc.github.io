@@ -1,30 +1,31 @@
 {
- "versionCode": 623,
- "versionName": "1.623",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.623.apk",
- "md5": "b65d504841882f04ddaae1296d309c8a",
+ "versionCode": 624,
+ "versionName": "1.624",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.624.apk",
+ "md5": "4a082f2133437294e00e8578c4095500",
  "size": 5561013,
- "notes_ar": "الإصدار 1.623: سطر الفاضي بيظهر للتاب اللي انت عليه بس، وشريط التابات في النص وبيتحرك بنعومة وبنفس شكل شريط التنقل، والتدرجات كلها مختلفة",
- "notes_en": "Release 1.623: the empty line shows only on the tab you are on, the tab capsule is centred and slides like the bottom navigation, and all 38 gradients are distinct",
+ "notes_ar": "الإصدار 1.624: تاب تدرج الألوان في العربي بقى بنفس مقاس التانين",
+ "notes_en": "Release 1.624: the Arabic Gradients tab label now sits at the same size as the other two",
  "changes_ar": [
-  "التاب اللي انت عليه بس هو اللي بيبان فيه سطر إنه فاضي - مفيش سطر تاب تاني بيظهر تحته",
-  "شريط التابات في النص على الصفحة، بنفس مقاسه",
-  "المربع اللي ورا التاب المختار بيتحرك مع التاب اللي انت عليه، وبينزلق بنعومة بين التابات",
-  "شريط التابات بقى هو نفسه شريط التنقل اللي تحت: نفس لون الكبسولة ونفس لون المربع المختار، وبيتغيروا مع الثيم زي اللي تحت",
-  "راجعت الـ38 تدرج: مفيش اتنين متطابقين ولا قريبين من بعض، و7 منهم اتغيروا لألوان في ناحية تانية من الطيف"
+  "تاب تدرج الألوان في العربي بقى أصغر شوية (15 بدل 17) عشان يبان قد خلفيات والمفضلة، والباقي زي ما هو"
  ],
  "changes_en": [
-  "Only the tab you are on shows an empty line - no other tab's empty state appears under it",
-  "The tab capsule sits centred on the page, at the same size it is now",
-  "The solid pill follows the tab you are on and slides smoothly between tabs",
-  "The tab capsule is now the same control as the bottom navigation: same capsule colour and same solid pill colour, both changing with the theme exactly as the bottom one does",
-  "Audited all 38 gradients: no two are the same or close enough to look alike, and 7 of them moved to a different part of the spectrum"
+  "In Arabic the Gradients tab label is set a little smaller so it sits at the same size as the other two; everything else is unchanged"
  ],
  "tabs": [],
  "delta": 5561013,
  "deltaText": "",
- "deltaOf": 622,
+ "deltaOf": 623,
  "history": [
+  {
+   "code": 624,
+   "ar": [
+    "تاب تدرج الألوان في العربي بقى أصغر شوية (15 بدل 17) عشان يبان قد خلفيات والمفضلة، والباقي زي ما هو"
+   ],
+   "en": [
+    "In Arabic the Gradients tab label is set a little smaller so it sits at the same size as the other two; everything else is unchanged"
+   ]
+  },
   {
    "code": 623,
    "ar": [
