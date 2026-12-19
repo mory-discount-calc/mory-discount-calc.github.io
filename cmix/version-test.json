@@ -1,24 +1,39 @@
 {
- "versionCode": 644,
+ "versionCode": 645,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.644.apk",
- "md5": "32957306e21cca9cdcf4515fc175ed4d",
- "size": 5577397,
- "notes_ar": "الإصدار 1.644: الصورة بقت مالياة الشاشة، وكارت الأزرار بشكل جديد",
- "notes_en": "Release 1.644: the picture fills the screen, and the action card has a new layout",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.645.apk",
+ "md5": "a16dc7471cf248100d97eacb731c7fda",
+ "size": 5581493,
+ "notes_ar": "الإصدار 1.645: الصورة بقت مالياة الشاشة، كارت أزرار جديد، وشاشة تعيين من عندنا",
+ "notes_en": "Release 1.645: the picture fills the screen, a new action card, and our own set-wallpaper sheet",
  "changes_ar": [
   "صورة الخلفية بقت مالياة الشاشة كلها، مفيش شرايط سودة على اليمين ولا الشمال",
-  "كارت الأزرار تحت بقى تلات مربعات: تحميل، مفضلة، والإعجاب ورقمه، وتحته زرار تعيين بعرض الكارت"
+  "كارت الأزرار تحت بقى تلات مربعات: تحميل، مفضلة، والإعجاب ورقمه، وتحته زرار تعيين بعرض الكارت",
+  "شاشة تعيين الخلفية بقت من عندنا: تلات اختيارات (الرئيسية، القفل، الاتنين) وزرار تعيين، بدل نافذة الموبايل"
  ],
  "changes_en": [
   "The picture now fills the whole screen, with no black strips at the sides",
-  "The action card is now three tiles (download, favourite, like with its count) with the apply bar underneath"
+  "The action card is now three tiles (download, favourite, like with its count) with the apply bar underneath",
+  "Setting the wallpaper now uses our own sheet: three choices (home, lock, both) and a set bar, instead of the phone's dialog"
  ],
  "tabs": [],
  "delta": 4096,
  "deltaText": "",
- "deltaOf": 643,
+ "deltaOf": 644,
  "history": [
+  {
+   "code": 645,
+   "ar": [
+    "صورة الخلفية بقت مالياة الشاشة كلها، مفيش شرايط سودة على اليمين ولا الشمال",
+    "كارت الأزرار تحت بقى تلات مربعات: تحميل، مفضلة، والإعجاب ورقمه، وتحته زرار تعيين بعرض الكارت",
+    "شاشة تعيين الخلفية بقت من عندنا: تلات اختيارات (الرئيسية، القفل، الاتنين) وزرار تعيين، بدل نافذة الموبايل"
+   ],
+   "en": [
+    "The picture now fills the whole screen, with no black strips at the sides",
+    "The action card is now three tiles (download, favourite, like with its count) with the apply bar underneath",
+    "Setting the wallpaper now uses our own sheet: three choices (home, lock, both) and a set bar, instead of the phone's dialog"
+   ]
+  },
   {
    "code": 644,
    "ar": [
