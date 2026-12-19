@@ -14,11 +14,17 @@ import sys
 
 from PIL import Image
 
+try:  # iPhone photos arrive as HEIC; this lets Pillow open them
+    import pillow_heif
+    pillow_heif.register_heif_opener()
+except Exception:  # pragma: no cover - the workflow installs it, this is only a safety net
+    print('pillow-heif not available; HEIC uploads will be skipped')
+
 WALLS = 'cmix/walls'
 JSON_PATH = 'cmix/wallpapers.json'
 BASE = 'https://mory-discount-calc.github.io/cmix/walls/'
 THUMB_WIDTH = 600
-IMAGE_EXTS = {'.jpg', '.jpeg', '.png', '.webp'}
+IMAGE_EXTS = {'.jpg', '.jpeg', '.png', '.webp', '.heic', '.heif'}
 ID_RE = re.compile(r'^w(\d+)$')
 
 
@@ -76,8 +82,11 @@ def main():
         full_name = unquote(it['full'].rsplit('/', 1)[-1])
         full_path = os.path.join(WALLS, full_name)
         if os.path.exists(full_path) and not os.path.exists(thumb_path):
-            make_thumb(full_path, thumb_path)
-            print('made missing thumbnail for existing entry %s' % it.get('id'))
+            try:
+                make_thumb(full_path, thumb_path)
+                print('made missing thumbnail for existing entry %s' % it.get('id'))
+            except Exception as e:
+                print('could not make a thumbnail for %s: %s' % (full_name, e))
 
     # 2. append entries for pictures that have none
     new = [f for f in pictures if url_for(f) not in known]
@@ -95,7 +104,11 @@ def main():
         thumb_name = stem + '_thumb.jpg'
         thumb_path = os.path.join(WALLS, thumb_name)
         if not os.path.exists(thumb_path):
-            make_thumb(os.path.join(WALLS, name), thumb_path)
+            try:
+                make_thumb(os.path.join(WALLS, name), thumb_path)
+            except Exception as e:
+                print('could not read %s, skipped: %s' % (name, e))
+                continue
         items.append({
             'id': 'w%d' % next_id,
             'thumb': url_for(thumb_name),
