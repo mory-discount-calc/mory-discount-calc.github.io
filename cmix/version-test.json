@@ -1,26 +1,39 @@
 {
- "versionCode": 630,
+ "versionCode": 631,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.630.apk",
- "md5": "ff3ba468ab208020be53b26ef2bca951",
- "size": 5561013,
- "notes_ar": "الإصدار 1.630: كارت الهجري الصغير وكارت الساعة الصغير ثابتين على صورة العرض",
- "notes_en": "Release 1.630: the small Hijri card and the small clock card hold fixed sample pictures",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.631.apk",
+ "md5": "d03ddc632e4f217f584bcb13b27b95ee",
+ "size": 5597877,
+ "notes_ar": "الإصدار 1.631: صور كروت الودجت بقت من الجاليري نفسه",
+ "notes_en": "Release 1.631: the widget picker pictures now come from the gallery tiles",
  "changes_ar": [
-  "كارت الهجري الصغير (المربع) ثابت على السبت ١٩ ديسمبر ٢٠٢٦ / ١٠ رجب ١٤٤٨",
-  "كارت الساعة الصغير (المربع) ثابت على ١٠:٣٤",
-  "باقي الكروت والتبويبات والخلفيات زي ما هي"
+  "صورة كارت الهجري الصغير في شاشة إضافة الودجت بقت زي ما الكارت بيظهر في الجاليري بالظبط",
+  "صورة كارت الساعة الصغير كذلك",
+  "مفيش أي تغيير تاني في التطبيق"
  ],
  "changes_en": [
-  "The small square Hijri card holds Saturday 19 December 2026 / 10 Rajab 1448",
-  "The small square clock card holds 10:34",
-  "Every other card, the tabs and the wallpapers are unchanged"
+  "The small Hijri card's picture in the Add-widget sheet now matches how the card looks in the gallery",
+  "Same for the small clock card",
+  "Nothing else in the app changed"
  ],
  "tabs": [],
- "delta": 5561013,
+ "delta": 5597877,
  "deltaText": "",
- "deltaOf": 629,
+ "deltaOf": 630,
  "history": [
+  {
+   "code": 631,
+   "ar": [
+    "صورة كارت الهجري الصغير في شاشة إضافة الودجت بقت زي ما الكارت بيظهر في الجاليري بالظبط",
+    "صورة كارت الساعة الصغير كذلك",
+    "مفيش أي تغيير تاني في التطبيق"
+   ],
+   "en": [
+    "The small Hijri card's picture in the Add-widget sheet now matches how the card looks in the gallery",
+    "Same for the small clock card",
+    "Nothing else in the app changed"
+   ]
+  },
   {
    "code": 630,
    "ar": [
