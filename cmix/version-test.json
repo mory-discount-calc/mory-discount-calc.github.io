@@ -1,22 +1,31 @@
 {
- "versionCode": 641,
+ "versionCode": 642,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.641.apk",
- "md5": "76d634b147fedabe8e7188fcf549621a",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.642.apk",
+ "md5": "485db24e82c51ac4f347e356ac603a1e",
  "size": 5573301,
- "notes_ar": "الإصدار 1.641: الصور بتتحفظ باسم CMix_1 و CMix_2",
- "notes_en": "Release 1.641: saved pictures are named CMix_1, CMix_2",
+ "notes_ar": "الإصدار 1.642: الصور بتتحفظ باسم CMix_1 و CMix_2 بترتيب التحميل",
+ "notes_en": "Release 1.642: saved pictures are CMix_1, CMix_2 in the order he saves them",
  "changes_ar": [
-  "الصورة المحفوظة بقت باسم CMix_1 و CMix_2 و CMix_3 بدل اسم الملف اللي اترفع"
+  "الصورة المحفوظة بقت باسم CMix_1 و CMix_2 و CMix_3 بترتيب التحميل، مش باسم الملف اللي اترفع"
  ],
  "changes_en": [
-  "Saved pictures are named CMix_1, CMix_2, CMix_3 instead of the uploaded file's name"
+  "Saved pictures are named CMix_1, CMix_2, CMix_3 in the order he saves them, not after the uploaded file"
  ],
  "tabs": [],
  "delta": 5573301,
  "deltaText": "",
- "deltaOf": 640,
+ "deltaOf": 641,
  "history": [
+  {
+   "code": 642,
+   "ar": [
+    "الصورة المحفوظة بقت باسم CMix_1 و CMix_2 و CMix_3 بترتيب التحميل، مش باسم الملف اللي اترفع"
+   ],
+   "en": [
+    "Saved pictures are named CMix_1, CMix_2, CMix_3 in the order he saves them, not after the uploaded file"
+   ]
+  },
   {
    "code": 641,
    "ar": [
