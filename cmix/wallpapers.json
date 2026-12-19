@@ -1,1 +1,19 @@
-{"items":[]}
+{
+ "items": [
+  {
+   "id": "w1",
+   "thumb": "https://mory-discount-calc.github.io/cmix/walls/w1_thumb.jpg",
+   "full": "https://mory-discount-calc.github.io/cmix/walls/w1.jpg"
+  },
+  {
+   "id": "w2",
+   "thumb": "https://mory-discount-calc.github.io/cmix/walls/w2_thumb.jpg",
+   "full": "https://mory-discount-calc.github.io/cmix/walls/w2.jpg"
+  },
+  {
+   "id": "w3",
+   "thumb": "https://mory-discount-calc.github.io/cmix/walls/w3_thumb.jpg",
+   "full": "https://mory-discount-calc.github.io/cmix/walls/w3.jpg"
+  }
+ ]
+}
