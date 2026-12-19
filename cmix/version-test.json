@@ -1,26 +1,39 @@
 {
- "versionCode": 631,
+ "versionCode": 632,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.631.apk",
- "md5": "d03ddc632e4f217f584bcb13b27b95ee",
- "size": 5597877,
- "notes_ar": "الإصدار 1.631: صور كروت الودجت بقت من الجاليري نفسه",
- "notes_en": "Release 1.631: the widget picker pictures now come from the gallery tiles",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.632.apk",
+ "md5": "1a52ee1754e2dc71f5abd4af0e5607ae",
+ "size": 5565109,
+ "notes_ar": "الإصدار 1.632: الكارتين الصغيرين ثابتين على ١٧ ديسمبر ٢٠٢٦ / ٠٣:٣٣",
+ "notes_en": "Release 1.632: both small cards hold 17 December 2026 / 03:33",
  "changes_ar": [
-  "صورة كارت الهجري الصغير في شاشة إضافة الودجت بقت زي ما الكارت بيظهر في الجاليري بالظبط",
-  "صورة كارت الساعة الصغير كذلك",
-  "مفيش أي تغيير تاني في التطبيق"
+  "كارت الهجري الصغير ثابت على الخميس ١٧ ديسمبر ٢٠٢٦ / ٨ رجب ١٤٤٨",
+  "كارت الساعة الصغير ثابت على ٠٣:٣٣",
+  "صور الكروت في شاشة الإضافة زي ما كانت في ١.٦٣٠"
  ],
  "changes_en": [
-  "The small Hijri card's picture in the Add-widget sheet now matches how the card looks in the gallery",
-  "Same for the small clock card",
-  "Nothing else in the app changed"
+  "The small Hijri card holds Thursday 17 December 2026 / 8 Rajab 1448",
+  "The small clock card holds 03:33",
+  "The picker pictures are the ones from 1.630"
  ],
  "tabs": [],
- "delta": 5597877,
+ "delta": 5565109,
  "deltaText": "",
  "deltaOf": 630,
  "history": [
+  {
+   "code": 632,
+   "ar": [
+    "كارت الهجري الصغير ثابت على الخميس ١٧ ديسمبر ٢٠٢٦ / ٨ رجب ١٤٤٨",
+    "كارت الساعة الصغير ثابت على ٠٣:٣٣",
+    "صور الكروت في شاشة الإضافة زي ما كانت في ١.٦٣٠"
+   ],
+   "en": [
+    "The small Hijri card holds Thursday 17 December 2026 / 8 Rajab 1448",
+    "The small clock card holds 03:33",
+    "The picker pictures are the ones from 1.630"
+   ]
+  },
   {
    "code": 631,
    "ar": [
