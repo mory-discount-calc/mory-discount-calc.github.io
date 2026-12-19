@@ -1,25 +1,25 @@
 {
- "versionCode": 655,
- "versionName": "1.655",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.655.apk",
- "md5": "747a05adb9afb28cc8c49216b044508a",
+ "versionCode": 656,
+ "versionName": "1.656",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.656.apk",
+ "md5": "af775a39196c0bdeab9932fbe079821f",
  "size": 5593781,
- "notes_ar": "الإصدار 1.655: الصور بقت متخزنة في مكان التطبيق، فتقدر تحمّل وتعين الخلفية من غير نت، وعداد المشاهدات بقى يزيد فعلاً",
- "notes_en": "Release 1.655: the pictures are kept in the app storage, so saving and setting a wallpaper work with no internet, and the view count actually goes up",
+ "notes_ar": "الإصدار 1.656: صور المعاينة بقت أوضح على الشاشات الكبيرة، والتطبيق بيقراها بمقاس شاشته بالظبط",
+ "notes_en": "Release 1.656: the preview pictures are sharper on wide screens, and the app reads them at its own screen width",
  "changes_ar": [
-  "الصور الكبيرة بقت في مكان التطبيق مش في الكاش، فلو النت قطع تقدر تحمّل الصورة وتعينها خلفية لو فتحتها قبل كده",
-  "عداد المشاهدات بقى يزيد واحد كل مرة تفتح الصورة، وبيفضل زي ما هو بعد ما تقفل التطبيق",
-  "عداد الإعجابات بيظهر صح، والقلب بيفضل مضيء للصورة اللي عملت لها إعجاب"
+  "صور المعاينة بقت بعرض 1440 بدل 1080، فبتبان أوضح على الموبايلات اللي شاشتها أعرض",
+  "التطبيق بقى يقرا صورة المعاينة بعرض شاشته هو، مش بعرض ثابت 1080",
+  "الصور اللي مش موجودة بعرض 1440 بتفضل بعرضها الأصلي، مفيش تكبير"
  ],
  "changes_en": [
-  "Full pictures are kept in the app storage instead of the cache, so with no internet you can still save and set a picture you have opened before",
-  "The view count goes up by one each time you open a picture, and it stays after the app is closed",
-  "The like count shows right, and the heart stays lit on a picture you liked"
+  "Preview pictures are now 1440 wide instead of 1080, so they look sharper on phones with a wider screen",
+  "The app now reads the preview at its own screen width instead of a fixed 1080",
+  "A picture that is narrower than 1440 keeps its own width - nothing is enlarged"
  ],
  "tabs": [],
  "delta": 5593781,
  "deltaText": "",
- "deltaOf": 654,
+ "deltaOf": 655,
  "history": [
   {
    "code": 649,
