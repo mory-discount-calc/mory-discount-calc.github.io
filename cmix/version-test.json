@@ -1,26 +1,39 @@
 {
- "versionCode": 634,
+ "versionCode": 635,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.634.apk",
- "md5": "3c993d45e1953e2cb9f6c28885e33081",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.635.apk",
+ "md5": "ef7a08b562bf038732151c058c52aef1",
  "size": 5569205,
- "notes_ar": "الإصدار 1.634: الإعجاب مرة واحدة وباقي على طول",
- "notes_en": "Release 1.634: the like is one-way and stays",
+ "notes_ar": "الإصدار 1.635: الإعجاب مرة واحدة وباقي على طول",
+ "notes_en": "Release 1.635: the download saves the original picture, untouched",
  "changes_ar": [
-  "زرار التحميل بيحفظ الصورة في المعرض، والعلامة بتتحول لصح لما تتحفظ",
+  "التحميل بيحفظ الصورة الأصلية زي ما هي، من غير أي ضغط",
   "الإعجاب بقى مرة واحدة: تدوس تحب، وتدوس تاني يقولك انت معجب بالصورة دي خلاص",
   "الخلفيات بتظهر على طول والعدّاد مظبوط"
  ],
  "changes_en": [
-  "The download button saves to the gallery and the arrow turns into a check",
+  "The download saves the original picture exactly as it was uploaded, with no re-compress",
   "The like is one-way: press to like, press again and it tells you that you already liked this picture",
   "Wallpapers appear instantly and the counters are right"
  ],
  "tabs": [],
  "delta": 5569205,
  "deltaText": "",
- "deltaOf": 633,
+ "deltaOf": 634,
  "history": [
+  {
+   "code": 635,
+   "ar": [
+    "التحميل بيحفظ الصورة الأصلية زي ما هي، من غير أي ضغط",
+    "الإعجاب بقى مرة واحدة: تدوس تحب، وتدوس تاني يقولك انت معجب بالصورة دي خلاص",
+    "الخلفيات بتظهر على طول والعدّاد مظبوط"
+   ],
+   "en": [
+    "The download saves the original picture exactly as it was uploaded, with no re-compress",
+    "The like is one-way: press to like, press again and it tells you that you already liked this picture",
+    "Wallpapers appear instantly and the counters are right"
+   ]
+  },
   {
    "code": 634,
    "ar": [
