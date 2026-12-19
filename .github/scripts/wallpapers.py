@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Keep cmix/wallpapers.json in step with the pictures in cmix/walls.
+
+Runs on every push that touches cmix/walls/**. For each wallpaper picture that has no
+entry yet it makes a 600px-wide thumbnail next to it and appends an entry. Existing
+entries are never touched, so ids stay stable and view counters and favourites survive.
+If there is nothing new, nothing is written and nothing is committed.
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+
+from PIL import Image
+
+WALLS = 'cmix/walls'
+JSON_PATH = 'cmix/wallpapers.json'
+BASE = 'https://mory-discount-calc.github.io/cmix/walls/'
+THUMB_WIDTH = 600
+IMAGE_EXTS = {'.jpg', '.jpeg', '.png', '.webp'}
+ID_RE = re.compile(r'^w(\d+)$')
+
+
+def url_for(name):
+    """Absolute URL with the filename percent-encoded, spaces and non-ASCII included."""
+    from urllib.parse import quote
+    return BASE + quote(name, safe='')
+
+
+def is_thumb(name):
+    return os.path.splitext(name)[0].endswith('_thumb')
+
+
+def added_at(path):
+    """Unix time of the commit that first added this file, so new pictures keep push order."""
+    try:
+        out = subprocess.run(['git', 'log', '--diff-filter=A', '--format=%ct', '--', path],
+                             capture_output=True, text=True, check=False).stdout.split()
+        return int(out[-1]) if out else 0
+    except Exception:
+        return 0
+
+
+def main():
+    if not os.path.isdir(WALLS):
+        print('no %s directory, nothing to do' % WALLS)
+        return 0
+
+    try:
+        with open(JSON_PATH, 'r', encoding='utf-8') as fh:
+            doc = json.load(fh)
+    except Exception:
+        doc = {'items': []}
+    if not isinstance(doc, dict) or not isinstance(doc.get('items'), list):
+        doc = {'items': []}
+    items = doc['items']
+
+    known = {it.get('full') for it in items if isinstance(it, dict)}
+
+    files = sorted(os.listdir(WALLS))
+    pictures = [f for f in files
+                if os.path.splitext(f)[1].lower() in IMAGE_EXTS and not is_thumb(f)]
+
+    # 1. repair a missing thumbnail for any entry that is already listed
+    for it in items:
+        if not isinstance(it, dict) or not it.get('thumb'):
+            continue
+        thumb_name = it['thumb'].rsplit('/', 1)[-1]
+        try:
+            from urllib.parse import unquote
+            thumb_name = unquote(thumb_name)
+        except Exception:
+            pass
+        thumb_path = os.path.join(WALLS, thumb_name)
+        full_name = unquote(it['full'].rsplit('/', 1)[-1])
+        full_path = os.path.join(WALLS, full_name)
+        if os.path.exists(full_path) and not os.path.exists(thumb_path):
+            make_thumb(full_path, thumb_path)
+            print('made missing thumbnail for existing entry %s' % it.get('id'))
+
+    # 2. append entries for pictures that have none
+    new = [f for f in pictures if url_for(f) not in known]
+    new.sort(key=lambda f: (added_at(os.path.join(WALLS, f)), f))
+
+    if not new:
+        print('nothing new in %s' % WALLS)
+        return 0
+
+    used = [int(m.group(1)) for m in (ID_RE.match(str(it.get('id', ''))) for it in items) if m]
+    next_id = (max(used) if used else 0) + 1
+
+    for name in new:
+        stem = os.path.splitext(name)[0]
+        thumb_name = stem + '_thumb.jpg'
+        thumb_path = os.path.join(WALLS, thumb_name)
+        if not os.path.exists(thumb_path):
+            make_thumb(os.path.join(WALLS, name), thumb_path)
+        items.append({
+            'id': 'w%d' % next_id,
+            'thumb': url_for(thumb_name),
+            'full': url_for(name),
+        })
+        print('added %s -> %s' % (name, 'w%d' % next_id))
+        next_id += 1
+
+    doc['items'] = items
+    with open(JSON_PATH, 'w', encoding='utf-8') as fh:
+        json.dump(doc, fh, ensure_ascii=False, indent=1)
+        fh.write('\n')
+    print('wrote %s with %d entries' % (JSON_PATH, len(items)))
+    return 0
+
+
+def make_thumb(src, dst):
+    im = Image.open(src)
+    if im.mode not in ('RGB', 'L'):
+        im = im.convert('RGB')
+    w, h = im.size
+    if w > THUMB_WIDTH:
+        im = im.resize((THUMB_WIDTH, max(1, round(h * THUMB_WIDTH / w))), Image.LANCZOS)
+    im.save(dst, 'JPEG', quality=85, optimize=True)
+
+
+if __name__ == '__main__':
+    sys.exit(main())
