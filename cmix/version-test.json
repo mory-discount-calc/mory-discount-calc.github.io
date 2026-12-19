@@ -1,28 +1,39 @@
 {
- "versionCode": 637,
+ "versionCode": 639,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.637.apk",
- "md5": "c2392f84c9f10ad9889de4cff6b80df6",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.639.apk",
+ "md5": "c09397764d18d5f0b7fa461c1cd90a3a",
  "size": 5573301,
- "notes_ar": "الإصدار 1.637: العدّادات بدأت من الصفر على الموبايل، وأول تحميل بقى سريع",
- "notes_en": "Release 1.637: the counters start from zero on the phone and the first download is quick",
+ "notes_ar": "الإصدار 1.639: الصور بتتحمّل مع التاب، والتحميل بقى على طول",
+ "notes_en": "Release 1.639: the pictures load with the tab, so the download is immediate",
  "changes_ar": [
-  "العدّادات بتبدأ من الصفر على الموبايل كمان: الأرقام القديمة بتتمسح مرة واحدة، والمفضلة بتفضل",
-  "أول تحميل مبقى بيستنى: بايتات الصورة بتتحفظ أول ما الخلفية تتفتح",
-  "الإعجاب مرة واحدة وباقي على طول",
-  "زرار التطبيق كبسولة متظبطة مع الدواير اللي تحتها"
+  "صور الخلفيات بتتحمّل أول ما تفتح التاب، فزرار التحميل بقى بيكتب الصورة على طول بدل ما يستنى النت",
+  "لو الصورة لسه بتتحمّل، التحميل بيستنى التحميل اللي شغال بدل ما ينزّلها تاني",
+  "ضغطة التحميل التانية وقت الحفظ بتتجاهل"
  ],
  "changes_en": [
-  "The counters start from zero on the phone too: the old numbers are cleared once and the favourites stay",
-  "The first download no longer waits: the picture's own bytes are kept when the wallpaper opens",
-  "The like is one-way and stays",
-  "The Apply button is a capsule lined up with the two outer circles below it"
+  "The wallpapers load when the tab opens, so the download button writes the picture instead of waiting for the network",
+  "If the picture is still arriving, the download waits for that fetch instead of starting a second one",
+  "A second download press while a save is running is ignored"
  ],
  "tabs": [],
  "delta": 5573301,
  "deltaText": "",
- "deltaOf": 636,
+ "deltaOf": 637,
  "history": [
+  {
+   "code": 639,
+   "ar": [
+    "صور الخلفيات بتتحمّل أول ما تفتح التاب، فزرار التحميل بقى بيكتب الصورة على طول بدل ما يستنى النت",
+    "لو الصورة لسه بتتحمّل، التحميل بيستنى التحميل اللي شغال بدل ما ينزّلها تاني",
+    "ضغطة التحميل التانية وقت الحفظ بتتجاهل"
+   ],
+   "en": [
+    "The wallpapers load when the tab opens, so the download button writes the picture instead of waiting for the network",
+    "If the picture is still arriving, the download waits for that fetch instead of starting a second one",
+    "A second download press while a save is running is ignored"
+   ]
+  },
   {
    "code": 637,
    "ar": [
