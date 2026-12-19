@@ -1,22 +1,39 @@
 {
- "versionCode": 624,
- "versionName": "1.624",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.624.apk",
- "md5": "4a082f2133437294e00e8578c4095500",
- "size": 5561013,
- "notes_ar": "الإصدار 1.624: تاب تدرج الألوان في العربي بقى بنفس مقاس التانين",
- "notes_en": "Release 1.624: the Arabic Gradients tab label now sits at the same size as the other two",
+ "versionCode": 625,
+ "versionName": "1.625",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.625.apk",
+ "md5": "fa7a3c1460f8380d77bc98e0532c5703",
+ "size": 5458613,
+ "notes_ar": "الإصدار 1.625: كارت الهجري الصغير وكارت الساعة الصغير بقوا ثابتين على صورة العرض",
+ "notes_en": "Release 1.625: the small Hijri card and the small clock card now hold fixed showcase pictures",
  "changes_ar": [
-  "تاب تدرج الألوان في العربي بقى أصغر شوية (15 بدل 17) عشان يبان قد خلفيات والمفضلة، والباقي زي ما هو"
+  "كارت الهجري الصغير (المربع) بقى ثابت على السبت ١٩ ديسمبر ٢٠٢٦ / ١٠ رجب ١٤٤٨، مش بيتحرك مع تاريخ الموبايل",
+  "كارت الساعة الصغير (المربع) بقى ثابت على ١٠:٣٤ زي كارت الساعة الكبير",
+  "باقي الكروت كلها زي ما هي، مفيش أي تغيير تاني"
  ],
  "changes_en": [
-  "In Arabic the Gradients tab label is set a little smaller so it sits at the same size as the other two; everything else is unchanged"
+  "The small square Hijri card now holds Saturday 19 December 2026 / 10 Rajab 1448 instead of following the phone's date",
+  "The small square clock card now holds 10:34, the same time as the wide clock card",
+  "Every other card is unchanged"
  ],
  "tabs": [],
- "delta": 5561013,
+ "delta": 5458613,
  "deltaText": "",
- "deltaOf": 623,
+ "deltaOf": 624,
  "history": [
+  {
+   "code": 625,
+   "ar": [
+    "كارت الهجري الصغير (المربع) بقى ثابت على السبت ١٩ ديسمبر ٢٠٢٦ / ١٠ رجب ١٤٤٨، مش بيتحرك مع تاريخ الموبايل",
+    "كارت الساعة الصغير (المربع) بقى ثابت على ١٠:٣٤ زي كارت الساعة الكبير",
+    "باقي الكروت كلها زي ما هي، مفيش أي تغيير تاني"
+   ],
+   "en": [
+    "The small square Hijri card now holds Saturday 19 December 2026 / 10 Rajab 1448 instead of following the phone's date",
+    "The small square clock card now holds 10:34, the same time as the wide clock card",
+    "Every other card is unchanged"
+   ]
+  },
   {
    "code": 624,
    "ar": [
