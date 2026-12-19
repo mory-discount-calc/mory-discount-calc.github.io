@@ -1,28 +1,43 @@
 {
- "versionCode": 636,
+ "versionCode": 637,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.636.apk",
- "md5": "f4bc7be05b0276d8116acc33cf93f8c0",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.637.apk",
+ "md5": "c2392f84c9f10ad9889de4cff6b80df6",
  "size": 5573301,
- "notes_ar": "الإصدار 1.636: التحميل بيبان من أول الضغطة، زرار التطبيق اتظبط، والعدّادات بدأت من الصفر",
- "notes_en": "Release 1.636: the download shows it is working, the Apply button is sized right, and the counters start from zero",
+ "notes_ar": "الإصدار 1.637: العدّادات بدأت من الصفر على الموبايل، وأول تحميل بقى سريع",
+ "notes_en": "Release 1.637: the counters start from zero on the phone and the first download is quick",
  "changes_ar": [
-  "سهم التحميل بيضيء أول ما تدوس عليه ويفضل منور لحد ما الصورة تتحفظ",
-  "زرار التطبيق بقى كبسولة متظبطة مع الدواير اللي تحتها",
-  "عدّادات المشاهدة والإعجاب بتبدأ من الصفر من جديد",
-  "الإعجاب مرة واحدة وباقي على طول"
+  "العدّادات بتبدأ من الصفر على الموبايل كمان: الأرقام القديمة بتتمسح مرة واحدة، والمفضلة بتفضل",
+  "أول تحميل مبقى بيستنى: بايتات الصورة بتتحفظ أول ما الخلفية تتفتح",
+  "الإعجاب مرة واحدة وباقي على طول",
+  "زرار التطبيق كبسولة متظبطة مع الدواير اللي تحتها"
  ],
  "changes_en": [
-  "The download arrow lights the moment you press it and stays lit until the picture is saved",
-  "The Apply button is a capsule lined up with the two outer circles below it",
-  "The view and like counters start from zero again",
-  "The like is one-way and stays"
+  "The counters start from zero on the phone too: the old numbers are cleared once and the favourites stay",
+  "The first download no longer waits: the picture's own bytes are kept when the wallpaper opens",
+  "The like is one-way and stays",
+  "The Apply button is a capsule lined up with the two outer circles below it"
  ],
  "tabs": [],
  "delta": 5573301,
  "deltaText": "",
- "deltaOf": 635,
+ "deltaOf": 636,
  "history": [
+  {
+   "code": 637,
+   "ar": [
+    "العدّادات بتبدأ من الصفر على الموبايل كمان: الأرقام القديمة بتتمسح مرة واحدة، والمفضلة بتفضل",
+    "أول تحميل مبقى بيستنى: بايتات الصورة بتتحفظ أول ما الخلفية تتفتح",
+    "الإعجاب مرة واحدة وباقي على طول",
+    "زرار التطبيق كبسولة متظبطة مع الدواير اللي تحتها"
+   ],
+   "en": [
+    "The counters start from zero on the phone too: the old numbers are cleared once and the favourites stay",
+    "The first download no longer waits: the picture's own bytes are kept when the wallpaper opens",
+    "The like is one-way and stays",
+    "The Apply button is a capsule lined up with the two outer circles below it"
+   ]
+  },
   {
    "code": 636,
    "ar": [
