@@ -1,26 +1,35 @@
 {
- "versionCode": 626,
- "versionName": "1.626",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.626.apk",
- "md5": "42110532620dd35a5ba3e73df2c18f43",
+ "versionCode": 627,
+ "versionName": "1.627",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.627.apk",
+ "md5": "532f0083da6bcd2c677a49da64be400b",
  "size": 5561013,
- "notes_ar": "الإصدار 1.626: نفس تغييرات 1.625 مع تصليح تعبئة الملف عشان يتثبت على الموبايل",
- "notes_en": "Release 1.626: the same card changes as 1.625, with the package layout fixed so it installs",
+ "notes_ar": "الإصدار 1.627: رجوع كامل لنسخة 1.624",
+ "notes_en": "Release 1.627: a full rollback to 1.624",
  "changes_ar": [
-  "كارت الهجري الصغير (المربع) ثابت على السبت ١٩ ديسمبر ٢٠٢٦ / ١٠ رجب ١٤٤٨، مش بيتحرك مع تاريخ الموبايل",
-  "كارت الساعة الصغير (المربع) ثابت على ١٠:٣٤ زي كارت الساعة الكبير",
-  "باقي الكروت كلها زي ما هي، مفيش أي تغيير تاني"
+  "التطبيق رجع لنسخة ١.٦٢٤ بالظبط، عشان المشكلة اللي ظهرت في ١.٦٢٦",
+  "كروت الجاليري زي ما كانت قبل التغيير"
  ],
  "changes_en": [
-  "The small square Hijri card holds Saturday 19 December 2026 / 10 Rajab 1448 instead of following the phone's date",
-  "The small square clock card holds 10:34, the same time as the wide clock card",
-  "Every other card is unchanged"
+  "The app is back to exactly what 1.624 was, after the startup crash in 1.626",
+  "The gallery cards are as they were before the change"
  ],
  "tabs": [],
  "delta": 5561013,
  "deltaText": "",
- "deltaOf": 625,
+ "deltaOf": 624,
  "history": [
+  {
+   "code": 627,
+   "ar": [
+    "التطبيق رجع لنسخة ١.٦٢٤ بالظبط، عشان المشكلة اللي ظهرت في ١.٦٢٦",
+    "كروت الجاليري زي ما كانت قبل التغيير"
+   ],
+   "en": [
+    "The app is back to exactly what 1.624 was, after the startup crash in 1.626",
+    "The gallery cards are as they were before the change"
+   ]
+  },
   {
    "code": 626,
    "ar": [
