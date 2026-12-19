@@ -1,25 +1,23 @@
 {
- "versionCode": 652,
- "versionName": "1.652",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.652.apk",
- "md5": "d423a91d58c44ed0e6c8a01c22ceedc1",
+ "versionCode": 653,
+ "versionName": "1.653",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.653.apk",
+ "md5": "91a6b6dee718b2579afebca7117b1b13",
  "size": 5589685,
- "notes_ar": "الإصدار 1.652: الشبكة بقت بتفتح على طول من الصور المحفوظة على الموبايل، مش بتستنى التحميل",
- "notes_en": "Release 1.652: the grid opens from the pictures kept on the phone, without waiting for downloads",
+ "notes_ar": "الإصدار 1.653: صفحة الخلفيات بقت تفتح على طول من القائمة المحفوظة، والتحديث بيحصل في الخلفية",
+ "notes_en": "Release 1.653: the wallpapers page opens at once from the list it saved, and refreshes behind it",
  "changes_ar": [
-  "مربعات الشبكة بقى ليها مسارها لوحدها، فمش بتستنى عدادات ولا تحميل صور تانية",
-  "قراءة العدادات بقت على مسار لوحدها",
-  "لو تحميل صورة فشل أو حصل خطأ، التطبيق بيعرف وبيحاول تاني بدل ما يفضل يدور"
+  "صفحة الخلفيات بقت ترسم القائمة المحفوظة على طول من غير ما تستنى النت",
+  "تحديث القائمة بيحصل في الخلفية بعد كده"
  ],
  "changes_en": [
-  "The grid tiles have their own path now, so they never wait behind counters or another picture download",
-  "Reading the counters runs on its own thread",
-  "If a picture fails or throws, the app hears about it and tries again instead of spinning"
+  "The wallpapers page draws the list it saved last time at once, without waiting for the network",
+  "The list refreshes in the background afterwards"
  ],
  "tabs": [],
  "delta": 5589685,
  "deltaText": "",
- "deltaOf": 651,
+ "deltaOf": 652,
  "history": [
   {
    "code": 649,
