@@ -1,23 +1,23 @@
 {
- "versionCode": 653,
- "versionName": "1.653",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.653.apk",
- "md5": "91a6b6dee718b2579afebca7117b1b13",
+ "versionCode": 654,
+ "versionName": "1.654",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.654.apk",
+ "md5": "911c2aa354f6663715d11f39d74be26b",
  "size": 5589685,
- "notes_ar": "الإصدار 1.653: صفحة الخلفيات بقت تفتح على طول من القائمة المحفوظة، والتحديث بيحصل في الخلفية",
- "notes_en": "Release 1.653: the wallpapers page opens at once from the list it saved, and refreshes behind it",
+ "notes_ar": "الإصدار 1.654: رسالة \"مفيش خلفيات لسه\" مش هتظهر تاني قبل ما التطبيق يقرا القائمة المحفوظة",
+ "notes_en": "Release 1.654: the \"no wallpapers yet\" message no longer appears before the saved list is read",
  "changes_ar": [
-  "صفحة الخلفيات بقت ترسم القائمة المحفوظة على طول من غير ما تستنى النت",
-  "تحديث القائمة بيحصل في الخلفية بعد كده"
+  "رسالة \"مفيش خلفيات لسه\" مش هتظهر غير لما التطبيق يقرا القائمة المحفوظة والتحديث يرجع",
+  "الصفحة بتفتح على الصور المحفوظة على طول، ومفيش رسالة فاضية في النص"
  ],
  "changes_en": [
-  "The wallpapers page draws the list it saved last time at once, without waiting for the network",
-  "The list refreshes in the background afterwards"
+  "The \"no wallpapers yet\" message only appears after the saved list has been read and the refresh has answered",
+  "The page opens straight onto the saved pictures, with no empty message in between"
  ],
  "tabs": [],
  "delta": 5589685,
  "deltaText": "",
- "deltaOf": 652,
+ "deltaOf": 653,
  "history": [
   {
    "code": 649,
