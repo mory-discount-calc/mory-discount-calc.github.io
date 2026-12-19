@@ -1,24 +1,35 @@
 {
- "versionCode": 647,
+ "versionCode": 648,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.647.apk",
- "md5": "7fa5fd6fc4e805f44e224048628a5bb3",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.648.apk",
+ "md5": "45cd4949ada2afc55c4e26d39d787c26",
  "size": 5581493,
- "notes_ar": "الإصدار 1.647: لمعان الصورة الحقيقي، وتأثير دوس واضح في شاشة التعيين",
- "notes_en": "Release 1.647: the preview at its true brightness, and a visible press effect in the sheet",
+ "notes_ar": "الإصدار 1.648: إحساس الدوس بقى واحد في كل الأزرار، ودوس شاشة التعيين بقى يوصل",
+ "notes_en": "Release 1.648: one press feel on every control, and taps in the set-wallpaper sheet now land",
  "changes_ar": [
-  "صورة الخلفية في شاشة العرض بقت بلمعانها الحقيقي زي ماهي، حتى وشاشة التعيين مفتوحة",
-  "كل مربع في شاشة التعيين وزرار تعيين بقوا بيدوا تأثير دوس واضح تحت الصباع، زي مربعات الكارت"
+  "كل زرار في الكارت وفي شاشة التعيين بقى ينزل لجوه ويطلع لما تدوس عليه، بإحساس واحد في التمانية",
+  "الدوس في شاشة التعيين بقى يوصل للزرار صح: المربع يزرق من أول دوسة، وزرار تعيين يشتغل"
  ],
  "changes_en": [
-  "The preview keeps the picture's own brightness, even with the set-wallpaper sheet open",
-  "Every tile in the sheet and the set bar now show a clear press shade under the finger, the same as the card's tiles"
+  "Every control on the card and in the set-wallpaper sheet now dips in and comes back out when pressed, the same on all of them",
+  "Taps inside the set-wallpaper sheet now land: the tile turns blue on the first press, and SET applies"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 646,
+ "deltaOf": 647,
  "history": [
+  {
+   "code": 648,
+   "ar": [
+    "كل زرار في الكارت وفي شاشة التعيين بقى ينزل لجوه ويطلع لما تدوس عليه، بإحساس واحد في التمانية",
+    "الدوس في شاشة التعيين بقى يوصل للزرار صح: المربع يزرق من أول دوسة، وزرار تعيين يشتغل"
+   ],
+   "en": [
+    "Every control on the card and in the set-wallpaper sheet now dips in and comes back out when pressed, the same on all of them",
+    "Taps inside the set-wallpaper sheet now land: the tile turns blue on the first press, and SET applies"
+   ]
+  },
   {
    "code": 647,
    "ar": [
