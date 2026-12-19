@@ -1,35 +1,28 @@
 {
- "versionCode": 638,
+ "versionCode": 637,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.638.apk",
- "md5": "fdd66858b0b8f81a79733eb85d7b6bf0",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.637.apk",
+ "md5": "c2392f84c9f10ad9889de4cff6b80df6",
  "size": 5573301,
- "notes_ar": "الإصدار 1.638: حفظ واحد في المرة، وكل حفظ بيخلص على خير أو بيعتذر",
- "notes_en": "Release 1.638: one save at a time, and every save ends",
+ "notes_ar": "الإصدار 1.637: العدّادات بدأت من الصفر على الموبايل، وأول تحميل بقى سريع",
+ "notes_en": "Release 1.637: the counters start from zero on the phone and the first download is quick",
  "changes_ar": [
-  "ضغطة التحميل التانية وقت ما الحفظ شغال بتتجاهل، فمش بيبدأ حفظين ورا بعض",
-  "لو الحفظ ما ردّش في عشر ثواني، السهم بيرجع عادي وبيقولك مش عارف يحفظ، بدل ما يفضل منور على الفاضي"
+  "العدّادات بتبدأ من الصفر على الموبايل كمان: الأرقام القديمة بتتمسح مرة واحدة، والمفضلة بتفضل",
+  "أول تحميل مبقى بيستنى: بايتات الصورة بتتحفظ أول ما الخلفية تتفتح",
+  "الإعجاب مرة واحدة وباقي على طول",
+  "زرار التطبيق كبسولة متظبطة مع الدواير اللي تحتها"
  ],
  "changes_en": [
-  "A second download press while a save is running is ignored, so two saves never overlap",
-  "A save that has not answered after ten seconds returns the arrow and says it could not save, instead of staying lit"
+  "The counters start from zero on the phone too: the old numbers are cleared once and the favourites stay",
+  "The first download no longer waits: the picture's own bytes are kept when the wallpaper opens",
+  "The like is one-way and stays",
+  "The Apply button is a capsule lined up with the two outer circles below it"
  ],
  "tabs": [],
  "delta": 5573301,
  "deltaText": "",
- "deltaOf": 637,
+ "deltaOf": 636,
  "history": [
-  {
-   "code": 638,
-   "ar": [
-    "ضغطة التحميل التانية وقت ما الحفظ شغال بتتجاهل، فمش بيبدأ حفظين ورا بعض",
-    "لو الحفظ ما ردّش في عشر ثواني، السهم بيرجع عادي وبيقولك مش عارف يحفظ، بدل ما يفضل منور على الفاضي"
-   ],
-   "en": [
-    "A second download press while a save is running is ignored, so two saves never overlap",
-    "A save that has not answered after ten seconds returns the arrow and says it could not save, instead of staying lit"
-   ]
-  },
   {
    "code": 637,
    "ar": [
