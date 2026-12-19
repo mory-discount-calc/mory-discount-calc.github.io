@@ -1,24 +1,31 @@
 {
- "versionCode": 640,
+ "versionCode": 641,
  "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.640.apk",
- "md5": "a946224d27741075dc2ef61c268bb3e8",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.641.apk",
+ "md5": "76d634b147fedabe8e7188fcf549621a",
  "size": 5573301,
- "notes_ar": "الإصدار 1.640: التحميل بقى على طول من أول ضغطة",
- "notes_en": "Release 1.640: the first download is immediate",
+ "notes_ar": "الإصدار 1.641: الصور بتتحفظ باسم CMix_1 و CMix_2",
+ "notes_en": "Release 1.641: saved pictures are named CMix_1, CMix_2",
  "changes_ar": [
-  "التحميل بقى ليه مسار لوحده: الضغطة مش بتستنى تحميل الصور اللي شغال في الخلفية",
-  "الضغط على التحميل بيوقف تحميل باقي الصور، فالضغطة بتخلص على طول"
+  "الصورة المحفوظة بقت باسم CMix_1 و CMix_2 و CMix_3 بدل اسم الملف اللي اترفع"
  ],
  "changes_en": [
-  "A download press has its own thread: it never waits behind the picture prefetch in the background",
-  "Pressing download stops the prefetch of the other pictures, so the press finishes at once"
+  "Saved pictures are named CMix_1, CMix_2, CMix_3 instead of the uploaded file's name"
  ],
  "tabs": [],
  "delta": 5573301,
  "deltaText": "",
- "deltaOf": 639,
+ "deltaOf": 640,
  "history": [
+  {
+   "code": 641,
+   "ar": [
+    "الصورة المحفوظة بقت باسم CMix_1 و CMix_2 و CMix_3 بدل اسم الملف اللي اترفع"
+   ],
+   "en": [
+    "Saved pictures are named CMix_1, CMix_2, CMix_3 instead of the uploaded file's name"
+   ]
+  },
   {
    "code": 640,
    "ar": [
