@@ -1,31 +1,25 @@
 {
- "versionCode": 650,
- "versionName": "1.650",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.650.apk",
- "md5": "da2d28e54fe2f4542c07336130eba470",
+ "versionCode": 651,
+ "versionName": "1.651",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.651.apk",
+ "md5": "1091d787335ed74bc9b8407c79c0e8a8",
  "size": 5589685,
- "notes_ar": "الإصدار 1.650: احتفال لما تحمّل خلفية، أسماء ملفات على اسم الخلفية، الخلفية بتفتح على صورتها على طول، العدادات من صفر",
- "notes_en": "Release 1.650: a celebration when a wallpaper saves, files named after the wallpaper, the picture on screen at once, counters start at zero",
+ "notes_ar": "الإصدار 1.651: الصور بقت تفضل محفوظة على الموبايل، الشبكة بقت بتفتح من غير ما تنزّل تاني",
+ "notes_en": "Release 1.651: the pictures stay on the phone, so the grid opens without downloading them again",
  "changes_ar": [
-  "احتفال فوق الصورة لما التحميل يخلص: شرارات زرقاء وموف قصيرة، حوالي ثانية وأربعين",
-  "الصور بتتحفظ باسم الخلفية نفسها: cmix_w1 للصور و cmix_g1 للتدرجات، فمش بيتلخبطوا في الجاليري",
-  "الخلفية بتفتح على صورتها على طول بدل ما تفضل سودة لحد ما تنزل",
-  "الصور الكبيرة اللي كانت بتطلع سودة بقت تفتح، وبنتفك بحجم الموبايل يقدر عليه",
-  "كل العدادات بتبدأ من صفر، والإعجاب رجع يشتغل",
-  "المصغرات بقت بعرض الشاشة، فالمعاينة بقت أوضح"
+  "الشبكة بقت بتفتح من غير ما تنزّل الصور تاني: الصورة اللي نزلت مرة بتفضل على الموبايل",
+  "لو تحميل صورة فشل مرة، التطبيق بيحاول تاني مرتين بدل ما يفضل يدور على الفاضي",
+  "تنزيل الصور الكبيرة في الخلفية بقى على مساره لوحده، فمش بيبطّأ مربعات الشبكة"
  ],
  "changes_en": [
-  "A celebration over the picture when a save finishes: short blue and magenta bursts, about 1.4 seconds",
-  "Saved files are named after the wallpaper itself: cmix_w1 for pictures, cmix_g1 for gradients, so they never clash in the gallery",
-  "A wallpaper opens on its picture at once instead of staying black until it downloads",
-  "The big uploads that came up black now open: the picture is decoded at a size the phone can hold",
-  "All counters start at zero, and liking works again",
-  "Thumbnails are screen width, so the preview is sharp"
+  "The grid opens without downloading the pictures again: a picture that has arrived once stays on the phone",
+  "A tile whose picture fails to load tries twice more instead of spinning forever",
+  "Fetching the full-size pictures in the background now runs on its own thread, so it never slows the grid tiles"
  ],
  "tabs": [],
  "delta": 5589685,
  "deltaText": "",
- "deltaOf": 649,
+ "deltaOf": 650,
  "history": [
   {
    "code": 649,
