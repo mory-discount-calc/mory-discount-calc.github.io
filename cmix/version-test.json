@@ -1,31 +1,35 @@
 {
- "versionCode": 680,
+ "versionCode": 681,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.680.apk",
- "md5": "e23c5ca77ddf6486c33ae1c0c98767d3",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.681.apk",
+ "md5": "d8bc9371881cd56d80d305cb6578bda4",
  "size": 5622453,
- "notes_ar": "نسخة تشخيص: شريط أحمر مكتوب عليه TAP-DEBUG فوق الشاشة، وبعده سطر التاتش. الغرض معرفة أي جزء مش شغال.",
- "notes_en": "A diagnostic build: a red TAP-DEBUG band at the top of the screen, then the Tap row. It is here to show which half is broken.",
+ "notes_ar": "قسم التاتش في إعدادات كل ويدجت: سطر واحد فوق زرار إضافة الويدجت، تختار منه أي تطبيق يفتح لما تدوس على الويدجت.",
+ "notes_en": "A Tap actions row in every widget's settings, just above the add button: choose which app opens when you tap the widget.",
  "changes_ar": [
-  "شريط أحمر TAP-DEBUG في أعلى شاشة الإعدادات يقول إن الكود اشتغل وإيه اللي حصل",
-  "سطر التاتش بيتحط فوق زرار الإضافة"
+  "سطر التاتش بقى فوق زرار الإضافة في إعدادات كل ويدجت",
+  "الافتراضي زي ما هو: الدوسة بتفتح إعدادات الويدجت، ولو مختارتش حاجة كل حاجة زي ما هي",
+  "قايمة التطبيقات فيها بحث، وأول اختيار فيها هو إعدادات الودجت نفسه (ده اللي بيرجّع الافتراضي)",
+  "نصوص القسم بلغة الإعدادات"
  ],
  "changes_en": [
-  "A red TAP-DEBUG band at the top of the settings screen that says the hook ran and what it did",
-  "The Tap row is placed above the add button"
+  "The Tap actions row sits just above the add button in every widget's settings",
+  "The default is unchanged: a tap opens that widget's settings, and with nothing chosen everything behaves as before",
+  "The app list has a search box, and its first entry is the widget settings itself (that is the reset)",
+  "The section's text follows the sheet's language"
  ],
  "tabs": [],
- "delta": 5618357,
+ "delta": 5622453,
  "deltaText": "",
- "deltaOf": 679,
+ "deltaOf": 680,
  "history": [
   {
-   "code": 679,
+   "code": 680,
    "ar": [],
    "en": []
   },
   {
-   "code": 678,
+   "code": 679,
    "ar": [],
    "en": []
   },
