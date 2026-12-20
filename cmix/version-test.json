@@ -1,9 +1,9 @@
 {
- "versionCode": 672,
+ "versionCode": 671,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.672.apk",
- "md5": "ed363ed48d32fc3a6ecbb4639d26d9b0",
- "size": 5618357,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.671.apk",
+ "md5": "5fe982238addf7ba83602dff6f18aece",
+ "size": 5610165,
  "notes_ar": "قسم التاتش في إعدادات الويدجت: اختار أي تطبيق يفتح لما تدوس على الوقت أو التاريخ أو الصلاة.",
  "notes_en": "A Tap section in each widget settings: choose which app opens when you tap the time, the date or a prayer.",
  "changes_ar": [
@@ -19,13 +19,8 @@
  "tabs": [],
  "delta": 5610165,
  "deltaText": "",
- "deltaOf": 671,
+ "deltaOf": 670,
  "history": [
-  {
-   "code": 671,
-   "ar": [],
-   "en": []
-  },
   {
    "code": 670,
    "ar": [],
