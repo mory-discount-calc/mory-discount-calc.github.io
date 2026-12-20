@@ -1,26 +1,41 @@
 {
- "versionCode": 663,
- "versionName": "1.2.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.663.apk",
- "md5": "b0b019537d52b3029744fe9331b7922e",
+ "versionCode": 664,
+ "versionName": "1.2.2",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.664.apk",
+ "md5": "fe640bb252818f153fcfa678235c7a4d",
  "size": 5606069,
- "notes_ar": "إصلاح عدّاد المشاهدات.",
- "notes_en": "View counts fixed.",
+ "notes_ar": "الصفر بقى حقيقي.",
+ "notes_en": "Zero is real now.",
  "changes_ar": [
   "الأرقام اللي بتشوفها تحت كل خلفية بقت هي الأرقام الحقيقية: مفيش صفر كدّاب لما الرقم لسه ما وصلش",
   "العدّاد بيسأل عن الأرقام بسرعة، ولو الطلب فشل بيعيده بدل ما يسيبه صفر",
-  "كل مرة تفتح فيها خلفية بتتحسب، حتى لو الشبكة كانت وحشة"
+  "كل مرة تفتح فيها خلفية بتتحسب، حتى لو الشبكة كانت وحشة",
+  "خلفية محدش فتحها بقت توريك صفر حقيقي، والركن بيفضل فاضي بس لو القراية فشلت فعلًا"
  ],
  "changes_en": [
   "The number under each wallpaper is now the real number: no false zero while it is still arriving",
   "The counts are asked for a few at a time, and a request that fails is tried again instead of being left at zero",
-  "Every time a wallpaper is opened it is counted, even on a bad connection"
+  "Every time a wallpaper is opened it is counted, even on a bad connection",
+  "A wallpaper nobody has opened now shows a real 0; the corner stays empty only when the read really failed"
  ],
  "tabs": [],
  "delta": 5606069,
  "deltaText": "",
- "deltaOf": 662,
+ "deltaOf": 663,
  "history": [
+  {
+   "code": 663,
+   "ar": [
+    "الأرقام اللي بتشوفها تحت كل خلفية بقت هي الأرقام الحقيقية: مفيش صفر كدّاب لما الرقم لسه ما وصلش",
+    "العدّاد بيسأل عن الأرقام بسرعة، ولو الطلب فشل بيعيده بدل ما يسيبه صفر",
+    "كل مرة تفتح فيها خلفية بتتحسب، حتى لو الشبكة كانت وحشة"
+   ],
+   "en": [
+    "The number under each wallpaper is now the real number: no false zero while it is still arriving",
+    "The counts are asked for a few at a time, and a request that fails is tried again instead of being left at zero",
+    "Every time a wallpaper is opened it is counted, even on a bad connection"
+   ]
+  },
   {
    "code": 662,
    "ar": [
