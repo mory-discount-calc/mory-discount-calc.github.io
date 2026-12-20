@@ -1,26 +1,26 @@
 {
- "versionCode": 673,
+ "versionCode": 674,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.673.apk",
- "md5": "f17d95cbf600e89045778ae9f0786115",
- "size": 5610165,
- "notes_ar": "نسخة إصلاح: كل حاجة رجعت زي 671 بالظبط. قسم التاتش اتشال من النسخة دي لحد ما نلاقي سبب المشكلة.",
- "notes_en": "Repair build: everything is back exactly as 671. The Tap section is out of this build until the crash is found.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.674.apk",
+ "md5": "6599a9014e23cd6a349b9e82ea5954d1",
+ "size": 5618357,
+ "notes_ar": "نسخة تجريبية: كود قسم التاتش بقى جوه التطبيق بس لسه مش ظاهر. الهدف منها نتأكد إن التطبيق بيفتح عادي.",
+ "notes_en": "A test build: the Tap section's code is inside the app but not visible yet. The point is to confirm the app opens normally.",
  "changes_ar": [
-  "الكود رجع زي 671 بالظبط: مفيش أي تغيير في الويدجت ولا في التطبيق",
-  "قسم التاتش مش موجود في النسخة دي"
+  "مفيش أي تغيير ظاهر: التطبيق والويدجت زي 673 بالظبط",
+  "الكود الجديد لقسم التاتش اتحط جوه التطبيق بس لسه مش شغال"
  ],
  "changes_en": [
-  "Back to exactly 671's code: no change to any widget or to the app",
-  "The Tap section is not in this build"
+  "Nothing visible changes: the app and every widget are exactly as 673",
+  "The new Tap section code is inside the app but not running yet"
  ],
  "tabs": [],
- "delta": 5618357,
+ "delta": 5610165,
  "deltaText": "",
- "deltaOf": 672,
+ "deltaOf": 673,
  "history": [
   {
-   "code": 672,
+   "code": 673,
    "ar": [],
    "en": []
   },
