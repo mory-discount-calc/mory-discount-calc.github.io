@@ -1,26 +1,31 @@
 {
- "versionCode": 671,
+ "versionCode": 672,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.671.apk",
- "md5": "5fe982238addf7ba83602dff6f18aece",
- "size": 5610165,
- "notes_ar": "إشعار الخلفيات بقى بيفتح تاب الخلفيات نفسه.",
- "notes_en": "The wallpapers notification now opens the Wallpapers page itself.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.672.apk",
+ "md5": "5dc6897bcfb41c540b48714fc442b1fe",
+ "size": 5618357,
+ "notes_ar": "قسم التاتش في إعدادات الويدجت: اختار أي تطبيق يفتح لما تدوس على الوقت أو التاريخ أو الصلاة.",
+ "notes_en": "A Tap section in each widget settings: choose which app opens when you tap the time, the date or a prayer.",
  "changes_ar": [
-  "الضغط على إشعار الخلفيات بيفتح تاب الخلفيات جوه التطبيق، مش شاشة تانية",
-  "لو تحميل قايمة الخلفيات فشل، الصفحة بتحاول تاني بدل ما تقول \"قريبًا\" وهي فيها خلفيات",
-  "مفيش أي حاجة تانية في التطبيق اتغيرت"
+  "قسم جديد اسمه التاتش في إعدادات كل ويدجت، فيه صف لكل حاجة بتتدوس في الويدجت",
+  "اختار من قايمة فيها كل التطبيقات اللي على الموبايل، وفيه بحث، وزرار رجّع الافتراضي",
+  "لو مختارتش حاجة، كل ويدجت شغال زي ما هو بالظبط"
  ],
  "changes_en": [
-  "Tapping the wallpapers notification opens the Wallpapers page inside the app, not another screen",
-  "If the wallpaper list fails to download, the page tries again instead of saying \"coming soon\" while wallpapers exist",
-  "Nothing else in the app changed"
+  "A new Tap section in every widget settings, one row for each tappable thing in that widget",
+  "Pick from every app on the phone, with a search box and a reset-to-default row",
+  "With nothing chosen, every widget behaves exactly as before"
  ],
  "tabs": [],
  "delta": 5610165,
  "deltaText": "",
- "deltaOf": 670,
+ "deltaOf": 671,
  "history": [
+  {
+   "code": 671,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 670,
    "ar": [],
