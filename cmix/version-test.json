@@ -1,26 +1,33 @@
 {
- "versionCode": 676,
+ "versionCode": 677,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.676.apk",
- "md5": "4f726718dfe7273fa049dc2039137118",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.677.apk",
+ "md5": "a89cbf6f97d35af950a4f1097a37aed5",
  "size": 5618357,
- "notes_ar": "قسم التاتش بقى ظاهر في إعدادات كل ويدجت: سطر واحد، تختار منه أي تطبيق يفتح لما تدوس على الويدجت.",
- "notes_en": "The Tap section shows in every widget's settings: one row, where you choose which app opens when you tap the widget.",
+ "notes_ar": "قسم التاتش في إعدادات كل ويدجت: سطر واحد، تختار منه أي تطبيق يفتح لما تدوس على الويدجت. النصوص بقت بلغة الإعدادات نفسها.",
+ "notes_en": "A Tap actions section in every widget's settings: one row, where you choose which app opens when you tap the widget. Its text now follows the sheet's own language.",
  "changes_ar": [
   "سطر التاتش في إعدادات كل ويدجت، سطر واحد لكل ويدجت",
   "الافتراضي زي ما هو: الدوسة بتفتح إعدادات الويدجت، ولو مختارتش حاجة كل حاجة زي ما هي",
-  "قايمة التطبيقات فيها بحث، وأول اختيار فيها هو إعدادات الودجت نفسه (ده اللي بيرجّع الافتراضي)"
+  "قايمة التطبيقات فيها بحث، وأول اختيار فيها هو إعدادات الودجت نفسه (ده اللي بيرجّع الافتراضي)",
+  "نصوص القسم بقت بلغة الإعدادات: إنجليزي مع الإنجليزي وعربي مع العربي"
  ],
  "changes_en": [
-  "A Tap row in every widget's settings, one row per widget",
+  "A Tap actions row in every widget's settings, one row per widget",
   "The default is unchanged: a tap opens that widget's settings, and with nothing chosen everything behaves as before",
-  "The app list has a search box, and its first entry is the widget settings itself (that is the reset)"
+  "The app list has a search box, and its first entry is the widget settings itself (that is the reset)",
+  "The section's own text follows the sheet's language"
  ],
  "tabs": [],
  "delta": 5618357,
  "deltaText": "",
- "deltaOf": 675,
+ "deltaOf": 676,
  "history": [
+  {
+   "code": 676,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 675,
    "ar": [],
