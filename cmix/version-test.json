@@ -1,35 +1,33 @@
 {
- "versionCode": 682,
+ "versionCode": 683,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.682.apk",
- "md5": "318b5e9f5df8cf7c46863659f0e5dc1c",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.683.apk",
+ "md5": "542fee2f055bc6c9ae4c895ec8b07f1d",
  "size": 5622453,
- "notes_ar": "قسم التاتش في إعدادات كل ويدجت: سطر واحد فوق زرار إضافة الويدجت، تختار منه أي تطبيق يفتح لما تدوس على الويدجت.",
- "notes_en": "A Tap actions row in every widget's settings, just above the add button: choose which app opens when you tap the widget.",
+ "notes_ar": "قسم التاتش بقى كبسولة زي باقي الأقسام فوقه، وتحتها زرار الإضافة. تختار منها أي تطبيق يفتح لما تدوس على الويدجت.",
+ "notes_en": "The Tap actions row is now a capsule like the sections above it, sitting above the add button. Choose which app opens when you tap the widget.",
  "changes_ar": [
-  "سطر التاتش بقى فوق زرار الإضافة في إعدادات كل ويدجت",
-  "الافتراضي زي ما هو: الدوسة بتفتح إعدادات الويدجت، ولو مختارتش حاجة كل حاجة زي ما هي",
-  "قايمة التطبيقات فيها بحث، وأول اختيار فيها هو إعدادات الودجت نفسه (ده اللي بيرجّع الافتراضي)",
-  "نصوص القسم بلغة الإعدادات"
+  "سطر التاتش بقى كبسولة بنفس شكل Size و Color و Dates",
+  "الاختيار اللي بتختاره في شاشة الإنشاء بيتنقل للويدجت اللي بتضيفه",
+  "الافتراضي زي ما هو: الدوسة بتفتح إعدادات الويدجت، ولو مختارتش حاجة كل حاجة زي ما هي"
  ],
  "changes_en": [
-  "The Tap actions row sits just above the add button in every widget's settings",
-  "The default is unchanged: a tap opens that widget's settings, and with nothing chosen everything behaves as before",
-  "The app list has a search box, and its first entry is the widget settings itself (that is the reset)",
-  "The section's text follows the sheet's language"
+  "The Tap actions row is now a capsule with the same look as Size, Color and Dates",
+  "A choice made on the create screen carries over to the widget you add",
+  "The default is unchanged: a tap opens that widget's settings, and with nothing chosen everything behaves as before"
  ],
  "tabs": [],
  "delta": 5622453,
  "deltaText": "",
- "deltaOf": 681,
+ "deltaOf": 682,
  "history": [
   {
-   "code": 681,
+   "code": 682,
    "ar": [],
    "en": []
   },
   {
-   "code": 680,
+   "code": 681,
    "ar": [],
    "en": []
   },
