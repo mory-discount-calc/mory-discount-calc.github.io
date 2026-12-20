@@ -1,26 +1,33 @@
 {
- "versionCode": 668,
+ "versionCode": 669,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.668.apk",
- "md5": "a564575c365d1adf2ee97f5609f30f3a",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.669.apk",
+ "md5": "56c6aa3941153c21bd46efd01238020e",
  "size": 5610165,
- "notes_ar": "مفاتيح الإعدادات ومواقيت الصلاة رجعت زي ما كانت، وإصلاح شريط التابات في الخلفيات فضل زي ما هو.",
- "notes_en": "The Settings and Prayer-time switches are back to how they were, and the Wallpapers tabs row keeps its fix.",
+ "notes_ar": "أرقام المشاهدات بقت بتتحدّث لوحدها كل ما تفتح تاب الخلفيات.",
+ "notes_en": "The view counts now update by themselves every time you open the Wallpapers tab.",
  "changes_ar": [
-  "مفاتيح الإعدادات (اللغة والثيم) ومفاتيح مواقيت الصلاة رجعت زي ما كانت بالظبط",
-  "شريط التابات في الخلفيات فضل بياخد عرض الشاشة، والتلات أقسام متساوية",
-  "التعديل بقى على شريط الخلفيات لوحده، مش على أي حاجة تانية في التطبيق"
+  "أرقام المشاهدات بتتقرأ من جديد كل مرة تفتح تاب الخلفيات، مش لازم تفتح الصورة عشان الرقم يتحرك",
+  "لو الرقم المحفوظ عندك قديم، بيتصحح لوحده أول ما التاب يفتح",
+  "القراءة بس، مفيش عدّاد بيتزوّد من غير ما تفتح الصورة",
+  "مفيش أي حاجة تانية في التطبيق اتغيرت"
  ],
  "changes_en": [
-  "The Settings switches (language and theme) and the Prayer-time switches are exactly as they were",
-  "The Wallpapers tabs row still takes the full width, with three equal sections",
-  "The change is on the Wallpapers row alone, not on anything else in the app"
+  "The view counts are read again every time the Wallpapers tab opens, without opening the picture",
+  "A stored number that has gone out of date corrects itself as soon as the tab opens",
+  "These are reads only: no counter goes up unless you open the picture",
+  "Nothing else in the app changed"
  ],
  "tabs": [],
  "delta": 5610165,
  "deltaText": "",
- "deltaOf": 667,
+ "deltaOf": 668,
  "history": [
+  {
+   "code": 668,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 667,
    "ar": [],
