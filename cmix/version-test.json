@@ -1,28 +1,31 @@
 {
- "versionCode": 667,
+ "versionCode": 668,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.667.apk",
- "md5": "e407beb1193191b7ef22923080390625",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.668.apk",
+ "md5": "a564575c365d1adf2ee97f5609f30f3a",
  "size": 5610165,
- "notes_ar": "شريط التابات بقى مظبوط على كل الموبايلات.",
- "notes_en": "The tabs row fits the screen on every phone now.",
+ "notes_ar": "مفاتيح الإعدادات ومواقيت الصلاة رجعت زي ما كانت، وإصلاح شريط التابات في الخلفيات فضل زي ما هو.",
+ "notes_en": "The Settings and Prayer-time switches are back to how they were, and the Wallpapers tabs row keeps its fix.",
  "changes_ar": [
-  "شريط التابات بقى واخد عرض الشاشة بالكامل، والتلات أقسام متساوية",
-  "الحد الأدنى للقسم بقى 44dp حقيقية، فمش بيكبر مع كثافة الشاشة",
-  "لو الكلام مش داخل، البادينج بيقل الأول وبعدين الخط بيكبر أو يصغر خطوة واحدة بس",
-  "مفيش أي حاجة تانية في التطبيق اتغيرت"
+  "مفاتيح الإعدادات (اللغة والثيم) ومفاتيح مواقيت الصلاة رجعت زي ما كانت بالظبط",
+  "شريط التابات في الخلفيات فضل بياخد عرض الشاشة، والتلات أقسام متساوية",
+  "التعديل بقى على شريط الخلفيات لوحده، مش على أي حاجة تانية في التطبيق"
  ],
  "changes_en": [
-  "The tabs row now takes the full width of the screen, with three equal sections",
-  "Its minimum segment is a real 44dp, so it no longer grows with the screen density",
-  "When the labels do not fit, the padding gives way first and then the text moves one step",
-  "Nothing else in the app changed"
+  "The Settings switches (language and theme) and the Prayer-time switches are exactly as they were",
+  "The Wallpapers tabs row still takes the full width, with three equal sections",
+  "The change is on the Wallpapers row alone, not on anything else in the app"
  ],
  "tabs": [],
  "delta": 5610165,
  "deltaText": "",
- "deltaOf": 666,
+ "deltaOf": 667,
  "history": [
+  {
+   "code": 667,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 666,
    "ar": [],
