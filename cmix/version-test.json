@@ -1,33 +1,33 @@
 {
- "versionCode": 685,
+ "versionCode": 688,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.685.apk",
- "md5": "ef55ef3b374bd375f7a9c90246e553d3",
- "size": 5622453,
- "notes_ar": "كبسولة التاتش بقت بتفتح قايمة التطبيقات لما تدوس عليها، واحدة بس فوق زرار الإضافة، والقيمة اللي مختارها بتظهر على يمينها.",
- "notes_en": "The Tap actions capsule now opens the app picker when tapped, there is one per screen above the add button, and the chosen value shows on its right.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.688.apk",
+ "md5": "c0bef2e7a80b61e0fb79bc60c7e89b97",
+ "size": 5626549,
+ "notes_ar": "كبسولة التاتش بقت زي باقي الكبسولات بالظبط، فوق زرار الإضافة، والدوس عليها بيفتح قايمة التطبيقات.",
+ "notes_en": "The Tap actions capsule now matches the other capsules exactly, sits above the add button, and tapping it opens the app picker.",
  "changes_ar": [
-  "الدوس على كبسولة التاتش بيفتح قايمة التطبيقات",
-  "كبسولة واحدة بس في كل شاشة، فوق زرار الإضافة، ومقفولة زي باقي الكبسولات",
-  "القيمة اللي مختارها بتظهر على يمين الكبسولة، والاختيار بيتنقل للويدجت اللي بتضيفه"
+  "كبسولة التاتش بنفس شكل Size و Color و Dates بالظبط",
+  "الدوس عليها بيفتح قايمة التطبيقات، والقيمة اللي مختارها بتظهر جواها",
+  "الاختيار اللي بتختاره في شاشة الإنشاء بيتنقل للويدجت اللي بتضيفه"
  ],
  "changes_en": [
-  "Tapping the Tap actions capsule opens the app picker",
-  "One capsule per screen, above the add button, collapsed like the others",
-  "The chosen value shows on the right of the capsule, and the choice carries over to the widget you add"
+  "The Tap actions capsule looks exactly like Size, Color and Dates",
+  "Tapping it opens the app picker, and the chosen value shows inside it",
+  "A choice made on the create screen carries over to the widget you add"
  ],
  "tabs": [],
  "delta": 5622453,
  "deltaText": "",
- "deltaOf": 684,
+ "deltaOf": 685,
  "history": [
   {
-   "code": 684,
+   "code": 685,
    "ar": [],
    "en": []
   },
   {
-   "code": 683,
+   "code": 684,
    "ar": [],
    "en": []
   },
