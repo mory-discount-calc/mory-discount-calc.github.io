@@ -2,18 +2,18 @@
  "versionCode": 672,
  "versionName": "1.2",
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.672.apk",
- "md5": "5dc6897bcfb41c540b48714fc442b1fe",
+ "md5": "ed363ed48d32fc3a6ecbb4639d26d9b0",
  "size": 5618357,
  "notes_ar": "قسم التاتش في إعدادات الويدجت: اختار أي تطبيق يفتح لما تدوس على الوقت أو التاريخ أو الصلاة.",
  "notes_en": "A Tap section in each widget settings: choose which app opens when you tap the time, the date or a prayer.",
  "changes_ar": [
   "قسم جديد اسمه التاتش في إعدادات كل ويدجت، فيه صف لكل حاجة بتتدوس في الويدجت",
-  "اختار من قايمة فيها كل التطبيقات اللي على الموبايل، وفيه بحث، وزرار رجّع الافتراضي",
+  "الافتراضي إن الدوسة بتفتح إعدادات الويدجت زي ما هو دلوقتي، وتقدر تغيّرها لأي تطبيق من قايمة فيها بحث",
   "لو مختارتش حاجة، كل ويدجت شغال زي ما هو بالظبط"
  ],
  "changes_en": [
   "A new Tap section in every widget settings, one row for each tappable thing in that widget",
-  "Pick from every app on the phone, with a search box and a reset-to-default row",
+  "By default a tap opens the widget settings exactly as today; you can change it to any app from a list with a search box",
   "With nothing chosen, every widget behaves exactly as before"
  ],
  "tabs": [],
