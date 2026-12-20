@@ -1,25 +1,25 @@
 {
- "versionCode": 658,
- "versionName": "1.658",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.658.apk",
- "md5": "325b12e8e7a54e51c9a0002d5f6b4df0",
+ "versionCode": 659,
+ "versionName": "1.659",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.659.apk",
+ "md5": "3c7d01d95b5585039e6e0380992b07bb",
  "size": 5597877,
- "notes_ar": "الإصدار 1.658: تبويب الخلفيات بيفتح في لحظة مهما كان عدد الخلفيات، لأن الصفوف اللي تحت الشاشة مبتتبنيش غير لما تقرب منها",
- "notes_en": "Release 1.658: the wallpapers tab opens instantly however many wallpapers there are, because the rows below the screen are built only when they come near",
+ "notes_ar": "الإصدار 1.659: صور الشبكة بقت أخف في الذاكرة، والصور اللي شوفتها بتفضل محفوظة، فلو رجعت لفوق بتظهر على طول بدل ما تختفي",
+ "notes_en": "Release 1.659: the grid's pictures are lighter in memory and the ones you have seen stay cached, so scrolling back up shows them at once instead of blanking",
  "changes_ar": [
-  "شبكة الخلفيات بقت بتبني الصفوف اللي على الشاشة بس، والباقي صفوف فاضية بنفس الطول بتتملى لما تنزل ناحيتها",
-  "الفتح بقى بنفس السرعة عند 12 خلفية وعند 1000، مش بيتقل مع العدد",
-  "التمرير والرمي والتنقل بين التابات زي ما هو: الصور بتظهر في مكانها، ومفيش دايرة تحميل بتفضل شغالة"
+  "صورة الشبكة بقت بتتحمل بمقاس 360 بدل 720، فالصورة بقت حوالي 1.1 ميجا بدل 4.3",
+  "الشبكة بقى ليها كاش لوحدها بيحفظ آخر 60 صورة، مش بيشارك الكاش الصغير بتاع باقي التطبيق",
+  "الرجوع لفوق بقى بيوري 18 صورة من 18 في نفس اللحظة، وكان قبل كده صفر"
  ],
  "changes_en": [
-  "The grid builds only the rows on screen; the rest are empty rows of the same height, filled in as you scroll toward them",
-  "Opening is the same speed at 12 wallpapers and at 1000, instead of growing with the count",
-  "Scrolling, flinging and switching tabs behave as before: pictures appear in place and no loading ring stays spinning"
+  "Grid tiles now decode at 360 wide instead of 720, so a tile is about 1.1 MB instead of 4.3 MB",
+  "The grid has its own cache of the last 60 tiles, instead of sharing the app's small one",
+  "Scrolling back up now shows 18 of 18 tiles in the same frame; before, it was 0"
  ],
  "tabs": [],
  "delta": 5597877,
  "deltaText": "",
- "deltaOf": 657,
+ "deltaOf": 658,
  "history": [
   {
    "code": 649,
