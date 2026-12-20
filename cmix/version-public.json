@@ -1,18 +1,26 @@
 {
- "versionCode": 665,
+ "versionCode": 668,
  "versionName": "1.2",
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.2.apk",
- "md5": "24c4832266f98e5dc452da224d467e6e",
- "size": 5606069,
+ "md5": "a564575c365d1adf2ee97f5609f30f3a",
+ "size": 5610165,
  "notes_ar": "إصلاح مهم وضروري للتطبيق، لازم تحدّث عشان كل حاجة تبقى مظبوطة.",
  "notes_en": "An important fix for the app. You need to update so everything works correctly.",
  "changes_ar": [],
  "changes_en": [],
  "tabs": [],
- "delta": 5606069,
+ "delta": 5610165,
  "deltaText": "",
- "deltaOf": 662,
+ "deltaOf": 665,
  "history": [
+  {
+   "code": 665,
+   "ar": [],
+   "en": [],
+   "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.2.665.apk",
+   "md5": "24c4832266f98e5dc452da224d467e6e",
+   "size": 5606069
+  },
   {
    "code": 662,
    "ar": [
