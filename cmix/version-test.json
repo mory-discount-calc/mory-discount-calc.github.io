@@ -1,28 +1,41 @@
 {
- "versionCode": 662,
- "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.2.apk",
- "md5": "0e97d78efa16fd08ceb950406f90f831",
+ "versionCode": 663,
+ "versionName": "1.2.1",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.663.apk",
+ "md5": "b0b019537d52b3029744fe9331b7922e",
  "size": 5606069,
- "notes_ar": "قسم خلفيات جديد بالكامل.",
- "notes_en": "A whole new Wallpapers section.",
+ "notes_ar": "إصلاح عدّاد المشاهدات.",
+ "notes_en": "View counts fixed.",
  "changes_ar": [
-  "خلفيات جاهزة بجودة شاشتك: اختار صورة وحطها لشاشتك الرئيسية أو شاشة القفل بضغطة واحدة.",
-  "المفضلة والتدرجات: حط قلب على أي خلفية تلاقيها في تاب المفضلة، وفيه 38 تدرج لوني شغال من غير نت.",
-  "الجديد الأول: أي خلفية جديدة تنزل تظهر أول القايمة وعليها New، ولمبة على تاب الخلفيات تقولك إن فيه جديد.",
-  "قولنا بتحب أنهي صور: اعمل لايك على الخلفية اللي تعجبك، وإحنا بنعرف منها ننزلكم منها أكتر."
+  "الأرقام اللي بتشوفها تحت كل خلفية بقت هي الأرقام الحقيقية: مفيش صفر كدّاب لما الرقم لسه ما وصلش",
+  "العدّاد بيسأل عن الأرقام بسرعة، ولو الطلب فشل بيعيده بدل ما يسيبه صفر",
+  "كل مرة تفتح فيها خلفية بتتحسب، حتى لو الشبكة كانت وحشة"
  ],
  "changes_en": [
-  "Ready-made wallpapers at your screen's own sharpness: pick a picture and set it as your home screen, lock screen, or both in one tap.",
-  "Favorites and gradients: heart any wallpaper to find it in the Favorites tab, plus 38 gradients that work without internet.",
-  "New comes first: new wallpapers appear at the top marked New, and a small dot on the Wallpapers tab tells you when something new has arrived.",
-  "Show us what you like: like the wallpapers you love, and we'll add more of what you like."
+  "The number under each wallpaper is now the real number: no false zero while it is still arriving",
+  "The counts are asked for a few at a time, and a request that fails is tried again instead of being left at zero",
+  "Every time a wallpaper is opened it is counted, even on a bad connection"
  ],
  "tabs": [],
  "delta": 5606069,
  "deltaText": "",
- "deltaOf": 661,
+ "deltaOf": 662,
  "history": [
+  {
+   "code": 662,
+   "ar": [
+    "خلفيات جاهزة بجودة شاشتك: اختار صورة وحطها لشاشتك الرئيسية أو شاشة القفل بضغطة واحدة.",
+    "المفضلة والتدرجات: حط قلب على أي خلفية تلاقيها في تاب المفضلة، وفيه 38 تدرج لوني شغال من غير نت.",
+    "الجديد الأول: أي خلفية جديدة تنزل تظهر أول القايمة وعليها New، ولمبة على تاب الخلفيات تقولك إن فيه جديد.",
+    "قولنا بتحب أنهي صور: اعمل لايك على الخلفية اللي تعجبك، وإحنا بنعرف منها ننزلكم منها أكتر."
+   ],
+   "en": [
+    "Ready-made wallpapers at your screen's own sharpness: pick a picture and set it as your home screen, lock screen, or both in one tap.",
+    "Favorites and gradients: heart any wallpaper to find it in the Favorites tab, plus 38 gradients that work without internet.",
+    "New comes first: new wallpapers appear at the top marked New, and a small dot on the Wallpapers tab tells you when something new has arrived.",
+    "Show us what you like: like the wallpapers you love, and we'll add more of what you like."
+   ]
+  },
   {
    "code": 661,
    "ar": [
