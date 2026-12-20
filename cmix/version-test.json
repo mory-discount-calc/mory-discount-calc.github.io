@@ -1,8 +1,8 @@
 {
- "versionCode": 681,
+ "versionCode": 682,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.681.apk",
- "md5": "d8bc9371881cd56d80d305cb6578bda4",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.682.apk",
+ "md5": "318b5e9f5df8cf7c46863659f0e5dc1c",
  "size": 5622453,
  "notes_ar": "قسم التاتش في إعدادات كل ويدجت: سطر واحد فوق زرار إضافة الويدجت، تختار منه أي تطبيق يفتح لما تدوس على الويدجت.",
  "notes_en": "A Tap actions row in every widget's settings, just above the add button: choose which app opens when you tap the widget.",
@@ -21,15 +21,15 @@
  "tabs": [],
  "delta": 5622453,
  "deltaText": "",
- "deltaOf": 680,
+ "deltaOf": 681,
  "history": [
   {
-   "code": 680,
+   "code": 681,
    "ar": [],
    "en": []
   },
   {
-   "code": 679,
+   "code": 680,
    "ar": [],
    "en": []
   },
