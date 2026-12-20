@@ -1,28 +1,33 @@
 {
- "versionCode": 669,
+ "versionCode": 670,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.669.apk",
- "md5": "56c6aa3941153c21bd46efd01238020e",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.670.apk",
+ "md5": "7cea890d9bd69376562bfe5b135b9515",
  "size": 5610165,
- "notes_ar": "أرقام المشاهدات بقت بتتحدّث لوحدها كل ما تفتح تاب الخلفيات.",
- "notes_en": "The view counts now update by themselves every time you open the Wallpapers tab.",
+ "notes_ar": "أرقام المشاهدات بقت بتوصل لوحدها كل مرة تفتح تاب الخلفيات.",
+ "notes_en": "The view counts now arrive by themselves every time the Wallpapers tab opens.",
  "changes_ar": [
-  "أرقام المشاهدات بتتقرأ من جديد كل مرة تفتح تاب الخلفيات، مش لازم تفتح الصورة عشان الرقم يتحرك",
-  "لو الرقم المحفوظ عندك قديم، بيتصحح لوحده أول ما التاب يفتح",
-  "القراءة بس، مفيش عدّاد بيتزوّد من غير ما تفتح الصورة",
+  "لو قراية الرقم فشلت، البلّة بتختفي بدل ما توريك صفر غلط، والرقم بيرجع لوحده",
+  "إعادة المحاولة بقت أربع مرات بدل مرتين",
+  "قراية تانية للأرقام بعد ثانية من ما الشبكة تخلص، من غير ما تفتح الصورة",
   "مفيش أي حاجة تانية في التطبيق اتغيرت"
  ],
  "changes_en": [
-  "The view counts are read again every time the Wallpapers tab opens, without opening the picture",
-  "A stored number that has gone out of date corrects itself as soon as the tab opens",
-  "These are reads only: no counter goes up unless you open the picture",
+  "If a count read fails, the pill disappears instead of showing a wrong zero, and the number comes back on its own",
+  "A failed read is retried four times instead of two",
+  "One more counters-only read a second after the grid settles, without opening the picture",
   "Nothing else in the app changed"
  ],
  "tabs": [],
  "delta": 5610165,
  "deltaText": "",
- "deltaOf": 668,
+ "deltaOf": 669,
  "history": [
+  {
+   "code": 669,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 668,
    "ar": [],
