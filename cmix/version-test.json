@@ -1,27 +1,27 @@
 {
- "versionCode": 660,
- "versionName": "1.660",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.660.apk",
- "md5": "88286f268a248882cc3bf561eb9908c4",
- "size": 5601973,
- "notes_ar": "الإصدار 1.660: تحميل الصور المصغرة بقى بيمشي مع السكرول، والصور اللي جاية في السكة بتتحضّر قبلها، والتمرير السريع مبقاش يعلّق الصور",
- "notes_en": "Release 1.660: thumbnails are warmed as you scroll and ahead of it, so a fast scroll no longer leaves the grid hanging",
+ "versionCode": 661,
+ "versionName": "1.661",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.661.apk",
+ "md5": "599ae0833cf4aa515e755bb2da4b177f",
+ "size": 5606069,
+ "notes_ar": "الإصدار 1.661: الصور الجديدة اللي بترفعها بقت تظهر فوق، وأحدث صورة الأول، وعليها علامة \"جديد\" لحد ما تفتحها، ونقطة على تاب الخلفيات لما تنزل صور جديدة",
+ "notes_en": "Release 1.661: pictures you upload from now on appear on top, newest first, marked New until you open them, with a dot on the Wallpapers tab when new ones arrive",
  "changes_ar": [
-  "الصور المصغرة بتتحضّر على الموبايل وهي جاية في السكة، مش أول 40 صورة بس",
-  "التمرير السريع مبقاش يكدّس تحميل صور خرجت من الشاشة خلاص، فالصور بتوصل في نص ثانية بدل تلاتة",
-  "الكاش بقى بالميجا مش بعدد صور، فمفيش رقم ثابت يتكسر لما عدد الخلفيات يزيد",
-  "مجلد الصور المصغرة زي ما هو بحد 60 ميجا، والأقدم استخدامًا هو اللي بيتشال"
+  "الصور اللي بترفعها بعد التحديث ده بتظهر فوق القائمة، وأحدث واحدة الأول، والصور القديمة بتفضل زي ما هي بنفس ترتيبها",
+  "علامة \"جديد\" على الصورة اللي لسه مفتوحتهاش، وبتختفي أول ما تفتحها",
+  "نقطة على تاب الخلفيات زي نقطة الإعدادات، بتنوّر لما تنزل صور جديدة وبتطفي أول ما تفتح التاب",
+  "عداد المشاهدات بقى مربوط بالصورة نفسها مش برقم مكانها، فلو صوره اتشالت والتاريخ بتاعها رجع لصورة تانية، التانية بتبدأ من صفر"
  ],
  "changes_en": [
-  "Thumbnails are warmed on the phone as you scroll and ahead of it, not just the first 40 pictures",
-  "A fast scroll no longer queues pictures that have already left the screen, so they arrive in about half a second instead of three",
-  "The cache is sized in megabytes rather than a fixed number of pictures, so it does not break as the list grows",
-  "The thumbnail folder keeps its existing 60 MB ceiling, and the least recently used is the one removed"
+  "Pictures uploaded after this update appear above the list, newest first, and the ones already there keep their own order",
+  "A New badge on a picture you have not opened yet, gone as soon as you open it",
+  "A dot on the Wallpapers tab, the same as the Settings one: it lights when new pictures arrive and goes out when you open the tab",
+  "View counts belong to the picture itself, not to the slot it sits in, so a reused slot starts from zero"
  ],
  "tabs": [],
- "delta": 5601973,
+ "delta": 5606069,
  "deltaText": "",
- "deltaOf": 659,
+ "deltaOf": 660,
  "history": [
   {
    "code": 649,
