@@ -1,25 +1,27 @@
 {
- "versionCode": 659,
- "versionName": "1.659",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.659.apk",
- "md5": "3c7d01d95b5585039e6e0380992b07bb",
- "size": 5597877,
- "notes_ar": "الإصدار 1.659: صور الشبكة بقت أخف في الذاكرة، والصور اللي شوفتها بتفضل محفوظة، فلو رجعت لفوق بتظهر على طول بدل ما تختفي",
- "notes_en": "Release 1.659: the grid's pictures are lighter in memory and the ones you have seen stay cached, so scrolling back up shows them at once instead of blanking",
+ "versionCode": 660,
+ "versionName": "1.660",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.660.apk",
+ "md5": "88286f268a248882cc3bf561eb9908c4",
+ "size": 5601973,
+ "notes_ar": "الإصدار 1.660: تحميل الصور المصغرة بقى بيمشي مع السكرول، والصور اللي جاية في السكة بتتحضّر قبلها، والتمرير السريع مبقاش يعلّق الصور",
+ "notes_en": "Release 1.660: thumbnails are warmed as you scroll and ahead of it, so a fast scroll no longer leaves the grid hanging",
  "changes_ar": [
-  "صورة الشبكة بقت بتتحمل بمقاس 360 بدل 720، فالصورة بقت حوالي 1.1 ميجا بدل 4.3",
-  "الشبكة بقى ليها كاش لوحدها بيحفظ آخر 60 صورة، مش بيشارك الكاش الصغير بتاع باقي التطبيق",
-  "الرجوع لفوق بقى بيوري 18 صورة من 18 في نفس اللحظة، وكان قبل كده صفر"
+  "الصور المصغرة بتتحضّر على الموبايل وهي جاية في السكة، مش أول 40 صورة بس",
+  "التمرير السريع مبقاش يكدّس تحميل صور خرجت من الشاشة خلاص، فالصور بتوصل في نص ثانية بدل تلاتة",
+  "الكاش بقى بالميجا مش بعدد صور، فمفيش رقم ثابت يتكسر لما عدد الخلفيات يزيد",
+  "مجلد الصور المصغرة زي ما هو بحد 60 ميجا، والأقدم استخدامًا هو اللي بيتشال"
  ],
  "changes_en": [
-  "Grid tiles now decode at 360 wide instead of 720, so a tile is about 1.1 MB instead of 4.3 MB",
-  "The grid has its own cache of the last 60 tiles, instead of sharing the app's small one",
-  "Scrolling back up now shows 18 of 18 tiles in the same frame; before, it was 0"
+  "Thumbnails are warmed on the phone as you scroll and ahead of it, not just the first 40 pictures",
+  "A fast scroll no longer queues pictures that have already left the screen, so they arrive in about half a second instead of three",
+  "The cache is sized in megabytes rather than a fixed number of pictures, so it does not break as the list grows",
+  "The thumbnail folder keeps its existing 60 MB ceiling, and the least recently used is the one removed"
  ],
  "tabs": [],
- "delta": 5597877,
+ "delta": 5601973,
  "deltaText": "",
- "deltaOf": 658,
+ "deltaOf": 659,
  "history": [
   {
    "code": 649,
