@@ -1,28 +1,33 @@
 {
- "versionCode": 677,
+ "versionCode": 678,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.677.apk",
- "md5": "a89cbf6f97d35af950a4f1097a37aed5",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.678.apk",
+ "md5": "6eebd601902f943e79568c67a7c44019",
  "size": 5618357,
- "notes_ar": "قسم التاتش في إعدادات كل ويدجت: سطر واحد، تختار منه أي تطبيق يفتح لما تدوس على الويدجت. النصوص بقت بلغة الإعدادات نفسها.",
- "notes_en": "A Tap actions section in every widget's settings: one row, where you choose which app opens when you tap the widget. Its text now follows the sheet's own language.",
+ "notes_ar": "قسم التاتش بقى ظاهر فعلًا في إعدادات كل ويدجت: سطر واحد، تختار منه أي تطبيق يفتح لما تدوس على الويدجت.",
+ "notes_en": "The Tap actions section now actually shows in every widget's settings: one row, where you choose which app opens when you tap the widget.",
  "changes_ar": [
-  "سطر التاتش في إعدادات كل ويدجت، سطر واحد لكل ويدجت",
+  "سطر التاتش بقى بيظهر في إعدادات كل ويدجت، سطر واحد لكل ويدجت",
   "الافتراضي زي ما هو: الدوسة بتفتح إعدادات الويدجت، ولو مختارتش حاجة كل حاجة زي ما هي",
   "قايمة التطبيقات فيها بحث، وأول اختيار فيها هو إعدادات الودجت نفسه (ده اللي بيرجّع الافتراضي)",
-  "نصوص القسم بقت بلغة الإعدادات: إنجليزي مع الإنجليزي وعربي مع العربي"
+  "نصوص القسم بلغة الإعدادات: إنجليزي مع الإنجليزي وعربي مع العربي"
  ],
  "changes_en": [
-  "A Tap actions row in every widget's settings, one row per widget",
+  "The Tap actions row now shows in every widget's settings, one row per widget",
   "The default is unchanged: a tap opens that widget's settings, and with nothing chosen everything behaves as before",
   "The app list has a search box, and its first entry is the widget settings itself (that is the reset)",
-  "The section's own text follows the sheet's language"
+  "The section's text follows the sheet's language"
  ],
  "tabs": [],
  "delta": 5618357,
  "deltaText": "",
- "deltaOf": 676,
+ "deltaOf": 677,
  "history": [
+  {
+   "code": 677,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 676,
    "ar": [],
@@ -30,16 +35,6 @@
   },
   {
    "code": 675,
-   "ar": [],
-   "en": []
-  },
-  {
-   "code": 674,
-   "ar": [],
-   "en": []
-  },
-  {
-   "code": 673,
    "ar": [],
    "en": []
   },
