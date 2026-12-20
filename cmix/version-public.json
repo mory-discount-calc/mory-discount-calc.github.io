@@ -1,29 +1,27 @@
 {
- "versionCode": 614,
- "versionName": "1.1",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix_v1.1.apk",
- "md5": "2e49951820a97acd2344c665f82d8925",
- "size": 6449656,
- "notes_ar": "الإصدار 1.1: كل ودجتات الساعة مبقتش تتأخر، وبتظبط نفسها لوحدها بعد النوم أو تغيير الوقت",
- "notes_en": "Release 1.1: every clock widget stays on time, and fixes itself after sleep or a time change",
+ "versionCode": 662,
+ "versionName": "1.2",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.2.apk",
+ "md5": "0e97d78efa16fd08ceb950406f90f831",
+ "size": 5606069,
+ "notes_ar": "قسم خلفيات جديد بالكامل.",
+ "notes_en": "A whole new Wallpapers section.",
  "changes_ar": [
-  "إعدادات مواقيت الصلاة الجديدة",
-  "اختار مدينتك أو خليها تلقائي",
-  "طريقة الحساب وتعديل الدقايق لكل صلاة",
-  "تحسينات عامة في التطبيق",
-  "حل مشكلة تأخير الوقت في الودجتات"
+  "خلفيات جاهزة بجودة شاشتك: اختار صورة وحطها لشاشتك الرئيسية أو شاشة القفل بضغطة واحدة.",
+  "المفضلة والتدرجات: حط قلب على أي خلفية تلاقيها في تاب المفضلة، وفيه 38 تدرج لوني شغال من غير نت.",
+  "الجديد الأول: أي خلفية جديدة تنزل تظهر أول القايمة وعليها New، ولمبة على تاب الخلفيات تقولك إن فيه جديد.",
+  "قولنا بتحب أنهي صور: اعمل لايك على الخلفية اللي تعجبك، وإحنا بنعرف منها ننزلكم منها أكتر."
  ],
  "changes_en": [
-  "New prayer times settings",
-  "Pick your city or keep it automatic",
-  "Calculation method and minute adjustments for each prayer",
-  "General improvements",
-  "Fixed the widget clock delay"
+  "Ready-made wallpapers at your screen's own sharpness: pick a picture and set it as your home screen, lock screen, or both in one tap.",
+  "Favorites and gradients: heart any wallpaper to find it in the Favorites tab, plus 38 gradients that work without internet.",
+  "New comes first: new wallpapers appear at the top marked New, and a small dot on the Wallpapers tab tells you when something new has arrived.",
+  "Show us what you like: like the wallpapers you love, and we'll add more of what you like."
  ],
  "tabs": [],
- "delta": 6449656,
+ "delta": 5606069,
  "deltaText": "",
- "deltaOf": 596,
+ "deltaOf": 661,
  "history": [
   {
    "code": 614,
