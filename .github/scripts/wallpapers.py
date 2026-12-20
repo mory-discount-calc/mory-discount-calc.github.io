@@ -7,6 +7,10 @@ any thumbnail that is narrower than the size it now makes. A picture that
 was deleted from cmix/walls loses its entry, its thumbnail goes with it, and the rest are
 renumbered so the list is always w1..wN with no gaps, in the same order. Renumbering is
 idempotent: when nothing changed, nothing is written and nothing is committed.
+
+Each entry also carries a "seq": its place in the upload order, never reused and never renumbered.
+The app puts the pictures whose seq is above the release's own baseline on top of the grid, newest
+first, and leaves everything else in the order this file has.
 """
 import json
 import os
@@ -63,6 +67,18 @@ def main():
     if not isinstance(doc, dict) or not isinstance(doc.get('items'), list):
         doc = {'items': []}
     items = doc['items']
+
+    # 0a. one time: every entry gets its place in the upload order, so a picture added after the
+    # release can sit on top of the list without the pictures already there ever moving. The next
+    # number is kept in the document, so a deleted picture's number is never handed to another one.
+    next_seq = doc.get('next_seq')
+    if not isinstance(next_seq, int):
+        next_seq = max([it.get('seq', 0) for it in items if isinstance(it, dict)] + [0]) + 1
+    changed_seq = False
+    for i, it in enumerate(items):
+        if isinstance(it, dict) and not isinstance(it.get('seq'), int):
+            it['seq'] = i + 1
+            changed_seq = True
 
     known = {it.get('full') for it in items if isinstance(it, dict)}
 
@@ -140,11 +156,13 @@ def main():
             'id': '',
             'thumb': url_for(thumb_name),
             'full': url_for(name),
+            'seq': next_seq,
         })
-        print('added %s' % name)
+        print('added %s (seq %d)' % (name, next_seq))
+        next_seq += 1
 
     # 3. renumber so the list is w1..wN with no gaps, in the order it already has
-    changed = bool(new) or bool(gone) or bool(dropped_thumbs)
+    changed = bool(new) or bool(gone) or bool(dropped_thumbs) or changed_seq
     for i, it in enumerate(items):
         want = 'w%d' % (i + 1)
         if it.get('id') != want:
@@ -157,6 +175,7 @@ def main():
         return 0
 
     doc['items'] = items
+    doc['next_seq'] = next_seq
     with open(JSON_PATH, 'w', encoding='utf-8') as fh:
         json.dump(doc, fh, ensure_ascii=False, indent=1)
         fh.write('\n')
