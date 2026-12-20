@@ -1,18 +1,33 @@
 {
- "versionCode": 666,
+ "versionCode": 667,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.666.apk",
- "md5": "1de4bf9f2182b4b7e6d9a8a2bab223c9",
- "size": 5606069,
- "notes_ar": "إصلاح مهم وضروري للتطبيق، لازم تحدّث عشان كل حاجة تبقى مظبوطة.",
- "notes_en": "An important fix for the app. You need to update so everything works correctly.",
- "changes_ar": [],
- "changes_en": [],
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.667.apk",
+ "md5": "e407beb1193191b7ef22923080390625",
+ "size": 5610165,
+ "notes_ar": "شريط التابات بقى مظبوط على كل الموبايلات.",
+ "notes_en": "The tabs row fits the screen on every phone now.",
+ "changes_ar": [
+  "شريط التابات بقى واخد عرض الشاشة بالكامل، والتلات أقسام متساوية",
+  "الحد الأدنى للقسم بقى 44dp حقيقية، فمش بيكبر مع كثافة الشاشة",
+  "لو الكلام مش داخل، البادينج بيقل الأول وبعدين الخط بيكبر أو يصغر خطوة واحدة بس",
+  "مفيش أي حاجة تانية في التطبيق اتغيرت"
+ ],
+ "changes_en": [
+  "The tabs row now takes the full width of the screen, with three equal sections",
+  "Its minimum segment is a real 44dp, so it no longer grows with the screen density",
+  "When the labels do not fit, the padding gives way first and then the text moves one step",
+  "Nothing else in the app changed"
+ ],
  "tabs": [],
- "delta": 5606069,
+ "delta": 5610165,
  "deltaText": "",
- "deltaOf": 665,
+ "deltaOf": 666,
  "history": [
+  {
+   "code": 666,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 665,
    "ar": [],
