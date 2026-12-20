@@ -1,28 +1,43 @@
 {
- "versionCode": 661,
- "versionName": "1.661",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.661.apk",
- "md5": "599ae0833cf4aa515e755bb2da4b177f",
+ "versionCode": 662,
+ "versionName": "1.2",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.2.apk",
+ "md5": "0e97d78efa16fd08ceb950406f90f831",
  "size": 5606069,
- "notes_ar": "الإصدار 1.661: الصور الجديدة اللي بترفعها بقت تظهر فوق، وأحدث صورة الأول، وعليها علامة \"جديد\" لحد ما تفتحها، ونقطة على تاب الخلفيات لما تنزل صور جديدة",
- "notes_en": "Release 1.661: pictures you upload from now on appear on top, newest first, marked New until you open them, with a dot on the Wallpapers tab when new ones arrive",
+ "notes_ar": "قسم خلفيات جديد بالكامل.",
+ "notes_en": "A whole new Wallpapers section.",
  "changes_ar": [
-  "الصور اللي بترفعها بعد التحديث ده بتظهر فوق القائمة، وأحدث واحدة الأول، والصور القديمة بتفضل زي ما هي بنفس ترتيبها",
-  "علامة \"جديد\" على الصورة اللي لسه مفتوحتهاش، وبتختفي أول ما تفتحها",
-  "نقطة على تاب الخلفيات زي نقطة الإعدادات، بتنوّر لما تنزل صور جديدة وبتطفي أول ما تفتح التاب",
-  "عداد المشاهدات بقى مربوط بالصورة نفسها مش برقم مكانها، فلو صوره اتشالت والتاريخ بتاعها رجع لصورة تانية، التانية بتبدأ من صفر"
+  "خلفيات جاهزة بجودة شاشتك: اختار صورة وحطها لشاشتك الرئيسية أو شاشة القفل بضغطة واحدة.",
+  "المفضلة والتدرجات: حط قلب على أي خلفية تلاقيها في تاب المفضلة، وفيه 38 تدرج لوني شغال من غير نت.",
+  "الجديد الأول: أي خلفية جديدة تنزل تظهر أول القايمة وعليها New، ولمبة على تاب الخلفيات تقولك إن فيه جديد.",
+  "قولنا بتحب أنهي صور: اعمل لايك على الخلفية اللي تعجبك، وإحنا بنعرف منها ننزلكم منها أكتر."
  ],
  "changes_en": [
-  "Pictures uploaded after this update appear above the list, newest first, and the ones already there keep their own order",
-  "A New badge on a picture you have not opened yet, gone as soon as you open it",
-  "A dot on the Wallpapers tab, the same as the Settings one: it lights when new pictures arrive and goes out when you open the tab",
-  "View counts belong to the picture itself, not to the slot it sits in, so a reused slot starts from zero"
+  "Ready-made wallpapers at your screen's own sharpness: pick a picture and set it as your home screen, lock screen, or both in one tap.",
+  "Favorites and gradients: heart any wallpaper to find it in the Favorites tab, plus 38 gradients that work without internet.",
+  "New comes first: new wallpapers appear at the top marked New, and a small dot on the Wallpapers tab tells you when something new has arrived.",
+  "Show us what you like: like the wallpapers you love, and we'll add more of what you like."
  ],
  "tabs": [],
  "delta": 5606069,
  "deltaText": "",
- "deltaOf": 660,
+ "deltaOf": 661,
  "history": [
+  {
+   "code": 661,
+   "ar": [
+    "الصور اللي بترفعها بعد التحديث ده بتظهر فوق القائمة، وأحدث واحدة الأول، والصور القديمة بتفضل زي ما هي بنفس ترتيبها",
+    "علامة \"جديد\" على الصورة اللي لسه مفتوحتهاش، وبتختفي أول ما تفتحها",
+    "نقطة على تاب الخلفيات زي نقطة الإعدادات، بتنوّر لما تنزل صور جديدة وبتطفي أول ما تفتح التاب",
+    "عداد المشاهدات بقى مربوط بالصورة نفسها مش برقم مكانها، فلو صوره اتشالت والتاريخ بتاعها رجع لصورة تانية، التانية بتبدأ من صفر"
+   ],
+   "en": [
+    "Pictures uploaded after this update appear above the list, newest first, and the ones already there keep their own order",
+    "A New badge on a picture you have not opened yet, gone as soon as you open it",
+    "A dot on the Wallpapers tab, the same as the Settings one: it lights when new pictures arrive and goes out when you open the tab",
+    "View counts belong to the picture itself, not to the slot it sits in, so a reused slot starts from zero"
+   ]
+  },
   {
    "code": 649,
    "ar": [
