@@ -1,28 +1,31 @@
 {
- "versionCode": 670,
+ "versionCode": 671,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.670.apk",
- "md5": "7cea890d9bd69376562bfe5b135b9515",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.671.apk",
+ "md5": "5fe982238addf7ba83602dff6f18aece",
  "size": 5610165,
- "notes_ar": "أرقام المشاهدات بقت بتوصل لوحدها كل مرة تفتح تاب الخلفيات.",
- "notes_en": "The view counts now arrive by themselves every time the Wallpapers tab opens.",
+ "notes_ar": "إشعار الخلفيات بقى بيفتح تاب الخلفيات نفسه.",
+ "notes_en": "The wallpapers notification now opens the Wallpapers page itself.",
  "changes_ar": [
-  "لو قراية الرقم فشلت، البلّة بتختفي بدل ما توريك صفر غلط، والرقم بيرجع لوحده",
-  "إعادة المحاولة بقت أربع مرات بدل مرتين",
-  "قراية تانية للأرقام بعد ثانية من ما الشبكة تخلص، من غير ما تفتح الصورة",
+  "الضغط على إشعار الخلفيات بيفتح تاب الخلفيات جوه التطبيق، مش شاشة تانية",
+  "لو تحميل قايمة الخلفيات فشل، الصفحة بتحاول تاني بدل ما تقول \"قريبًا\" وهي فيها خلفيات",
   "مفيش أي حاجة تانية في التطبيق اتغيرت"
  ],
  "changes_en": [
-  "If a count read fails, the pill disappears instead of showing a wrong zero, and the number comes back on its own",
-  "A failed read is retried four times instead of two",
-  "One more counters-only read a second after the grid settles, without opening the picture",
+  "Tapping the wallpapers notification opens the Wallpapers page inside the app, not another screen",
+  "If the wallpaper list fails to download, the page tries again instead of saying \"coming soon\" while wallpapers exist",
   "Nothing else in the app changed"
  ],
  "tabs": [],
  "delta": 5610165,
  "deltaText": "",
- "deltaOf": 669,
+ "deltaOf": 670,
  "history": [
+  {
+   "code": 670,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 669,
    "ar": [],
