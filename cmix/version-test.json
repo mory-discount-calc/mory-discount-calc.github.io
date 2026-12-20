@@ -1,33 +1,33 @@
 {
- "versionCode": 683,
+ "versionCode": 684,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.683.apk",
- "md5": "542fee2f055bc6c9ae4c895ec8b07f1d",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.684.apk",
+ "md5": "b387be9285d9e9867e191cb28b00ea1d",
  "size": 5622453,
- "notes_ar": "قسم التاتش بقى كبسولة زي باقي الأقسام فوقه، وتحتها زرار الإضافة. تختار منها أي تطبيق يفتح لما تدوس على الويدجت.",
- "notes_en": "The Tap actions row is now a capsule like the sections above it, sitting above the add button. Choose which app opens when you tap the widget.",
+ "notes_ar": "كبسولة التاتش بقت واحدة بس في كل إعدادات، فوق زرار الإضافة مباشرة وبنفس شكل باقي الكبسولات.",
+ "notes_en": "One Tap actions capsule per widget settings, directly above the add button, matching the other capsules.",
  "changes_ar": [
-  "سطر التاتش بقى كبسولة بنفس شكل Size و Color و Dates",
+  "كبسولة التاتش واحدة بس في كل شاشة إعدادات، فوق زرار الإضافة",
   "الاختيار اللي بتختاره في شاشة الإنشاء بيتنقل للويدجت اللي بتضيفه",
-  "الافتراضي زي ما هو: الدوسة بتفتح إعدادات الويدجت، ولو مختارتش حاجة كل حاجة زي ما هي"
+  "الافتراضي زي ما هو: الدوسة بتفتح إعدادات الويدجت"
  ],
  "changes_en": [
-  "The Tap actions row is now a capsule with the same look as Size, Color and Dates",
+  "One Tap actions capsule per settings screen, above the add button",
   "A choice made on the create screen carries over to the widget you add",
-  "The default is unchanged: a tap opens that widget's settings, and with nothing chosen everything behaves as before"
+  "The default is unchanged: a tap opens that widget's settings"
  ],
  "tabs": [],
  "delta": 5622453,
  "deltaText": "",
- "deltaOf": 682,
+ "deltaOf": 683,
  "history": [
   {
-   "code": 682,
+   "code": 683,
    "ar": [],
    "en": []
   },
   {
-   "code": 681,
+   "code": 682,
    "ar": [],
    "en": []
   },
