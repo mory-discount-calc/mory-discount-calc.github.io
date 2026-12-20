@@ -1,28 +1,33 @@
 {
- "versionCode": 664,
- "versionName": "1.2.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.664.apk",
- "md5": "fe640bb252818f153fcfa678235c7a4d",
+ "versionCode": 665,
+ "versionName": "1.2",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.665.apk",
+ "md5": "24c4832266f98e5dc452da224d467e6e",
  "size": 5606069,
- "notes_ar": "الصفر بقى حقيقي.",
- "notes_en": "Zero is real now.",
- "changes_ar": [
-  "الأرقام اللي بتشوفها تحت كل خلفية بقت هي الأرقام الحقيقية: مفيش صفر كدّاب لما الرقم لسه ما وصلش",
-  "العدّاد بيسأل عن الأرقام بسرعة، ولو الطلب فشل بيعيده بدل ما يسيبه صفر",
-  "كل مرة تفتح فيها خلفية بتتحسب، حتى لو الشبكة كانت وحشة",
-  "خلفية محدش فتحها بقت توريك صفر حقيقي، والركن بيفضل فاضي بس لو القراية فشلت فعلًا"
- ],
- "changes_en": [
-  "The number under each wallpaper is now the real number: no false zero while it is still arriving",
-  "The counts are asked for a few at a time, and a request that fails is tried again instead of being left at zero",
-  "Every time a wallpaper is opened it is counted, even on a bad connection",
-  "A wallpaper nobody has opened now shows a real 0; the corner stays empty only when the read really failed"
- ],
+ "notes_ar": "إصلاح مهم وضروري للتطبيق، لازم تحدّث عشان كل حاجة تبقى مظبوطة.",
+ "notes_en": "An important fix for the app. You need to update so everything works correctly.",
+ "changes_ar": [],
+ "changes_en": [],
  "tabs": [],
  "delta": 5606069,
  "deltaText": "",
- "deltaOf": 663,
+ "deltaOf": 664,
  "history": [
+  {
+   "code": 664,
+   "ar": [
+    "الأرقام اللي بتشوفها تحت كل خلفية بقت هي الأرقام الحقيقية: مفيش صفر كدّاب لما الرقم لسه ما وصلش",
+    "العدّاد بيسأل عن الأرقام بسرعة، ولو الطلب فشل بيعيده بدل ما يسيبه صفر",
+    "كل مرة تفتح فيها خلفية بتتحسب، حتى لو الشبكة كانت وحشة",
+    "خلفية محدش فتحها بقت توريك صفر حقيقي، والركن بيفضل فاضي بس لو القراية فشلت فعلًا"
+   ],
+   "en": [
+    "The number under each wallpaper is now the real number: no false zero while it is still arriving",
+    "The counts are asked for a few at a time, and a request that fails is tried again instead of being left at zero",
+    "Every time a wallpaper is opened it is counted, even on a bad connection",
+    "A wallpaper nobody has opened now shows a real 0; the corner stays empty only when the read really failed"
+   ]
+  },
   {
    "code": 663,
    "ar": [
@@ -4206,5 +4211,6 @@
     "Widgets redraw themselves after a restart"
    ]
   }
- ]
+ ],
+ "required": true
 }
