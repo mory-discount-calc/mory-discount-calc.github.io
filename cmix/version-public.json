@@ -1,7 +1,7 @@
 {
  "versionCode": 665,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.665.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.2.apk",
  "md5": "24c4832266f98e5dc452da224d467e6e",
  "size": 5606069,
  "notes_ar": "إصلاح مهم وضروري للتطبيق، لازم تحدّث عشان كل حاجة تبقى مظبوطة.",
@@ -26,7 +26,10 @@
     "Favorites and gradients: heart any wallpaper to find it in the Favorites tab, plus 38 gradients that work without internet.",
     "New comes first: new wallpapers appear at the top marked New, and a small dot on the Wallpapers tab tells you when something new has arrived.",
     "Show us what you like: like the wallpapers you love, and we'll add more of what you like."
-   ]
+   ],
+   "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.2.662.apk",
+   "md5": "0e97d78efa16fd08ceb950406f90f831",
+   "size": 5606069
   },
   {
    "code": 614,
