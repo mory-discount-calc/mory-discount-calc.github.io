@@ -1,24 +1,31 @@
 {
- "versionCode": 674,
+ "versionCode": 675,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.674.apk",
- "md5": "6599a9014e23cd6a349b9e82ea5954d1",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.675.apk",
+ "md5": "66e00e1fc9a2d49057172807b273dae5",
  "size": 5618357,
- "notes_ar": "نسخة تجريبية: كود قسم التاتش بقى جوه التطبيق بس لسه مش ظاهر. الهدف منها نتأكد إن التطبيق بيفتح عادي.",
- "notes_en": "A test build: the Tap section's code is inside the app but not visible yet. The point is to confirm the app opens normally.",
+ "notes_ar": "قسم التاتش بقى ظاهر في إعدادات كل ويدجت: سطر واحد، تختار منه أي تطبيق يفتح لما تدوس على الويدجت.",
+ "notes_en": "The Tap section now shows in every widget's settings: one row, where you choose which app opens when you tap the widget.",
  "changes_ar": [
-  "مفيش أي تغيير ظاهر: التطبيق والويدجت زي 673 بالظبط",
-  "الكود الجديد لقسم التاتش اتحط جوه التطبيق بس لسه مش شغال"
+  "سطر التاتش في إعدادات كل ويدجت: سطر واحد لكل ويدجت، تختار منه أي تطبيق يفتح",
+  "الافتراضي زي ما هو: الدوسة بتفتح إعدادات الويدجت، ولو مختارتش حاجة كل حاجة زي ما هي",
+  "قايمة التطبيقات فيها بحث، وأول اختيار فيها هو إعدادات الويدجت نفسه (ده اللي بيرجّع الافتراضي)"
  ],
  "changes_en": [
-  "Nothing visible changes: the app and every widget are exactly as 673",
-  "The new Tap section code is inside the app but not running yet"
+  "A Tap row in every widget's settings: one row per widget, where you pick which app opens",
+  "The default is unchanged: a tap opens that widget's settings, and with nothing chosen everything behaves as before",
+  "The app list has a search box, and its first entry is the widget settings itself (that is the reset)"
  ],
  "tabs": [],
- "delta": 5610165,
+ "delta": 5618357,
  "deltaText": "",
- "deltaOf": 673,
+ "deltaOf": 674,
  "history": [
+  {
+   "code": 674,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 673,
    "ar": [],
