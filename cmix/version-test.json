@@ -1,26 +1,34 @@
 {
- "versionCode": 671,
+ "versionCode": 673,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.671.apk",
- "md5": "5fe982238addf7ba83602dff6f18aece",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.673.apk",
+ "md5": "f17d95cbf600e89045778ae9f0786115",
  "size": 5610165,
- "notes_ar": "قسم التاتش في إعدادات الويدجت: اختار أي تطبيق يفتح لما تدوس على الوقت أو التاريخ أو الصلاة.",
- "notes_en": "A Tap section in each widget settings: choose which app opens when you tap the time, the date or a prayer.",
+ "notes_ar": "نسخة إصلاح: كل حاجة رجعت زي 671 بالظبط. قسم التاتش اتشال من النسخة دي لحد ما نلاقي سبب المشكلة.",
+ "notes_en": "Repair build: everything is back exactly as 671. The Tap section is out of this build until the crash is found.",
  "changes_ar": [
-  "قسم جديد اسمه التاتش في إعدادات كل ويدجت، فيه صف لكل حاجة بتتدوس في الويدجت",
-  "الافتراضي إن الدوسة بتفتح إعدادات الويدجت زي ما هو دلوقتي، وتقدر تغيّرها لأي تطبيق من قايمة فيها بحث",
-  "لو مختارتش حاجة، كل ويدجت شغال زي ما هو بالظبط"
+  "الكود رجع زي 671 بالظبط: مفيش أي تغيير في الويدجت ولا في التطبيق",
+  "قسم التاتش مش موجود في النسخة دي"
  ],
  "changes_en": [
-  "A new Tap section in every widget settings, one row for each tappable thing in that widget",
-  "By default a tap opens the widget settings exactly as today; you can change it to any app from a list with a search box",
-  "With nothing chosen, every widget behaves exactly as before"
+  "Back to exactly 671's code: no change to any widget or to the app",
+  "The Tap section is not in this build"
  ],
  "tabs": [],
- "delta": 5610165,
+ "delta": 5618357,
  "deltaText": "",
- "deltaOf": 670,
+ "deltaOf": 672,
  "history": [
+  {
+   "code": 672,
+   "ar": [],
+   "en": []
+  },
+  {
+   "code": 671,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 670,
    "ar": [],
