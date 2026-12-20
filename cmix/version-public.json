@@ -1,28 +1,33 @@
 {
- "versionCode": 662,
+ "versionCode": 665,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.2.apk",
- "md5": "0e97d78efa16fd08ceb950406f90f831",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.665.apk",
+ "md5": "24c4832266f98e5dc452da224d467e6e",
  "size": 5606069,
- "notes_ar": "قسم خلفيات جديد بالكامل.",
- "notes_en": "A whole new Wallpapers section.",
- "changes_ar": [
-  "خلفيات جاهزة بجودة شاشتك: اختار صورة وحطها لشاشتك الرئيسية أو شاشة القفل بضغطة واحدة.",
-  "المفضلة والتدرجات: حط قلب على أي خلفية تلاقيها في تاب المفضلة، وفيه 38 تدرج لوني شغال من غير نت.",
-  "الجديد الأول: أي خلفية جديدة تنزل تظهر أول القايمة وعليها New، ولمبة على تاب الخلفيات تقولك إن فيه جديد.",
-  "قولنا بتحب أنهي صور: اعمل لايك على الخلفية اللي تعجبك، وإحنا بنعرف منها ننزلكم منها أكتر."
- ],
- "changes_en": [
-  "Ready-made wallpapers at your screen's own sharpness: pick a picture and set it as your home screen, lock screen, or both in one tap.",
-  "Favorites and gradients: heart any wallpaper to find it in the Favorites tab, plus 38 gradients that work without internet.",
-  "New comes first: new wallpapers appear at the top marked New, and a small dot on the Wallpapers tab tells you when something new has arrived.",
-  "Show us what you like: like the wallpapers you love, and we'll add more of what you like."
- ],
+ "notes_ar": "إصلاح مهم وضروري للتطبيق، لازم تحدّث عشان كل حاجة تبقى مظبوطة.",
+ "notes_en": "An important fix for the app. You need to update so everything works correctly.",
+ "changes_ar": [],
+ "changes_en": [],
  "tabs": [],
  "delta": 5606069,
  "deltaText": "",
- "deltaOf": 661,
+ "deltaOf": 662,
  "history": [
+  {
+   "code": 662,
+   "ar": [
+    "خلفيات جاهزة بجودة شاشتك: اختار صورة وحطها لشاشتك الرئيسية أو شاشة القفل بضغطة واحدة.",
+    "المفضلة والتدرجات: حط قلب على أي خلفية تلاقيها في تاب المفضلة، وفيه 38 تدرج لوني شغال من غير نت.",
+    "الجديد الأول: أي خلفية جديدة تنزل تظهر أول القايمة وعليها New، ولمبة على تاب الخلفيات تقولك إن فيه جديد.",
+    "قولنا بتحب أنهي صور: اعمل لايك على الخلفية اللي تعجبك، وإحنا بنعرف منها ننزلكم منها أكتر."
+   ],
+   "en": [
+    "Ready-made wallpapers at your screen's own sharpness: pick a picture and set it as your home screen, lock screen, or both in one tap.",
+    "Favorites and gradients: heart any wallpaper to find it in the Favorites tab, plus 38 gradients that work without internet.",
+    "New comes first: new wallpapers appear at the top marked New, and a small dot on the Wallpapers tab tells you when something new has arrived.",
+    "Show us what you like: like the wallpapers you love, and we'll add more of what you like."
+   ]
+  },
   {
    "code": 614,
    "ar": [
@@ -2754,5 +2759,6 @@
     "Widgets redraw themselves after a restart"
    ]
   }
- ]
+ ],
+ "required": true
 }
