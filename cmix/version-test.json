@@ -1,30 +1,33 @@
 {
- "versionCode": 690,
+ "versionCode": 692,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.690.apk",
- "md5": "db48c182f600c523025114340a05f98c",
- "size": 5622453,
- "notes_ar": "كبسولة التاتش بقت تفتح في مكانها: خانة بحث وجوه قايمة كل التطبيقات، وأول سطر إعدادات الودجت.",
- "notes_en": "The Tap actions capsule now opens in place: a search field and the full app list, with Widget settings as the first row.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.692.apk",
+ "md5": "77ad62f9473283be783a75896a776879",
+ "size": 5626549,
+ "notes_ar": "كبسولة التاتش بقت ثابتة في مكانها، وبتفتح بسلاسة زي باقي الكبسولات، والقايمة بقت بتتحرك.",
+ "notes_en": "The Tap actions capsule now stays in place, opens smoothly like the other capsules, and the list scrolls.",
  "changes_ar": [
-  "الدوس على كبسولة التاتش بيفتحها في مكانها جوه الشاشة، والسهم بيتقلب لفوق زي Size و Color",
-  "جوه الكبسولة: خانة بحث، وبعدها إعدادات الودجت، وبعدها كل التطبيقات اللي على الموبايل بأسمائها وصورها",
-  "القايمة ليها حد أقصى في الطول وبتتحرك لوحدها، والكبسولة قعدت فوق زرار الإضافة",
-  "اختيارك بيتحفظ لكل ودجت، والكبسولة بتقفل لوحدها بعد ما تختار",
-  "الكبسولة موجودة في إعدادات كل الودجتات"
+  "الكبسولة بقت بتظهر في كل شاشة إعدادات مهما اتأخر تحميلها، وبعد ما تقفل التطبيق وتفتحه تاني",
+  "الدوس عليها بقى خفيف: بتفتح الأول، والقايمة بتحمّل بعدها في الخلفية بدل ما تعلّق الشاشة",
+  "المسافات حواليها بقت زي باقي الكبسولات بالظبط",
+  "قايمة التطبيقات بقت بتتحرك لآخرها لو التطبيقات كتير"
  ],
  "changes_en": [
-  "Tapping the Tap actions capsule opens it in place, the chevron flipping up like Size and Color",
-  "Inside: a search field, then Widget settings, then every app on the phone with its name and icon",
-  "The list has a capped height and scrolls on its own, and the capsule sits above the add button",
-  "Your choice is saved per widget and the capsule closes once you pick",
-  "The capsule is in every widget's settings"
+  "The capsule now appears in every settings screen even when the sheet builds late, and after closing and reopening the app",
+  "Tapping it is light again: it opens first, and the list loads in the background instead of stalling the screen",
+  "The spacing around it now matches the other capsules exactly",
+  "The app list scrolls to the end when there are many apps"
  ],
  "tabs": [],
- "delta": 5622453,
+ "delta": 5626549,
  "deltaText": "",
- "deltaOf": 688,
+ "deltaOf": 690,
  "history": [
+  {
+   "code": 690,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 688,
    "ar": [],
