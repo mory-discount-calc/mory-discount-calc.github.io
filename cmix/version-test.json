@@ -1,28 +1,29 @@
 {
- "versionCode": 692,
+ "versionCode": 693,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.692.apk",
- "md5": "77ad62f9473283be783a75896a776879",
- "size": 5626549,
- "notes_ar": "كبسولة التاتش بقت ثابتة في مكانها، وبتفتح بسلاسة زي باقي الكبسولات، والقايمة بقت بتتحرك.",
- "notes_en": "The Tap actions capsule now stays in place, opens smoothly like the other capsules, and the list scrolls.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.693.apk",
+ "md5": "94c5ca2b9d87b77012e5240964604eb4",
+ "size": 5610165,
+ "notes_ar": "شغل كبسولة التاتش اتشال بالكامل: التطبيق رجع زي 671 بالظبط، مفيش كبسولة تاتش ولا أي تغيير تاني.",
+ "notes_en": "All of the Tap capsule work is removed: the app is exactly 671 again, with no tap capsule and no other change.",
  "changes_ar": [
-  "الكبسولة بقت بتظهر في كل شاشة إعدادات مهما اتأخر تحميلها، وبعد ما تقفل التطبيق وتفتحه تاني",
-  "الدوس عليها بقى خفيف: بتفتح الأول، والقايمة بتحمّل بعدها في الخلفية بدل ما تعلّق الشاشة",
-  "المسافات حواليها بقت زي باقي الكبسولات بالظبط",
-  "قايمة التطبيقات بقت بتتحرك لآخرها لو التطبيقات كتير"
+  "شغل كبسولة التاتش اتشال بالكامل من التطبيق",
+  "التطبيق رجع لنفس 671 بالظبط، الاختلاف الوحيد رقم الإصدار"
  ],
  "changes_en": [
-  "The capsule now appears in every settings screen even when the sheet builds late, and after closing and reopening the app",
-  "Tapping it is light again: it opens first, and the list loads in the background instead of stalling the screen",
-  "The spacing around it now matches the other capsules exactly",
-  "The app list scrolls to the end when there are many apps"
+  "The whole Tap capsule work is removed",
+  "The app is exactly 671 again; the only difference is the version number"
  ],
  "tabs": [],
- "delta": 5626549,
+ "delta": 5610165,
  "deltaText": "",
- "deltaOf": 690,
+ "deltaOf": 692,
  "history": [
+  {
+   "code": 692,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 690,
    "ar": [],
