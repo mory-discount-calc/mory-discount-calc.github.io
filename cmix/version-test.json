@@ -1,26 +1,35 @@
 {
- "versionCode": 688,
+ "versionCode": 690,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.688.apk",
- "md5": "c0bef2e7a80b61e0fb79bc60c7e89b97",
- "size": 5626549,
- "notes_ar": "كبسولة التاتش بقت زي باقي الكبسولات بالظبط، فوق زرار الإضافة، والدوس عليها بيفتح قايمة التطبيقات.",
- "notes_en": "The Tap actions capsule now matches the other capsules exactly, sits above the add button, and tapping it opens the app picker.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.690.apk",
+ "md5": "db48c182f600c523025114340a05f98c",
+ "size": 5622453,
+ "notes_ar": "كبسولة التاتش بقت تفتح في مكانها: خانة بحث وجوه قايمة كل التطبيقات، وأول سطر إعدادات الودجت.",
+ "notes_en": "The Tap actions capsule now opens in place: a search field and the full app list, with Widget settings as the first row.",
  "changes_ar": [
-  "كبسولة التاتش بنفس شكل Size و Color و Dates بالظبط",
-  "الدوس عليها بيفتح قايمة التطبيقات، والقيمة اللي مختارها بتظهر جواها",
-  "الاختيار اللي بتختاره في شاشة الإنشاء بيتنقل للويدجت اللي بتضيفه"
+  "الدوس على كبسولة التاتش بيفتحها في مكانها جوه الشاشة، والسهم بيتقلب لفوق زي Size و Color",
+  "جوه الكبسولة: خانة بحث، وبعدها إعدادات الودجت، وبعدها كل التطبيقات اللي على الموبايل بأسمائها وصورها",
+  "القايمة ليها حد أقصى في الطول وبتتحرك لوحدها، والكبسولة قعدت فوق زرار الإضافة",
+  "اختيارك بيتحفظ لكل ودجت، والكبسولة بتقفل لوحدها بعد ما تختار",
+  "الكبسولة موجودة في إعدادات كل الودجتات"
  ],
  "changes_en": [
-  "The Tap actions capsule looks exactly like Size, Color and Dates",
-  "Tapping it opens the app picker, and the chosen value shows inside it",
-  "A choice made on the create screen carries over to the widget you add"
+  "Tapping the Tap actions capsule opens it in place, the chevron flipping up like Size and Color",
+  "Inside: a search field, then Widget settings, then every app on the phone with its name and icon",
+  "The list has a capped height and scrolls on its own, and the capsule sits above the add button",
+  "Your choice is saved per widget and the capsule closes once you pick",
+  "The capsule is in every widget's settings"
  ],
  "tabs": [],
  "delta": 5622453,
  "deltaText": "",
- "deltaOf": 685,
+ "deltaOf": 688,
  "history": [
+  {
+   "code": 688,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 685,
    "ar": [],
