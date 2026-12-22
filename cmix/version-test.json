@@ -1,32 +1,45 @@
 {
- "versionCode": 741,
+ "versionCode": 742,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.741.apk",
- "md5": "8b4ac3ca01b19983079652c05435a681",
- "size": 5800365,
- "notes_ar": "معاينة حادة، ومفتاح حجم الودجت بقى يكبّر الودجت جوه إطار ثابت، والجزء السفلي بيكبر مع بعض، والألوان بقت بتلوّن فعلاً، والساعة عرضها ثابت في ١٢ و٢٤، والودجت بقى بيملا خليته.",
- "notes_en": "Sharp preview, widget size scales the widget inside a still frame, the bottom block scales together, colours actually tint, the clock keeps one width in 12/24, and the widget fills its cell.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.742.apk",
+ "md5": "3016822e0c9fc2a63863b065a1b57a2b",
+ "size": 5804461,
+ "notes_ar": "صفحة الجاليري رجعت زي ٧٤٠ بالظبط، والودجت في المعاينة مش متقطوع من اليمين والشمال، والودجت لسه بيملا خليته.",
+ "notes_en": "Gallery page back exactly as 740, preview no longer cropped at the sides, widget still fills its cell.",
  "changes_ar": [
-  "معاينة حادة",
-  "حجم الودجت جوه إطار ثابت",
-  "الجزء السفلي بيكبر مع بعض",
-  "الألوان بتلوّن فعلاً",
-  "عرض الساعة ثابت",
+  "صفحة الجاليري زي ٧٤٠",
+  "المعاينة مش متقطوعة من الجانبين",
   "الودجت بيملا الخلية"
  ],
  "changes_en": [
-  "Sharp preview",
-  "Widget scales inside a still frame",
-  "Bottom block scales together",
-  "Colours tint",
-  "Constant clock width",
+  "Gallery back to 740",
+  "Preview not cropped at the sides",
   "Widget fills its cell"
  ],
  "tabs": [],
- "delta": 0,
+ "delta": 4096,
  "deltaText": "",
- "deltaOf": 740,
+ "deltaOf": 741,
  "history": [
+  {
+   "code": 741,
+   "ar": [
+    "معاينة حادة",
+    "حجم الودجت جوه إطار ثابت",
+    "الجزء السفلي بيكبر مع بعض",
+    "الألوان بتلوّن فعلاً",
+    "عرض الساعة ثابت",
+    "الودجت بيملا الخلية"
+   ],
+   "en": [
+    "Sharp preview",
+    "Widget scales inside a still frame",
+    "Bottom block scales together",
+    "Colours tint",
+    "Constant clock width",
+    "Widget fills its cell"
+   ]
+  },
   {
    "code": 740,
    "ar": [
