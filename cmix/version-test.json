@@ -1,24 +1,35 @@
 {
- "versionCode": 709,
+ "versionCode": 710,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.709.apk",
- "md5": "1cf5df4b455cc0faaede9be5cc0cee06",
- "size": 5610165,
- "notes_ar": "رجوع لنسخة 706 المستقرة. النسخة 1.708 كانت بتطلع شاشة سودا، فدي نسخة 706 نفسها بكود إصدار أعلى عشان التحديث يوصلك.",
- "notes_en": "Rollback to the stable 706 build. 1.708 opened to a black screen, so this is the same 706 build with a higher version code so the update reaches you.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.710.apk",
+ "md5": "31db9013bf96bf9705968af0444c2430",
+ "size": 5697907,
+ "notes_ar": "ويدجت الساعة بمواعيد الصلاة رجع تاني، ومعاه حماية: لو الويدجت حصل فيه أي مشكلة، التطبيق نفسه بيفتح عادي.",
+ "notes_en": "The clock widget with prayer times is back, now with a guard so a problem in the widget cannot stop the app opening.",
  "changes_ar": [
-  "نفس ملف 706 بالظبط، مفيش أي rebuild",
-  "كود الإصدار 709 عشان التحديث ينزل عندك"
+  "ويدجت ساعة بمواعيد الصلاة بشكل KWGT",
+  "شاشة تخصيص للويدجت",
+  "كود الويدجت جوه ملفات التطبيق نفسها، ومحمي بحيث مايقفلش التطبيق"
  ],
  "changes_en": [
-  "Exactly the 706 file, no rebuild",
-  "Version code 709 so the update reaches you"
+  "Clock widget with prayer times in the KWGT design",
+  "A customize screen for the widget",
+  "Widget code lives inside the app dex files and is guarded so it cannot stop the app opening"
  ],
  "tabs": [],
- "delta": 0,
+ "delta": 87742,
  "deltaText": "",
  "deltaOf": 709,
  "history": [
+  {
+   "code": 709,
+   "ar": [
+    "رجوع لنسخة 706 المستقرة"
+   ],
+   "en": [
+    "Rollback to stable 706"
+   ]
+  },
   {
    "code": 708,
    "ar": [
