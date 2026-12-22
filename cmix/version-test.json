@@ -2,7 +2,7 @@
  "versionCode": 739,
  "versionName": "1.2",
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.739.apk",
- "md5": "beeef4b0c08e4ba9f809bd9e367c73bd",
+ "md5": "25ff71fb25e7021f316c917a2edbda1e",
  "size": 5800365,
  "notes_ar": "شاشة التخصيص بقت تتبني مرة واحدة، فمفيش تنطيط في الكبسولات وهي بتفتح. المعاينة بنفس حجمها.",
  "notes_en": "The customize screen now builds once, so the capsules open without the jump. The preview keeps the same size.",
@@ -15,8 +15,17 @@
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 738,
+ "deltaOf": 739,
  "history": [
+  {
+   "code": 739,
+   "ar": [
+    "شاشة التخصيص بتتبني مرة واحدة"
+   ],
+   "en": [
+    "Customize screen builds once"
+   ]
+  },
   {
    "code": 738,
    "ar": [
