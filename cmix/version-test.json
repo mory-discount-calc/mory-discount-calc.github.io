@@ -1,22 +1,31 @@
 {
- "versionCode": 721,
+ "versionCode": 722,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.721.apk",
- "md5": "4486c713ad535aaac9b7d141f16db117",
- "size": 5610165,
- "notes_ar": "رجوع للنسخة اللي كانت شغالة زي ما هي. الويدجت الجديد اتشال من النسخة دي.",
- "notes_en": "Back to the reference build, byte for byte. The new widget is not in this build.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.722.apk",
+ "md5": "b8aeb021ea3f742fbf6298097673a831",
+ "size": 5808557,
+ "notes_ar": "ويدجت ساعة المواقيت: الكارت بقى منسوخ من بلوك التطبيق نفسه، وشاشة تخصيص خاصة بيه بإعداداتها المنفصلة.",
+ "notes_en": "The clock-with-prayer-times widget: its gallery card is now a copy of the app's own card block, and it has its own settings screen with its own settings.",
  "changes_ar": [
-  "رجوع للنسخة المرجعية بدون أي تغيير في التطبيق"
+  "كارت الويدجت في المعرض منسوخ من كارت ساعة المواقيت الأصلي",
+  "شاشة تخصيص خاصة بالويدجت: الحجم واللون والتواريخ وصيغة الساعة",
+  "إعدادات الويدجت منفصلة تمامًا عن ساعة المواقيت القديمة"
  ],
  "changes_en": [
-  "Back to the reference build, with no change to the app"
+  "The widget card is a copy of the app own prayer-clock card block",
+  "The widget has its own settings screen: size, colour, dates, hour format",
+  "Its settings are fully separate from the old prayer clock widget"
  ],
  "tabs": [],
- "delta": -198392,
+ "delta": 198392,
  "deltaText": "",
- "deltaOf": 720,
+ "deltaOf": 721,
  "history": [
+  {
+   "code": 721,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 720,
    "ar": [],
