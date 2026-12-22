@@ -1,24 +1,33 @@
 {
- "versionCode": 719,
+ "versionCode": 720,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.719.apk",
- "md5": "d00ccef55208af7b947a856ea5a8690c",
- "size": 5610165,
- "notes_ar": "رجوع للنسخة المستقرة. النسخة اللي قبل دي كانت بتعمل مشكلة في التطبيق، فدي نفس النسخة المستقرة بكود إصدار أعلى عشان التحديث يوصلك.",
- "notes_en": "Rollback to the stable build. The version before this one broke the app, so this is the same stable build with a higher version code so the update reaches you.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.720.apk",
+ "md5": "96e9edd59a008cf0f265f100af43d47f",
+ "size": 5808557,
+ "notes_ar": "ويدجت ساعة المواقيت بقى ليه شاشة تخصيص خاصة بيه، وإعداداته منفصلة تمامًا عن ساعة المواقيت القديمة: اللي بتتغير في الجديد مش بتلمس القديم.",
+ "notes_en": "The new clock-with-prayer-times widget has its own settings screen now, and its settings are fully separate from the old prayer clock's.",
  "changes_ar": [
-  "نفس ملف النسخة المستقرة بالظبط",
-  "كود الإصدار 719 عشان التحديث ينزل عندك"
+  "شاشة تخصيص خاصة بالويدجت: حجم الويدجت وحجم الساعة والتواريخ والمواقيت",
+  "اللون لكل سطر، وإظهار التاريخ الميلادي والهجري",
+  "إظهار المواقيت وصيغة الساعة 12 أو 24",
+  "إعدادات الويدجت الجديد منفصلة عن ساعة المواقيت القديمة"
  ],
  "changes_en": [
-  "Exactly the stable build",
-  "Version code 719 so the update reaches you"
+  "The widget has its own settings screen: widget size, clock, dates and prayer sizes",
+  "A colour for each line, and the Gregorian and Hijri date on or off",
+  "The prayer block on or off, and 12 or 24 hour format",
+  "Its settings are fully separate from the old prayer clock widget"
  ],
  "tabs": [],
- "delta": 0,
+ "delta": 198392,
  "deltaText": "",
  "deltaOf": 719,
  "history": [
+  {
+   "code": 719,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 718,
    "ar": [],
