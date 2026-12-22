@@ -1,30 +1,35 @@
 {
- "versionCode": 697,
+ "versionCode": 698,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.697.apk",
- "md5": "7dd481f52c030a0c01cbf8d8f11afbe2",
- "size": 5630721,
- "notes_ar": "ويدجت CMix Glass 4x2: شاشة تخصيصه بقت زي أي ويدجت تاني في التطبيق: معاينة حية فوق، ونفس الخلفية، وزرار \"أضف الويدجت للشاشة الرئيسية\". كل الويدجتات القديمة زي ما هي.",
- "notes_en": "CMix Glass 4x2: its customize screen now matches every other widget screen: live preview on top, the same backdrop, and an \"Add widget to home screen\" button. Every existing widget is unchanged.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.698.apk",
+ "md5": "7d4dc04a8026ff8653d306aee1f6c125",
+ "size": 5634817,
+ "notes_ar": "ويدجت CMix Glass 4x2: الزجاج بقى بيعرض نفس الجزء اللي وراه من الخلفية، مموّه وبلونه الحقيقي، وممكن تظبط مكانه من إعدادات الويدجت. كل الويدجتات القديمة زي ما هي.",
+ "notes_en": "CMix Glass 4x2: the glass now shows the exact piece of wallpaper behind it, blurred and in full colour, and you can line it up from the widget settings. Every existing widget is unchanged.",
  "changes_ar": [
-  "شاشة التخصيص بقت بنفس شكل باقي شاشات التطبيق: نفس الخلفية المتدرجة ونفس الترتيب",
-  "معاينة حية للويدجت فوق، وبتتحدث أول ما تغيّر أي حاجة",
-  "زرار \"أضف الويدجت للشاشة الرئيسية\" في آخر الشاشة، بيضيف الويدجت للشاشة الرئيسية على طول",
-  "باقي الحاجات زي ما هي: الخلفية من المعرض، مفتاح تأثير الزجاج، الضغطة الطويلة للمسح",
-  "مفيش أي تغيير تاني في التطبيق: كل الويدجتات القديمة وإعداداتها زي 693"
+  "الزجاج بيعرض نفس المنطقة اللي ورا الويدجت بالظبط، مش صورة تانية",
+  "جوه الزجاج مموّه زي iOS، واللون محفوظ مش باهت",
+  "صف جديد في الإعدادات اسمه الموضع: أسهم تحرّك الصورة يمين وشمال وفوق وتحت لحد ما تطابق الخلفية، والضغطة الطويلة ترجّعها للنص",
+  "الإطار بقى أفتح من فوق زي الزجاج الحقيقي",
+  "مفيش أي تغيير في أي ويدجت تاني ولا في أي إعداد تاني"
  ],
  "changes_en": [
-  "The customize screen now matches the rest of the app: same backdrop, same order",
-  "A live preview of the widget at the top, refreshed as soon as anything changes",
-  "An \"Add widget to home screen\" button at the bottom pins the widget to the home screen",
-  "Everything else is as before: photo background from the gallery, the Glass effect switch, long-press to clear",
-  "Nothing else changed in the app: every existing widget and its settings are as in 1.693"
+  "The glass shows the exact region of wallpaper behind the widget, not a different picture",
+  "The inside is blurred the way iOS glass is, with the colour kept, not washed out",
+  "New Position row in the settings: arrows move the picture left, right, up and down until it lines up with the wallpaper; long-press resets it",
+  "The rim is brighter along the top edge, like real glass",
+  "Nothing else changed in any other widget or setting"
  ],
  "tabs": [],
- "delta": 5630721,
+ "delta": 5634817,
  "deltaText": "",
- "deltaOf": 696,
+ "deltaOf": 697,
  "history": [
+  {
+   "code": 697,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 696,
    "ar": [],
