@@ -1,22 +1,27 @@
 {
- "versionCode": 704,
+ "versionCode": 706,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.704.apk",
- "md5": "b07f3157b0c4de1c9c5e57d3597079d8",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.706.apk",
+ "md5": "d28228b961a6d57395455493f93f4a1f",
  "size": 5610165,
- "notes_ar": "نسخة الرجوع: نفس ملف 1.693 المرجعي بالحرف، وغيّرنا رقم الإصدار بس. مفيش أي حاجة من شغل رمضان فيها.",
- "notes_en": "Rollback: the archived 1.693 reference APK itself, only the version code changed. Nothing from the Ramadan work is in it.",
+ "notes_ar": "نفس ملف 1.693 المرجعي بالحرف، وغيّرنا رقم الإصدار بس لـ ٧٠٦. مفيش أي حاجة من شغل رمضان فيها.",
+ "notes_en": "The 1.693 reference APK itself, byte for byte, with only the version code changed to 706. Nothing from the Ramadan work is in it.",
  "changes_ar": [
-  "رجوع لملف 1.693 المرجعي زي ما هو، مع تغيير رقم الإصدار لـ 704 وإعادة التوقيع"
+  "رجوع لملف 1.693 المرجعي زي ما هو، مع تغيير رقم الإصدار لـ ٧٠٦ وإعادة التوقيع بنفس المفتاح"
  ],
  "changes_en": [
-  "Back to the archived 1.693 reference APK unchanged, version code set to 704 and re-signed"
+  "Back to the archived 1.693 reference APK unchanged, version code set to 706, re-signed with the same key"
  ],
  "tabs": [],
- "delta": 5610165,
+ "delta": 0,
  "deltaText": "",
- "deltaOf": 703,
+ "deltaOf": 704,
  "history": [
+  {
+   "code": 704,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 703,
    "ar": [],
