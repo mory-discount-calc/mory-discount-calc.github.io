@@ -1,26 +1,35 @@
 {
- "versionCode": 728,
+ "versionCode": 729,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.728.apk",
- "md5": "c7e26b9227a16cf885d3ec896f5e8980",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.729.apk",
+ "md5": "65c2d354da3c6400df7317e6de8c1f22",
  "size": 5800365,
- "notes_ar": "كارت الودجت في الجاليري بقى من غير إطار وبنفس حجم كارت المواقيت، والاسم والوصف وشاشة التخصيص بيتبعوا لغة التطبيق، والكبسولات مقفولة.",
- "notes_en": "The widget card in the gallery is now borderless and the same size as the prayer-times card; the name, description and customize screen follow the app language, and the capsules start closed.",
+ "notes_ar": "كارت الودجت بقى تحت كارت المواقيت مباشرة في صفحة الجاليري.",
+ "notes_en": "The widget card now sits directly under the prayer-times card in the gallery.",
  "changes_ar": [
-  "كارت الجاليري بنفس حجم وشكل كارت المواقيت، من غير إطار",
-  "الاسم والوصف وشاشة التخصيص بيتبعوا لغة التطبيق",
-  "الكبسولات في شاشة التخصيص بتبدأ مقفولة"
+  "كارت الودجت تحت كارت المواقيت مباشرة"
  ],
  "changes_en": [
-  "Gallery card at the app card size and shape, with no frame",
-  "Name, description and customize screen follow the app language",
-  "Customize screen capsules start collapsed"
+  "The widget card sits directly under the prayer-times card"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 727,
+ "deltaOf": 728,
  "history": [
+  {
+   "code": 728,
+   "ar": [
+    "كارت الجاليري بنفس حجم وشكل كارت المواقيت، من غير إطار",
+    "الاسم والوصف وشاشة التخصيص بيتبعوا لغة التطبيق",
+    "الكبسولات في شاشة التخصيص بتبدأ مقفولة"
+   ],
+   "en": [
+    "Gallery card at the app card size and shape, with no frame",
+    "Name, description and customize screen follow the app language",
+    "Customize screen capsules start collapsed"
+   ]
+  },
   {
    "code": 727,
    "ar": [
