@@ -1,24 +1,37 @@
 {
- "versionCode": 725,
+ "versionCode": 726,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.725.apk",
- "md5": "7d1445424121edeb5a475eddaa1489c8",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.726.apk",
+ "md5": "8dbd822a532d10a4c2dad44baa2b99ed",
  "size": 5800365,
- "notes_ar": "ويدجت جديدة: ساعة مع المواقيت والطقس، وكارت مجمد في صفحة الجاليري. مفيش أي تغيير تاني في التطبيق.",
- "notes_en": "New widget: clock with prayer times and weather, plus a frozen card in the gallery. Nothing else in the app changed.",
+ "notes_ar": "كارت الودجت في الجاليري بقى من غير إطار وبنفس حجم كارت المواقيت، واسمه ووصفه بيتبعوا لغة التطبيق، وشاشة التخصيص بقت إنجليزي والكبسولات مقفولة.",
+ "notes_en": "The widget card in the gallery is now borderless and the same size as the prayer-times card, its name and description follow the app language, and the customize screen is in English with the capsules closed.",
  "changes_ar": [
-  "ويدجت «ساعة مع المواقيت»: التاريخ والدعاء والمواقيت بخط واحد، وحلقة الطقس بالحرارة الحالية والدنيا والعليا",
-  "كارت مجمد للويدجت الجديدة في صفحة الجاليري"
+  "كارت مجمد في الجاليري بنفس حجم وشكل كارت المواقيت، من غير إطار",
+  "اسم ووصف الكارت وشاشة التخصيص بيتبعوا لغة التطبيق",
+  "الكبسولات في شاشة التخصيص بتبدأ مقفولة"
  ],
  "changes_en": [
-  "New \"Prayer clock\" widget: date, dua and prayer times in one face, with the weather ring showing current, low and high",
-  "A frozen card for the new widget in the gallery page"
+  "Frozen gallery card, same size and shape as the prayer-times card, with no frame",
+  "Card name, description and the customize screen follow the app language",
+  "The customize screen capsules start collapsed"
  ],
  "tabs": [],
- "delta": 190200,
+ "delta": 0,
  "deltaText": "",
- "deltaOf": 723,
+ "deltaOf": 725,
  "history": [
+  {
+   "code": 725,
+   "ar": [
+    "ويدجت «ساعة مع المواقيت»: التاريخ والدعاء والمواقيت بخط واحد، وحلقة الطقس بالحرارة الحالية والدنيا والعليا",
+    "كارت مجمد للويدجت الجديدة في صفحة الجاليري"
+   ],
+   "en": [
+    "New \"Prayer clock\" widget: date, dua and prayer times in one face, with the weather ring showing current, low and high",
+    "A frozen card for the new widget in the gallery page"
+   ]
+  },
   {
    "code": 723,
    "ar": [
