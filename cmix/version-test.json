@@ -1,30 +1,35 @@
 {
  "versionCode": 701,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.701.apk",
- "md5": "a9c9223a5313a0789fb665f78da560f6",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.703.apk",
+ "md5": "902b73c3489ac37ab099719684bd2b45",
  "size": 5692246,
- "notes_ar": "ويدجت رمضان 4x2 مبني بالكامل على كود التطبيق: نفس اللوحة والزجاج والحواف والخطوط، وشاشة الإعدادات هي شاشة التطبيق نفسها، والكارت في المعرض بيتجاب من نفس مسار الكروت. عدّاد بأيام وساعات ودقائق حتى مغرب أول ليلة من رمضان في القاهرة (١ رمضان = ٨ فبراير ٢٠٢٧، بيان المعهد القومي للبحوث الفلكية) مع تعديل ± يوم. لغة اللوحة عربي أو إنجليزي من إعدادات الويدجت، ولغة الكارت بتتبع لغة التطبيق.",
- "notes_en": "Ramadan 4x2 built entirely from the app's own code: the same panel, glass, rim and faces, the app's own settings screen, and the gallery card through the app's own card path. A days/hours/minutes countdown to maghrib on the first night of Ramadan in Cairo (1 Ramadan = 8 February 2027, NRIAG statement) with a +/- day adjust. Panel language is set inside the widget; the card follows the app language.",
+ "notes_ar": "ويدجت رمضان بقى بنفس شكل ويدجت المشغل العريض (Media Wide): نفس كارت المعرض ونفس شريط المعاينة ونفس الصفوف. الشريط والزجاج والحواف واللمعتين من كود التطبيق نفسه (MediaPanel المشترك مع Media Wide)، والمقاسات من أرقام التطبيق: ارتفاع الكارت 92/574، المعاينة 250×62، حجم الخط 0.26 و0.185 من الارتفاع. عدّاد بأيام وساعات ودقائق حتى مغرب أول ليلة من رمضان في القاهرة (١ رمضان = ٨ فبراير ٢٠٢٧، بيان المعهد القومي للبحوث الفلكية) مع تعديل ± يوم.",
+ "notes_en": "The Ramadan widget now has Media Wide's shape: the same gallery card, the same preview bar, the same row set. Bar, glass, rim and both highlights come from the app's own code (MediaPanel, shared with Media Wide), and every dimension is the app's own number: card height 92/574, preview 250x62dp, text at 0.26 and 0.185 of the height. A days/hours/minutes countdown to maghrib on the first night of Ramadan in Cairo (1 Ramadan = 8 February 2027, NRIAG statement) with a +/- day adjust.",
  "changes_ar": [
-  "شاشة الإعدادات بقت شاشة التطبيق نفسها (MainActivity) بنفس الصفوف والزرار",
-  "الكارت في المعرض بقى من مسار الكروت بتاع التطبيق (HomeActivity)",
-  "اللوحة والزجاج والحواف من كود التطبيق (cardGlass + rimEdge)",
-  "لغة الكارت بتتبع لغة التطبيق، ولغة اللوحة من إعدادات الويدجت",
-  "إصلاح: النص كان بيختفي في 1.700 بسبب خطأ في حساب التاريخ"
+  "صفوف الإعدادات بقت مجموعة واحدة بس (مفيش تكرار تحت زرار الإضافة)",
+  "ارتفاع كارت المعرض بقى نفس ارتفاع كارت Media Wide بالظبط",
+  "المعاينة بقت شريط رفيع بمقاس Media Wide نفسه (250×62)",
+  "الشريط جوّه الكارت والمعاينة من كود Media Wide نفسه (MediaPanel)",
+  "الزجاج الافتراضي بقى شغّال زي Media Wide، والكارت النص بتاعه بقى جوّه الشريط"
  ],
  "changes_en": [
-  "Settings screen is now the app's own screen (MainActivity) with the same rows and Add button",
-  "Gallery card now goes through the app's own card path (HomeActivity)",
-  "Panel, glass and rim from the app's own code (cardGlass + rimEdge)",
-  "Card follows the app language; panel language is the widget's own setting",
-  "Fix: text was missing in 1.700 because of a date-maths crash"
+  "One row set only: the duplicate group below the Add button is gone",
+  "Gallery card height is now exactly Media Wide's card height",
+  "Preview is a thin bar at Media Wide's own size (250x62dp)",
+  "The bar inside card and preview comes from Media Wide's own code (MediaPanel)",
+  "Glass is on by default like Media Wide, and the text now sits inside the bar"
  ],
  "tabs": [],
  "delta": 5692246,
  "deltaText": "",
  "deltaOf": 699,
  "history": [
+  {
+   "code": 701,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 699,
    "ar": [],
