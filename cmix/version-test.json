@@ -1,22 +1,35 @@
 {
- "versionCode": 727,
+ "versionCode": 728,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.727.apk",
- "md5": "62404e73a5d2d4fd333ba456da77e596",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.728.apk",
+ "md5": "c7e26b9227a16cf885d3ec896f5e8980",
  "size": 5800365,
- "notes_ar": "رجوع لنسخة 725 زي ما هي، بعد ما 726 خرّبت صفحة الجاليري.",
- "notes_en": "Back to 725 byte for byte, after 726 broke the gallery page.",
+ "notes_ar": "كارت الودجت في الجاليري بقى من غير إطار وبنفس حجم كارت المواقيت، والاسم والوصف وشاشة التخصيص بيتبعوا لغة التطبيق، والكبسولات مقفولة.",
+ "notes_en": "The widget card in the gallery is now borderless and the same size as the prayer-times card; the name, description and customize screen follow the app language, and the capsules start closed.",
  "changes_ar": [
-  "رجوع لنسخة 725 بدون أي تغيير"
+  "كارت الجاليري بنفس حجم وشكل كارت المواقيت، من غير إطار",
+  "الاسم والوصف وشاشة التخصيص بيتبعوا لغة التطبيق",
+  "الكبسولات في شاشة التخصيص بتبدأ مقفولة"
  ],
  "changes_en": [
-  "Back to 725, with no change"
+  "Gallery card at the app card size and shape, with no frame",
+  "Name, description and customize screen follow the app language",
+  "Customize screen capsules start collapsed"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 726,
+ "deltaOf": 727,
  "history": [
+  {
+   "code": 727,
+   "ar": [
+    "رجوع لنسخة 725 بدون أي تغيير"
+   ],
+   "en": [
+    "Back to 725, with no change"
+   ]
+  },
   {
    "code": 726,
    "ar": [
