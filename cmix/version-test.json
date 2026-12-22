@@ -1,28 +1,47 @@
 {
- "versionCode": 740,
+ "versionCode": 741,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.740.apk",
- "md5": "8f68c25a6eb98f13ca33dcb703680d16",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.741.apk",
+ "md5": "8b4ac3ca01b19983079652c05435a681",
  "size": 5800365,
- "notes_ar": "كبسولة «الجزء السفلي» بقت تظبط كل اللي تحت الساعة مع بعض، وكل لون بيمس عنصره بس، والنص السفلي بيتشال كله بمفتاح واحد والساعة والتاريخ بيتوسطوا.",
- "notes_en": "The Bottom section capsule now drives the whole under-clock block together, each colour row owns only its element, and one switch hides the bottom text with the clock and dates centred.",
+ "notes_ar": "معاينة حادة، ومفتاح حجم الودجت بقى يكبّر الودجت جوه إطار ثابت، والجزء السفلي بيكبر مع بعض، والألوان بقت بتلوّن فعلاً، والساعة عرضها ثابت في ١٢ و٢٤، والودجت بقى بيملا خليته.",
+ "notes_en": "Sharp preview, widget size scales the widget inside a still frame, the bottom block scales together, colours actually tint, the clock keeps one width in 12/24, and the widget fills its cell.",
  "changes_ar": [
-  "الجزء السفلي بيظبط كل اللي تحت الساعة",
-  "ألوان الجزء السفلي",
-  "إظهار النص السفلي",
-  "إنجليزي في التطبيق الإنجليزي"
+  "معاينة حادة",
+  "حجم الودجت جوه إطار ثابت",
+  "الجزء السفلي بيكبر مع بعض",
+  "الألوان بتلوّن فعلاً",
+  "عرض الساعة ثابت",
+  "الودجت بيملا الخلية"
  ],
  "changes_en": [
-  "Bottom section drives the whole block",
-  "Bottom colors row",
-  "Show bottom text switch",
-  "English labels in an English app"
+  "Sharp preview",
+  "Widget scales inside a still frame",
+  "Bottom block scales together",
+  "Colours tint",
+  "Constant clock width",
+  "Widget fills its cell"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 739,
+ "deltaOf": 740,
  "history": [
+  {
+   "code": 740,
+   "ar": [
+    "الجزء السفلي بيظبط كل اللي تحت الساعة",
+    "ألوان الجزء السفلي",
+    "إظهار النص السفلي",
+    "إنجليزي في التطبيق الإنجليزي"
+   ],
+   "en": [
+    "Bottom section drives the whole block",
+    "Bottom colors row",
+    "Show bottom text switch",
+    "English labels in an English app"
+   ]
+  },
   {
    "code": 739,
    "ar": [
