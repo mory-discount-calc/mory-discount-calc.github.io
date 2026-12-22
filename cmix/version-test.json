@@ -1,24 +1,37 @@
 {
- "versionCode": 699,
+ "versionCode": 700,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.699.apk",
- "md5": "995f5b671bddca8a500c27aa17e9b5e6",
- "size": 5610165,
- "notes_ar": "رجوع كامل لنسخة 1.693: مفيش ويدجت الزجاج ولا أي حاجة من شغله، مفيش أي تغيير غير رقم الإصدار.",
- "notes_en": "Full rollback to 1.693: no glass widget and nothing from that work; the only change is the version number.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.700.apk",
+ "md5": "7701bdd663028bcc91c12e42adc3d4f9",
+ "size": 5720918,
+ "notes_ar": "ويدجت رمضان 4x2: عدّاد تنازلي بأيام وساعات ودقائق حتى مغرب أول ليلة من رمضان في القاهرة، بنفس زجاج Media Wide، والسطر فيه باقي على رمضان + اللهم بلغنا رمضان. التاريخ من بيان المعهد القومي للبحوث الفلكية (١ رمضان = ٨ فبراير ٢٠٢٧) ويمكن تعديله ± يوم من إعدادات الويدجت. لغة اللوحة عربي أو إنجليزي من داخل الويدجت.",
+ "notes_en": "Ramadan 4x2 widget: a days/hours/minutes countdown to maghrib on the first night of Ramadan in Cairo, in the Media Wide glass, with the du'a on the title line. The date comes from the National Research Institute of Astronomy and Geophysics (1 Ramadan = 8 February 2027) and can be moved by a day from the widget settings. Panel language is Arabic or English, set inside the widget.",
  "changes_ar": [
-  "التطبيق رجع زي 1.693 بالظبط",
-  "الفرق الوحيد رقم الإصدار"
+  "ويدجت عدّاد رمضان 4x2 بنفس زجاج Media Wide",
+  "أيام وساعات ودقائق، من غير ثواني",
+  "السطر: باقي على رمضان + اللهم بلغنا رمضان",
+  "العدّاد ينتهي عند مغرب ليلة أول رمضان بتوقيت القاهرة",
+  "تاريخ رمضان ٨ فبراير ٢٠٢٧ (بيان المعهد القومي للبحوث الفلكية) مع تعديل ± يوم",
+  "لغة اللوحة عربي/إنجليزي من إعدادات الويدجت"
  ],
  "changes_en": [
-  "The app is exactly 1.693 again",
-  "The only difference is the version number"
+  "Ramadan 4x2 countdown widget in the Media Wide glass",
+  "Days, hours, minutes, no seconds",
+  "Title line: Ramadan in + the du'a",
+  "Counts to maghrib on the first night of Ramadan, Cairo time",
+  "Ramadan date 8 February 2027 (NRIAG statement) with a +/- day adjust",
+  "Panel language Arabic/English inside the widget settings"
  ],
  "tabs": [],
- "delta": 5610165,
+ "delta": 5720918,
  "deltaText": "",
- "deltaOf": 698,
+ "deltaOf": 699,
  "history": [
+  {
+   "code": 699,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 698,
    "ar": [],
