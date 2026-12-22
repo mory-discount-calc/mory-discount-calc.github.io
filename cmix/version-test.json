@@ -1,26 +1,31 @@
 {
- "versionCode": 717,
+ "versionCode": 718,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.717.apk",
- "md5": "01480c38b9c04d3265b61b94e9d3fa7f",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.718.apk",
+ "md5": "3995b218f1ffe9d1924f3573709f5dc4",
  "size": 5808557,
- "notes_ar": "ويدجت ساعة المواقيت بقى بيرسم صح: الوقت والتاريخ ودعاء والصلاة القادمة وحلقة الجو.",
+ "notes_ar": "ويدجت ساعة المواقيت: التخصيص بقى شغال (الحجم واللون والتاريخ وصيغة الساعة)، وكارت المعرض بقى زي الكارت اللي فوقه، والمسافة بين اسم الصلاة ووقتها اتظبطت.",
  "notes_en": "New widget: a clock with prayer times in the KWGT design, with its own customize screen. The app's own code is unchanged.",
  "changes_ar": [
-  "إصلاح رسم الويدجت (كان بيطلع فاضي)",
-  "صورة الكارت في المعرض بقت بتظهر",
-  "حماية: مفيش قيمة إعداد غلط توقف الرسم"
+  "التخصيص شغال: الحجم واللون والتاريخ وصيغة الساعة",
+  "كارت المعرض بنفس مقاس وشكل الكارت اللي فوقه",
+  "المسافة بين اسم الصلاة ووقتها اتوسعت والتوسيط اتظبط"
  ],
  "changes_en": [
-  "Fixed the widget drawing blank",
-  "The gallery card image now appears",
-  "One odd setting value can no longer blank the widget"
+  "Customizations work: size, colour, dates, hour format",
+  "The gallery card matches the card above it",
+  "The prayer name and time are spaced and centred"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 716,
+ "deltaOf": 717,
  "history": [
+  {
+   "code": 717,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 716,
    "ar": [],
