@@ -1,22 +1,31 @@
 {
- "versionCode": 706,
+ "versionCode": 708,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.706.apk",
- "md5": "d28228b961a6d57395455493f93f4a1f",
- "size": 5610165,
- "notes_ar": "نفس ملف 1.693 المرجعي بالحرف، وغيّرنا رقم الإصدار بس لـ ٧٠٦. مفيش أي حاجة من شغل رمضان فيها.",
- "notes_en": "The 1.693 reference APK itself, byte for byte, with only the version code changed to 706. Nothing from the Ramadan work is in it.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.708.apk",
+ "md5": "28da74cde672bef526beb3c2c7488c1c",
+ "size": 5697989,
+ "notes_ar": "ويدجت جديد: ساعة بمواعيد الصلاة، بشكل تصميم KWGT، ومعاها شاشة تخصيص خاصة بيها.",
+ "notes_en": "New widget: a clock with prayer times in the KWGT design, with its own customize screen.",
  "changes_ar": [
-  "رجوع لملف 1.693 المرجعي زي ما هو، مع تغيير رقم الإصدار لـ ٧٠٦ وإعادة التوقيع بنفس المفتاح"
+  "ويدجت ساعة جديد بمواعيد الصلاة بشكل KWGT",
+  "شاشة تخصيص للويدجت الجديد",
+  "صور وأصول الويدجت الجديد جوه التطبيق"
  ],
  "changes_en": [
-  "Back to the archived 1.693 reference APK unchanged, version code set to 706, re-signed with the same key"
+  "New clock widget with prayer times in the KWGT design",
+  "A customize screen for the new widget",
+  "The new widget's images and assets are inside the app"
  ],
  "tabs": [],
- "delta": 0,
+ "delta": 87824,
  "deltaText": "",
- "deltaOf": 704,
+ "deltaOf": 706,
  "history": [
+  {
+   "code": 706,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 704,
    "ar": [],
