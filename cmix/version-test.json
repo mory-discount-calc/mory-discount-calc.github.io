@@ -1,22 +1,35 @@
 {
- "versionCode": 732,
+ "versionCode": 733,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.732.apk",
- "md5": "f94c02ce328f3e8c19adf74b59e7b2c3",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.733.apk",
+ "md5": "06c6b9082f7ebf43687a0d5c28300dd9",
  "size": 5800365,
- "notes_ar": "صورة الكارت بقت ماليّة عرض الكارت: قصينا الهامش الجانبي في التصميم وكبّرنا الرسم، زي كارت المواقيت. ودجت الشاشة الرئيسية زي ما هو.",
- "notes_en": "The card picture now fills the card width: the design's side margin is cropped and the drawing scaled up, like the prayer-times card. The home-screen widget is unchanged.",
+ "notes_ar": "شاشة التخصيص بقت زي شاشة التطبيق: خمس كبسولات بنفس الترتيب (الحجم، اللون، التواريخ، المواقيت، نظام الساعة)، وضفنا الصلاة القادمة في سطر التاريخ وضبط التاريخ الهجري وطريقة الحساب ونظام الساعة. والمعاينة بقت بنفس حجم التطبيق بالظبط.",
+ "notes_en": "The customize screen now matches the app's own: five capsules in its order (Size, Color, Dates, Prayer times, Hour format), with the missing rows added - next prayer in the date line, hijri adjust, calculation method, hour format. The preview is now the app's own size and position.",
  "changes_ar": [
-  "صورة الكارت بقت ماليّة العرض"
+  "كبسولات شاشة التخصيص زي التطبيق",
+  "حجم المعاينة زي التطبيق",
+  "الصلاة القادمة وضبط الهجري وطريقة الحساب ونظام الساعة"
  ],
  "changes_en": [
-  "Card picture fills the width"
+  "Capsules match the app screen",
+  "Preview size matches the app",
+  "Next prayer, hijri adjust, method, hour format"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 731,
+ "deltaOf": 732,
  "history": [
+  {
+   "code": 732,
+   "ar": [
+    "صورة الكارت بقت ماليّة العرض"
+   ],
+   "en": [
+    "Card picture fills the width"
+   ]
+  },
   {
    "code": 731,
    "ar": [
