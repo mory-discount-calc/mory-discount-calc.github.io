@@ -1,26 +1,33 @@
 {
- "versionCode": 708,
+ "versionCode": 709,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.708.apk",
- "md5": "28da74cde672bef526beb3c2c7488c1c",
- "size": 5697989,
- "notes_ar": "ويدجت جديد: ساعة بمواعيد الصلاة، بشكل تصميم KWGT، ومعاها شاشة تخصيص خاصة بيها.",
- "notes_en": "New widget: a clock with prayer times in the KWGT design, with its own customize screen.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.709.apk",
+ "md5": "1cf5df4b455cc0faaede9be5cc0cee06",
+ "size": 5610165,
+ "notes_ar": "رجوع لنسخة 706 المستقرة. النسخة 1.708 كانت بتطلع شاشة سودا، فدي نسخة 706 نفسها بكود إصدار أعلى عشان التحديث يوصلك.",
+ "notes_en": "Rollback to the stable 706 build. 1.708 opened to a black screen, so this is the same 706 build with a higher version code so the update reaches you.",
  "changes_ar": [
-  "ويدجت ساعة جديد بمواعيد الصلاة بشكل KWGT",
-  "شاشة تخصيص للويدجت الجديد",
-  "صور وأصول الويدجت الجديد جوه التطبيق"
+  "نفس ملف 706 بالظبط، مفيش أي rebuild",
+  "كود الإصدار 709 عشان التحديث ينزل عندك"
  ],
  "changes_en": [
-  "New clock widget with prayer times in the KWGT design",
-  "A customize screen for the new widget",
-  "The new widget's images and assets are inside the app"
+  "Exactly the 706 file, no rebuild",
+  "Version code 709 so the update reaches you"
  ],
  "tabs": [],
- "delta": 87824,
+ "delta": 0,
  "deltaText": "",
- "deltaOf": 706,
+ "deltaOf": 709,
  "history": [
+  {
+   "code": 708,
+   "ar": [
+    "ويدجت ساعة KWGT"
+   ],
+   "en": [
+    "KWGT clock widget"
+   ]
+  },
   {
    "code": 706,
    "ar": [],
