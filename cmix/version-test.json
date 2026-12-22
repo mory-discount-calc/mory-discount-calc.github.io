@@ -1,19 +1,21 @@
 {
- "versionCode": 696,
+ "versionCode": 697,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.696.apk",
- "md5": "63d5fa60e5ad1798909c70ff8905323a",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.697.apk",
+ "md5": "7dd481f52c030a0c01cbf8d8f11afbe2",
  "size": 5630721,
- "notes_ar": "ويدجت CMix Glass 4x2: شاشة تخصيصه بقى فيها معاينة حية للويدجت زرار \"أضف الويدجت للشاشة الرئيسية\". كل الويدجتات القديمة زي ما هي.",
- "notes_en": "CMix Glass 4x2: its customize screen now has a live preview of the widget and an \"Add widget to home screen\" button. Every existing widget is unchanged.",
+ "notes_ar": "ويدجت CMix Glass 4x2: شاشة تخصيصه بقت زي أي ويدجت تاني في التطبيق: معاينة حية فوق، ونفس الخلفية، وزرار \"أضف الويدجت للشاشة الرئيسية\". كل الويدجتات القديمة زي ما هي.",
+ "notes_en": "CMix Glass 4x2: its customize screen now matches every other widget screen: live preview on top, the same backdrop, and an \"Add widget to home screen\" button. Every existing widget is unchanged.",
  "changes_ar": [
-  "شاشة تخصيص الويدجت بقى فيها معاينة حية للويدجت فوق، وبتتحدث أول ما تغيّر أي حاجة",
+  "شاشة التخصيص بقت بنفس شكل باقي شاشات التطبيق: نفس الخلفية المتدرجة ونفس الترتيب",
+  "معاينة حية للويدجت فوق، وبتتحدث أول ما تغيّر أي حاجة",
   "زرار \"أضف الويدجت للشاشة الرئيسية\" في آخر الشاشة، بيضيف الويدجت للشاشة الرئيسية على طول",
   "باقي الحاجات زي ما هي: الخلفية من المعرض، مفتاح تأثير الزجاج، الضغطة الطويلة للمسح",
   "مفيش أي تغيير تاني في التطبيق: كل الويدجتات القديمة وإعداداتها زي 693"
  ],
  "changes_en": [
-  "The customize screen now shows a live preview of the widget, refreshed as soon as anything changes",
+  "The customize screen now matches the rest of the app: same backdrop, same order",
+  "A live preview of the widget at the top, refreshed as soon as anything changes",
   "An \"Add widget to home screen\" button at the bottom pins the widget to the home screen",
   "Everything else is as before: photo background from the gallery, the Glass effect switch, long-press to clear",
   "Nothing else changed in the app: every existing widget and its settings are as in 1.693"
@@ -21,8 +23,13 @@
  "tabs": [],
  "delta": 5630721,
  "deltaText": "",
- "deltaOf": 695,
+ "deltaOf": 696,
  "history": [
+  {
+   "code": 696,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 695,
    "ar": [],
