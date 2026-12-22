@@ -1,22 +1,37 @@
 {
- "versionCode": 739,
+ "versionCode": 740,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.739.apk",
- "md5": "25ff71fb25e7021f316c917a2edbda1e",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.740.apk",
+ "md5": "8f68c25a6eb98f13ca33dcb703680d16",
  "size": 5800365,
- "notes_ar": "شاشة التخصيص بقت تتبني مرة واحدة، فمفيش تنطيط في الكبسولات وهي بتفتح. المعاينة بنفس حجمها.",
- "notes_en": "The customize screen now builds once, so the capsules open without the jump. The preview keeps the same size.",
+ "notes_ar": "كبسولة «الجزء السفلي» بقت تظبط كل اللي تحت الساعة مع بعض، وكل لون بيمس عنصره بس، والنص السفلي بيتشال كله بمفتاح واحد والساعة والتاريخ بيتوسطوا.",
+ "notes_en": "The Bottom section capsule now drives the whole under-clock block together, each colour row owns only its element, and one switch hides the bottom text with the clock and dates centred.",
  "changes_ar": [
-  "شاشة التخصيص بتتبني مرة واحدة"
+  "الجزء السفلي بيظبط كل اللي تحت الساعة",
+  "ألوان الجزء السفلي",
+  "إظهار النص السفلي",
+  "إنجليزي في التطبيق الإنجليزي"
  ],
  "changes_en": [
-  "Customize screen builds once"
+  "Bottom section drives the whole block",
+  "Bottom colors row",
+  "Show bottom text switch",
+  "English labels in an English app"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 739,
  "history": [
+  {
+   "code": 739,
+   "ar": [
+    "شاشة التخصيص بتتبني مرة واحدة"
+   ],
+   "en": [
+    "Customize screen builds once"
+   ]
+  },
   {
    "code": 739,
    "ar": [
