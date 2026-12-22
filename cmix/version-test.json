@@ -1,5 +1,5 @@
 {
- "versionCode": 701,
+ "versionCode": 703,
  "versionName": "1.2",
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.703.apk",
  "md5": "902b73c3489ac37ab099719684bd2b45",
@@ -23,7 +23,7 @@
  "tabs": [],
  "delta": 5692246,
  "deltaText": "",
- "deltaOf": 699,
+ "deltaOf": 701,
  "history": [
   {
    "code": 701,
