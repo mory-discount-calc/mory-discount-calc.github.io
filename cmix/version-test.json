@@ -1,32 +1,35 @@
 {
- "versionCode": 700,
+ "versionCode": 701,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.700.apk",
- "md5": "7701bdd663028bcc91c12e42adc3d4f9",
- "size": 5720918,
- "notes_ar": "ويدجت رمضان 4x2: عدّاد تنازلي بأيام وساعات ودقائق حتى مغرب أول ليلة من رمضان في القاهرة، بنفس زجاج Media Wide، والسطر فيه باقي على رمضان + اللهم بلغنا رمضان. التاريخ من بيان المعهد القومي للبحوث الفلكية (١ رمضان = ٨ فبراير ٢٠٢٧) ويمكن تعديله ± يوم من إعدادات الويدجت. لغة اللوحة عربي أو إنجليزي من داخل الويدجت.",
- "notes_en": "Ramadan 4x2 widget: a days/hours/minutes countdown to maghrib on the first night of Ramadan in Cairo, in the Media Wide glass, with the du'a on the title line. The date comes from the National Research Institute of Astronomy and Geophysics (1 Ramadan = 8 February 2027) and can be moved by a day from the widget settings. Panel language is Arabic or English, set inside the widget.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.701.apk",
+ "md5": "a9c9223a5313a0789fb665f78da560f6",
+ "size": 5692246,
+ "notes_ar": "ويدجت رمضان 4x2 مبني بالكامل على كود التطبيق: نفس اللوحة والزجاج والحواف والخطوط، وشاشة الإعدادات هي شاشة التطبيق نفسها، والكارت في المعرض بيتجاب من نفس مسار الكروت. عدّاد بأيام وساعات ودقائق حتى مغرب أول ليلة من رمضان في القاهرة (١ رمضان = ٨ فبراير ٢٠٢٧، بيان المعهد القومي للبحوث الفلكية) مع تعديل ± يوم. لغة اللوحة عربي أو إنجليزي من إعدادات الويدجت، ولغة الكارت بتتبع لغة التطبيق.",
+ "notes_en": "Ramadan 4x2 built entirely from the app's own code: the same panel, glass, rim and faces, the app's own settings screen, and the gallery card through the app's own card path. A days/hours/minutes countdown to maghrib on the first night of Ramadan in Cairo (1 Ramadan = 8 February 2027, NRIAG statement) with a +/- day adjust. Panel language is set inside the widget; the card follows the app language.",
  "changes_ar": [
-  "ويدجت عدّاد رمضان 4x2 بنفس زجاج Media Wide",
-  "أيام وساعات ودقائق، من غير ثواني",
-  "السطر: باقي على رمضان + اللهم بلغنا رمضان",
-  "العدّاد ينتهي عند مغرب ليلة أول رمضان بتوقيت القاهرة",
-  "تاريخ رمضان ٨ فبراير ٢٠٢٧ (بيان المعهد القومي للبحوث الفلكية) مع تعديل ± يوم",
-  "لغة اللوحة عربي/إنجليزي من إعدادات الويدجت"
+  "شاشة الإعدادات بقت شاشة التطبيق نفسها (MainActivity) بنفس الصفوف والزرار",
+  "الكارت في المعرض بقى من مسار الكروت بتاع التطبيق (HomeActivity)",
+  "اللوحة والزجاج والحواف من كود التطبيق (cardGlass + rimEdge)",
+  "لغة الكارت بتتبع لغة التطبيق، ولغة اللوحة من إعدادات الويدجت",
+  "إصلاح: النص كان بيختفي في 1.700 بسبب خطأ في حساب التاريخ"
  ],
  "changes_en": [
-  "Ramadan 4x2 countdown widget in the Media Wide glass",
-  "Days, hours, minutes, no seconds",
-  "Title line: Ramadan in + the du'a",
-  "Counts to maghrib on the first night of Ramadan, Cairo time",
-  "Ramadan date 8 February 2027 (NRIAG statement) with a +/- day adjust",
-  "Panel language Arabic/English inside the widget settings"
+  "Settings screen is now the app's own screen (MainActivity) with the same rows and Add button",
+  "Gallery card now goes through the app's own card path (HomeActivity)",
+  "Panel, glass and rim from the app's own code (cardGlass + rimEdge)",
+  "Card follows the app language; panel language is the widget's own setting",
+  "Fix: text was missing in 1.700 because of a date-maths crash"
  ],
  "tabs": [],
- "delta": 5720918,
+ "delta": 5692246,
  "deltaText": "",
  "deltaOf": 699,
  "history": [
+  {
+   "code": 699,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 699,
    "ar": [],
