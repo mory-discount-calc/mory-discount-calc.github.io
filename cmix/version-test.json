@@ -1,26 +1,29 @@
 {
- "versionCode": 718,
+ "versionCode": 719,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.718.apk",
- "md5": "3995b218f1ffe9d1924f3573709f5dc4",
- "size": 5808557,
- "notes_ar": "ويدجت ساعة المواقيت: التخصيص بقى شغال (الحجم واللون والتاريخ وصيغة الساعة)، وكارت المعرض بقى زي الكارت اللي فوقه، والمسافة بين اسم الصلاة ووقتها اتظبطت.",
- "notes_en": "New widget: a clock with prayer times in the KWGT design, with its own customize screen. The app's own code is unchanged.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.719.apk",
+ "md5": "d00ccef55208af7b947a856ea5a8690c",
+ "size": 5610165,
+ "notes_ar": "رجوع للنسخة المستقرة. النسخة اللي قبل دي كانت بتعمل مشكلة في التطبيق، فدي نفس النسخة المستقرة بكود إصدار أعلى عشان التحديث يوصلك.",
+ "notes_en": "Rollback to the stable build. The version before this one broke the app, so this is the same stable build with a higher version code so the update reaches you.",
  "changes_ar": [
-  "التخصيص شغال: الحجم واللون والتاريخ وصيغة الساعة",
-  "كارت المعرض بنفس مقاس وشكل الكارت اللي فوقه",
-  "المسافة بين اسم الصلاة ووقتها اتوسعت والتوسيط اتظبط"
+  "نفس ملف النسخة المستقرة بالظبط",
+  "كود الإصدار 719 عشان التحديث ينزل عندك"
  ],
  "changes_en": [
-  "Customizations work: size, colour, dates, hour format",
-  "The gallery card matches the card above it",
-  "The prayer name and time are spaced and centred"
+  "Exactly the stable build",
+  "Version code 719 so the update reaches you"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 717,
+ "deltaOf": 719,
  "history": [
+  {
+   "code": 718,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 717,
    "ar": [],
