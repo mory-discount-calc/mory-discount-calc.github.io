@@ -2,7 +2,7 @@
  "versionCode": 738,
  "versionName": "1.2",
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.738.apk",
- "md5": "4c1dc5720158f247be7d870160d5330d",
+ "md5": "3f22ec35dbb7b53d1d5304ddc35a098c",
  "size": 5800365,
  "notes_ar": "الجزء السفلي اترفع اتساوي مع الساعة، واتوسطن في الكارت بالظبط.",
  "notes_en": "The bottom block sits higher and is centred in the card.",
@@ -15,8 +15,17 @@
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 737,
+ "deltaOf": 738,
  "history": [
+  {
+   "code": 738,
+   "ar": [
+    "رفع الجزء السفلي ووسطته"
+   ],
+   "en": [
+    "Bottom block raised and centred"
+   ]
+  },
   {
    "code": 737,
    "ar": [
