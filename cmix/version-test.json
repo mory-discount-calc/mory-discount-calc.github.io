@@ -1,30 +1,29 @@
 {
- "versionCode": 698,
+ "versionCode": 699,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.698.apk",
- "md5": "7d4dc04a8026ff8653d306aee1f6c125",
- "size": 5634817,
- "notes_ar": "ويدجت CMix Glass 4x2: الزجاج بقى بيعرض نفس الجزء اللي وراه من الخلفية، مموّه وبلونه الحقيقي، وممكن تظبط مكانه من إعدادات الويدجت. كل الويدجتات القديمة زي ما هي.",
- "notes_en": "CMix Glass 4x2: the glass now shows the exact piece of wallpaper behind it, blurred and in full colour, and you can line it up from the widget settings. Every existing widget is unchanged.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.699.apk",
+ "md5": "995f5b671bddca8a500c27aa17e9b5e6",
+ "size": 5610165,
+ "notes_ar": "رجوع كامل لنسخة 1.693: مفيش ويدجت الزجاج ولا أي حاجة من شغله، مفيش أي تغيير غير رقم الإصدار.",
+ "notes_en": "Full rollback to 1.693: no glass widget and nothing from that work; the only change is the version number.",
  "changes_ar": [
-  "الزجاج بيعرض نفس المنطقة اللي ورا الويدجت بالظبط، مش صورة تانية",
-  "جوه الزجاج مموّه زي iOS، واللون محفوظ مش باهت",
-  "صف جديد في الإعدادات اسمه الموضع: أسهم تحرّك الصورة يمين وشمال وفوق وتحت لحد ما تطابق الخلفية، والضغطة الطويلة ترجّعها للنص",
-  "الإطار بقى أفتح من فوق زي الزجاج الحقيقي",
-  "مفيش أي تغيير في أي ويدجت تاني ولا في أي إعداد تاني"
+  "التطبيق رجع زي 1.693 بالظبط",
+  "الفرق الوحيد رقم الإصدار"
  ],
  "changes_en": [
-  "The glass shows the exact region of wallpaper behind the widget, not a different picture",
-  "The inside is blurred the way iOS glass is, with the colour kept, not washed out",
-  "New Position row in the settings: arrows move the picture left, right, up and down until it lines up with the wallpaper; long-press resets it",
-  "The rim is brighter along the top edge, like real glass",
-  "Nothing else changed in any other widget or setting"
+  "The app is exactly 1.693 again",
+  "The only difference is the version number"
  ],
  "tabs": [],
- "delta": 5634817,
+ "delta": 5610165,
  "deltaText": "",
- "deltaOf": 697,
+ "deltaOf": 698,
  "history": [
+  {
+   "code": 698,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 697,
    "ar": [],
