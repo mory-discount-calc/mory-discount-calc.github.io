@@ -1,28 +1,27 @@
 {
- "versionCode": 720,
+ "versionCode": 721,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.720.apk",
- "md5": "96e9edd59a008cf0f265f100af43d47f",
- "size": 5808557,
- "notes_ar": "ويدجت ساعة المواقيت بقى ليه شاشة تخصيص خاصة بيه، وإعداداته منفصلة تمامًا عن ساعة المواقيت القديمة: اللي بتتغير في الجديد مش بتلمس القديم.",
- "notes_en": "The new clock-with-prayer-times widget has its own settings screen now, and its settings are fully separate from the old prayer clock's.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.721.apk",
+ "md5": "4486c713ad535aaac9b7d141f16db117",
+ "size": 5610165,
+ "notes_ar": "رجوع للنسخة اللي كانت شغالة زي ما هي. الويدجت الجديد اتشال من النسخة دي.",
+ "notes_en": "Back to the reference build, byte for byte. The new widget is not in this build.",
  "changes_ar": [
-  "شاشة تخصيص خاصة بالويدجت: حجم الويدجت وحجم الساعة والتواريخ والمواقيت",
-  "اللون لكل سطر، وإظهار التاريخ الميلادي والهجري",
-  "إظهار المواقيت وصيغة الساعة 12 أو 24",
-  "إعدادات الويدجت الجديد منفصلة عن ساعة المواقيت القديمة"
+  "رجوع للنسخة المرجعية بدون أي تغيير في التطبيق"
  ],
  "changes_en": [
-  "The widget has its own settings screen: widget size, clock, dates and prayer sizes",
-  "A colour for each line, and the Gregorian and Hijri date on or off",
-  "The prayer block on or off, and 12 or 24 hour format",
-  "Its settings are fully separate from the old prayer clock widget"
+  "Back to the reference build, with no change to the app"
  ],
  "tabs": [],
- "delta": 198392,
+ "delta": -198392,
  "deltaText": "",
- "deltaOf": 719,
+ "deltaOf": 720,
  "history": [
+  {
+   "code": 720,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 719,
    "ar": [],
