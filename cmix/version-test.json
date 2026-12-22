@@ -2,7 +2,7 @@
  "versionCode": 737,
  "versionName": "1.2",
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.737.apk",
- "md5": "82ccff4ee25da083fe1ddace48aee82d",
+ "md5": "bf91037f2cc01d5d6ddbb73155f4bd59",
  "size": 5800365,
  "notes_ar": "ساعة كارت الجاليري بقت بنفس عرض كارت التطبيق: 860 بكسل على شاشة 1080.",
  "notes_en": "The gallery card's clock now matches the app card's width: 860 px on a 1080-wide screen.",
@@ -15,8 +15,17 @@
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 736,
+ "deltaOf": 737,
  "history": [
+  {
+   "code": 737,
+   "ar": [
+    "عرض الساعة في الكارت زي كارت التطبيق"
+   ],
+   "en": [
+    "Card clock width matches the app card"
+   ]
+  },
   {
    "code": 736,
    "ar": [
