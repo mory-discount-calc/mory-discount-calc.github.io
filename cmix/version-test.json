@@ -1,28 +1,39 @@
 {
- "versionCode": 735,
+ "versionCode": 736,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.735.apk",
- "md5": "30fec3fc3f7a347c96276f7ac20ffe85",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.736.apk",
+ "md5": "108e40ab6795c019f935ad05032e08fd",
  "size": 5800365,
- "notes_ar": "كبسولات شاشة التخصيص بقت زي شاشة التطبيق بالظبط، والمعاينة بنفس حجمها، والسايز بيكبر ويصغر حوالين مركزه، وريست لكل كبسولة، والساعة بقت بنفس حجمها على الشاشة الرئيسية مهما كان الوقت.",
- "notes_en": "The customize screen matches the app's own (capsules, rows, preview size). The size sliders grow around their own centres, every capsule has its own reset, and the clock keeps the same size on the home screen whatever the time.",
+ "notes_ar": "كارت الجاليري بقى بنفس عرض كارت التطبيق بالملي، والأدعية والصلاة والطقس قربوا من الساعة.",
+ "notes_en": "The gallery card now matches the app card's width exactly, and the dua, prayer line and ring sit closer to the clock.",
  "changes_ar": [
-  "كبسولات ومعاينة زي شاشة التطبيق",
-  "سايز بيكبر حوالين المركز",
-  "ريست لكل كبسولة",
-  "حجم الساعة ثابت مهما كان الوقت"
+  "عرض كارت الجاليري زي كارت التطبيق",
+  "الجزء السفلي قرب من الساعة"
  ],
  "changes_en": [
-  "Capsules and preview like the app screen",
-  "Size grows around its centre",
-  "Reset per capsule",
-  "Clock size fixed whatever the time"
+  "Card width matches the app card",
+  "Bottom block closer to the clock"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 734,
+ "deltaOf": 735,
  "history": [
+  {
+   "code": 735,
+   "ar": [
+    "كبسولات ومعاينة زي شاشة التطبيق",
+    "سايز بيكبر حوالين المركز",
+    "ريست لكل كبسولة",
+    "حجم الساعة ثابت مهما كان الوقت"
+   ],
+   "en": [
+    "Capsules and preview like the app screen",
+    "Size grows around its centre",
+    "Reset per capsule",
+    "Clock size fixed whatever the time"
+   ]
+  },
   {
    "code": 734,
    "ar": [
