@@ -1,32 +1,33 @@
 {
- "versionCode": 695,
+ "versionCode": 696,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.695.apk",
- "md5": "da229d47515994765035a7395ca2506c",
- "size": 5626625,
- "notes_ar": "ويدجت تجريبي جديد: CMix Glass 4x2، وبقى ظاهر في صفحة الودجتات جوه التطبيق. ساعة بستايل الزجاج على صورة تختارها بنفسك، وبتتحدث كل دقيقة. كل الويدجتات القديمة زي ما هي.",
- "notes_en": "A new experimental widget: CMix Glass 4x2, and it now has a card on the app's widgets page. A glass clock on a photo you pick yourself, updating every minute. Every existing widget is unchanged.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.696.apk",
+ "md5": "63d5fa60e5ad1798909c70ff8905323a",
+ "size": 5630721,
+ "notes_ar": "ويدجت CMix Glass 4x2: شاشة تخصيصه بقى فيها معاينة حية للويدجت زرار \"أضف الويدجت للشاشة الرئيسية\". كل الويدجتات القديمة زي ما هي.",
+ "notes_en": "CMix Glass 4x2: its customize screen now has a live preview of the widget and an \"Add widget to home screen\" button. Every existing widget is unchanged.",
  "changes_ar": [
-  "ويدجت جديد 4x2، بنفس مقاس ويدجت الطقس العريض",
-  "بقى له كارت في صفحة الودجتات جوه التطبيق باسمه وصورته (ده اللي كان ناقص في 694)",
-  "من إعدادات الويدجت: الخلفية ← اختار صورة من المعرض، والصورة دي بتبقى خلفية الموبايل والويدجت بيعرض نسخة مموّهة منها",
-  "مفتاح تأثير الزجاج بيقفل التمويه ويرجّع البانل العادي",
-  "ضغطة طويلة على الخلفية بتمسح الصورة اللي اخترتها",
-  "مفيش أي تغيير تاني: كل الويدجتات والإعدادات والخطوط والمعاينات زي 693"
+  "شاشة تخصيص الويدجت بقى فيها معاينة حية للويدجت فوق، وبتتحدث أول ما تغيّر أي حاجة",
+  "زرار \"أضف الويدجت للشاشة الرئيسية\" في آخر الشاشة، بيضيف الويدجت للشاشة الرئيسية على طول",
+  "باقي الحاجات زي ما هي: الخلفية من المعرض، مفتاح تأثير الزجاج، الضغطة الطويلة للمسح",
+  "مفيش أي تغيير تاني في التطبيق: كل الويدجتات القديمة وإعداداتها زي 693"
  ],
  "changes_en": [
-  "New 4x2 widget, the same size as the wide weather widget",
-  "It now has its own card with a name and a preview on the app's widgets page (that was missing in 694)",
-  "In its settings: Background -> choose a photo from the gallery; that photo becomes your wallpaper and the widget shows a blurred copy of it",
-  "The Glass effect switch turns the blur off and shows the plain panel",
-  "Long-press Background to clear the chosen photo",
-  "Nothing else changed: every existing widget, settings screen, font and preview is as in 1.693"
+  "The customize screen now shows a live preview of the widget, refreshed as soon as anything changes",
+  "An \"Add widget to home screen\" button at the bottom pins the widget to the home screen",
+  "Everything else is as before: photo background from the gallery, the Glass effect switch, long-press to clear",
+  "Nothing else changed in the app: every existing widget and its settings are as in 1.693"
  ],
  "tabs": [],
- "delta": 5626625,
+ "delta": 5630721,
  "deltaText": "",
- "deltaOf": 694,
+ "deltaOf": 695,
  "history": [
+  {
+   "code": 695,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 694,
    "ar": [],
