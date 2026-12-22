@@ -1,22 +1,31 @@
 {
- "versionCode": 738,
+ "versionCode": 739,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.738.apk",
- "md5": "3f22ec35dbb7b53d1d5304ddc35a098c",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.739.apk",
+ "md5": "beeef4b0c08e4ba9f809bd9e367c73bd",
  "size": 5800365,
- "notes_ar": "الجزء السفلي اترفع اتساوي مع الساعة، واتوسطن في الكارت بالظبط.",
- "notes_en": "The bottom block sits higher and is centred in the card.",
+ "notes_ar": "شاشة التخصيص بقت تتبني مرة واحدة، فمفيش تنطيط في الكبسولات وهي بتفتح. المعاينة بنفس حجمها.",
+ "notes_en": "The customize screen now builds once, so the capsules open without the jump. The preview keeps the same size.",
  "changes_ar": [
-  "رفع الجزء السفلي ووسطته"
+  "شاشة التخصيص بتتبني مرة واحدة"
  ],
  "changes_en": [
-  "Bottom block raised and centred"
+  "Customize screen builds once"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 738,
  "history": [
+  {
+   "code": 738,
+   "ar": [
+    "رفع الجزء السفلي ووسطته"
+   ],
+   "en": [
+    "Bottom block raised and centred"
+   ]
+  },
   {
    "code": 738,
    "ar": [
