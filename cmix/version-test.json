@@ -1,22 +1,33 @@
 {
- "versionCode": 723,
+ "versionCode": 725,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.723.apk",
- "md5": "6329a05013c9b6f7a8e24f953f047698",
- "size": 5610165,
- "notes_ar": "رجوع للنسخة اللي كانت شغالة زي ما هي.",
- "notes_en": "Back to the reference build, byte for byte.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.725.apk",
+ "md5": "7d1445424121edeb5a475eddaa1489c8",
+ "size": 5800365,
+ "notes_ar": "ويدجت جديدة: ساعة مع المواقيت والطقس، وكارت مجمد في صفحة الجاليري. مفيش أي تغيير تاني في التطبيق.",
+ "notes_en": "New widget: clock with prayer times and weather, plus a frozen card in the gallery. Nothing else in the app changed.",
  "changes_ar": [
-  "رجوع للنسخة المرجعية بدون أي تغيير في التطبيق"
+  "ويدجت «ساعة مع المواقيت»: التاريخ والدعاء والمواقيت بخط واحد، وحلقة الطقس بالحرارة الحالية والدنيا والعليا",
+  "كارت مجمد للويدجت الجديدة في صفحة الجاليري"
  ],
  "changes_en": [
-  "Back to the reference build, with no change to the app"
+  "New \"Prayer clock\" widget: date, dua and prayer times in one face, with the weather ring showing current, low and high",
+  "A frozen card for the new widget in the gallery page"
  ],
  "tabs": [],
- "delta": -198392,
+ "delta": 190200,
  "deltaText": "",
- "deltaOf": 722,
+ "deltaOf": 723,
  "history": [
+  {
+   "code": 723,
+   "ar": [
+    "رجوع للنسخة المرجعية بدون أي تغيير في التطبيق"
+   ],
+   "en": [
+    "Back to the reference build, with no change to the app"
+   ]
+  },
   {
    "code": 722,
    "ar": [],
