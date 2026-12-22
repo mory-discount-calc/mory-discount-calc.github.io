@@ -2,7 +2,7 @@
  "versionCode": 703,
  "versionName": "1.2",
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.703.apk",
- "md5": "902b73c3489ac37ab099719684bd2b45",
+ "md5": "ada41398428d701e8eb5e79471d6f43b",
  "size": 5692246,
  "notes_ar": "ويدجت رمضان بقى بنفس شكل ويدجت المشغل العريض (Media Wide): نفس كارت المعرض ونفس شريط المعاينة ونفس الصفوف. الشريط والزجاج والحواف واللمعتين من كود التطبيق نفسه (MediaPanel المشترك مع Media Wide)، والمقاسات من أرقام التطبيق: ارتفاع الكارت 92/574، المعاينة 250×62، حجم الخط 0.26 و0.185 من الارتفاع. عدّاد بأيام وساعات ودقائق حتى مغرب أول ليلة من رمضان في القاهرة (١ رمضان = ٨ فبراير ٢٠٢٧، بيان المعهد القومي للبحوث الفلكية) مع تعديل ± يوم.",
  "notes_en": "The Ramadan widget now has Media Wide's shape: the same gallery card, the same preview bar, the same row set. Bar, glass, rim and both highlights come from the app's own code (MediaPanel, shared with Media Wide), and every dimension is the app's own number: card height 92/574, preview 250x62dp, text at 0.26 and 0.185 of the height. A days/hours/minutes countdown to maghrib on the first night of Ramadan in Cairo (1 Ramadan = 8 February 2027, NRIAG statement) with a +/- day adjust.",
