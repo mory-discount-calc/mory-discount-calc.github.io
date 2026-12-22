@@ -1,24 +1,35 @@
 {
- "versionCode": 693,
+ "versionCode": 694,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.693.apk",
- "md5": "94c5ca2b9d87b77012e5240964604eb4",
- "size": 5610165,
- "notes_ar": "شغل كبسولة التاتش اتشال بالكامل: التطبيق رجع زي 671 بالظبط، مفيش كبسولة تاتش ولا أي تغيير تاني.",
- "notes_en": "All of the Tap capsule work is removed: the app is exactly 671 again, with no tap capsule and no other change.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.694.apk",
+ "md5": "4eeb65e45515c407e56fd15849b530e2",
+ "size": 5626625,
+ "notes_ar": "ويدجت تجريبي جديد: CMix Glass 4x2. ساعة بستايل الزجاج على صورة تختارها بنفسك، وبتتحدث كل دقيقة. كل الويدجتات القديمة زي ما هي.",
+ "notes_en": "A new experimental widget: CMix Glass 4x2. A glass clock on a photo you pick yourself, updating every minute. Every existing widget is unchanged.",
  "changes_ar": [
-  "شغل كبسولة التاتش اتشال بالكامل من التطبيق",
-  "التطبيق رجع لنفس 671 بالظبط، الاختلاف الوحيد رقم الإصدار"
+  "ويدجت جديد 4x2، بنفس مقاس ويدجت الطقس العريض",
+  "من إعدادات الويدجت: الخلفية ← اختار صورة من المعرض، والصورة دي بتبقى خلفية الموبايل والويدجت بيعرض نسخة مموّهة منها",
+  "مفتاح تأثير الزجاج بيقفل التمويه ويرجّع البانل العادي",
+  "ضغطة طويلة على الخلفية بتمسح الصورة اللي اخترتها",
+  "مفيش أي تغيير تاني: كل الويدجتات والإعدادات والخطوط والمعاينات زي 693 بالظبط"
  ],
  "changes_en": [
-  "The whole Tap capsule work is removed",
-  "The app is exactly 671 again; the only difference is the version number"
+  "New 4x2 widget, the same size as the wide weather widget",
+  "In its settings: Background -> choose a photo from the gallery; that photo becomes your wallpaper and the widget shows a blurred copy of it",
+  "The Glass effect switch turns the blur off and shows the plain panel",
+  "Long-press Background to clear the chosen photo",
+  "Nothing else changed: every existing widget, settings screen, font and preview is exactly as in 1.693"
  ],
  "tabs": [],
- "delta": 5610165,
+ "delta": 5626625,
  "deltaText": "",
- "deltaOf": 692,
+ "deltaOf": 693,
  "history": [
+  {
+   "code": 693,
+   "ar": [],
+   "en": []
+  },
   {
    "code": 692,
    "ar": [],
