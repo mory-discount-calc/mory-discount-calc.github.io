@@ -1,26 +1,41 @@
 {
- "versionCode": 742,
+ "versionCode": 743,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.742.apk",
- "md5": "3016822e0c9fc2a63863b065a1b57a2b",
- "size": 5804461,
- "notes_ar": "صفحة الجاليري رجعت زي ٧٤٠ بالظبط، والودجت في المعاينة مش متقطوع من اليمين والشمال، والودجت لسه بيملا خليته.",
- "notes_en": "Gallery page back exactly as 740, preview no longer cropped at the sides, widget still fills its cell.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.743.apk",
+ "md5": "9bb690a08b8f95b6bdaffed738cd63f7",
+ "size": 5800365,
+ "notes_ar": "رجّعت التطبيق لرسم ٧٤٠ بالظبط: كارت الجاليري زي ما كان، والمعاينة مش متقطوعة من اليمين والشمال، والودجت في الشاشة الرئيسية زي ٧٤٠.",
+ "notes_en": "Back to exactly the 740 drawing: gallery card as it was, preview not cropped at the sides, home widget as 740.",
  "changes_ar": [
-  "صفحة الجاليري زي ٧٤٠",
-  "المعاينة مش متقطوعة من الجانبين",
-  "الودجت بيملا الخلية"
+  "رجوع كامل لرسم ٧٤٠",
+  "كارت الجاليري زي ٧٤٠",
+  "المعاينة مش متقطوعة",
+  "الودجت زي ٧٤٠"
  ],
  "changes_en": [
-  "Gallery back to 740",
-  "Preview not cropped at the sides",
-  "Widget fills its cell"
+  "Back to 740 drawing",
+  "Gallery card as 740",
+  "Preview not cropped",
+  "Widget as 740"
  ],
  "tabs": [],
- "delta": 4096,
+ "delta": -4096,
  "deltaText": "",
- "deltaOf": 741,
+ "deltaOf": 742,
  "history": [
+  {
+   "code": 742,
+   "ar": [
+    "صفحة الجاليري زي ٧٤٠",
+    "المعاينة مش متقطوعة من الجانبين",
+    "الودجت بيملا الخلية"
+   ],
+   "en": [
+    "Gallery back to 740",
+    "Preview not cropped at the sides",
+    "Widget fills its cell"
+   ]
+  },
   {
    "code": 741,
    "ar": [
