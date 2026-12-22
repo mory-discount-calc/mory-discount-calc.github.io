@@ -1,35 +1,22 @@
 {
- "versionCode": 705,
+ "versionCode": 704,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.705.apk",
- "md5": "07de9bf0e575ccf0deef39ce5a3201fd",
- "size": 5704534,
- "notes_ar": "ويدجت عدّاد رمضان: كارت ٢×٢ في الجاليري جنب التاريخ الهجري، بنفس زجاج وإطار عداد السنة، وخط ناسيم، وبالعربي دايمًا. شاشة التخصيص زي شاشة التاريخ الهجري، والتحكم في لغة الكارت جوه صف «نص اللوحة».",
- "notes_en": "Ramadan countdown widget: a 2x2 card in the gallery next to Hijri date, with the year counter's own glass and rim, Nassim, and always Arabic. The customize screen follows the Hijri one, and the card language is switched inside the Panel text row.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.704.apk",
+ "md5": "b07f3157b0c4de1c9c5e57d3597079d8",
+ "size": 5610165,
+ "notes_ar": "نسخة الرجوع: نفس ملف 1.693 المرجعي بالحرف، وغيّرنا رقم الإصدار بس. مفيش أي حاجة من شغل رمضان فيها.",
+ "notes_en": "Rollback: the archived 1.693 reference APK itself, only the version code changed. Nothing from the Ramadan work is in it.",
  "changes_ar": [
-  "ويدجت رمضان جديد: كارت ٢×٢ في الجاليري في مكان كارت الصورة الصغير، جنب التاريخ الهجري، والصورة نزلت صف لوحدها",
-  "الكارت بنفس زجاج عداد السنة ونفس إطاره، مقاس واحد، وخط ناسيم",
-  "الكارت عربي دايمًا: رمضان، اليوم، التاريخ، العدّ التنازلي، والدعاء - واللغة تتغير من صف «نص اللوحة» بس",
-  "شاشة تخصيص زي شاشة التاريخ الهجري: معاينة مربعة بنفس المقاس، وصفوف Size و Color و Glass effect و Widget corners و Panel text",
-  "جوه «نص اللوحة»: لغة اللوحة، وتعديل تاريخ رمضان ±١، وتاريخ ١ رمضان والسطر اللي بيوضح مصدره"
+  "رجوع لملف 1.693 المرجعي زي ما هو، مع تغيير رقم الإصدار لـ 704 وإعادة التوقيع"
  ],
  "changes_en": [
-  "New Ramadan widget: a 2x2 gallery card in the small Photo card slot, next to Hijri date, with Photo moved down one row",
-  "The card uses the year counter's own glass and rim, the same size, and Nassim",
-  "The card is always Arabic - Ramadan, the weekday, the date, the countdown and the line at the bottom - and its language changes only from the Panel text row",
-  "Customize screen built like the Hijri one: same square preview at the same size, with Size, Color, Glass effect, Widget corners and Panel text rows",
-  "Inside Panel text: the panel language, the Ramadan date adjustment of plus or minus one day, the 1 Ramadan date and the line naming its source"
+  "Back to the archived 1.693 reference APK unchanged, version code set to 704 and re-signed"
  ],
  "tabs": [],
- "delta": 94369,
+ "delta": 5610165,
  "deltaText": "",
- "deltaOf": 704,
+ "deltaOf": 703,
  "history": [
-  {
-   "code": 704,
-   "ar": [],
-   "en": []
-  },
   {
    "code": 703,
    "ar": [],
