@@ -1,26 +1,37 @@
 {
- "versionCode": 733,
+ "versionCode": 734,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.733.apk",
- "md5": "06c6b9082f7ebf43687a0d5c28300dd9",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.734.apk",
+ "md5": "e53197c228cfe10ac4c6aedca269273e",
  "size": 5800365,
- "notes_ar": "شاشة التخصيص بقت زي شاشة التطبيق: خمس كبسولات بنفس الترتيب (الحجم، اللون، التواريخ، المواقيت، نظام الساعة)، وضفنا الصلاة القادمة في سطر التاريخ وضبط التاريخ الهجري وطريقة الحساب ونظام الساعة. والمعاينة بقت بنفس حجم التطبيق بالظبط.",
- "notes_en": "The customize screen now matches the app's own: five capsules in its order (Size, Color, Dates, Prayer times, Hour format), with the missing rows added - next prayer in the date line, hijri adjust, calculation method, hour format. The preview is now the app's own size and position.",
+ "notes_ar": "كل كبسولة بقى فيها زر إعادة ضبط بيلمس مفاتيح الودجت الجديد بس، ومفيش أي مفتاح مشترك بيتغير. وكبسولة نظام الساعة بقت بتعرض النظام اللي الودجت شغال بيه فعلاً.",
+ "notes_en": "Every capsule now has its own reset button that touches only this widget's keys, never a shared one. The hour-format capsule shows the format the widget is actually using.",
  "changes_ar": [
-  "كبسولات شاشة التخصيص زي التطبيق",
-  "حجم المعاينة زي التطبيق",
-  "الصلاة القادمة وضبط الهجري وطريقة الحساب ونظام الساعة"
+  "زر إعادة ضبط لكل كبسولة",
+  "كبسولة نظام الساعة بتعرض القيمة الفعلية"
  ],
  "changes_en": [
-  "Capsules match the app screen",
-  "Preview size matches the app",
-  "Next prayer, hijri adjust, method, hour format"
+  "Reset button per capsule",
+  "Hour format shows the real value"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 732,
+ "deltaOf": 733,
  "history": [
+  {
+   "code": 733,
+   "ar": [
+    "كبسولات شاشة التخصيص زي التطبيق",
+    "حجم المعاينة زي التطبيق",
+    "الصلاة القادمة وضبط الهجري وطريقة الحساب ونظام الساعة"
+   ],
+   "en": [
+    "Capsules match the app screen",
+    "Preview size matches the app",
+    "Next prayer, hijri adjust, method, hour format"
+   ]
+  },
   {
    "code": 732,
    "ar": [
