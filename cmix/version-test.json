@@ -1,22 +1,31 @@
 {
- "versionCode": 731,
+ "versionCode": 732,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.731.apk",
- "md5": "e1e8445cf1a6173cd062c9aa123240aa",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.732.apk",
+ "md5": "f94c02ce328f3e8c19adf74b59e7b2c3",
  "size": 5800365,
- "notes_ar": "كارت الودجت بقى بنفس عرض كارت المواقيت، بالمعادلة اللي التطبيق نفسه بيستخدمها.",
- "notes_en": "The widget card now uses the app's own width formula, the same as the prayer-times card.",
+ "notes_ar": "صورة الكارت بقت ماليّة عرض الكارت: قصينا الهامش الجانبي في التصميم وكبّرنا الرسم، زي كارت المواقيت. ودجت الشاشة الرئيسية زي ما هو.",
+ "notes_en": "The card picture now fills the card width: the design's side margin is cropped and the drawing scaled up, like the prayer-times card. The home-screen widget is unchanged.",
  "changes_ar": [
-  "عرض كارت الودجت بالمعادلة اللي التطبيق بيستخدمها"
+  "صورة الكارت بقت ماليّة العرض"
  ],
  "changes_en": [
-  "Card width taken from the app formula"
+  "Card picture fills the width"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 730,
+ "deltaOf": 731,
  "history": [
+  {
+   "code": 731,
+   "ar": [
+    "عرض كارت الودجت بالمعادلة اللي التطبيق بيستخدمها"
+   ],
+   "en": [
+    "Card width taken from the app formula"
+   ]
+  },
   {
    "code": 730,
    "ar": [
