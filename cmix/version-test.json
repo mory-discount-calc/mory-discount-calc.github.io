@@ -1,24 +1,43 @@
 {
- "versionCode": 755,
+ "versionCode": 756,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.755.apk",
- "md5": "e2adcd7f956bf4b140e6756b83edb3e3",
- "size": 6355971,
- "notes_ar": "شاشة التخصيص بقت زي باقي الودجات، والودجت في النص مش بيتقطع. لو ظهرت لك رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "The customize screen now matches the other widgets, and the strip sits centred without clipping. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.756.apk",
+ "md5": "680ea0507856996e556ecc5fd7efb972",
+ "size": 6368259,
+ "notes_ar": "ودجت مواقيت الصلاة: الإطار على حدّ المربع، الاسم والوقت في النص، وصفحة التخصيص بتفتح. لو ظهرت لك رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "Prayer Times widget: the tile edge sits on the outer boundary, the name and time are centred, and the customize page opens. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "شاشة تخصيص ودجت مواقيت الصلاة بقت هي شاشة التطبيق نفسها: نفس الأقسام والسلايدر وزر الرجوع وسطر Reset واحد لكل قسم",
-  "الودجت بقى في النص جوّه الكارت، مش لازق في الحرف، ومفيش أي مربع بيتقطع"
+  "الإطار حوالين كل مربع بقى على الحدّ من برّه، مضيّء فوق شمال وتحت يمين وبيختفي بينهم",
+  "اسم الصلاة والوقت بقوا قريبين من بعض وفي نص المربع",
+  "صفحة التخصيص بقت بتفتح — كانت بتطلع شاشة سودة",
+  "كارت الودجت في الجاليري اسمه ووصفه بالإنجليزي وفي النص"
  ],
  "changes_en": [
-  "The Prayer Times customize screen is now the app's own screen: same sections, sliders, back arrow and one Reset per section",
-  "The strip is centred inside the card, not touching the edge, and nothing is clipped"
+  "Each tile's frame now sits on its outer edge, lit at the top-left and bottom-right and fading between them",
+  "The prayer name and its time sit together in the middle of the tile",
+  "The customize page now opens - it used to come up black",
+  "The widget's gallery card has its English name and description, centred"
  ],
  "tabs": [],
- "delta": -8192,
+ "delta": 12288,
  "deltaText": "",
- "deltaOf": 754,
+ "deltaOf": 755,
  "history": [
+  {
+   "code": 756,
+   "ar": [
+    "الإطار حوالين كل مربع بقى على الحدّ من برّه، مضيّء فوق شمال وتحت يمين وبيختفي بينهم",
+    "اسم الصلاة والوقت بقوا قريبين من بعض وفي نص المربع",
+    "صفحة التخصيص بقت بتفتح — كانت بتطلع شاشة سودة",
+    "كارت الودجت في الجاليري اسمه ووصفه بالإنجليزي وفي النص"
+   ],
+   "en": [
+    "Each tile's frame now sits on its outer edge, lit at the top-left and bottom-right and fading between them",
+    "The prayer name and its time sit together in the middle of the tile",
+    "The customize page now opens - it used to come up black",
+    "The widget's gallery card has its English name and description, centred"
+   ]
+  },
   {
    "code": 755,
    "ar": [
