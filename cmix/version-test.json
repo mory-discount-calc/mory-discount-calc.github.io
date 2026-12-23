@@ -1,22 +1,35 @@
 {
- "versionCode": 771,
+ "versionCode": 772,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.771.apk",
- "md5": "feb1f70f4160bb61360eef514ddcc24d",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.772.apk",
+ "md5": "7bcdeab4872e967a2ef54a12083c1316",
  "size": 6368259,
- "notes_ar": "قلب المفضلة جانب اسم ودجت مواقيت الصلاة في المعرض بقى شغال زي باقي الودجتس. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "The favourites heart beside the Prayer Times card in the gallery now works like the other widgets. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "notes_ar": "قلب المفضلة جانب ودجت مواقيت الصلاة بقى يبدأ من غير لون ومش في المفضلة، وتدوس عليه انت. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "The favourites heart beside the Prayer Times card now starts grey and out of Favorites, and your tap is what sets it. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "القلب اللي جانب اسم الودجت في المعرض بقى شغال: تدوس عليه يتلوّن والودجت تدخل تاب المفضلة، وتدوس تاني يرجع اللون ويتشال منها"
+  "قلب المفضلة بقى مفيهوش لون افتراضيًا والودجت مش في المفضلة لحد ما تدوس عليه بنفسك",
+  "اتشال أي تفعيل قديم للقلب كان اتخزن غلط في التحديثات اللي فاتت"
  ],
  "changes_en": [
-  "The heart beside the widget's name in the gallery now works: tap it and the widget turns gold and goes into the Favorites tab, tap it again and it goes back out"
+  "The favourites heart now starts grey and out of Favorites until you tap it yourself",
+  "Any stale heart state stored by the earlier builds is cleared once on this update"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 770,
+ "deltaOf": 771,
  "history": [
+  {
+   "code": 772,
+   "ar": [
+    "قلب المفضلة بقى مفيهوش لون افتراضيًا والودجت مش في المفضلة لحد ما تدوس عليه بنفسك",
+    "اتشال أي تفعيل قديم للقلب كان اتخزن غلط في التحديثات اللي فاتت"
+   ],
+   "en": [
+    "The favourites heart now starts grey and out of Favorites until you tap it yourself",
+    "Any stale heart state stored by the earlier builds is cleared once on this update"
+   ]
+  },
   {
    "code": 771,
    "ar": [
