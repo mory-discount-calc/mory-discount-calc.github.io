@@ -154,6 +154,8 @@
 
 <script>
   (function () {
+    var BASE = 'https://cmix-counters.3-moustafatawfik.workers.dev';
+    var NS = 'cmix-ea2726ff6153efe974285dbc';
     var row = document.getElementById('stats');
     if (!row) return;
 
@@ -179,39 +181,35 @@
       if (t !== null) set(id, t);
     }
 
-    function getJSON(url) {
-      return fetch(url, { cache: 'no-store' })
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .catch(function () { return null; });
+    var KEY = 'cmix-stats-v1';
+    var state = null;
+    try { state = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { state = null; }
+
+    function paint(d) {
+      if (!d) return;
+      if (typeof d.installs === 'number' && typeof d.clicks === 'number') show('stat-downloads', d.installs + d.clicks);
+      if (typeof d.visits === 'number') show('stat-visits', d.visits);
     }
 
-    var installs = null;
-    var clicks = null;
+    paint(state);
 
-    function paintDownloads() {
-      if (installs === null || clicks === null) return;
-      show('stat-downloads', installs + clicks);
-    }
+    fetch(BASE + '/page/' + NS + '/installs3/visits3/clicks3', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (d) {
+        if (d && typeof d.visits === 'number') {
+          try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
+          paint(d);
+        }
+      });
 
-    getJSON('/api/visits').then(function (d) {
-      if (d && typeof d.value === 'number') show('stat-visits', d.value);
-    });
-
-    getJSON('https://cmix-counters.3-moustafatawfik.workers.dev/get/cmix-ea2726ff6153efe974285dbc/installs3').then(function (d) {
-      if (d && typeof d.value === 'number') { installs = d.value; paintDownloads(); }
-    });
-
-    getJSON('/api/clicks?peek=1').then(function (d) {
-      if (d && typeof d.value === 'number') { clicks = d.value; paintDownloads(); }
-    });
-
-    var links = document.querySelectorAll('a[href="CMix.apk"]');
+    var links = document.querySelectorAll('a[href="CMix.apk"], a[href$="/CMix.apk"]');
     for (var i = 0; i < links.length; i++) {
       links[i].addEventListener('click', function () {
-        fetch('/api/clicks', { cache: 'no-store', keepalive: true })
+        fetch(BASE + '/click/' + NS + '/clicks3', { cache: 'no-store', keepalive: true })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (d) {
-            if (d && typeof d.value === 'number') { clicks = d.value; paintDownloads(); }
+            if (d && typeof d.value === 'number' && state) { state.clicks = d.value; paint(state); }
           })
           .catch(function () {});
       });
