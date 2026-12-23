@@ -1,22 +1,35 @@
 {
- "versionCode": 775,
+ "versionCode": 776,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.775.apk",
- "md5": "0d911e0e2369307875d2f4dc1b8b4874",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.776.apk",
+ "md5": "ceeef31e08e25b34c63ab0ad05b9294b",
  "size": 6393007,
- "notes_ar": "في تخصيص ودجت مواقيت الصلاة، قسم اللون فيه صف جديد Text color يغيّر لون الأسماء والأوقات، وزر الرجوع للوضع الافتراضي بيرجّعه. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "In the Prayer Times customize screen, the Color section has a new Text color row for the names and times, and Reset to default puts it back. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "notes_ar": "إصلاح مشكلة الودجت اللي كان بيفضل تحت مربع الخطأ بعد التحديث أو يفضى خالص. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "Fixes the widget sitting under the launcher's error box after an update, or its cell going empty. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "صف جديد في قسم اللون: \"Text color\" بيغيّر لون أسماء الصلوات والوقت تحت كل اسم"
+  "إصلاح اختفاء الودجت ورسالة الخطأ بعد التحديث: الودجت بقى بيحط كارت مؤقت بنفسه لو أي حاجة فشلت، وبيرسم بنفس مقاس باقي الودجتس",
+  "مفيش تغيير في الشكل وقت ما كل حاجة شغالة"
  ],
  "changes_en": [
-  "A new Text color row in the Color section sets the colour of the prayer names and the times under them"
+  "Fixes the widget vanishing with the launcher's error after an update: it now puts a plain card up itself if anything fails, and sizes its bitmap the same way the app's other widgets do",
+  "Nothing looks different when it works"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 774,
+ "deltaOf": 775,
  "history": [
+  {
+   "code": 776,
+   "ar": [
+    "إصلاح اختفاء الودجت ورسالة الخطأ بعد التحديث: الودجت بقى بيحط كارت مؤقت بنفسه لو أي حاجة فشلت، وبيرسم بنفس مقاس باقي الودجتس",
+    "مفيش تغيير في الشكل وقت ما كل حاجة شغالة"
+   ],
+   "en": [
+    "Fixes the widget vanishing with the launcher's error after an update: it now puts a plain card up itself if anything fails, and sizes its bitmap the same way the app's other widgets do",
+    "Nothing looks different when it works"
+   ]
+  },
   {
    "code": 775,
    "ar": [
