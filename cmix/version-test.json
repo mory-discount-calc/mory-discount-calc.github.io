@@ -1,24 +1,35 @@
 {
- "versionCode": 768,
+ "versionCode": 769,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.768.apk",
- "md5": "5fb81750c99d588f1174f3eb8d7c8913",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.769.apk",
+ "md5": "cdad649c87132977866e4dfe7a41597d",
  "size": 6368259,
- "notes_ar": "كارت المعرض بنفس المربعات والخط اتظبط، واسم الودجت ووصفه بقوا عربي. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "The gallery card keeps its tiles and gets the widget's type work, and the widget's gallery name and description are Arabic when the app is Arabic. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "notes_ar": "الودجت بقى زي المعاينة: الخط بيكبر ويصغر مع المربعات. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "The home-screen widget now draws exactly like the customize preview: the type scales with the tiles. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "صورة الكارت في المعرض بقت بنفس المربعات والخط اتظبط",
-  "اسم الودجت ووصفه في المعرض بقوا بالعربي لما التطبيق عربي"
+  "الودجت على الشاشة الرئيسية بقى زي المعاينة بالظبط",
+  "الخط بقى يكبر ويصغر مع الودجت زي المربعات"
  ],
  "changes_en": [
-  "The gallery card keeps its tiles and gets the same type work as the widget",
-  "The widget's gallery name and description are Arabic when the app is Arabic"
+  "The home-screen widget now draws exactly like the customize preview",
+  "The type scales with the widget, like the tiles do"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 767,
+ "deltaOf": 768,
  "history": [
+  {
+   "code": 769,
+   "ar": [
+    "الودجت على الشاشة الرئيسية بقى زي المعاينة بالظبط",
+    "الخط بقى يكبر ويصغر مع الودجت زي المربعات"
+   ],
+   "en": [
+    "The home-screen widget now draws exactly like the customize preview",
+    "The type scales with the widget, like the tiles do"
+   ]
+  },
   {
    "code": 768,
    "ar": [
