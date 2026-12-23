@@ -1,22 +1,35 @@
 {
- "versionCode": 773,
+ "versionCode": 774,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.773.apk",
- "md5": "4e9fb34c498347b3e85d3b49710c868f",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.774.apk",
+ "md5": "929c828d2f2e759736fc8b8869b8a1b9",
  "size": 6393007,
- "notes_ar": "معاينة ودجت مواقيت الصلاة في نافذة إضافة الودجت بقت هي صورة الكارت اللي في المعرض. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "The Prayer Times thumbnail in the Add-widget dialog now shows the same card as the gallery. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "notes_ar": "إصلاح رسالة الخطأ اللي كانت بتظهر مع ودجت مواقيت الصلاة بعد التحديث: الودجت بقى يرجّع نفسه لوحده في نفس اللحظة. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "Fixes the error that appeared on the Prayer Times widget after an update: it now restores itself immediately. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "معاينة الودجت في نافذة إضافة الودجت بقت زي كارت المعرض بالظبط، مش معاينة CMix العامة"
+  "بعد أي تحديث للتطبيق، ودجت مواقيت الصلاة بيحط كارت مؤقت فورًا ويرسم نفسه على طول، فمش بيظهر مربع الخطأ بتاع اللانشر",
+  "شكل الودجت قبل أول تحديث بقى بنفس شكل الودجت نفسه، مش شكل ودجت الميديا"
  ],
  "changes_en": [
-  "The thumbnail in the Add-widget dialog now shows the gallery card itself instead of the generic CMix preview"
+  "After an app update the Prayer Times widget puts up a plain card and redraws itself straight away, so the launcher's error box no longer appears on it",
+  "The frame shown before the first update is now the widget's own, not the media card's"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 772,
+ "deltaOf": 773,
  "history": [
+  {
+   "code": 774,
+   "ar": [
+    "بعد أي تحديث للتطبيق، ودجت مواقيت الصلاة بيحط كارت مؤقت فورًا ويرسم نفسه على طول، فمش بيظهر مربع الخطأ بتاع اللانشر",
+    "شكل الودجت قبل أول تحديث بقى بنفس شكل الودجت نفسه، مش شكل ودجت الميديا"
+   ],
+   "en": [
+    "After an app update the Prayer Times widget puts up a plain card and redraws itself straight away, so the launcher's error box no longer appears on it",
+    "The frame shown before the first update is now the widget's own, not the media card's"
+   ]
+  },
   {
    "code": 773,
    "ar": [
