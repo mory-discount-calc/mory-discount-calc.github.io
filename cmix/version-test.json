@@ -1,28 +1,52 @@
 {
- "versionCode": 756,
+ "versionCode": 758,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.756.apk",
- "md5": "680ea0507856996e556ecc5fd7efb972",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.758.apk",
+ "md5": "2eeeb519672955c06e049bc1d171973c",
  "size": 6368259,
- "notes_ar": "ودجت مواقيت الصلاة: الإطار على حدّ المربع، الاسم والوقت في النص، وصفحة التخصيص بتفتح. لو ظهرت لك رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "Prayer Times widget: the tile edge sits on the outer boundary, the name and time are centred, and the customize page opens. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "notes_ar": "المعاينة اتظبطت زي الكارت، وأسماء الصلوات بقى ليها صف في إعدادات الودجت. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "The preview now matches the card, and the prayer names have their own row in the widget settings. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "الإطار حوالين كل مربع بقى على الحدّ من برّه، مضيّء فوق شمال وتحت يمين وبيختفي بينهم",
-  "اسم الصلاة والوقت بقوا قريبين من بعض وفي نص المربع",
-  "صفحة التخصيص بقت بتفتح — كانت بتطلع شاشة سودة",
-  "كارت الودجت في الجاليري اسمه ووصفه بالإنجليزي وفي النص"
+  "المعاينة في شاشة التخصيص بقت متقاسّة في مكانها ومفيش قص، وبنفس نسب الودجت",
+  "صف جديد: أسماء الصلوات عربي أو إنجليزي، بمفتاح خاص بالودجت مش مربوط بلغة التطبيق",
+  "نصوص الشاشة كلها إنجليزي، والإطار بقى واضح"
  ],
  "changes_en": [
-  "Each tile's frame now sits on its outer edge, lit at the top-left and bottom-right and fading between them",
-  "The prayer name and its time sit together in the middle of the tile",
-  "The customize page now opens - it used to come up black",
-  "The widget's gallery card has its English name and description, centred"
+  "The customize preview is fitted inside its space with margins and nothing clipped, at the widget's own proportions",
+  "New row: prayer names in Arabic or English, its own setting, independent of the app language",
+  "All screen labels are English and the lit edge is clearly visible"
  ],
  "tabs": [],
- "delta": 12288,
- "deltaText": "",
- "deltaOf": 755,
+ "delta": 0,
+ "deltaText": "12 KB",
+ "deltaOf": 757,
  "history": [
+  {
+   "code": 758,
+   "ar": [
+    "المعاينة في شاشة التخصيص بقت متقاسّة في مكانها ومفيش قص، وبنفس نسب الودجت",
+    "صف جديد: أسماء الصلوات عربي أو إنجليزي، بمفتاح خاص بالودجت مش مربوط بلغة التطبيق",
+    "نصوص الشاشة كلها إنجليزي، والإطار بقى واضح"
+   ],
+   "en": [
+    "The customize preview is fitted inside its space with margins and nothing clipped, at the widget's own proportions",
+    "New row: prayer names in Arabic or English, its own setting, independent of the app language",
+    "All screen labels are English and the lit edge is clearly visible"
+   ]
+  },
+  {
+   "code": 757,
+   "ar": [
+    "المعاينة في شاشة التخصيص بقت زي كارت الجاليري: الشريط في نص المساحة وبمسافات، مفيش قطع، والإطار باين",
+    "كل نصوص الشاشة بالإنجليزي",
+    "الحجم محصور في حدود السلايدر فمش بيطلع بره المكان"
+   ],
+   "en": [
+    "The customize preview now matches the gallery card: the strip sits centred with margins, nothing clipped, the lit edge visible",
+    "Every label on the screen is English",
+    "Size is held inside the slider's range so the strip cannot overflow its space"
+   ]
+  },
   {
    "code": 756,
    "ar": [
