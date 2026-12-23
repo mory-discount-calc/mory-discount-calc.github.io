@@ -1,28 +1,43 @@
 {
- "versionCode": 743,
+ "versionCode": 744,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.743.apk",
- "md5": "9bb690a08b8f95b6bdaffed738cd63f7",
- "size": 5800365,
- "notes_ar": "رجّعت التطبيق لرسم ٧٤٠ بالظبط: كارت الجاليري زي ما كان، والمعاينة مش متقطوعة من اليمين والشمال، والودجت في الشاشة الرئيسية زي ٧٤٠.",
- "notes_en": "Back to exactly the 740 drawing: gallery card as it was, preview not cropped at the sides, home widget as 740.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.744.apk",
+ "md5": "aa8bc33fc94ab3341d5a0207a8d7d628",
+ "size": 5804461,
+ "notes_ar": "الباند اللي تحت (الدعاء + اسم الصلاة ووقتها + القوس) نزل لتحت ٣٥ بكسل كقطعة واحدة، والعرض زي ما هو بالظبط، وكارت الجاليري زي ما هو.",
+ "notes_en": "The bottom band (dua, prayer name and time, arc) moved down 35 px as one piece; width unchanged; gallery card unchanged.",
  "changes_ar": [
-  "رجوع كامل لرسم ٧٤٠",
-  "كارت الجاليري زي ٧٤٠",
-  "المعاينة مش متقطوعة",
-  "الودجت زي ٧٤٠"
+  "الباند السفلي نزل ٣٥ بكسل",
+  "العرض زي ما هو",
+  "كارت الجاليري زي ما هو",
+  "المعاينة والودجت الاتنين"
  ],
  "changes_en": [
-  "Back to 740 drawing",
-  "Gallery card as 740",
-  "Preview not cropped",
-  "Widget as 740"
+  "Bottom band down 35 px",
+  "Width unchanged",
+  "Gallery card unchanged",
+  "Preview and widget both"
  ],
  "tabs": [],
- "delta": -4096,
+ "delta": 4096,
  "deltaText": "",
- "deltaOf": 742,
+ "deltaOf": 743,
  "history": [
+  {
+   "code": 743,
+   "ar": [
+    "رجوع كامل لرسم ٧٤٠",
+    "كارت الجاليري زي ٧٤٠",
+    "المعاينة مش متقطوعة",
+    "الودجت زي ٧٤٠"
+   ],
+   "en": [
+    "Back to 740 drawing",
+    "Gallery card as 740",
+    "Preview not cropped",
+    "Widget as 740"
+   ]
+  },
   {
    "code": 742,
    "ar": [
