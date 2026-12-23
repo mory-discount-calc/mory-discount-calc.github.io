@@ -1,24 +1,35 @@
 {
- "versionCode": 746,
+ "versionCode": 747,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.746.apk",
- "md5": "7106d8ca091ca7e7d9e777d0f0f78f18",
- "size": 5610165,
- "notes_ar": "نسخة المرجع 1.693 اللي على الدرايف زي ما هي بالظبط، من غير أي تعديل في الكود، التغيير الوحيد رقم الإصدار ٧٤٦ عشان تنزّل فوق اللي عندك.",
- "notes_en": "The Drive reference 1.693 exactly as it is, no code change at all; the only change is versionCode 746 so it installs over the current build.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.747.apk",
+ "md5": "ef87c08324786ec5b74d8dd5c354885b",
+ "size": 5614319,
+ "notes_ar": "نسخة المرجع 1.693 من الدرايف، من غير أي تغيير في الرسم أو الودجتات. التغيير الوحيد إن شاشة الخلفيات بتقرأ أعداد المشاهدات والإعجابات في طلب واحد بدل طلب لكل خلفية.",
+ "notes_en": "The Drive reference 1.693 with no drawing or widget changes. The only change is that the wallpapers screen reads view and like counts in one request instead of one request per wallpaper.",
  "changes_ar": [
-  "ملف المرجع 1.693 من الدرايف بدون أي تعديل",
-  "التغيير الوحيد: رقم الإصدار ٧٤٦"
+  "نسخة المرجع 1.693 من الدرايف بدون أي تغيير في الرسم أو الودجتات",
+  "شاشة الخلفيات تقرأ أعداد المشاهدات والإعجابات في طلب واحد بدل طلب لكل خلفية"
  ],
  "changes_en": [
-  "Drive reference 1.693, no code change",
-  "Only change: versionCode 746"
+  "Drive reference 1.693, no drawing or widget changes",
+  "The wallpapers screen reads view and like counts in one request instead of one request per wallpaper"
  ],
  "tabs": [],
- "delta": -190200,
+ "delta": -186046,
  "deltaText": "",
  "deltaOf": 745,
  "history": [
+  {
+   "code": 746,
+   "ar": [
+    "ملف المرجع 1.693 من الدرايف بدون أي تعديل",
+    "التغيير الوحيد: رقم الإصدار ٧٤٦"
+   ],
+   "en": [
+    "Drive reference 1.693, no code change",
+    "Only change: versionCode 746"
+   ]
+  },
   {
    "code": 745,
    "ar": [
