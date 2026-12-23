@@ -1,28 +1,35 @@
 {
- "versionCode": 761,
+ "versionCode": 762,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.761.apk",
- "md5": "e5b1f08377da12daa181a51b23c410c5",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.762.apk",
+ "md5": "dbab0f23022b4cbec4f09c35bf5f4fc0",
  "size": 6368259,
- "notes_ar": "الودجت في نص الخلية، والسلادر بقت كل واحدة بتعمل شغلها، وسمك الإطار ما بيقصّش. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "The widget is centred in its cell, each slider does its own job, and the frame thickness no longer clips. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "notes_ar": "الشاشة رجعت تفتح. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "The customize screen opens again. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "الودجت بقى يتوسّط في الخلية ويتكبّر ويصغّر من النص من غير قص",
-  "حجم المربع بيغيّر المربع نفسه والمربعات فاضلة لازقة في الشريط",
-  "سمك الإطار ما بيقصّش ولا بيطلّع المربعات بره الودجت، والزائد والناقص في نفس صف الكلمة",
-  "طول الإضاءة على الحواف زي ما اخترت"
+  "إصلاح: شاشة التخصيص كانت بتقفل التطبيق في 761، رجعت تفتح",
+  "نفس تعديلات 761: الودجت في نص الخلية، السلادر شغالة، سمك الإطار ما بيقصّش"
  ],
  "changes_en": [
-  "The widget is centred in its cell and scales about its centre without clipping",
-  "Tile size changes the tile itself and the tiles stay together as one strip",
-  "Frame thickness never clips, and the -/+ sits on the same row as the label",
-  "The longer lit edge is kept"
+  "Fix: the customize screen crashed the app in 761; it opens again",
+  "Same changes as 761: widget centred in its cell, working size sliders, frame thickness that never clips"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "12 KB",
- "deltaOf": 760,
+ "deltaOf": 761,
  "history": [
+  {
+   "code": 762,
+   "ar": [
+    "إصلاح: شاشة التخصيص كانت بتقفل التطبيق في 761، رجعت تفتح",
+    "نفس تعديلات 761: الودجت في نص الخلية، السلادر شغالة، سمك الإطار ما بيقصّش"
+   ],
+   "en": [
+    "Fix: the customize screen crashed the app in 761; it opens again",
+    "Same changes as 761: widget centred in its cell, working size sliders, frame thickness that never clips"
+   ]
+  },
   {
    "code": 761,
    "ar": [
