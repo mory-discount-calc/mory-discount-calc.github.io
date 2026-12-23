@@ -1,24 +1,35 @@
 {
- "versionCode": 769,
+ "versionCode": 770,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.769.apk",
- "md5": "cdad649c87132977866e4dfe7a41597d",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.770.apk",
+ "md5": "1d71f4d73d58f9f2870f4d5393e1c734",
  "size": 6368259,
- "notes_ar": "الودجت بقى زي المعاينة: الخط بيكبر ويصغر مع المربعات. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "The home-screen widget now draws exactly like the customize preview: the type scales with the tiles. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "notes_ar": "تعديلين في ودجت مواقيت الصلاة: زر الرجوع للوضع الافتراضي في قسم تأثير الزجاج بيرجّع سُمك الإطار لـ 1، وحجم الودجت بقى بيكبر ويصغر من النص. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "Two fixes in the Prayer Times widget: Reset to default in the Glass effect section puts frame thickness back to 1, and the widget-size slider now scales from the centre. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "الودجت على الشاشة الرئيسية بقى زي المعاينة بالظبط",
-  "الخط بقى يكبر ويصغر مع الودجت زي المربعات"
+  "زر الرجوع للوضع الافتراضي في قسم تأثير الزجاج بيرجّع سُمك الإطار لـ 1 زي باقي الودجتس",
+  "حجم الودجت بيكبر ويصغر من النص، مش من فوق على الشمال"
  ],
  "changes_en": [
-  "The home-screen widget now draws exactly like the customize preview",
-  "The type scales with the widget, like the tiles do"
+  "Reset to default in the Glass effect section puts frame thickness back to 1, the way the other widgets reset",
+  "The widget-size slider now grows and shrinks the widget from its centre, not from the top-left corner"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 768,
+ "deltaOf": 769,
  "history": [
+  {
+   "code": 770,
+   "ar": [
+    "زر الرجوع للوضع الافتراضي في قسم تأثير الزجاج بيرجّع سُمك الإطار لـ 1 زي باقي الودجتس",
+    "حجم الودجت بيكبر ويصغر من النص، مش من فوق على الشمال"
+   ],
+   "en": [
+    "Reset to default in the Glass effect section puts frame thickness back to 1, the way the other widgets reset",
+    "The widget-size slider now grows and shrinks the widget from its centre, not from the top-left corner"
+   ]
+  },
   {
    "code": 769,
    "ar": [
