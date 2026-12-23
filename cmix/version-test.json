@@ -1,26 +1,39 @@
 {
- "versionCode": 748,
+ "versionCode": 749,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.748.apk",
- "md5": "d38b5522c87b568c78bf3270f8c4ba87",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.749.apk",
+ "md5": "cc0baab519443fa2be1c58c1f5c12593",
  "size": 5618415,
- "notes_ar": "ثلاثة تغييرات في شاشة الخلفيات: أعداد المشاهدات بتظهر للخلفيات الجديدة أول ما الشاشة تفتح من غير ما تدوس عليها، وعدد الإعجابات بقى ظاهر على كارت كل خلفية، والأرقام بتتحدّث لوحدها كل دقيقة طول ما الشاشة مفتوحة.",
- "notes_en": "Three changes to the wallpapers screen: view counts appear on new wallpapers as soon as the screen opens without tapping each one, like counts now show on every card, and the numbers refresh by themselves every minute while the screen is open.",
+ "notes_ar": "القلب اللي كان تحت المشاهدات اتشال والكروت رجعت بالمشاهدات بس، واللايك بيظهر برقمه جوه الخلفية لما تفتحها، وصفحة المطوّر بقت تعرض عدد التنزيلات بالظبط وبتتحدّث كل مرة تفتحها.",
+ "notes_en": "The likes pill is gone from the wallpaper cards, which show views only; a wallpaper shows its like count when you open it; and the developer page shows the exact download figure and re-reads it every time the page opens.",
  "changes_ar": [
-  "أرقام المشاهدات بتظهر للخلفيات الجديدة أول ما شاشة الخلفيات تفتح",
-  "عدد الإعجابات بقى ظاهر على كارت كل خلفية",
-  "الأرقام بتتحدث لوحدها كل دقيقة طول ما الشاشة مفتوحة"
+  "شيل القلب من تحت المشاهدات في كروت الخلفيات",
+  "عدد اللايكات بيظهر جوه الخلفية لما تفتحها",
+  "عدد التنزيلات في صفحة المطوّر بقى بالظبط وبيتحدّث كل مرة تفتح الصفحة"
  ],
  "changes_en": [
-  "View counts show for new wallpapers as soon as the wallpapers screen opens",
-  "Like counts are drawn on every wallpaper card",
-  "Numbers refresh on their own every minute while the screen is open"
+  "Removed the likes pill under the views on the wallpaper cards",
+  "A wallpaper shows its like count when opened",
+  "The developer page shows the exact download figure and refreshes on every open"
  ],
  "tabs": [],
  "delta": -181950,
  "deltaText": "",
  "deltaOf": 745,
  "history": [
+  {
+   "code": 749,
+   "ar": [
+    "شيل القلب من تحت المشاهدات في كروت الخلفيات",
+    "عدد اللايكات بيظهر جوه الخلفية لما تفتحها",
+    "عدد التنزيلات في صفحة المطوّر بقى بالظبط وبيتحدّث كل مرة تفتح الصفحة"
+   ],
+   "en": [
+    "Removed the likes pill under the views on the wallpaper cards",
+    "A wallpaper shows its like count when opened",
+    "The developer page shows the exact download figure and refreshes on every open"
+   ]
+  },
   {
    "code": 748,
    "ar": [
