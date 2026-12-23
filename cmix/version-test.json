@@ -1,26 +1,43 @@
 {
-"versionCode": 751,
-"versionName": "1.2",
-"apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.751.apk",
-"md5": "d764005e70a824d66a1c6aa36846e327",
+"versionCode": 752,
+"versionName": "1.3",
+"apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.752.apk",
+"md5": "f89564d3b4bb1e13e856a2dc69b636dc",
 "size": 5618415,
-"notes_ar": "المشاهدات اتشالت من كروت الخلفيات خالص، مفيش أي أرقام على الخلفية. اللايك لسه جوّه الخلفية برقمه، وعداد التحميل في صفحة المطوّر زي ما هو.",
-"notes_en": "View counts are gone from the wallpaper cards, with no numbers on a card at all. Likes stay inside the opened wallpaper with their number, and the download count on the developer page is unchanged.",
+"notes_ar": "تحسينات وإصلاحات عامة مهمة للتطبيق. لو ظهرت لك رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway. ولو التثبيت فشل، اقفل حماية جوجل بلاي من متجر Play ← حساباتك ← Play Protect، وثبّت التحديث، وبعدين شغّلها تاني.",
+"notes_en": "Important improvements and fixes to the app. If Google Play Protect shows a warning, tap More details then Install anyway. If the install fails, turn off Play Protect from Play Store, then your account, then Play Protect, install the update, and turn it back on afterwards.",
 "changes_ar": [
+"تحسينات وإصلاحات عامة مهمة للتطبيق",
 "شيل عدد المشاهدات من كروت الخلفيات",
-"اللايك بيفضل جوّه الخلفية برقمه",
-"عداد التحميل في صفحة المطوّر زي ما هو"
+"الضغط على إشعار الخلفيات والتطبيق فاتح بيفتح صفحة الخلفيات على طول",
+"عداد التحميل في صفحة المطوّر بقى يعرض الرقم بالظبط وبيتحدّث كل مرة تفتح الصفحة"
 ],
 "changes_en": [
+"Important general improvements and fixes",
 "Removed the view count from the wallpaper cards",
-"Likes stay inside the opened wallpaper with their number",
-"The developer page download count is unchanged"
+"Tapping a wallpapers notice while the app is open opens the wallpapers page straight away",
+"The developer page download count shows the exact figure and refreshes on every open"
 ],
 "tabs": [],
 "delta": -181950,
 "deltaText": "",
 "deltaOf": 745,
 "history": [
+{
+"code": 752,
+"ar": [
+"تحسينات وإصلاحات عامة مهمة للتطبيق",
+"شيل عدد المشاهدات من كروت الخلفيات",
+"الضغط على إشعار الخلفيات والتطبيق فاتح بيفتح صفحة الخلفيات على طول",
+"عداد التحميل في صفحة المطوّر بقى يعرض الرقم بالظبط وبيتحدّث كل مرة تفتح الصفحة"
+],
+"en": [
+"Important general improvements and fixes",
+"Removed the view count from the wallpaper cards",
+"Tapping a wallpapers notice while the app is open opens the wallpapers page straight away",
+"The developer page download count shows the exact figure and refreshes on every open"
+]
+},
 {
 "code": 751,
 "ar": [
@@ -4779,5 +4796,5 @@
 ]
 }
 ],
-"required": true
+"required": false
 }
