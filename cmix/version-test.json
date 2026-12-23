@@ -1,24 +1,50 @@
 {
- "versionCode": 747,
+ "versionCode": 748,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.747.apk",
- "md5": "ef87c08324786ec5b74d8dd5c354885b",
- "size": 5614319,
- "notes_ar": "نسخة المرجع 1.693 من الدرايف، من غير أي تغيير في الرسم أو الودجتات. التغيير الوحيد إن شاشة الخلفيات بتقرأ أعداد المشاهدات والإعجابات في طلب واحد بدل طلب لكل خلفية.",
- "notes_en": "The Drive reference 1.693 with no drawing or widget changes. The only change is that the wallpapers screen reads view and like counts in one request instead of one request per wallpaper.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.748.apk",
+ "md5": "d38b5522c87b568c78bf3270f8c4ba87",
+ "size": 5618415,
+ "notes_ar": "ثلاثة تغييرات في شاشة الخلفيات: أعداد المشاهدات بتظهر للخلفيات الجديدة أول ما الشاشة تفتح من غير ما تدوس عليها، وعدد الإعجابات بقى ظاهر على كارت كل خلفية، والأرقام بتتحدّث لوحدها كل دقيقة طول ما الشاشة مفتوحة.",
+ "notes_en": "Three changes to the wallpapers screen: view counts appear on new wallpapers as soon as the screen opens without tapping each one, like counts now show on every card, and the numbers refresh by themselves every minute while the screen is open.",
  "changes_ar": [
-  "نسخة المرجع 1.693 من الدرايف بدون أي تغيير في الرسم أو الودجتات",
-  "شاشة الخلفيات تقرأ أعداد المشاهدات والإعجابات في طلب واحد بدل طلب لكل خلفية"
+  "أرقام المشاهدات بتظهر للخلفيات الجديدة أول ما شاشة الخلفيات تفتح",
+  "عدد الإعجابات بقى ظاهر على كارت كل خلفية",
+  "الأرقام بتتحدث لوحدها كل دقيقة طول ما الشاشة مفتوحة"
  ],
  "changes_en": [
-  "Drive reference 1.693, no drawing or widget changes",
-  "The wallpapers screen reads view and like counts in one request instead of one request per wallpaper"
+  "View counts show for new wallpapers as soon as the wallpapers screen opens",
+  "Like counts are drawn on every wallpaper card",
+  "Numbers refresh on their own every minute while the screen is open"
  ],
  "tabs": [],
- "delta": -186046,
+ "delta": -181950,
  "deltaText": "",
  "deltaOf": 745,
  "history": [
+  {
+   "code": 748,
+   "ar": [
+    "أرقام المشاهدات بتظهر للخلفيات الجديدة أول ما شاشة الخلفيات تفتح",
+    "عدد الإعجابات بقى ظاهر على كارت كل خلفية",
+    "الأرقام بتتحدث لوحدها كل دقيقة طول ما الشاشة مفتوحة"
+   ],
+   "en": [
+    "View counts show for new wallpapers as soon as the wallpapers screen opens",
+    "Like counts are drawn on every wallpaper card",
+    "Numbers refresh on their own every minute while the screen is open"
+   ]
+  },
+  {
+   "code": 747,
+   "ar": [
+    "نسخة المرجع 1.693 من الدرايف بدون أي تغيير في الرسم أو الودجتات",
+    "شاشة الخلفيات تقرأ أعداد المشاهدات والإعجابات في طلب واحد بدل طلب لكل خلفية"
+   ],
+   "en": [
+    "Drive reference 1.693, no drawing or widget changes",
+    "The wallpapers screen reads view and like counts in one request instead of one request per wallpaper"
+   ]
+  },
   {
    "code": 746,
    "ar": [
