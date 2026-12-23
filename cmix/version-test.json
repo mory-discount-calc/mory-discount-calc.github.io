@@ -1,24 +1,35 @@
 {
- "versionCode": 767,
+ "versionCode": 768,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.767.apk",
- "md5": "0e6c47e63a34983a9f90a9bfda380cc5",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.768.apk",
+ "md5": "5fb81750c99d588f1174f3eb8d7c8913",
  "size": 6368259,
- "notes_ar": "اسم الفجر بقى أكبر شوية، والمسافة بين الاسم والوقت واحدة في كل المربعات. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "Al-Fajr's name is a little larger than the rest, and the name-to-time gap is the same in every tile. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "notes_ar": "كارت المعرض بنفس المربعات والخط اتظبط، واسم الودجت ووصفه بقوا عربي. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "The gallery card keeps its tiles and gets the widget's type work, and the widget's gallery name and description are Arabic when the app is Arabic. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "اسم الفجر بقى أكبر شوية من باقي الأسماء",
-  "الاسم والوقت بقوا على نفس المسافة في كل مربع"
+  "صورة الكارت في المعرض بقت بنفس المربعات والخط اتظبط",
+  "اسم الودجت ووصفه في المعرض بقوا بالعربي لما التطبيق عربي"
  ],
  "changes_en": [
-  "Al-Fajr's name is a little larger than the rest",
-  "The name and the time keep the same gap in every tile"
+  "The gallery card keeps its tiles and gets the same type work as the widget",
+  "The widget's gallery name and description are Arabic when the app is Arabic"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 766,
+ "deltaOf": 767,
  "history": [
+  {
+   "code": 768,
+   "ar": [
+    "صورة الكارت في المعرض بقت بنفس المربعات والخط اتظبط",
+    "اسم الودجت ووصفه في المعرض بقوا بالعربي لما التطبيق عربي"
+   ],
+   "en": [
+    "The gallery card keeps its tiles and gets the same type work as the widget",
+    "The widget's gallery name and description are Arabic when the app is Arabic"
+   ]
+  },
   {
    "code": 767,
    "ar": [
