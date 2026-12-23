@@ -1,28 +1,35 @@
 {
- "versionCode": 753,
+ "versionCode": 754,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.753.apk",
- "md5": "19bf221942d8b90a4b23a5f3152968cf",
- "size": 6339510,
- "notes_ar": "ودجت جديد: مواقيت الصلاة — ست مربعات زجاجية، ومربع الصلاة الجاية أطول من الباقي. لو ظهرت لك رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "New widget: Prayer Times, six glass tiles with the next prayer taller than the rest. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.754.apk",
+ "md5": "d64320cf724d71c967c85abae061a835",
+ "size": 6364163,
+ "notes_ar": "ودجت مواقيت الصلاة بقى في الجاليري بصورة معاينة خاصة بيه. لو ظهرت لك رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "The Prayer Times widget is now in the gallery with its own preview picture. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "ودجت جديد: مواقيت الصلاة — ست مربعات زجاجية بنفس تصميم الودجت الأصلي",
-  "مربع الصلاة الجاية أطول من الباقي، وأول ما يجي وقتها بيقصر واللي بعدها بيطول لوحده",
-  "المواقيت بتتقرأ من إعدادات المواقيت اللي في التطبيق، ونظام الساعة ١٢/٢٤ بيتظبط من شاشة الودجت",
-  "شاشة تخصيص للودجت: الحجم، اللون، تأثير الزجاج، استدارة الحواف"
+  "ودجت مواقيت الصلاة بقى ظاهر في صفحة الجاليري زي باقي الودجات",
+  "الودجت ليه صورة معاينة خاصة بيه بدل ما كان بياخد صورة ودجت تاني"
  ],
  "changes_en": [
-  "New widget: Prayer Times, six glass tiles in the original design",
-  "The next prayer's tile is taller; it shrinks when its time comes and the next one grows by itself",
-  "Times come from the app's own prayer settings, and 12/24 hour is set on the widget's screen",
-  "Customize screen for the widget: size, colour, glass effect, corners"
+  "The Prayer Times widget now shows up in the gallery page like the other widgets",
+  "The widget has its own preview picture instead of borrowing another widget's"
  ],
  "tabs": [],
- "delta": 721095,
+ "delta": 24653,
  "deltaText": "",
- "deltaOf": 752,
+ "deltaOf": 753,
  "history": [
+  {
+   "code": 754,
+   "ar": [
+    "ودجت مواقيت الصلاة بقى ظاهر في صفحة الجاليري زي باقي الودجات",
+    "الودجت ليه صورة معاينة خاصة بيه بدل ما كان بياخد صورة ودجت تاني"
+   ],
+   "en": [
+    "The Prayer Times widget now shows up in the gallery page like the other widgets",
+    "The widget has its own preview picture instead of borrowing another widget's"
+   ]
+  },
   {
    "code": 753,
    "ar": [
