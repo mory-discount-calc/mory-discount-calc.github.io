@@ -1,26 +1,31 @@
 {
- "versionCode": 749,
+ "versionCode": 750,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.749.apk",
- "md5": "cc0baab519443fa2be1c58c1f5c12593",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.750.apk",
+ "md5": "039403550381024b4cbac3a115e46c32",
  "size": 5618415,
- "notes_ar": "القلب اللي كان تحت المشاهدات اتشال والكروت رجعت بالمشاهدات بس، واللايك بيظهر برقمه جوه الخلفية لما تفتحها، وصفحة المطوّر بقت تعرض عدد التنزيلات بالظبط وبتتحدّث كل مرة تفتحها.",
- "notes_en": "The likes pill is gone from the wallpaper cards, which show views only; a wallpaper shows its like count when you open it; and the developer page shows the exact download figure and re-reads it every time the page opens.",
+ "notes_ar": "لو إشعار ظهر والتطبيق فاتح ودوست عليه، بيفتح صفحة الخلفيات على طول. لو التطبيق مقفول، زي ما هو بالظبط. مفيش أي حاجة تانية اتغيرت.",
+ "notes_en": "Tapping a wallpapers notice while the app is already open now opens the wallpapers page straight away. With the app closed, nothing changes. Nothing else was touched.",
  "changes_ar": [
-  "شيل القلب من تحت المشاهدات في كروت الخلفيات",
-  "عدد اللايكات بيظهر جوه الخلفية لما تفتحها",
-  "عدد التنزيلات في صفحة المطوّر بقى بالظبط وبيتحدّث كل مرة تفتح الصفحة"
+  "الضغط على إشعار الخلفيات والتطبيق فاتح بيفتح صفحة الخلفيات على طول"
  ],
  "changes_en": [
-  "Removed the likes pill under the views on the wallpaper cards",
-  "A wallpaper shows its like count when opened",
-  "The developer page shows the exact download figure and refreshes on every open"
+  "Tapping a wallpapers notice while the app is open opens the wallpapers page straight away"
  ],
  "tabs": [],
  "delta": -181950,
  "deltaText": "",
  "deltaOf": 745,
  "history": [
+  {
+   "code": 750,
+   "ar": [
+    "الضغط على إشعار الخلفيات والتطبيق فاتح بيفتح صفحة الخلفيات على طول"
+   ],
+   "en": [
+    "Tapping a wallpapers notice while the app is open opens the wallpapers page straight away"
+   ]
+  },
   {
    "code": 749,
    "ar": [
