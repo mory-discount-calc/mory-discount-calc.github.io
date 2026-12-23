@@ -1,24 +1,35 @@
 {
- "versionCode": 745,
+ "versionCode": 746,
  "versionName": "1.2",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.745.apk",
- "md5": "3269ae8cd00839c1002b1c0be786f85d",
- "size": 5800365,
- "notes_ar": "نسخة المرجع اللي قبل تعديلات ودجت الصلاة (قبل نقل الباند وشغل العرض والخلايا الثابتة)، نفس الكود بالظبط، التغيير الوحيد رقم الإصدار عشان تنزّل فوق اللي عندك.",
- "notes_en": "The reference build from before the prayer-times widget changes (before the band move and the width/fixed-cell work). Same code exactly; only the versionCode changed so it installs over the current one.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.746.apk",
+ "md5": "7106d8ca091ca7e7d9e777d0f0f78f18",
+ "size": 5610165,
+ "notes_ar": "نسخة المرجع 1.693 اللي على الدرايف زي ما هي بالظبط، من غير أي تعديل في الكود، التغيير الوحيد رقم الإصدار ٧٤٦ عشان تنزّل فوق اللي عندك.",
+ "notes_en": "The Drive reference 1.693 exactly as it is, no code change at all; the only change is versionCode 746 so it installs over the current build.",
  "changes_ar": [
-  "نفس كود المرجع قبل تعديلات ودجت الصلاة",
-  "التغيير الوحيد: رقم الإصدار ٧٤٥"
+  "ملف المرجع 1.693 من الدرايف بدون أي تعديل",
+  "التغيير الوحيد: رقم الإصدار ٧٤٦"
  ],
  "changes_en": [
-  "Same code as the pre-prayer-changes reference",
-  "Only change: versionCode 745"
+  "Drive reference 1.693, no code change",
+  "Only change: versionCode 746"
  ],
  "tabs": [],
- "delta": -4096,
+ "delta": -190200,
  "deltaText": "",
- "deltaOf": 744,
+ "deltaOf": 745,
  "history": [
+  {
+   "code": 745,
+   "ar": [
+    "نفس كود المرجع قبل تعديلات ودجت الصلاة",
+    "التغيير الوحيد: رقم الإصدار ٧٤٥"
+   ],
+   "en": [
+    "Same code as the pre-prayer-changes reference",
+    "Only change: versionCode 745"
+   ]
+  },
   {
    "code": 744,
    "ar": [
