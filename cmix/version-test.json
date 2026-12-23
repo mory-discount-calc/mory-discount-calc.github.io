@@ -1,24 +1,31 @@
 {
- "versionCode": 774,
+ "versionCode": 775,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.774.apk",
- "md5": "929c828d2f2e759736fc8b8869b8a1b9",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.775.apk",
+ "md5": "0d911e0e2369307875d2f4dc1b8b4874",
  "size": 6393007,
- "notes_ar": "إصلاح رسالة الخطأ اللي كانت بتظهر مع ودجت مواقيت الصلاة بعد التحديث: الودجت بقى يرجّع نفسه لوحده في نفس اللحظة. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "Fixes the error that appeared on the Prayer Times widget after an update: it now restores itself immediately. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "notes_ar": "في تخصيص ودجت مواقيت الصلاة، قسم اللون فيه صف جديد Text color يغيّر لون الأسماء والأوقات، وزر الرجوع للوضع الافتراضي بيرجّعه. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "In the Prayer Times customize screen, the Color section has a new Text color row for the names and times, and Reset to default puts it back. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "بعد أي تحديث للتطبيق، ودجت مواقيت الصلاة بيحط كارت مؤقت فورًا ويرسم نفسه على طول، فمش بيظهر مربع الخطأ بتاع اللانشر",
-  "شكل الودجت قبل أول تحديث بقى بنفس شكل الودجت نفسه، مش شكل ودجت الميديا"
+  "صف جديد في قسم اللون: \"Text color\" بيغيّر لون أسماء الصلوات والوقت تحت كل اسم"
  ],
  "changes_en": [
-  "After an app update the Prayer Times widget puts up a plain card and redraws itself straight away, so the launcher's error box no longer appears on it",
-  "The frame shown before the first update is now the widget's own, not the media card's"
+  "A new Text color row in the Color section sets the colour of the prayer names and the times under them"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
- "deltaOf": 773,
+ "deltaOf": 774,
  "history": [
+  {
+   "code": 775,
+   "ar": [
+    "صف جديد في قسم اللون: \"Text color\" بيغيّر لون أسماء الصلوات والوقت تحت كل اسم"
+   ],
+   "en": [
+    "A new Text color row in the Color section sets the colour of the prayer names and the times under them"
+   ]
+  },
   {
    "code": 774,
    "ar": [
