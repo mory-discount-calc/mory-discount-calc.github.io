@@ -1,26 +1,39 @@
 {
- "versionCode": 759,
+ "versionCode": 760,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.759.apk",
- "md5": "e6d3e3e2be276ae2c223b0fafd6cbf01",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.760.apk",
+ "md5": "54311a555f8125d19c9cac38c9d99745",
  "size": 6368259,
- "notes_ar": "شاشة التخصيص بقت بلغة التطبيق، والصفوف اتظبطت. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "The customize screen now follows the app language and the rows are fixed. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "notes_ar": "الإطار المضيّء أطول، وكبسولة الزجاج زي الساعة، والسلادر شغالة. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "Longer lit frame, the glass section matches the clock widget, and the size sliders work. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "كل نصوص الشاشة بقت بتتبع لغة التطبيق: إنجليزي كامل في التطبيق الإنجليزي وعربي كامل في العربي",
-  "الصفوف التلاتة بقت كل واحدة في شغلها: حجم الودجت، حجم المربعات، وطول مربع الصلاة الجاية",
-  "صف جديد لحجم الخط جوه المربعات، وسمك الإطار بقى بالزائد والناقص زي ودجت الساعة"
+  "الإطار المضيّء بقى أطول: بيمتد لحد نص حرف المربع من فوق شمال ومن تحت يمين، في الكارت والمعاينة والشاشة الرئيسية",
+  "كبسولة الزجاج بقت زي ودجت الساعة بالحرف: نفس الصفوف، الزائد والناقص على اليمين، والشفافية ٦٠٪",
+  "التلاتة سلادر بقت كل واحدة بتعمل شغلها: حجم الودجت، حجم المربعات، وطول مربع الصلاة الجاية"
  ],
  "changes_en": [
-  "Every label on the screen now follows the app language: fully English in an English app, fully Arabic in an Arabic app",
-  "The three size rows each do their own job: widget size, tile size, and the next prayer's tile height",
-  "New text-size row for the writing inside the tiles, and the frame thickness is now the clock widget's -/+ control"
+  "The lit frame now runs longer, reaching about the middle of each edge from the top-left and the bottom-right, on the card, the preview and the home screen",
+  "The Glass effect capsule matches the clock widget: same rows, the -/+ on the right, opacity at 60%",
+  "The three size sliders now each do their own job: widget size, tile size, and the next prayer's tile height"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "12 KB",
- "deltaOf": 758,
+ "deltaOf": 759,
  "history": [
+  {
+   "code": 760,
+   "ar": [
+    "الإطار المضيّء بقى أطول: بيمتد لحد نص حرف المربع من فوق شمال ومن تحت يمين، في الكارت والمعاينة والشاشة الرئيسية",
+    "كبسولة الزجاج بقت زي ودجت الساعة بالحرف: نفس الصفوف، الزائد والناقص على اليمين، والشفافية ٦٠٪",
+    "التلاتة سلادر بقت كل واحدة بتعمل شغلها: حجم الودجت، حجم المربعات، وطول مربع الصلاة الجاية"
+   ],
+   "en": [
+    "The lit frame now runs longer, reaching about the middle of each edge from the top-left and the bottom-right, on the card, the preview and the home screen",
+    "The Glass effect capsule matches the clock widget: same rows, the -/+ on the right, opacity at 60%",
+    "The three size sliders now each do their own job: widget size, tile size, and the next prayer's tile height"
+   ]
+  },
   {
    "code": 759,
    "ar": [
