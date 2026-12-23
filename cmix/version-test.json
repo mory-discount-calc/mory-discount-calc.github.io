@@ -1,24 +1,39 @@
 {
- "versionCode": 762,
+ "versionCode": 763,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.762.apk",
- "md5": "dbab0f23022b4cbec4f09c35bf5f4fc0",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.763.apk",
+ "md5": "af5d7815794143ef3d4bebde4c41d330",
  "size": 6368259,
- "notes_ar": "الشاشة رجعت تفتح. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
- "notes_en": "The customize screen opens again. If Google Play Protect shows a warning, tap More details then Install anyway.",
+ "notes_ar": "تلات تعديلات: حجم الودجت، حجم المربع، وزرار الرجوع للافتراضي. لو ظهرت رسالة من حماية جوجل بلاي، دوس More details وبعدين Install anyway.",
+ "notes_en": "Three fixes: widget size, tile size, and the reset button. If Google Play Protect shows a warning, tap More details then Install anyway.",
  "changes_ar": [
-  "إصلاح: شاشة التخصيص كانت بتقفل التطبيق في 761، رجعت تفتح",
-  "نفس تعديلات 761: الودجت في نص الخلية، السلادر شغالة، سمك الإطار ما بيقصّش"
+  "حجم الودجت بيكبّر ويصغّر الودجت كله من النص، طول وعرض",
+  "حجم المربع بيغيّر المربع نفسه والمسافات ثابتة",
+  "زرار الرجوع للافتراضي بيرجّع سمك الإطار كمان"
  ],
  "changes_en": [
-  "Fix: the customize screen crashed the app in 761; it opens again",
-  "Same changes as 761: widget centred in its cell, working size sliders, frame thickness that never clips"
+  "Widget size scales the whole widget about its centre, height as well as width",
+  "Tile size changes the tile box itself with the gaps kept fixed",
+  "Reset to default restores the frame thickness too"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "12 KB",
- "deltaOf": 761,
+ "deltaOf": 762,
  "history": [
+  {
+   "code": 763,
+   "ar": [
+    "حجم الودجت بيكبّر ويصغّر الودجت كله من النص، طول وعرض",
+    "حجم المربع بيغيّر المربع نفسه والمسافات ثابتة",
+    "زرار الرجوع للافتراضي بيرجّع سمك الإطار كمان"
+   ],
+   "en": [
+    "Widget size scales the whole widget about its centre, height as well as width",
+    "Tile size changes the tile box itself with the gaps kept fixed",
+    "Reset to default restores the frame thickness too"
+   ]
+  },
   {
    "code": 762,
    "ar": [
