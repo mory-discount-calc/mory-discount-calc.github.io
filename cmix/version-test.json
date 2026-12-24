@@ -1,22 +1,31 @@
 {
- "versionCode": 801,
+ "versionCode": 802,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.801.apk",
- "md5": "5c995183f1575b292091c3624c510f14",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.802.apk",
+ "md5": "ab4736617f4d38672b579bb38e1acec2",
  "size": 8404093,
- "notes_ar": "مواقيت الصلاة: الكارت بقى بنفس درجة آيات، زجاج فاتح واحد بدل طبقتين.",
- "notes_en": "Prayer Times: the card now matches Ayaat's density - one light glass layer instead of two.",
+ "notes_ar": "مواقيت الصلاة: سلايدر شفافية المربعات بقى مظبوط - المربعات بقت بنفس درجة كارت آيات (32% بدل 68%).",
+ "notes_en": "Prayer Times: the tile transparency slider now works the right way round - the tiles come out at Ayaat's density (32% instead of 68%).",
  "changes_ar": [
-  "مواقيت الصلاة: الكارت بقى بنفس درجة آيات، زجاج فاتح واحد بدل طبقتين."
+  "مواقيت الصلاة: سلايدر شفافية المربعات بقى مظبوط - المربعات بقت بنفس درجة كارت آيات (32% بدل 68%)."
  ],
  "changes_en": [
-  "Prayer Times: the card now matches Ayaat's density - one light glass layer instead of two."
+  "Prayer Times: the tile transparency slider now works the right way round - the tiles come out at Ayaat's density (32% instead of 68%)."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 802,
+   "ar": [
+    "مواقيت الصلاة: سلايدر شفافية المربعات بقى مظبوط - المربعات بقت بنفس درجة كارت آيات (32% بدل 68%)."
+   ],
+   "en": [
+    "Prayer Times: the tile transparency slider now works the right way round - the tiles come out at Ayaat's density (32% instead of 68%)."
+   ]
+  },
   {
    "code": 801,
    "ar": [
