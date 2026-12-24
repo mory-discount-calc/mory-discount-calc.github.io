@@ -1,22 +1,31 @@
 {
- "versionCode": 791,
+ "versionCode": 792,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.791.apk",
- "md5": "c87068b2e53f85c2eb85da84cf327f26",
- "size": 8387709,
- "notes_ar": "آيات: النص بقى أكبر ٥٪، والحواف بقت ٥٥، وصور المعرض بقت زي المعاينة.",
- "notes_en": "Ayaat: the text is 5% larger, the corners default to 55, and the gallery pictures now match the preview.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.792.apk",
+ "md5": "a9cbef199570a51d85ec1f4365a8f988",
+ "size": 8404093,
+ "notes_ar": "آيات: البطاقة بقت بعرض الودجت، والنص أكبر ٥٪ ومتوسّط، والحواف ٥٥، وصور المعرض زي المعاينة.",
+ "notes_en": "Ayaat: the card now spans the widget, the text is 5% larger and optically centred, corners default to 55, and the gallery pictures match the preview.",
  "changes_ar": [
-  "آيات: النص بقى أكبر ٥٪، والحواف بقت ٥٥، وصور المعرض بقت زي المعاينة."
+  "آيات: البطاقة بقت بعرض الودجت، والنص أكبر ٥٪ ومتوسّط، والحواف ٥٥، وصور المعرض زي المعاينة."
  ],
  "changes_en": [
-  "Ayaat: the text is 5% larger, the corners default to 55, and the gallery pictures now match the preview."
+  "Ayaat: the card now spans the widget, the text is 5% larger and optically centred, corners default to 55, and the gallery pictures match the preview."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 792,
+   "ar": [
+    "آيات: البطاقة بقت بعرض الودجت، والنص أكبر ٥٪ ومتوسّط، والحواف ٥٥، وصور المعرض زي المعاينة."
+   ],
+   "en": [
+    "Ayaat: the card now spans the widget, the text is 5% larger and optically centred, corners default to 55, and the gallery pictures match the preview."
+   ]
+  },
   {
    "code": 791,
    "ar": [
