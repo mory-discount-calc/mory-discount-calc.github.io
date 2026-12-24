@@ -1,24 +1,35 @@
 {
-  "versionCode": 788,
+  "versionCode": 789,
   "versionName": "1.3",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.788.apk",
-  "md5": "ae520985a83e085cd9035312ba3d097e",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.789.apk",
+  "md5": "059876ea06d87c76543637142287f9bc",
   "size": 8354941,
   "notes_ar": "ودجت آيات: البطاقة بعرض الخلية، والآيات بحجم واحد، وتبديل الآية شغال.",
   "notes_en": "The Ayaat widget: the card fills the cell, the verses share one size, and the rotation works.",
   "changes_ar": [
-    "آيات: الآية عربي بس من غير الترجمة، بمقاس واحد لكل الـ80 آية، في نص البطاقة فوق وتحت ويمين وشمال",
-    "معاينة الآية في شاشة التخصيص بتتبدل لوحدها زي الودجت، بنفس المدة ونفس الترتيب"
+    "آيات: إعدادات الحجم بقت شغالة - حجم الودجت وحجم النص",
+    "لون الخلفية والشفافية (68 افتراضيًا) بقت شغالة، وزودنا لون الآية نفسه",
+    "تأثير الزجاج والحواف بقوا شغالين: الإطار تشغيل/إطفاء، لونه، سماكته، شفافيته، والحواف"
   ],
   "changes_en": [
-    "Ayaat: Arabic only, no translation, at one size for all 80 verses, centred in the card both ways",
-    "The verse preview in the customize screen changes on its own, exactly like the widget - same interval, same sequence"
+    "Ayaat: the size settings work now - widget size and text size",
+    "Background colour and transparency (68 by default) work, and there is a verse colour of its own",
+    "Glass effect and corners work: the frame on/off, its colour, thickness, opacity, and the corner radius"
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
   "deltaOf": 776,
   "history": [
+    {
+      "code": 789,
+      "ar": [
+        "آيات: كل إعدادات شاشة التخصيص بقت شغالة - الحجم، النص، اللون، الشفافية، لون الآية، الزجاج والحواف"
+      ],
+      "en": [
+        "Ayaat: every control on the customize screen works now - size, text, colour, transparency, verse colour, glass and corners"
+      ]
+    },
     {
       "code": 788,
       "ar": [
