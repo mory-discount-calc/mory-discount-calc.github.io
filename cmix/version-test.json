@@ -1,22 +1,31 @@
 {
- "versionCode": 800,
+ "versionCode": 801,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.800.apk",
- "md5": "5d975b43c383dfc8a460bf09a3b7abab",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.801.apk",
+ "md5": "5c995183f1575b292091c3624c510f14",
  "size": 8404093,
- "notes_ar": "مواقيت الصلاة: الودجت بقى يتحدّث في معاده لما الصلاة الجاية تتغير، من غير تأخير.",
- "notes_en": "Prayer Times: the widget now re-renders on time when the next prayer changes, without the lag.",
+ "notes_ar": "مواقيت الصلاة: الكارت بقى بنفس درجة آيات، زجاج فاتح واحد بدل طبقتين.",
+ "notes_en": "Prayer Times: the card now matches Ayaat's density - one light glass layer instead of two.",
  "changes_ar": [
-  "مواقيت الصلاة: الودجت بقى يتحدّث في معاده لما الصلاة الجاية تتغير، من غير تأخير."
+  "مواقيت الصلاة: الكارت بقى بنفس درجة آيات، زجاج فاتح واحد بدل طبقتين."
  ],
  "changes_en": [
-  "Prayer Times: the widget now re-renders on time when the next prayer changes, without the lag."
+  "Prayer Times: the card now matches Ayaat's density - one light glass layer instead of two."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 801,
+   "ar": [
+    "مواقيت الصلاة: الكارت بقى بنفس درجة آيات، زجاج فاتح واحد بدل طبقتين."
+   ],
+   "en": [
+    "Prayer Times: the card now matches Ayaat's density - one light glass layer instead of two."
+   ]
+  },
   {
    "code": 800,
    "ar": [
