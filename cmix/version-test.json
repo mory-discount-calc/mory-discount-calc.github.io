@@ -1,22 +1,31 @@
 {
- "versionCode": 792,
+ "versionCode": 793,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.792.apk",
- "md5": "a9cbef199570a51d85ec1f4365a8f988",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.793.apk",
+ "md5": "729a4633d95b8b9f9b842d858aeb09e8",
  "size": 8404093,
- "notes_ar": "آيات: البطاقة بقت بعرض الودجت، والنص أكبر ٥٪ ومتوسّط، والحواف ٥٥، وصور المعرض زي المعاينة.",
- "notes_en": "Ayaat: the card now spans the widget, the text is 5% larger and optically centred, corners default to 55, and the gallery pictures match the preview.",
+ "notes_ar": "آيات: قلب المفضلة في المعرض بقى شغال، والودجت بيظهر في تبويب المفضلة.",
+ "notes_en": "Ayaat: the favourite heart in the gallery works, and the widget shows in the Favourites tab.",
  "changes_ar": [
-  "آيات: البطاقة بقت بعرض الودجت، والنص أكبر ٥٪ ومتوسّط، والحواف ٥٥، وصور المعرض زي المعاينة."
+  "آيات: قلب المفضلة في المعرض بقى شغال، والودجت بيظهر في تبويب المفضلة."
  ],
  "changes_en": [
-  "Ayaat: the card now spans the widget, the text is 5% larger and optically centred, corners default to 55, and the gallery pictures match the preview."
+  "Ayaat: the favourite heart in the gallery works, and the widget shows in the Favourites tab."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 793,
+   "ar": [
+    "آيات: قلب المفضلة في المعرض بقى شغال، والودجت بيظهر في تبويب المفضلة."
+   ],
+   "en": [
+    "Ayaat: the favourite heart in the gallery works, and the widget shows in the Favourites tab."
+   ]
+  },
   {
    "code": 792,
    "ar": [
