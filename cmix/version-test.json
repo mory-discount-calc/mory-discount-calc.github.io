@@ -1,22 +1,31 @@
 {
- "versionCode": 798,
+ "versionCode": 799,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.798.apk",
- "md5": "4236dc18977fb92bd81b67e116fe291d",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.799.apk",
+ "md5": "a31004db91c9ac47e651f47c58d6228e",
  "size": 8404093,
- "notes_ar": "مواقيت الصلاة: كارت الودجت في المعرض بقى بنفس حجم كارت آيات، والمربعات زي ما هي.",
- "notes_en": "Prayer Times: the gallery card is now the same size as the Ayaat card, with the six tiles unchanged.",
+ "notes_ar": "مواقيت الصلاة: صورة الكارت في المعرض رجعت زي ما كانت في نسخة 796 بالظبط.",
+ "notes_en": "Prayer Times: the gallery card picture is back exactly as it was in 796.",
  "changes_ar": [
-  "مواقيت الصلاة: كارت الودجت في المعرض بقى بنفس حجم كارت آيات، والمربعات زي ما هي."
+  "مواقيت الصلاة: صورة الكارت في المعرض رجعت زي ما كانت في نسخة 796 بالظبط."
  ],
  "changes_en": [
-  "Prayer Times: the gallery card is now the same size as the Ayaat card, with the six tiles unchanged."
+  "Prayer Times: the gallery card picture is back exactly as it was in 796."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 799,
+   "ar": [
+    "مواقيت الصلاة: صورة الكارت في المعرض رجعت زي ما كانت في نسخة 796 بالظبط."
+   ],
+   "en": [
+    "Prayer Times: the gallery card picture is back exactly as it was in 796."
+   ]
+  },
   {
    "code": 798,
    "ar": [
