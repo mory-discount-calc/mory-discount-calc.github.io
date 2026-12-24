@@ -1,22 +1,31 @@
 {
- "versionCode": 797,
+ "versionCode": 798,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.797.apk",
- "md5": "82517fb1b18101a8de006c0978c66aaf",
- "size": 8391805,
- "notes_ar": "آيات: القلب بيبدأ مقفول ومش في المفضلة. مواقيت الصلاة: صورة الكارت في المعرض بقت مالية التايل زي آيات.",
- "notes_en": "Ayaat: the heart starts unlit and out of Favourites. Prayer Times: the gallery card now fills the tile like Ayaat's.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.798.apk",
+ "md5": "4236dc18977fb92bd81b67e116fe291d",
+ "size": 8404093,
+ "notes_ar": "مواقيت الصلاة: كارت الودجت في المعرض بقى بنفس حجم كارت آيات، والمربعات زي ما هي.",
+ "notes_en": "Prayer Times: the gallery card is now the same size as the Ayaat card, with the six tiles unchanged.",
  "changes_ar": [
-  "آيات: القلب بيبدأ مقفول ومش في المفضلة. مواقيت الصلاة: صورة الكارت في المعرض بقت مالية التايل زي آيات."
+  "مواقيت الصلاة: كارت الودجت في المعرض بقى بنفس حجم كارت آيات، والمربعات زي ما هي."
  ],
  "changes_en": [
-  "Ayaat: the heart starts unlit and out of Favourites. Prayer Times: the gallery card now fills the tile like Ayaat's."
+  "Prayer Times: the gallery card is now the same size as the Ayaat card, with the six tiles unchanged."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 798,
+   "ar": [
+    "مواقيت الصلاة: كارت الودجت في المعرض بقى بنفس حجم كارت آيات، والمربعات زي ما هي."
+   ],
+   "en": [
+    "Prayer Times: the gallery card is now the same size as the Ayaat card, with the six tiles unchanged."
+   ]
+  },
   {
    "code": 797,
    "ar": [
