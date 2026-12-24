@@ -1,22 +1,31 @@
 {
- "versionCode": 806,
+ "versionCode": 807,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.806.apk",
- "md5": "6824e564ae756a72948e39f74f0e3aea",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.807.apk",
+ "md5": "f5c58892d91776d4b78256e82a2c0a69",
  "size": 8338557,
- "notes_ar": "آيات: كل الآيات بقت متوسّطة بالظبط في الكارت، مسافة متساوية فوق وتحت، وكلها بنفس حجم الخط.",
- "notes_en": "Ayaat: every verse is now exactly centred in the card, equal space above and below, and all at the same font size.",
+ "notes_ar": "الويدجتات: آيات ومواقيت الصلاة بقوا يرجعوا فورًا بعد التحديث، ومنبّه مواقيت الصلاة بقى دقيق مش بيستنى الصلاة الجاية.",
+ "notes_en": "Widgets: Ayaat and Prayer Times now come back right after an update, and the Prayer Times refresh alarm is exact so it no longer waits for the next prayer.",
  "changes_ar": [
-  "آيات: كل الآيات بقت متوسّطة بالظبط في الكارت، مسافة متساوية فوق وتحت، وكلها بنفس حجم الخط."
+  "الويدجتات: آيات ومواقيت الصلاة بقوا يرجعوا فورًا بعد التحديث، ومنبّه مواقيت الصلاة بقى دقيق مش بيستنى الصلاة الجاية."
  ],
  "changes_en": [
-  "Ayaat: every verse is now exactly centred in the card, equal space above and below, and all at the same font size."
+  "Widgets: Ayaat and Prayer Times now come back right after an update, and the Prayer Times refresh alarm is exact so it no longer waits for the next prayer."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 807,
+   "ar": [
+    "الويدجتات: آيات ومواقيت الصلاة بقوا يرجعوا فورًا بعد التحديث، ومنبّه مواقيت الصلاة بقى دقيق مش بيستنى الصلاة الجاية."
+   ],
+   "en": [
+    "Widgets: Ayaat and Prayer Times now come back right after an update, and the Prayer Times refresh alarm is exact so it no longer waits for the next prayer."
+   ]
+  },
   {
    "code": 806,
    "ar": [
