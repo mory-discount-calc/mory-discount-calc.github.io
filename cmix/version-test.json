@@ -1,22 +1,31 @@
 {
-  "versionCode": 808,
+  "versionCode": 809,
   "versionName": "1.3",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.808.apk",
-  "md5": "17e11a955b17febb89211b68cc598ab7",
-  "size": 6520497,
-  "notes_ar": "آيات: الآيات بقت نص بخط المصحف بدل الصور، أوضح وأخف، والتطبيق بقى أصغر بحوالي 1.5 ميجا.",
-  "notes_en": "Ayaat: the verses are now drawn as text in the mushaf font instead of pictures - sharper, and the app is about 1.5 MB smaller.",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.809.apk",
+  "md5": "dfe4d00bd9f608215444889cc87472e3",
+  "size": 6524593,
+  "notes_ar": "آيات: كارت الجاليري رجع شكله الأصلي — الإطار والزوايا واللمعة زي ما كانوا — والآية الجديدة جواه.",
+  "notes_en": "Ayaat: the gallery card keeps its original frame, rounded corners and light edge, with the new verse inside it.",
   "changes_ar": [
-    "آيات: الآيات بقت نص بخط المصحف بدل الصور، أوضح وأخف، والتطبيق بقى أصغر بحوالي 1.5 ميجا."
+    "آيات: كارت الجاليري رجع شكله الأصلي — الإطار والزوايا واللمعة زي ما كانوا — والآية الجديدة جواه."
   ],
   "changes_en": [
-    "Ayaat: the verses are now drawn as text in the mushaf font instead of pictures - sharper, and the app is about 1.5 MB smaller."
+    "Ayaat: the gallery card keeps its original frame, rounded corners and light edge, with the new verse inside it."
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
   "deltaOf": 776,
   "history": [
+    {
+      "code": 809,
+      "ar": [
+        "آيات: كارت الجاليري رجع شكله الأصلي — الإطار والزوايا واللمعة زي ما كانوا — والآية الجديدة جواه."
+      ],
+      "en": [
+        "Ayaat: the gallery card keeps its original frame, rounded corners and light edge, with the new verse inside it."
+      ]
+    },
     {
       "code": 808,
       "ar": [
