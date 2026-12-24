@@ -1,26 +1,35 @@
 {
- "versionCode": 778,
+ "versionCode": 779,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.778.apk",
- "md5": "a6b5dbb0d61a079960fd1f5246bdaa71",
- "size": 6745568,
- "notes_ar": "ودجت جديد: آيات — 80 آية قرآنية بتتبدل لوحدها، وفيه شاشة تخصيص خاصة بيه: حجم الودجت وحجم الآية، لون الخلفية والشفافية، إطار الزجاج، الحواف، ومدة تبديل الآية.",
- "notes_en": "New widget: Ayaat - 80 Quran verses that change on their own, with its own customize screen: widget and verse size, background colour and transparency, the glass frame, corners, and how often the verse changes.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.779.apk",
+ "md5": "f6a1fb40f5abbdd08baf25c81962257f",
+ "size": 6393007,
+ "notes_ar": "رجوع للنسخة الشغالة 776 بالظبط. الرقم بس اللي اترفع علشان تقدر تنزّلها فوق النسخة اللي كانت بتقفل. مفيش أي تغيير في التطبيق.",
+ "notes_en": "Back to the working build 776, exactly. Only the version number moved up so you can install it over the one that was crashing. Nothing in the app changed.",
  "changes_ar": [
-  "ودجت آيات جديد في الجاليري، 4×1، بنفس إطار الزجاج بتاع باقي الودجتس",
-  "80 آية قرآنية بالعربي، 40 منهم بترجمة إنجليزي، بتتبدل لوحدها كل 5 دقايق افتراضيًا وتقدر تغيّر المدة (1/5/15/30/60)",
-  "شاشة تخصيص كاملة للودجت: الحجم، اللون والشفافية، إطار الزجاج (تشغيل، لون، سماكة، شفافية)، الحواف"
+  "رجوع كامل لنسخة 776",
+  "مفيش أي تغيير في الشكل أو الوظايف"
  ],
  "changes_en": [
-  "New Ayaat widget in the gallery, 4x1, with the same glass frame as the app's other widgets",
-  "80 Quran verses in Arabic, 40 of them with an English translation, changing on their own every 5 minutes by default; the interval is yours to set (1/5/15/30/60)",
-  "A full customize screen for it: size, colour and transparency, the glass frame (on/off, colour, thickness, opacity), corners"
+  "Full rollback to build 776",
+  "Nothing changed in how the app looks or works"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 779,
+   "ar": [
+    "رجوع كامل لنسخة 776",
+    "مفيش أي تغيير في الشكل أو الوظايف"
+   ],
+   "en": [
+    "Full rollback to build 776",
+    "Nothing changed in how the app looks or works"
+   ]
+  },
   {
    "code": 778,
    "ar": [
