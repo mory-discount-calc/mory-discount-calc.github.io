@@ -1,26 +1,35 @@
 {
- "versionCode": 782,
+ "versionCode": 783,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.782.apk",
- "md5": "e5a17b47e818ddc7108ca82916ba21d3",
- "size": 6745568,
- "notes_ar": "ودجت آيات: 80 آية قرآنية بتتبدل لوحدها، بشاشة تخصيص كاملة — الحجم، اللون والشفافية، إطار الزجاج، الحواف، ومدة تبديل الآية.",
- "notes_en": "The Ayaat widget: 80 Quran verses that change on their own, with its own customize screen — size, colour and transparency, the glass frame, corners, and how often the verse changes.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.783.apk",
+ "md5": "5a25cd09d4972dab97d4447a5465072f",
+ "size": 8535165,
+ "notes_ar": "ودجت آيات: الآيات بقت بتظهر جوه البطاقة وفي المعاينة، والإطار بقى مطابق لإطار ودجت الطقس العريض.",
+ "notes_en": "The Ayaat widget: the verses show inside the card and in the preview now, and the frame matches the wide weather widget's own.",
  "changes_ar": [
-  "ودجت آيات جديد في الجاليري، 4×1، بنفس إطار الزجاج بتاع باقي الودجتس",
-  "80 آية قرآنية بالعربي، 40 منهم بترجمة إنجليزي، بتتبدل لوحدها كل 5 دقايق افتراضيًا وتقدر تغيّر المدة (1/5/15/30/60)",
-  "شاشة تخصيص كاملة للودجت: الحجم، اللون والشفافية، إطار الزجاج (تشغيل، لون، سماكة، شفافية)، الحواف"
+  "آيات: الـ80 صورة بقت جوه التطبيق - البطاقة والمعاينة بقوا بيعرضوا الآية فعلًا بدل ما يبقوا فاضيين",
+  "إطار الزجاج بقى بنفس سمك وموضع إطار ودجت الطقس العريض: 1dp على الحد الخارجي للبطاقة، وبنفس انحناء الحواف"
  ],
  "changes_en": [
-  "New Ayaat widget in the gallery, 4x1, with the same glass frame as the app's other widgets",
-  "80 Quran verses in Arabic, 40 of them with an English translation, changing on their own every 5 minutes by default; the interval is yours to set (1/5/15/30/60)",
-  "A full customize screen for it: size, colour and transparency, the glass frame (on/off, colour, thickness, opacity), corners"
+  "Ayaat: the 80 verse pictures are inside the app now - the card and the preview box show a real verse instead of an empty panel",
+  "The glass frame now has the wide weather widget's thickness and placement: 1 dp on the card's outer edge, with the same corner curve"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 783,
+   "ar": [
+    "آيات: الـ80 صورة بقت جوه التطبيق - البطاقة والمعاينة بقوا بيعرضوا الآية فعلًا بدل ما يبقوا فاضيين",
+    "إطار الزجاج بقى بنفس سمك وموضع إطار ودجت الطقس العريض: 1dp على الحد الخارجي للبطاقة، وبنفس انحناء الحواف"
+   ],
+   "en": [
+    "Ayaat: the 80 verse pictures are inside the app now - the card and the preview box show a real verse instead of an empty panel",
+    "The glass frame now has the wide weather widget's thickness and placement: 1 dp on the card's outer edge, with the same corner curve"
+   ]
+  },
   {
    "code": 782,
    "ar": [
