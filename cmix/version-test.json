@@ -1,24 +1,37 @@
 {
-  "versionCode": 785,
+  "versionCode": 786,
   "versionName": "1.3",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.785.apk",
-  "md5": "8702a59a29a0b9f7cff8040d8ec0a64d",
-  "size": 8445053,
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.786.apk",
+  "md5": "fa8390e5d9891b778573b482844e7a6a",
+  "size": 8436861,
   "notes_ar": "ودجت آيات: البطاقة بعرض الخلية، والآيات بحجم واحد، وتبديل الآية شغال.",
   "notes_en": "The Ayaat widget: the card fills the cell, the verses share one size, and the rotation works.",
   "changes_ar": [
-    "آيات: الإطار رجع منوّر من فوق شمال وتحت يمين زي ودجت الطقس العريض بالظبط، بنفس السمك والانحناء والموضع",
-    "الآية بقت أكبر: نفس الحجم في كل الـ80 آية، في النص وبمسافة متساوية يمين وشمال، من غير أي تمدد في الرسم"
+    "الآية بقت أكبر، بمقاس واحد لكل الـ80 آية، وبنفس الحجم اللي اختاره",
+    "الترجمة الإنجليزية بقت بمقاس أصغر تحت الآية، عشان الآية تكبر من غير ما تتقص",
+    "معاينة الآية في شاشة التخصيص بقت بتتبدل لوحدها زي الودجت بالظبط، بنفس المدة ونفس الترتيب"
   ],
   "changes_en": [
-    "Ayaat: the frame lights up at the top-left and bottom-right again, exactly like the wide weather widget - same thickness, same curve, same placement",
-    "The verse is bigger now: one size for all 80 verses, centred with equal margins, with no stretching of the text"
+    "The verse is bigger, at one size for all 80 verses - the size he picked",
+    "The English translation now sits under it at its own smaller size, so the verse can grow without being cut",
+    "The verse preview in the customize screen now changes on its own, exactly like the widget - same interval, same sequence"
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
   "deltaOf": 776,
   "history": [
+    {
+      "code": 786,
+      "ar": [
+        "آيات: الآية بقت أكبر بمقاس واحد لكل الـ80، والترجمة الإنجليزية بمقاس أصغر تحتها",
+        "معاينة الآية في شاشة التخصيص بقت بتتبدل لوحدها زي الودجت، من نفس الساعة - مش ممكن يختلفوا"
+      ],
+      "en": [
+        "Ayaat: the verse is bigger, one size for all 80, with the English translation under it at its own smaller size",
+        "The verse preview in the customize screen now rotates with the widget, from the same clock - they cannot drift apart"
+      ]
+    },
     {
       "code": 785,
       "ar": [
