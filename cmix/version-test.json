@@ -1,22 +1,31 @@
 {
- "versionCode": 795,
+ "versionCode": 796,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.795.apk",
- "md5": "3f5dc541bfc78c750b450fdea24f07f5",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.796.apk",
+ "md5": "4a1669558262a61af3da56348a14f70a",
  "size": 8404093,
- "notes_ar": "نفس نسخة 793 بالظبط، بمجرد رقم إصدار أعلى عشان تتنزّل فوق اللي عندك.",
- "notes_en": "The same build as 793, only the version number raised so it installs over the one on your phone.",
+ "notes_ar": "آيات: القلب بيبدأ مقفول ومش في المفضلة، مرة واحدة عند أول تشغيل بعد التحديث.",
+ "notes_en": "Ayaat: the heart starts unlit and out of Favourites, once, on the first run after the update.",
  "changes_ar": [
-  "نفس نسخة 793 بالظبط، بمجرد رقم إصدار أعلى عشان تتنزّل فوق اللي عندك."
+  "آيات: القلب بيبدأ مقفول ومش في المفضلة، مرة واحدة عند أول تشغيل بعد التحديث."
  ],
  "changes_en": [
-  "The same build as 793, only the version number raised so it installs over the one on your phone."
+  "Ayaat: the heart starts unlit and out of Favourites, once, on the first run after the update."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 796,
+   "ar": [
+    "آيات: القلب بيبدأ مقفول ومش في المفضلة، مرة واحدة عند أول تشغيل بعد التحديث."
+   ],
+   "en": [
+    "Ayaat: the heart starts unlit and out of Favourites, once, on the first run after the update."
+   ]
+  },
   {
    "code": 795,
    "ar": [
