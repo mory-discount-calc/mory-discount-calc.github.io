@@ -1,22 +1,31 @@
 {
- "versionCode": 799,
+ "versionCode": 800,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.799.apk",
- "md5": "a31004db91c9ac47e651f47c58d6228e",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.800.apk",
+ "md5": "5d975b43c383dfc8a460bf09a3b7abab",
  "size": 8404093,
- "notes_ar": "مواقيت الصلاة: صورة الكارت في المعرض رجعت زي ما كانت في نسخة 796 بالظبط.",
- "notes_en": "Prayer Times: the gallery card picture is back exactly as it was in 796.",
+ "notes_ar": "مواقيت الصلاة: الودجت بقى يتحدّث في معاده لما الصلاة الجاية تتغير، من غير تأخير.",
+ "notes_en": "Prayer Times: the widget now re-renders on time when the next prayer changes, without the lag.",
  "changes_ar": [
-  "مواقيت الصلاة: صورة الكارت في المعرض رجعت زي ما كانت في نسخة 796 بالظبط."
+  "مواقيت الصلاة: الودجت بقى يتحدّث في معاده لما الصلاة الجاية تتغير، من غير تأخير."
  ],
  "changes_en": [
-  "Prayer Times: the gallery card picture is back exactly as it was in 796."
+  "Prayer Times: the widget now re-renders on time when the next prayer changes, without the lag."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 800,
+   "ar": [
+    "مواقيت الصلاة: الودجت بقى يتحدّث في معاده لما الصلاة الجاية تتغير، من غير تأخير."
+   ],
+   "en": [
+    "Prayer Times: the widget now re-renders on time when the next prayer changes, without the lag."
+   ]
+  },
   {
    "code": 799,
    "ar": [
