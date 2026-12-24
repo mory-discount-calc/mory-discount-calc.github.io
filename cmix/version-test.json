@@ -1,22 +1,31 @@
 {
- "versionCode": 805,
+ "versionCode": 806,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.805.apk",
- "md5": "ecbd113f3900bc07bc08ba40e964da8d",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.806.apk",
+ "md5": "6824e564ae756a72948e39f74f0e3aea",
  "size": 8338557,
- "notes_ar": "قائمة الويدجتات: نص الآية في كارت آيات بقى متوسّط بالظبط في الكارت.",
- "notes_en": "Widget list: the verse in the Ayaat card is now exactly centred in its card.",
+ "notes_ar": "آيات: كل الآيات بقت متوسّطة بالظبط في الكارت، مسافة متساوية فوق وتحت، وكلها بنفس حجم الخط.",
+ "notes_en": "Ayaat: every verse is now exactly centred in the card, equal space above and below, and all at the same font size.",
  "changes_ar": [
-  "قائمة الويدجتات: نص الآية في كارت آيات بقى متوسّط بالظبط في الكارت."
+  "آيات: كل الآيات بقت متوسّطة بالظبط في الكارت، مسافة متساوية فوق وتحت، وكلها بنفس حجم الخط."
  ],
  "changes_en": [
-  "Widget list: the verse in the Ayaat card is now exactly centred in its card."
+  "Ayaat: every verse is now exactly centred in the card, equal space above and below, and all at the same font size."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 806,
+   "ar": [
+    "آيات: كل الآيات بقت متوسّطة بالظبط في الكارت، مسافة متساوية فوق وتحت، وكلها بنفس حجم الخط."
+   ],
+   "en": [
+    "Ayaat: every verse is now exactly centred in the card, equal space above and below, and all at the same font size."
+   ]
+  },
   {
    "code": 805,
    "ar": [
