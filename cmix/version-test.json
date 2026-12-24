@@ -1,24 +1,39 @@
 {
- "versionCode": 781,
+ "versionCode": 782,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.781.apk",
- "md5": "98cb6b20f68f7cb71c5e7a1c554bbfdd",
- "size": 6393007,
- "notes_ar": "رجوع للنسخة الشغالة 776 بالظبط. الرقم بس اللي اترفع علشان تقدر تنزّلها فوق النسخة اللي كانت بتقفل. مفيش أي تغيير في التطبيق.",
- "notes_en": "Back to the working build 776, exactly. Only the version number moved up so you can install it over the one that was crashing. Nothing in the app changed.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.782.apk",
+ "md5": "e5a17b47e818ddc7108ca82916ba21d3",
+ "size": 6745568,
+ "notes_ar": "ودجت آيات: 80 آية قرآنية بتتبدل لوحدها، بشاشة تخصيص كاملة — الحجم، اللون والشفافية، إطار الزجاج، الحواف، ومدة تبديل الآية.",
+ "notes_en": "The Ayaat widget: 80 Quran verses that change on their own, with its own customize screen — size, colour and transparency, the glass frame, corners, and how often the verse changes.",
  "changes_ar": [
-  "رجوع كامل لنسخة 776",
-  "مفيش أي تغيير في الشكل أو الوظايف"
+  "ودجت آيات جديد في الجاليري، 4×1، بنفس إطار الزجاج بتاع باقي الودجتس",
+  "80 آية قرآنية بالعربي، 40 منهم بترجمة إنجليزي، بتتبدل لوحدها كل 5 دقايق افتراضيًا وتقدر تغيّر المدة (1/5/15/30/60)",
+  "شاشة تخصيص كاملة للودجت: الحجم، اللون والشفافية، إطار الزجاج (تشغيل، لون، سماكة، شفافية)، الحواف"
  ],
  "changes_en": [
-  "Full rollback to build 776",
-  "Nothing changed in how the app looks or works"
+  "New Ayaat widget in the gallery, 4x1, with the same glass frame as the app's other widgets",
+  "80 Quran verses in Arabic, 40 of them with an English translation, changing on their own every 5 minutes by default; the interval is yours to set (1/5/15/30/60)",
+  "A full customize screen for it: size, colour and transparency, the glass frame (on/off, colour, thickness, opacity), corners"
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 782,
+   "ar": [
+    "ودجت آيات جديد في الجاليري، 4×1، بنفس إطار الزجاج بتاع باقي الودجتس",
+    "80 آية قرآنية بالعربي، 40 منهم بترجمة إنجليزي، بتتبدل لوحدها كل 5 دقايق افتراضيًا وتقدر تغيّر المدة (1/5/15/30/60)",
+    "شاشة تخصيص كاملة للودجت: الحجم، اللون والشفافية، إطار الزجاج (تشغيل، لون، سماكة، شفافية)، الحواف"
+   ],
+   "en": [
+    "New Ayaat widget in the gallery, 4x1, with the same glass frame as the app's other widgets",
+    "80 Quran verses in Arabic, 40 of them with an English translation, changing on their own every 5 minutes by default; the interval is yours to set (1/5/15/30/60)",
+    "A full customize screen for it: size, colour and transparency, the glass frame (on/off, colour, thickness, opacity), corners"
+   ]
+  },
   {
    "code": 781,
    "ar": [
