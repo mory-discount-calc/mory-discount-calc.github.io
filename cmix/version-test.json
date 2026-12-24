@@ -1,22 +1,31 @@
 {
- "versionCode": 790,
+ "versionCode": 791,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.790.apk",
- "md5": "dc63ecb3985d07a47fa49193eeb7dc68",
- "size": 8359037,
- "notes_ar": "آيات: البطاقة الافتراضية رجعت زي 788 بالظبط، والودجت مش بيختفي، والمقاسات بقت أسرع. لون النص تحت لون الخلفية.",
- "notes_en": "Ayaat: the default card is back to what 788 looked like, the widget no longer disappears, and the controls answer at once. Text color sits under Background color.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.791.apk",
+ "md5": "c87068b2e53f85c2eb85da84cf327f26",
+ "size": 8387709,
+ "notes_ar": "آيات: النص بقى أكبر ٥٪، والحواف بقت ٥٥، وصور المعرض بقت زي المعاينة.",
+ "notes_en": "Ayaat: the text is 5% larger, the corners default to 55, and the gallery pictures now match the preview.",
  "changes_ar": [
-  "آيات: البطاقة الافتراضية رجعت زي 788 بالظبط، والودجت مش بيختفي، والمقاسات بقت أسرع. لون النص تحت لون الخلفية."
+  "آيات: النص بقى أكبر ٥٪، والحواف بقت ٥٥، وصور المعرض بقت زي المعاينة."
  ],
  "changes_en": [
-  "Ayaat: the default card is back to what 788 looked like, the widget no longer disappears, and the controls answer at once. Text color sits under Background color."
+  "Ayaat: the text is 5% larger, the corners default to 55, and the gallery pictures now match the preview."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 791,
+   "ar": [
+    "آيات: النص بقى أكبر ٥٪، والحواف بقت ٥٥، وصور المعرض بقت زي المعاينة."
+   ],
+   "en": [
+    "Ayaat: the text is 5% larger, the corners default to 55, and the gallery pictures now match the preview."
+   ]
+  },
   {
    "code": 790,
    "ar": [
