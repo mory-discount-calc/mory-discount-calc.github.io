@@ -1,26 +1,37 @@
 {
-  "versionCode": 786,
+  "versionCode": 787,
   "versionName": "1.3",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.786.apk",
-  "md5": "fa8390e5d9891b778573b482844e7a6a",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.787.apk",
+  "md5": "6e29dee25d1af5a482486fe1aa2668a8",
   "size": 8436861,
   "notes_ar": "ودجت آيات: البطاقة بعرض الخلية، والآيات بحجم واحد، وتبديل الآية شغال.",
   "notes_en": "The Ayaat widget: the card fills the cell, the verses share one size, and the rotation works.",
   "changes_ar": [
     "الآية بقت أكبر، بمقاس واحد لكل الـ80 آية، وبنفس الحجم اللي اختاره",
-    "الترجمة الإنجليزية بقت بمقاس أصغر تحت الآية، عشان الآية تكبر من غير ما تتقص",
-    "معاينة الآية في شاشة التخصيص بقت بتتبدل لوحدها زي الودجت بالظبط، بنفس المدة ونفس الترتيب"
+    "الترجمة الإنجليزية بمقاس أصغر تحت الآية، بمسافة واضحة بينهم زي الأصل",
+    "معاينة الآية في شاشة التخصيص بتتبدل لوحدها زي الودجت بالظبط، بنفس المدة ونفس الترتيب"
   ],
   "changes_en": [
     "The verse is bigger, at one size for all 80 verses - the size he picked",
-    "The English translation now sits under it at its own smaller size, so the verse can grow without being cut",
-    "The verse preview in the customize screen now changes on its own, exactly like the widget - same interval, same sequence"
+    "The English translation sits under it at its own smaller size, with the same clear gap the pictures have",
+    "The verse preview in the customize screen changes on its own, exactly like the widget - same interval, same sequence"
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
   "deltaOf": 776,
   "history": [
+    {
+      "code": 787,
+      "ar": [
+        "آيات: مسافة واضحة بين الآية والترجمة زي الأصل، والمجموعة في نص البطاقة فوق وتحت",
+        "الآية بمقاسه المختار زي 786، والترجمة بمقاسها الأصغر"
+      ],
+      "en": [
+        "Ayaat: the clear gap between the verse and the translation is back, and the pair sits centred in the card",
+        "The verse keeps the size he picked from 786, with the translation at its own smaller size"
+      ]
+    },
     {
       "code": 786,
       "ar": [
