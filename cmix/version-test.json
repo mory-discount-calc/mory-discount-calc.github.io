@@ -1,22 +1,31 @@
 {
- "versionCode": 793,
+ "versionCode": 794,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.793.apk",
- "md5": "729a4633d95b8b9f9b842d858aeb09e8",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.794.apk",
+ "md5": "e6e44ef2997ad50a307f7c6dfff0edd7",
  "size": 8404093,
- "notes_ar": "آيات: قلب المفضلة في المعرض بقى شغال، والودجت بيظهر في تبويب المفضلة.",
- "notes_en": "Ayaat: the favourite heart in the gallery works, and the widget shows in the Favourites tab.",
+ "notes_ar": "آيات: قلب المفضلة بقى مقفول من الأول.",
+ "notes_en": "Ayaat: the favourite heart now starts unlit and out of Favourites.",
  "changes_ar": [
-  "آيات: قلب المفضلة في المعرض بقى شغال، والودجت بيظهر في تبويب المفضلة."
+  "آيات: قلب المفضلة بقى مقفول من الأول."
  ],
  "changes_en": [
-  "Ayaat: the favourite heart in the gallery works, and the widget shows in the Favourites tab."
+  "Ayaat: the favourite heart now starts unlit and out of Favourites."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 794,
+   "ar": [
+    "آيات: قلب المفضلة بقى مقفول من الأول."
+   ],
+   "en": [
+    "Ayaat: the favourite heart now starts unlit and out of Favourites."
+   ]
+  },
   {
    "code": 793,
    "ar": [
