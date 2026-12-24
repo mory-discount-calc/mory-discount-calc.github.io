@@ -1,22 +1,31 @@
 {
- "versionCode": 802,
+ "versionCode": 803,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.802.apk",
- "md5": "ab4736617f4d38672b579bb38e1acec2",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.803.apk",
+ "md5": "662368185698741e4459fc50d56a32a8",
  "size": 8404093,
- "notes_ar": "مواقيت الصلاة: سلايدر شفافية المربعات بقى مظبوط - المربعات بقت بنفس درجة كارت آيات (32% بدل 68%).",
- "notes_en": "Prayer Times: the tile transparency slider now works the right way round - the tiles come out at Ayaat's density (32% instead of 68%).",
+ "notes_ar": "مواقيت الصلاة: شفافية المربعات بقت افتراضيًا 68 (نفس درجة آيات)، وزرار الاسترجاع بيرجّعها 68، وصورة الودجت في المعرض بقت بنفس الدرجة.",
+ "notes_en": "Prayer Times: tile transparency now defaults to 68 (the Ayaat density), reset returns to 68, and the widget's gallery picture matches that density.",
  "changes_ar": [
-  "مواقيت الصلاة: سلايدر شفافية المربعات بقى مظبوط - المربعات بقت بنفس درجة كارت آيات (32% بدل 68%)."
+  "مواقيت الصلاة: شفافية المربعات بقت افتراضيًا 68 (نفس درجة آيات)، وزرار الاسترجاع بيرجّعها 68، وصورة الودجت في المعرض بقت بنفس الدرجة."
  ],
  "changes_en": [
-  "Prayer Times: the tile transparency slider now works the right way round - the tiles come out at Ayaat's density (32% instead of 68%)."
+  "Prayer Times: tile transparency now defaults to 68 (the Ayaat density), reset returns to 68, and the widget's gallery picture matches that density."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 803,
+   "ar": [
+    "مواقيت الصلاة: شفافية المربعات بقت افتراضيًا 68 (نفس درجة آيات)، وزرار الاسترجاع بيرجّعها 68، وصورة الودجت في المعرض بقت بنفس الدرجة."
+   ],
+   "en": [
+    "Prayer Times: tile transparency now defaults to 68 (the Ayaat density), reset returns to 68, and the widget's gallery picture matches that density."
+   ]
+  },
   {
    "code": 802,
    "ar": [
