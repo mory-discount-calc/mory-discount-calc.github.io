@@ -1,22 +1,35 @@
 {
-  "versionCode": 809,
+  "versionCode": 810,
   "versionName": "1.3",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.809.apk",
-  "md5": "dfe4d00bd9f608215444889cc87472e3",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.810.apk",
+  "md5": "ce1bb7e8ca22ef18436879e430b59714",
   "size": 6524593,
-  "notes_ar": "آيات: كارت الجاليري رجع شكله الأصلي — الإطار والزوايا واللمعة زي ما كانوا — والآية الجديدة جواه.",
-  "notes_en": "Ayaat: the gallery card keeps its original frame, rounded corners and light edge, with the new verse inside it.",
+  "notes_ar": "جديد: التبويب الجديد بقى يبدأ بمواقيت الصلاة وآيات، وكارت التقويم اتشال منه. والتبويب العربي بقى في آخره التقويم ومواقيت الصلاة وآيات.",
+  "notes_en": "New tab now opens with Prayer Times and Ayaat, and the Calendar card is gone from it. The Arabic tab now ends with Calendar, Prayer Times and Ayaat.",
   "changes_ar": [
-    "آيات: كارت الجاليري رجع شكله الأصلي — الإطار والزوايا واللمعة زي ما كانوا — والآية الجديدة جواه."
+    "التبويب الجديد: كارت التقويم اتشال، ومواقيت الصلاة وآيات بقوا أول التبويب.",
+    "التبويب العربي: التقويم ومواقيت الصلاة وآيات اتضافوا في آخر التبويب."
   ],
   "changes_en": [
-    "Ayaat: the gallery card keeps its original frame, rounded corners and light edge, with the new verse inside it."
+    "New tab: the Calendar card is gone; Prayer Times and Ayaat now come first.",
+    "Arabic tab: Calendar, Prayer Times and Ayaat added at the bottom."
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
   "deltaOf": 776,
   "history": [
+    {
+      "code": 810,
+      "ar": [
+        "التبويب الجديد: كارت التقويم اتشال، ومواقيت الصلاة وآيات بقوا أول التبويب.",
+        "التبويب العربي: التقويم ومواقيت الصلاة وآيات اتضافوا في آخر التبويب."
+      ],
+      "en": [
+        "New tab: the Calendar card is gone; Prayer Times and Ayaat now come first.",
+        "Arabic tab: Calendar, Prayer Times and Ayaat added at the bottom."
+      ]
+    },
     {
       "code": 809,
       "ar": [
