@@ -1,22 +1,31 @@
 {
- "versionCode": 794,
+ "versionCode": 795,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.794.apk",
- "md5": "e6e44ef2997ad50a307f7c6dfff0edd7",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.795.apk",
+ "md5": "3f5dc541bfc78c750b450fdea24f07f5",
  "size": 8404093,
- "notes_ar": "آيات: قلب المفضلة بقى مقفول من الأول.",
- "notes_en": "Ayaat: the favourite heart now starts unlit and out of Favourites.",
+ "notes_ar": "نفس نسخة 793 بالظبط، بمجرد رقم إصدار أعلى عشان تتنزّل فوق اللي عندك.",
+ "notes_en": "The same build as 793, only the version number raised so it installs over the one on your phone.",
  "changes_ar": [
-  "آيات: قلب المفضلة بقى مقفول من الأول."
+  "نفس نسخة 793 بالظبط، بمجرد رقم إصدار أعلى عشان تتنزّل فوق اللي عندك."
  ],
  "changes_en": [
-  "Ayaat: the favourite heart now starts unlit and out of Favourites."
+  "The same build as 793, only the version number raised so it installs over the one on your phone."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 795,
+   "ar": [
+    "نفس نسخة 793 بالظبط، بمجرد رقم إصدار أعلى عشان تتنزّل فوق اللي عندك."
+   ],
+   "en": [
+    "The same build as 793, only the version number raised so it installs over the one on your phone."
+   ]
+  },
   {
    "code": 794,
    "ar": [
