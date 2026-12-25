@@ -1,21 +1,32 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.831.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.832.apk",
  "changes_ar": [
-  "السطر تحت الآية بقى في نص الكارت بالظبط: الاسم و«آية» والرقم في المنتصف، في كل الـ80 آية.",
-  "الكارت الواسع بقى بياخد مقاساته وإعداداته هو، مش إعدادات ويدجت الآيات الصغير: الكارت بقى بيقرا ملف إعداداته الخاص.",
-  "زوايا الويدجت الافتراضية ٣٤، وزر «إرجاع الافتراضي» بيرجّع ٣٤ كمان.",
-  "مفيش أي حاجة تانية اتغيّرت: الآيات زي ما هي، الكبسولات وإعداداتها زي ما هي، وويدجت الآيات الصغير وكل الويدجتات التانية زي ما هي."
+  "زرار «إضافة للشاشة الرئيسية» في شاشة آيات وايد بقى بيطلب آيات وايد نفسه: اسمه «آيات وايد»، مقاس ٤×٢، وصورته من نفس رسم الكارت اللي في المعرض.",
+  "شاشة ويدجت الآيات الصغير زي ما هي: زرارها لسه بيضيف ويدجت الآيات الصغير.",
+  "مفيش أي حاجة تانية اتغيّرت: الآيات والسطر والزوايا والكبسولات زي ما هي، وكل الويدجتات التانية زي ما هي."
  ],
  "changes_en": [
-  "The line under the verse now sits exactly in the middle of the card: name, «آية» and number centred, on all 80 verses.",
-  "The wide card now takes its own geometry and its own settings instead of the small Ayaat widget's: it reads its own settings file.",
-  "Widget corners defaults to 34, and the reset button returns 34 as well.",
-  "Nothing else changed: the verses are the same, the capsules and their settings are untouched, and the small Ayaat widget and every other widget are untouched."
+  "Ayaat Wide's Add to home screen button now asks for Ayaat Wide itself: its own name «آيات وايد» / Ayaat Wide, 4x2, and its own preview art from the same card the gallery shows.",
+  "The small Ayaat screen is unchanged: its button still adds the small Ayaat widget.",
+  "Nothing else changed: the verses, the caption line, the corners and the capsules are as they were, and every other widget is untouched."
  ],
- "delta": 4096,
- "deltaOf": 830,
- "deltaText": "4 KB",
+ "delta": 0,
+ "deltaOf": 831,
+ "deltaText": "0 B",
  "history": [
+  {
+   "ar": [
+    "زرار «إضافة للشاشة الرئيسية» في شاشة آيات وايد بقى بيطلب آيات وايد نفسه: اسمه «آيات وايد»، مقاس ٤×٢، وصورته من نفس رسم الكارت اللي في المعرض.",
+    "شاشة ويدجت الآيات الصغير زي ما هي: زرارها لسه بيضيف ويدجت الآيات الصغير.",
+    "مفيش أي حاجة تانية اتغيّرت: الآيات والسطر والزوايا والكبسولات زي ما هي، وكل الويدجتات التانية زي ما هي."
+   ],
+   "code": 832,
+   "en": [
+    "Ayaat Wide's Add to home screen button now asks for Ayaat Wide itself: its own name «آيات وايد» / Ayaat Wide, 4x2, and its own preview art from the same card the gallery shows.",
+    "The small Ayaat screen is unchanged: its button still adds the small Ayaat widget.",
+    "Nothing else changed: the verses, the caption line, the corners and the capsules are as they were, and every other widget is untouched."
+   ]
+  },
   {
    "ar": [
     "السطر تحت الآية بقى في نص الكارت بالظبط: الاسم و«آية» والرقم في المنتصف، في كل الـ80 آية.",
@@ -5543,12 +5554,12 @@
    ]
   }
  ],
- "md5": "34215227a4f5725a45b9cedcce59ab7d",
- "notes_ar": "ويدجت آيات وايد (٤×٢): السطر تحت الآية بقى في نص الكارت بالظبط، والكارت بياخد إعداداته وزواياه الصح، وزوايا الويدجت ٣٤ افتراضيًا و«إرجاع الافتراضي» بيرجّع ٣٤.",
- "notes_en": "Ayaat Wide (4x2): the line under the verse now sits in the middle of the card, the card takes its own settings and its own corners, and Widget corners defaults to 34 with reset returning 34.",
+ "md5": "e6f324b2bd37cad887814d7fb82b4f0b",
+ "notes_ar": "ويدجت آيات وايد (٤×٢): زرار «إضافة للشاشة الرئيسية» بقى بيضيف آيات وايد نفسه بمقاس ٤×٢ واسمه وصورته، مش ويدجت الآيات الصغير.",
+ "notes_en": "Ayaat Wide (4x2): the Add to widget home screen button now adds Ayaat Wide itself, at 4x2, with its own name and preview art, instead of the small Ayaat widget.",
  "required": false,
  "size": 11161636,
  "tabs": [],
- "versionCode": 831,
+ "versionCode": 832,
  "versionName": "1.3"
 }
