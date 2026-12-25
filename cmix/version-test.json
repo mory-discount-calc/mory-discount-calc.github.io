@@ -1,23 +1,28 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.838.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.839.apk",
  "changes_ar": [
-  "«أذكار» جنب الآيات: ٨٠ ذكر قصير مع مصدره، بتظهر في آيات وايد (الكارت الكبير) بنفس خط الآيات ونفس الحجم ونفس المكان بالظبط، من غير الأقواس المزخرفة بتاعة القرآن.",
-  "قسم جديد «المحتوى» في شاشة التخصيص، فوق «الآية» على طول، فيه الكبسولة «آيات | أذكار» والسويتش «إظهار اسم السورة والمصدر».",
-  "الكبسولة بتغيّر اللي بيتعرض بس ومش بتصفّر العدّاد: نفس مؤقّت «غيّر الآية كل (دقيقة)» بيخدم المجموعتين، والتبديل بيوصلك على نفس اللحظة في المجموعة التانية.",
-  "سطر المصدر تحت الذكر بيقول نوعه («أذكار الصباح»، «أذكار المساء»، «التسبيح»…)، والسويتش بيخفيه أو يظهره زي ما بيعمل مع سطر السورة والآية.",
-  "مفيش أي حاجة تانية اتغيّرت: رسمة كارت الآية نفسه (الحجم، المكان، الأقواس، الألوان، الحواف) زي ٨٣٧ بالحرف، وكل الودجتات التانية ما اتلمستش. و٨٣٧ محفوظة كنسخة نرجع لها."
+  "كبسولة المحتوى بقت شكل ٣: إطار رفيع حوالينها والزرار الأزرق جواه، والقص من تحت اتصلّح والمسافة تحت كلمة Content اتظبطت.",
+  "قسم «Verse» بقى اسمه «Timer» / «المؤقت»، لأنه هو اللي جواه التوقيتات."
  ],
  "changes_en": [
-  "Adhkar alongside the verses: 80 short adhkar with their source, shown in Ayaat Wide (the big card) in the same font, at the same size and in the same place as the verses, without the Qur'an's ornate brackets.",
-  "A new «Content» section in the customize screen, directly above «Verse», holding the «Ayaat | Azkar» capsule and the «Show surah name & source» switch.",
-  "The capsule only changes what is shown and does not reset the counter: the same «Change every (minutes)» timer serves both sets, and switching lands you on the same moment in the other set.",
-  "The caption under an adhkar card gives its category («أذكار الصباح»، «أذكار المساء»، «التسبيح»…), and the switch hides or shows that line exactly as it does for the surah-and-ayah line.",
-  "Nothing else changed: the verse card's own drawing (size, position, brackets, colours, corners) is exactly as in 837, and no other widget was touched. 837 is kept as the rollback version."
+  "The Content capsule is design 3: a thin outline around it with the blue button inside, the bottom clipping is fixed, and the space under the Content label is tightened.",
+  "The «Verse» section is now called «Timer» (المؤقت), because that is where the timings are."
  ],
- "delta": 131,
- "deltaOf": 837,
- "deltaText": "+131 B",
+ "delta": 4096,
+ "deltaOf": 838,
+ "deltaText": "+4.00 KB",
  "history": [
+  {
+   "ar": [
+    "كبسولة المحتوى بقت شكل ٣: إطار رفيع حوالينها والزرار الأزرق جواه، والقص من تحت اتصلّح والمسافة تحت كلمة Content اتظبطت.",
+    "قسم «Verse» بقى اسمه «Timer» / «المؤقت»، لأنه هو اللي جواه التوقيتات."
+   ],
+   "code": 839,
+   "en": [
+    "The Content capsule is design 3: a thin outline around it with the blue button inside, the bottom clipping is fixed, and the space under the Content label is tightened.",
+    "The «Verse» section is now called «Timer» (المؤقت), because that is where the timings are."
+   ]
+  },
   {
    "ar": [
     "«أذكار» جنب الآيات: ٨٠ ذكر قصير مع مصدره، بتظهر في آيات وايد (الكارت الكبير) بنفس خط الآيات ونفس الحجم ونفس المكان بالظبط، من غير الأقواس المزخرفة بتاعة القرآن.",
@@ -5654,12 +5659,12 @@
    ]
   }
  ],
- "md5": "22daffb7f92d00bb7c4f56ee7fe9e9ea",
- "notes_ar": "أذكار الصباح والمساء والنوم وغيرها جوه آيات وايد جنب الآيات، بنفس الشكل بالظبط. النسخة اللي انت عليها دلوقتي ٨٣٧ محفوظة نرجع لها لو حصل أي حاجة.",
- "notes_en": "Adhkar (morning, evening, sleep and more) inside Ayaat Wide alongside the verses, drawn exactly the same way. 837 stays saved as the version to go back to.",
+ "md5": "d9e40621f8808b809f129e076758d60c",
+ "notes_ar": "تعديلين بس على ٨٣٨: شكل الكبسولة والمسافات، واسم قسم Verse بقى Timer. مفيش أي حاجة تانية اتغيّرت.",
+ "notes_en": "Two changes on 838 only: the capsule's look and spacing, and the Verse section renamed Timer. Nothing else changed.",
  "required": false,
- "size": 6680742,
+ "size": 6684838,
  "tabs": [],
- "versionCode": 838,
+ "versionCode": 839,
  "versionName": "1.3"
 }
