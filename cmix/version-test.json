@@ -1,24 +1,43 @@
 {
-  "versionCode": 810,
+  "versionCode": 811,
   "versionName": "1.3",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.810.apk",
-  "md5": "ce1bb7e8ca22ef18436879e430b59714",
-  "size": 6524593,
-  "notes_ar": "جديد: التبويب الجديد بقى يبدأ بمواقيت الصلاة وآيات، وكارت التقويم اتشال منه. والتبويب العربي بقى في آخره التقويم ومواقيت الصلاة وآيات.",
-  "notes_en": "New tab now opens with Prayer Times and Ayaat, and the Calendar card is gone from it. The Arabic tab now ends with Calendar, Prayer Times and Ayaat.",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.811.apk",
+  "md5": "c4cf8984d0120b12552e5bd3a6952740",
+  "size": 7092672,
+  "notes_ar": "جديد: ودجت «هجري داي» — اليوم الهجري وخط الشهر في كارت عريض ٤×٢.",
+  "notes_en": "New: the Hijri Day widget - the Hijri day and the month calligraphy in one wide 4x2 card.",
   "changes_ar": [
-    "التبويب الجديد: كارت التقويم اتشال، ومواقيت الصلاة وآيات بقوا أول التبويب.",
-    "التبويب العربي: التقويم ومواقيت الصلاة وآيات اتضافوا في آخر التبويب."
+    "الودجت بقى كارت عريض ٤×٢ زي كارت الطقس العريض.",
+    "الكارت فيه رقم اليوم وخط الشهر، في وسط الكارت بالظبط.",
+    "اسمه في المعرض بقى «هجري داي».",
+    "ضبط التاريخ الهجري زي باقي الودجتات: ٠ / +١ / -١."
   ],
   "changes_en": [
-    "New tab: the Calendar card is gone; Prayer Times and Ayaat now come first.",
-    "Arabic tab: Calendar, Prayer Times and Ayaat added at the bottom."
+    "The widget is now a wide 4x2 card, like the Weather Wide one.",
+    "The card shows the day number with the month calligraphy, centred on the card.",
+    "Its gallery name is now \"Hijri Day\".",
+    "Hijri date adjustment like the other widgets: 0 / +1 / -1."
   ],
   "tabs": [],
   "delta": 0,
   "deltaText": "",
   "deltaOf": 776,
   "history": [
+    {
+      "code": 811,
+      "ar": [
+        "الودجت بقى كارت عريض ٤×٢ زي كارت الطقس العريض.",
+        "الكارت فيه رقم اليوم وخط الشهر، في وسط الكارت بالظبط.",
+        "اسمه في المعرض بقى «هجري داي».",
+        "ضبط التاريخ الهجري زي باقي الودجتات: ٠ / +١ / -١."
+      ],
+      "en": [
+        "The widget is now a wide 4x2 card, like the Weather Wide one.",
+        "The card shows the day number with the month calligraphy, centred on the card.",
+        "Its gallery name is now \"Hijri Day\".",
+        "Hijri date adjustment like the other widgets: 0 / +1 / -1."
+      ]
+    },
     {
       "code": 810,
       "ar": [
