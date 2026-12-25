@@ -1,26 +1,39 @@
 {
- "versionCode": 812,
+ "versionCode": 813,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.812.apk",
- "md5": "1e1390f68483540678fa382ff90641f8",
- "size": 7109056,
- "notes_ar": "تعديل: الودجت والمعاينة بقوا ٤×٢ زي الطقس العريض، وضبط التاريخ الهجري رجع في شاشة الضبط.",
- "notes_en": "Fix: the widget and its preview are now 4x2 like Weather Wide, and the Hijri date adjustment is back on the customize screen.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.813.apk",
+ "md5": "ee101e48f3897d26223275d4ef974cfc",
+ "size": 7150140,
+ "notes_ar": "تحديث: ويدجت Hijri Day بقى بالخط الجديد 3MR هجري — الشهر بالعين وتحته سطر التاريخ في نفس الكارت الزجاج.",
+ "notes_en": "Update: the Hijri Day widget now uses the new 3MR Hijri font — the month with the ع inside and the date line under it, on the same glass card.",
  "changes_ar": [
-  "الودجت بقى ٤×٢ في الشاشة الرئيسية وفي المعرض، زي كارت الطقس العريض.",
-  "معاينة الودجت في شاشة الضبط بقت في نفس بوكس باقي الودجتات، مش كارت صغير في النص.",
-  "ضبط التاريخ الهجري رجع في شاشة الضبط: ٠ / +١ / -١."
+  "الشهور الاثناشر بقوا في فونت 3MR هجري نفسه، وكل شهر فيه العين مدمجة في مكانها المعتمد.",
+  "ويدجت Hijri Day بيعرض الشهر وتحته سطر هـ [السنة] / [اليوم] بالتاريخ الحقيقي، والبلوك متوسّط في نص الكارت.",
+  "صورة المعاينة في الجاليري بقت كارت رمضان بالشكل الجديد."
  ],
  "changes_en": [
-  "The widget is now 4x2 on the home screen and in the gallery, like the Weather Wide card.",
-  "The customize-screen preview fills the same box as the other widgets instead of a small centred card.",
-  "Hijri date adjustment is back on the customize screen: 0 / +1 / -1."
+  "All twelve months now live in the 3MR Hijri font itself, each with the ع built into the glyph at its approved place.",
+  "The Hijri Day widget shows the month with هـ [year] / [day] under it, on today's real date, centred in the card.",
+  "The gallery preview is now the Ramadan card in the new design."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 813,
+   "ar": [
+    "الشهور الاثناشر بقوا في فونت 3MR هجري نفسه، وكل شهر فيه العين مدمجة في مكانها المعتمد.",
+    "ويدجت Hijri Day بيعرض الشهر وتحته سطر هـ [السنة] / [اليوم] بالتاريخ الحقيقي، والبلوك متوسّط في نص الكارت.",
+    "صورة المعاينة في الجاليري بقت كارت رمضان بالشكل الجديد."
+   ],
+   "en": [
+    "All twelve months now live in the 3MR Hijri font itself, each with the ع built into the glyph at its approved place.",
+    "The Hijri Day widget shows the month with هـ [year] / [day] under it, on today's real date, centred in the card.",
+    "The gallery preview is now the Ramadan card in the new design."
+   ]
+  },
   {
    "code": 812,
    "ar": [
