@@ -1,23 +1,36 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.830.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.831.apk",
  "changes_ar": [
-  "لوحة المعاينة في شاشة آيات وايد بقت بنفس مقاسات Weather Wide: نفس الهامش يمين وشمال، ونفس أعلى وأسفل، وأول كبسولة تحتها بنفس المسافة.",
-  "اسم السورة بقى ظاهر في السطر: ملف أسماء السور بقى جوه التطبيق، والسطر بيقرا «سورة <الاسم> • آية <الرقم>».",
-  "تصحيح اسمين في الأسماء: «آل عمران» بالمدّة، و«سبأ» بالهمزة على الألف.",
-  "زوايا الويدجت الافتراضية بقت ٣٤، زي Weather Wide.",
-  "مفيش أي حاجة تانية اتغيّرت: الكبسولات وإعداداتها زي ما هي، وويدجت الآيات الصغير وكل الويدجتات التانية زي ما هي."
+  "السطر تحت الآية بقى في نص الكارت بالظبط: الاسم و«آية» والرقم في المنتصف، في كل الـ80 آية.",
+  "الكارت الواسع بقى بياخد مقاساته وإعداداته هو، مش إعدادات ويدجت الآيات الصغير: الكارت بقى بيقرا ملف إعداداته الخاص.",
+  "زوايا الويدجت الافتراضية ٣٤، وزر «إرجاع الافتراضي» بيرجّع ٣٤ كمان.",
+  "مفيش أي حاجة تانية اتغيّرت: الآيات زي ما هي، الكبسولات وإعداداتها زي ما هي، وويدجت الآيات الصغير وكل الويدجتات التانية زي ما هي."
  ],
  "changes_en": [
-  "Ayaat Wide's preview panel now matches Weather Wide: the same left and right margins, the same top and bottom, and the first capsule at the same gap below it.",
-  "The surah name now shows: the surah names file ships inside the app, and the line reads «سورة <name> • آية <number>».",
-  "Two names corrected: «آل عمران» with the madda, and «سبأ» with the hamza on the alif.",
-  "Widget corners now defaults to 34, like Weather Wide.",
-  "Nothing else changed: the capsules and their settings are untouched, and the small Ayaat widget and every other widget are untouched."
+  "The line under the verse now sits exactly in the middle of the card: name, «آية» and number centred, on all 80 verses.",
+  "The wide card now takes its own geometry and its own settings instead of the small Ayaat widget's: it reads its own settings file.",
+  "Widget corners defaults to 34, and the reset button returns 34 as well.",
+  "Nothing else changed: the verses are the same, the capsules and their settings are untouched, and the small Ayaat widget and every other widget are untouched."
  ],
- "delta": 63,
- "deltaOf": 829,
- "deltaText": "63 B",
+ "delta": 4096,
+ "deltaOf": 830,
+ "deltaText": "4 KB",
  "history": [
+  {
+   "ar": [
+    "السطر تحت الآية بقى في نص الكارت بالظبط: الاسم و«آية» والرقم في المنتصف، في كل الـ80 آية.",
+    "الكارت الواسع بقى بياخد مقاساته وإعداداته هو، مش إعدادات ويدجت الآيات الصغير: الكارت بقى بيقرا ملف إعداداته الخاص.",
+    "زوايا الويدجت الافتراضية ٣٤، وزر «إرجاع الافتراضي» بيرجّع ٣٤ كمان.",
+    "مفيش أي حاجة تانية اتغيّرت: الآيات زي ما هي، الكبسولات وإعداداتها زي ما هي، وويدجت الآيات الصغير وكل الويدجتات التانية زي ما هي."
+   ],
+   "code": 831,
+   "en": [
+    "The line under the verse now sits exactly in the middle of the card: name, «آية» and number centred, on all 80 verses.",
+    "The wide card now takes its own geometry and its own settings instead of the small Ayaat widget's: it reads its own settings file.",
+    "Widget corners defaults to 34, and the reset button returns 34 as well.",
+    "Nothing else changed: the verses are the same, the capsules and their settings are untouched, and the small Ayaat widget and every other widget are untouched."
+   ]
+  },
   {
    "ar": [
     "لوحة المعاينة في شاشة آيات وايد بقت بنفس مقاسات Weather Wide: نفس الهامش يمين وشمال، ونفس أعلى وأسفل، وأول كبسولة تحتها بنفس المسافة.",
@@ -5530,12 +5543,12 @@
    ]
   }
  ],
- "md5": "29c9cf9d8e77df875e95540f3e8c2cbe",
- "notes_ar": "ويدجت آيات وايد (٤×٢): لوحة المعاينة بقت بمقاسات Weather Wide، واسم السورة بقى ظاهر، والسطر في النص، وزوايا الويدجت ٣٤.",
- "notes_en": "Ayaat Wide (4x2): the preview panel now sits at Weather Wide's measured size, the surah name shows, the line is centred, and Widget corners defaults to 34.",
+ "md5": "34215227a4f5725a45b9cedcce59ab7d",
+ "notes_ar": "ويدجت آيات وايد (٤×٢): السطر تحت الآية بقى في نص الكارت بالظبط، والكارت بياخد إعداداته وزواياه الصح، وزوايا الويدجت ٣٤ افتراضيًا و«إرجاع الافتراضي» بيرجّع ٣٤.",
+ "notes_en": "Ayaat Wide (4x2): the line under the verse now sits in the middle of the card, the card takes its own settings and its own corners, and Widget corners defaults to 34 with reset returning 34.",
  "required": false,
- "size": 11157540,
+ "size": 11161636,
  "tabs": [],
- "versionCode": 830,
+ "versionCode": 831,
  "versionName": "1.3"
 }
