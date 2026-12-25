@@ -1,19 +1,36 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.836.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.837.apk",
  "changes_ar": [
-  "كارت Prayer Times بقى يغيّر الكبسولة في ميعاد الصلاة بالظبط: المنبه كان بيطلب النوع اللي بيتأجل بدل النوع الدقيق، ودلوقتي بقى بيطلب النوع الدقيق على طول.",
-  "بعد تحديث التطبيق الكارت بقى يرجع لوحده ومش يفضل واقف على «An error occurred when loading widget»: صورة الطوارئ اللي كانت بتترسم بحجم كبير اتشالت من مسار التحديث، والرسم الحقيقي بقى لوحده، وحجم صورة الطوارئ بقى محدود.",
-  "مفيش أي حاجة تانية اتغيّرت: آيات الصغيرة وآيات وايد وكل الكروت التانية زي ما هي."
+  "كارت Prayer Times بيغيّر الكبسولة ويكبّرها في ميعاد الصلاة بالظبط: المنبه بقى بيطلب النوع الدقيق على طول بدل النوع اللي بيتأجل.",
+  "بعد تحديث التطبيق الكارت بقى يرجع لوحده ومش يفضل واقف على «An error occurred when loading widget»: صورة الطوارئ الكبيرة اتشالت من مسار التحديث، والرسم الحقيقي بقى لوحده، وحجم صورة الطوارئ بقى محدود.",
+  "حجم ملف التطبيق بقى أصغر بكتير (حوالي ٦.٧ ميجا بدل ١١ ميجا): الفونتات وملفات الكود جوه الملف بقت مضغوطة زي ما كانت لحد إصدار ٨٢٤. نفس التطبيق بالحرف، الفرق في التغليف بس.",
+  "مفيش أي حاجة تانية اتغيّرت: آيات الصغيرة وآيات وايد وكل الكروت التانية والكود نفسه زي ٨٣٦ بالحرف."
  ],
  "changes_en": [
-  "The Prayer Times card now switches the capsule at the exact prayer time: its alarm asked for the deferrable kind instead of the exact kind, and now it asks for the exact one.",
-  "After an app update the card now comes back on its own instead of staying on «An error occurred when loading widget»: the oversized emergency picture is out of the update path, the real redraw runs on its own, and the emergency picture is size-capped.",
-  "Nothing else changed: Ayaat small, Ayaat Wide and every other card are as they were."
+  "The Prayer Times card switches and enlarges the next capsule at the exact prayer time: its alarm now always asks for the exact kind instead of the deferrable one.",
+  "After an app update the card comes back on its own instead of staying on «An error occurred when loading widget»: the oversized emergency picture is out of the update path, the real redraw runs on its own, and the emergency picture is size-capped.",
+  "The app file is much smaller (about 6.7 MB instead of 11 MB): the fonts and code files inside the APK are compressed again, the way they were up to 824. Same app exactly, only the packaging changed.",
+  "Nothing else changed: Ayaat small, Ayaat Wide and every other card are as they were, and the code is byte-for-byte 836's."
  ],
- "delta": 0,
- "deltaOf": 835,
- "deltaText": "0 B",
+ "delta": -4489216,
+ "deltaOf": 836,
+ "deltaText": "-4.49 MB",
  "history": [
+  {
+   "ar": [
+    "كارت Prayer Times بيغيّر الكبسولة ويكبّرها في ميعاد الصلاة بالظبط: المنبه بقى بيطلب النوع الدقيق على طول بدل النوع اللي بيتأجل.",
+    "بعد تحديث التطبيق الكارت بقى يرجع لوحده ومش يفضل واقف على «An error occurred when loading widget»: صورة الطوارئ الكبيرة اتشالت من مسار التحديث، والرسم الحقيقي بقى لوحده، وحجم صورة الطوارئ بقى محدود.",
+    "حجم ملف التطبيق بقى أصغر بكتير (حوالي ٦.٧ ميجا بدل ١١ ميجا): الفونتات وملفات الكود جوه الملف بقت مضغوطة زي ما كانت لحد إصدار ٨٢٤. نفس التطبيق بالحرف، الفرق في التغليف بس.",
+    "مفيش أي حاجة تانية اتغيّرت: آيات الصغيرة وآيات وايد وكل الكروت التانية والكود نفسه زي ٨٣٦ بالحرف."
+   ],
+   "code": 837,
+   "en": [
+    "The Prayer Times card switches and enlarges the next capsule at the exact prayer time: its alarm now always asks for the exact kind instead of the deferrable one.",
+    "After an app update the card comes back on its own instead of staying on «An error occurred when loading widget»: the oversized emergency picture is out of the update path, the real redraw runs on its own, and the emergency picture is size-capped.",
+    "The app file is much smaller (about 6.7 MB instead of 11 MB): the fonts and code files inside the APK are compressed again, the way they were up to 824. Same app exactly, only the packaging changed.",
+    "Nothing else changed: Ayaat small, Ayaat Wide and every other card are as they were, and the code is byte-for-byte 836's."
+   ]
+  },
   {
    "ar": [
     "كارت Prayer Times بقى يغيّر الكبسولة في ميعاد الصلاة بالظبط: المنبه كان بيطلب النوع اللي بيتأجل بدل النوع الدقيق، ودلوقتي بقى بيطلب النوع الدقيق على طول.",
@@ -5618,12 +5635,12 @@
    ]
   }
  ],
- "md5": "fd75e24c8d937b1409fcbca26d894444",
- "notes_ar": "كارت Prayer Times: بيغيّر الكبسولة في ميعاد الصلاة بالظبط، وبعد التحديث بيرجع لوحده بدل ما يفضل واقف على رسالة الخطأ.",
- "notes_en": "Prayer Times card: it switches the capsule at the exact prayer time, and after an update it comes back on its own instead of staying on the error box.",
+ "md5": "83120b390f049eca744e8a8f80d2c825",
+ "notes_ar": "نفس ٨٣٦ بالحرف بس بحجم أصغر: ٦.٧ ميجا بدل ١١ ميجا. الفونتات والكود رجعوا مضغوطين زي ٨٢٤، والصلحين بتوع كارت Prayer Times موجودين زي ما هم.",
+ "notes_en": "Exactly 836 with a smaller file: 6.7 MB instead of 11 MB. Fonts and code are compressed again as in 824, and both Prayer Times fixes are in.",
  "required": false,
- "size": 11169827,
+ "size": 6680611,
  "tabs": [],
- "versionCode": 836,
+ "versionCode": 837,
  "versionName": "1.3"
 }
