@@ -1,23 +1,32 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.835.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.836.apk",
  "changes_ar": [
-  "القلب اللي جنب «آيات وايد» في صفحة الويدجتات بقى شغال: تدوس عليه يتلوّن، والويدجت يتضاف في تاب المفضلة فوق كل الكروت؛ وتدوس تاني اللون يرجع يطفي والكارت يتشال من المفضلة. وديفولت القلب مقفول ومش متلوّن.",
-  "كارت آيات وايد في صفحة الويدجتات بقى فيه «وَمَا تَوْفِيقِىٓ إِلَّا بِٱللَّهِ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ» وتحتها «سورة هود • آية ٨٨»، ومترسوم بنفس طريقة رسم الويدجت بالظبط (الآية مرفوعة ٤٪ والسطر بنفس مقاسه ومكانه).",
-  "صورة «إضافة للشاشة الرئيسية» بقت نفس كارت صفحة الويدجتات بالظبط: نفس الآية ونفس السطر ونفس الرسم الشفاف.",
-  "المربع الشفاف للكارت ما اتغيّرش خالص: نفس الشفافية ونفس الحواف ونفس الزوايا.",
-  "مفيش أي حاجة تانية اتغيّرت: الويدجت نفسه وآياته وسطره وزواياه وكبسولاته وكل الويدجتات التانية زي ما هي."
+  "كارت Prayer Times بقى يغيّر الكبسولة في ميعاد الصلاة بالظبط: المنبه كان بيطلب النوع اللي بيتأجل بدل النوع الدقيق، ودلوقتي بقى بيطلب النوع الدقيق على طول.",
+  "بعد تحديث التطبيق الكارت بقى يرجع لوحده ومش يفضل واقف على «An error occurred when loading widget»: صورة الطوارئ اللي كانت بتترسم بحجم كبير اتشالت من مسار التحديث، والرسم الحقيقي بقى لوحده، وحجم صورة الطوارئ بقى محدود.",
+  "مفيش أي حاجة تانية اتغيّرت: آيات الصغيرة وآيات وايد وكل الكروت التانية زي ما هي."
  ],
  "changes_en": [
-  "The heart beside Ayaat Wide on the Widgets page now works: tap it and it lights, and the widget is added to the Favorites tab above every other card; tap it again and the colour clears and the card leaves Favorites. The heart is off by default and not coloured.",
-  "The Ayaat Wide card on the Widgets page now shows «وَمَا تَوْفِيقِىٓ إِلَّا بِٱللَّهِ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ» with «سورة هود • آية ٨٨» under it, drawn exactly the way the widget draws it (verse raised 4%, caption at its size and place).",
-  "The Add-to-home-screen picture is now the same card as the Widgets page: same verse, same caption, same transparent drawing.",
-  "The card's transparent box is unchanged: same transparency, same edges, same corners.",
-  "Nothing else changed: the widget itself, its verses, its caption, its corners, its capsules and every other widget are as they were."
+  "The Prayer Times card now switches the capsule at the exact prayer time: its alarm asked for the deferrable kind instead of the exact kind, and now it asks for the exact one.",
+  "After an app update the card now comes back on its own instead of staying on «An error occurred when loading widget»: the oversized emergency picture is out of the update path, the real redraw runs on its own, and the emergency picture is size-capped.",
+  "Nothing else changed: Ayaat small, Ayaat Wide and every other card are as they were."
  ],
  "delta": 0,
- "deltaOf": 834,
+ "deltaOf": 835,
  "deltaText": "0 B",
  "history": [
+  {
+   "ar": [
+    "كارت Prayer Times بقى يغيّر الكبسولة في ميعاد الصلاة بالظبط: المنبه كان بيطلب النوع اللي بيتأجل بدل النوع الدقيق، ودلوقتي بقى بيطلب النوع الدقيق على طول.",
+    "بعد تحديث التطبيق الكارت بقى يرجع لوحده ومش يفضل واقف على «An error occurred when loading widget»: صورة الطوارئ اللي كانت بتترسم بحجم كبير اتشالت من مسار التحديث، والرسم الحقيقي بقى لوحده، وحجم صورة الطوارئ بقى محدود.",
+    "مفيش أي حاجة تانية اتغيّرت: آيات الصغيرة وآيات وايد وكل الكروت التانية زي ما هي."
+   ],
+   "code": 836,
+   "en": [
+    "The Prayer Times card now switches the capsule at the exact prayer time: its alarm asked for the deferrable kind instead of the exact kind, and now it asks for the exact one.",
+    "After an app update the card now comes back on its own instead of staying on «An error occurred when loading widget»: the oversized emergency picture is out of the update path, the real redraw runs on its own, and the emergency picture is size-capped.",
+    "Nothing else changed: Ayaat small, Ayaat Wide and every other card are as they were."
+   ]
+  },
   {
    "ar": [
     "القلب اللي جنب «آيات وايد» في صفحة الويدجتات بقى شغال: تدوس عليه يتلوّن، والويدجت يتضاف في تاب المفضلة فوق كل الكروت؛ وتدوس تاني اللون يرجع يطفي والكارت يتشال من المفضلة. وديفولت القلب مقفول ومش متلوّن.",
@@ -5609,12 +5618,12 @@
    ]
   }
  ],
- "md5": "75debbab6cdd812e6218a0c16b2c7618",
- "notes_ar": "صفحة الويدجتات: القلب اللي جنب «آيات وايد» بقى شغال — بيتلون وبيضيف الويدجت في المفضلة، ويدوس تاني يتشال. وكارت آيات وايد بقى فيه آية هود ٨٨، وصورة «إضافة للشاشة الرئيسية» بقت نفس الكارت.",
- "notes_en": "Widgets page: the heart beside Ayaat Wide now works — it lights and adds the widget to Favorites, and a second tap removes it. The Ayaat Wide card now shows Hood 88, and the Add-to-home picture is the same card.",
+ "md5": "fd75e24c8d937b1409fcbca26d894444",
+ "notes_ar": "كارت Prayer Times: بيغيّر الكبسولة في ميعاد الصلاة بالظبط، وبعد التحديث بيرجع لوحده بدل ما يفضل واقف على رسالة الخطأ.",
+ "notes_en": "Prayer Times card: it switches the capsule at the exact prayer time, and after an update it comes back on its own instead of staying on the error box.",
  "required": false,
  "size": 11169827,
  "tabs": [],
- "versionCode": 835,
+ "versionCode": 836,
  "versionName": "1.3"
 }
