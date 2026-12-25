@@ -1,30 +1,43 @@
 {
- "versionCode": 815,
+ "versionCode": 816,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.815.apk",
- "md5": "0dcfbc505e75810160244c917654fbb2",
- "size": 7113230,
- "notes_ar": "تعديل: كارت Hijri Day في الجاليري بقى بعرض الصفحة 930×461 زي باقي الكروت الكبيرة، صورة الكارت المعتمد نفسه، من غير إطار أسود.",
- "notes_en": "Fix: the Hijri Day gallery card is now full width (930x461) like the other wide cards - the approved card art itself, no dark frame around it.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.816.apk",
+ "md5": "8a8b75cef3f26e241c8f7e05ea34b01a",
+ "size": 7121231,
+ "notes_ar": "تعديل: صندوق المعاينة في شاشة الضبط بقى بنفس مقاس ومسافات الودجتات التانية، وكبسولة ضبط التاريخ الهجري بقت مقفولة من الأول.",
+ "notes_en": "Fix: the customize preview box now matches the other widgets in size and margins, and the Hijri date adjustment capsule starts closed.",
  "changes_ar": [
-  "الجاليري: كارت Hijri Day بقى بعرض الصفحة كله 930×461 زي كارت Photo Wide بالظبط - نفس العرض ونفس المسافة من الجناب (35 px جوه التايل).",
-  "الكارت بقى صورة الكارت المعتمد نفسه، بيتقص على صندوقه الحقيقي (874×434) وبيتحط بنسبة واحدة في النص - مفيش قص ولا تمديد.",
-  "الأركان بقت شفافة، فمفيش أي إطار أسود ورا الكارت.",
-  "الاسم Hijri Day متوسّط تحت الكارت.",
-  "الخمس تعديلات اللي قبل كده (هاء التاريخ، صندوق المعاينة، كبسولة ضبط التاريخ مقفولة، عرض رمضان، الكارت المتوسّط) كلهم في نفس البيلد."
+  "شاشة الضبط: صندوق المعاينة بقى بياخد نفس مقاس ومسافات الودجتات الكبيرة التانية (عرض 822 px بهامش 129 px من كل جنب) بدل 726 px بهامش 177 px.",
+  "كبسولة «Hijri date adjustment» بتفتح مقفولة، وتتفتح لما تدوس عليها بس.",
+  "التغليف: resources.arsc بقى Stored ومتظبّط 4 بايت، والـAPK اتعمل align بعدين sign، فالتركيب بقى مظبوط.",
+  "كارت الجاليري زي 815 بالظبط (بعرض الصفحة، رمضان، من غير إطار)."
  ],
  "changes_en": [
-  "Gallery: the Hijri Day card is now full width (930x461), the same box as the Photo Wide card - same width, same 35 px inset inside the tile.",
-  "The card is the approved card art itself, cropped to its own box (874x434) and drawn at one scale, centred - no cropping, no stretching.",
-  "Rounded corners are cut out, so no dark frame sits behind the card.",
-  "The Hijri Day name is centred under the card.",
-  "The five earlier fixes (date line heh, customize preview box, date-adjustment capsule closed by default, Ramadan card in the gallery, centred card) are all in this same build."
+  "Customize screen: the preview box now uses the same sizing path as the other wide widgets (822 px wide, 129 px margin each side) instead of 726 px with a 177 px margin.",
+  "The Hijri date adjustment capsule starts closed and only opens on tap.",
+  "Packaging: resources.arsc is Stored and 4-byte aligned, align before sign, so the APK installs.",
+  "The gallery card is the same as 815 (full width, Ramadan, no frame)."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 816,
+   "ar": [
+    "شاشة الضبط: صندوق المعاينة بقى بياخد نفس مقاس ومسافات الودجتات الكبيرة التانية (عرض 822 px بهامش 129 px من كل جنب) بدل 726 px بهامش 177 px.",
+    "كبسولة «Hijri date adjustment» بتفتح مقفولة، وتتفتح لما تدوس عليها بس.",
+    "التغليف: resources.arsc بقى Stored ومتظبّط 4 بايت، والـAPK اتعمل align بعدين sign، فالتركيب بقى مظبوط.",
+    "كارت الجاليري زي 815 بالظبط (بعرض الصفحة، رمضان، من غير إطار)."
+   ],
+   "en": [
+    "Customize screen: the preview box now uses the same sizing path as the other wide widgets (822 px wide, 129 px margin each side) instead of 726 px with a 177 px margin.",
+    "The Hijri date adjustment capsule starts closed and only opens on tap.",
+    "Packaging: resources.arsc is Stored and 4-byte aligned, align before sign, so the APK installs.",
+    "The gallery card is the same as 815 (full width, Ramadan, no frame)."
+   ]
+  },
   {
    "code": 815,
    "ar": [
