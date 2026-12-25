@@ -1,18 +1,18 @@
 {
- "versionCode": 826,
+ "versionCode": 827,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.826.apk",
- "md5": "c7f62eaa76fd84cf1a487636d81d08a8",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.827.apk",
+ "md5": "3ba49529dc4a3a35aeadeb7191dcb676",
  "size": 11161573,
- "notes_ar": "جديد: ويدجت آيات ٤×٢ بنفس مقاس وتصميم Weather Wide، بسطر «سورة … • آية …» تحت الآية بيتغيّر مع كل آية، وله إعداداته الخاصة، وله كارت في جاليري التطبيق زي باقي الويدجتات.",
- "notes_en": "New: an Ayaat 4x2 widget at Weather Wide's exact size and design, with a «سورة … • آية …» line under the verse that follows each verse, its own settings, and its own card in the app gallery like every other widget.",
+ "notes_ar": "جديد: ويدجت آيات ٤×٢ بنفس مقاس وتصميم Weather Wide، بسطر «سورة … • آية …» تحت الآية بيتغيّر مع كل آية، وله إعداداته الخاصة، وكارت في جاليري التطبيق بعد كارت آيات الصغير.",
+ "notes_en": "New: an Ayaat 4x2 widget at Weather Wide's exact size and design, with a «سورة … • آية …» line under the verse that follows each verse, its own settings, and a card in the app gallery right after the small Ayaat card.",
  "changes_ar": [
   "ويدجت آيات ٤×٢ جديد، بنفس مقاس وتصميم Weather Wide: نفس الإطار والزوايا والحافة، من غير زجاج.",
   "سطر تحت الآية: سورة <الاسم> • آية <الرقم>، وبيتغيّر مع كل آية.",
   "الآية في نص الكارت بالظبط: البيسلاين اتظبط على 16.5 بكسل تحت المركز في كل الآيات الـ80.",
   "إعدادات مستقلة للويدجت الجديد: غيّر الآية كل (1، 5، 15، 30، 60 دقيقة)، الافتراضي 5، ومش بتأثر على ويدجت آيات الصغير.",
   "ويدجت آيات الصغير زي ما هو، مفيش أي تغيير فيه.",
-  "كارت آيات ٤×٢ في جاليري التطبيق: صورة الكارت الحقيقية مجمّدة، وبعرض كارت Weather Wide الواسع، ومكانه بعد كارت آيات الصغير، وبيفتح شاشة ضبط الويدجت الجديد."
+  "كارت آيات ٤×٢ في جاليري التطبيق، مكانه بعد كارت آيات الصغير، بصورة الكارت الحقيقية وبعرض الكارت الواسع، وبيفتح شاشة ضبط الويدجت الجديد."
  ],
  "changes_en": [
   "New Ayaat 4x2 widget at Weather Wide's exact size and design: same frame, corners and rim, no glass.",
@@ -20,7 +20,7 @@
   "The verse sits dead centre: the baseline is fixed 16.5 px below the card centre across all 80.",
   "Independent settings for the new widget: change verse every 1, 5, 15, 30 or 60 minutes, default 5, without touching the small Ayaat widget.",
   "The small Ayaat widget is unchanged.",
-  "The Ayaat 4x2 card in the app gallery: the real card image, frozen, at the wide Weather Wide card size, sitting right after the small Ayaat card, opening the new widget's screen."
+  "The Ayaat 4x2 card in the app gallery, right after the small Ayaat card, showing the real card at the wide card size and opening the new widget's screen."
  ],
  "tabs": [],
  "delta": 0,
@@ -28,14 +28,14 @@
  "deltaOf": 776,
  "history": [
   {
-   "code": 826,
+   "code": 827,
    "ar": [
     "ويدجت آيات ٤×٢ جديد، بنفس مقاس وتصميم Weather Wide: نفس الإطار والزوايا والحافة، من غير زجاج.",
     "سطر تحت الآية: سورة <الاسم> • آية <الرقم>، وبيتغيّر مع كل آية.",
     "الآية في نص الكارت بالظبط: البيسلاين اتظبط على 16.5 بكسل تحت المركز في كل الآيات الـ80.",
     "إعدادات مستقلة للويدجت الجديد: غيّر الآية كل (1، 5، 15، 30، 60 دقيقة)، الافتراضي 5، ومش بتأثر على ويدجت آيات الصغير.",
     "ويدجت آيات الصغير زي ما هو، مفيش أي تغيير فيه.",
-    "كارت آيات ٤×٢ في جاليري التطبيق: صورة الكارت الحقيقية مجمّدة، وبعرض كارت Weather Wide الواسع، ومكانه بعد كارت آيات الصغير، وبيفتح شاشة ضبط الويدجت الجديد."
+    "كارت آيات ٤×٢ في جاليري التطبيق، مكانه بعد كارت آيات الصغير، بصورة الكارت الحقيقية وبعرض الكارت الواسع، وبيفتح شاشة ضبط الويدجت الجديد."
    ],
    "en": [
     "New Ayaat 4x2 widget at Weather Wide's exact size and design: same frame, corners and rim, no glass.",
@@ -43,7 +43,7 @@
     "The verse sits dead centre: the baseline is fixed 16.5 px below the card centre across all 80.",
     "Independent settings for the new widget: change verse every 1, 5, 15, 30 or 60 minutes, default 5, without touching the small Ayaat widget.",
     "The small Ayaat widget is unchanged.",
-    "The Ayaat 4x2 card in the app gallery: the real card image, frozen, at the wide Weather Wide card size, sitting right after the small Ayaat card, opening the new widget's screen."
+    "The Ayaat 4x2 card in the app gallery, right after the small Ayaat card, showing the real card at the wide card size and opening the new widget's screen."
    ]
   },
   {
