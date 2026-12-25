@@ -1,21 +1,40 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.837.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.838.apk",
  "changes_ar": [
-  "كارت Prayer Times بيغيّر الكبسولة ويكبّرها في ميعاد الصلاة بالظبط: المنبه بقى بيطلب النوع الدقيق على طول بدل النوع اللي بيتأجل.",
-  "بعد تحديث التطبيق الكارت بقى يرجع لوحده ومش يفضل واقف على «An error occurred when loading widget»: صورة الطوارئ الكبيرة اتشالت من مسار التحديث، والرسم الحقيقي بقى لوحده، وحجم صورة الطوارئ بقى محدود.",
-  "حجم ملف التطبيق بقى أصغر بكتير (حوالي ٦.٧ ميجا بدل ١١ ميجا): الفونتات وملفات الكود جوه الملف بقت مضغوطة زي ما كانت لحد إصدار ٨٢٤. نفس التطبيق بالحرف، الفرق في التغليف بس.",
-  "مفيش أي حاجة تانية اتغيّرت: آيات الصغيرة وآيات وايد وكل الكروت التانية والكود نفسه زي ٨٣٦ بالحرف."
+  "«أذكار» جنب الآيات: ٨٠ ذكر قصير مع مصدره، بتظهر في آيات وايد (الكارت الكبير) بنفس خط الآيات ونفس الحجم ونفس المكان بالظبط، من غير الأقواس المزخرفة بتاعة القرآن.",
+  "قسم جديد «المحتوى» في شاشة التخصيص، فوق «الآية» على طول، فيه الكبسولة «آيات | أذكار» والسويتش «إظهار اسم السورة والمصدر».",
+  "الكبسولة بتغيّر اللي بيتعرض بس ومش بتصفّر العدّاد: نفس مؤقّت «غيّر الآية كل (دقيقة)» بيخدم المجموعتين، والتبديل بيوصلك على نفس اللحظة في المجموعة التانية.",
+  "سطر المصدر تحت الذكر بيقول نوعه («أذكار الصباح»، «أذكار المساء»، «التسبيح»…)، والسويتش بيخفيه أو يظهره زي ما بيعمل مع سطر السورة والآية.",
+  "مفيش أي حاجة تانية اتغيّرت: رسمة كارت الآية نفسه (الحجم، المكان، الأقواس، الألوان، الحواف) زي ٨٣٧ بالحرف، وكل الودجتات التانية ما اتلمستش. و٨٣٧ محفوظة كنسخة نرجع لها."
  ],
  "changes_en": [
-  "The Prayer Times card switches and enlarges the next capsule at the exact prayer time: its alarm now always asks for the exact kind instead of the deferrable one.",
-  "After an app update the card comes back on its own instead of staying on «An error occurred when loading widget»: the oversized emergency picture is out of the update path, the real redraw runs on its own, and the emergency picture is size-capped.",
-  "The app file is much smaller (about 6.7 MB instead of 11 MB): the fonts and code files inside the APK are compressed again, the way they were up to 824. Same app exactly, only the packaging changed.",
-  "Nothing else changed: Ayaat small, Ayaat Wide and every other card are as they were, and the code is byte-for-byte 836's."
+  "Adhkar alongside the verses: 80 short adhkar with their source, shown in Ayaat Wide (the big card) in the same font, at the same size and in the same place as the verses, without the Qur'an's ornate brackets.",
+  "A new «Content» section in the customize screen, directly above «Verse», holding the «Ayaat | Azkar» capsule and the «Show surah name & source» switch.",
+  "The capsule only changes what is shown and does not reset the counter: the same «Change every (minutes)» timer serves both sets, and switching lands you on the same moment in the other set.",
+  "The caption under an adhkar card gives its category («أذكار الصباح»، «أذكار المساء»، «التسبيح»…), and the switch hides or shows that line exactly as it does for the surah-and-ayah line.",
+  "Nothing else changed: the verse card's own drawing (size, position, brackets, colours, corners) is exactly as in 837, and no other widget was touched. 837 is kept as the rollback version."
  ],
- "delta": -4489216,
- "deltaOf": 836,
- "deltaText": "-4.49 MB",
+ "delta": 131,
+ "deltaOf": 837,
+ "deltaText": "+131 B",
  "history": [
+  {
+   "ar": [
+    "«أذكار» جنب الآيات: ٨٠ ذكر قصير مع مصدره، بتظهر في آيات وايد (الكارت الكبير) بنفس خط الآيات ونفس الحجم ونفس المكان بالظبط، من غير الأقواس المزخرفة بتاعة القرآن.",
+    "قسم جديد «المحتوى» في شاشة التخصيص، فوق «الآية» على طول، فيه الكبسولة «آيات | أذكار» والسويتش «إظهار اسم السورة والمصدر».",
+    "الكبسولة بتغيّر اللي بيتعرض بس ومش بتصفّر العدّاد: نفس مؤقّت «غيّر الآية كل (دقيقة)» بيخدم المجموعتين، والتبديل بيوصلك على نفس اللحظة في المجموعة التانية.",
+    "سطر المصدر تحت الذكر بيقول نوعه («أذكار الصباح»، «أذكار المساء»، «التسبيح»…)، والسويتش بيخفيه أو يظهره زي ما بيعمل مع سطر السورة والآية.",
+    "مفيش أي حاجة تانية اتغيّرت: رسمة كارت الآية نفسه (الحجم، المكان، الأقواس، الألوان، الحواف) زي ٨٣٧ بالحرف، وكل الودجتات التانية ما اتلمستش. و٨٣٧ محفوظة كنسخة نرجع لها."
+   ],
+   "code": 838,
+   "en": [
+    "Adhkar alongside the verses: 80 short adhkar with their source, shown in Ayaat Wide (the big card) in the same font, at the same size and in the same place as the verses, without the Qur'an's ornate brackets.",
+    "A new «Content» section in the customize screen, directly above «Verse», holding the «Ayaat | Azkar» capsule and the «Show surah name & source» switch.",
+    "The capsule only changes what is shown and does not reset the counter: the same «Change every (minutes)» timer serves both sets, and switching lands you on the same moment in the other set.",
+    "The caption under an adhkar card gives its category («أذكار الصباح»، «أذكار المساء»، «التسبيح»…), and the switch hides or shows that line exactly as it does for the surah-and-ayah line.",
+    "Nothing else changed: the verse card's own drawing (size, position, brackets, colours, corners) is exactly as in 837, and no other widget was touched. 837 is kept as the rollback version."
+   ]
+  },
   {
    "ar": [
     "كارت Prayer Times بيغيّر الكبسولة ويكبّرها في ميعاد الصلاة بالظبط: المنبه بقى بيطلب النوع الدقيق على طول بدل النوع اللي بيتأجل.",
@@ -5635,12 +5654,12 @@
    ]
   }
  ],
- "md5": "83120b390f049eca744e8a8f80d2c825",
- "notes_ar": "نفس ٨٣٦ بالحرف بس بحجم أصغر: ٦.٧ ميجا بدل ١١ ميجا. الفونتات والكود رجعوا مضغوطين زي ٨٢٤، والصلحين بتوع كارت Prayer Times موجودين زي ما هم.",
- "notes_en": "Exactly 836 with a smaller file: 6.7 MB instead of 11 MB. Fonts and code are compressed again as in 824, and both Prayer Times fixes are in.",
+ "md5": "22daffb7f92d00bb7c4f56ee7fe9e9ea",
+ "notes_ar": "أذكار الصباح والمساء والنوم وغيرها جوه آيات وايد جنب الآيات، بنفس الشكل بالظبط. النسخة اللي انت عليها دلوقتي ٨٣٧ محفوظة نرجع لها لو حصل أي حاجة.",
+ "notes_en": "Adhkar (morning, evening, sleep and more) inside Ayaat Wide alongside the verses, drawn exactly the same way. 837 stays saved as the version to go back to.",
  "required": false,
- "size": 6680611,
+ "size": 6680742,
  "tabs": [],
- "versionCode": 837,
+ "versionCode": 838,
  "versionName": "1.3"
 }
