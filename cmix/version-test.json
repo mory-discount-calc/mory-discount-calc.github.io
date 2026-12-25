@@ -1,23 +1,23 @@
 {
- "versionCode": 817,
+ "versionCode": 818,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.817.apk",
- "md5": "25482642963408e3e65fb276cbc889a6",
- "size": 7186958,
- "notes_ar": "تعديل: صورة معاينة هجري داي بقت شفافة زي باقي الودجتات، فالكارت بيبان متوسّط من غير خلفية معتمة ولا إطار مقصوص.",
- "notes_en": "Fix: the Hijri Day preview image is now transparent like the other widgets, so the card sits centred with no opaque box or clipped frame.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.818.apk",
+ "md5": "e8c1ee017355324f902db842e760b5fe",
+ "size": 7154190,
+ "notes_ar": "تعديل: صورة معاينة هجري داي بقت شفافة زي باقي الودجتات (RGBA)، فالكارت بيبان متوسّط من غير خلفية معتمة ولا إطار مقصوص.",
+ "notes_en": "Fix: the Hijri Day preview image is now transparent (RGBA) like the other widgets, so the card sits centred with no opaque box around it.",
  "changes_ar": [
-  "hijri_preview.png بقت RGBA 1000×440: الكارت بس هو المعتم، وكل حاجة براه شفافة (alpha=0)، بنفس قناة الشفافية بتاعة wide_preview.webp حرفياً (alpha bbox 63,3,937,437).",
-  "يعني الجاليري مش بيرسم مستطيل كحلي معتم حوالين الكارت، والكارت بيبان متوسّط في التايل زي باقي الكروت.",
-  "صندوق المعاينة في شاشة الضبط زي 816 (1027×452، هامش 27).",
-  "كبسولة ضبط التاريخ الهجري بتفتح مقفولة.",
+  "hijri_preview.png بقت RGBA 1000×440: الكارت هو الجزء المعتم الوحيد، وكل حاجة براه alpha=0.",
+  "نفس شكل الكورنر ونفس الحدود بتاعة wide_preview.webp: alpha bbox (63,3,937,437) بالظبط زيها.",
+  "يعني مفيش مستطيل كحلي معتم حوالين الكارت في الجاليري، والكارت بيبان متوسّط زي باقي الكروت.",
+  "صندوق المعاينة في شاشة الضبط زي 816 (1027×452، هامش 27) والكبسولة مقفولة.",
   "التغليف: resources.arsc Stored + align قبل sign."
  ],
  "changes_en": [
-  "hijri_preview.png is now RGBA 1000x440: only the card is opaque and everything outside it is transparent (alpha=0), using the same alpha channel as wide_preview.webp (alpha bbox 63,3,937,437).",
-  "So the gallery no longer draws an opaque navy box around the card, and the card reads centred in its tile like the other cards.",
-  "The customize preview box stays as in 816 (1027x452, margin 27).",
-  "The Hijri date adjustment capsule starts closed.",
+  "hijri_preview.png is now RGBA 1000x440: only the card is opaque and everything outside it is alpha=0.",
+  "Same corner shape and same bounds as wide_preview.webp: alpha bbox (63,3,937,437).",
+  "So the gallery no longer draws an opaque navy box around the card, and the card reads centred like the other cards.",
+  "The customize preview box is as in 816 (1027x452, margin 27) and the capsule starts closed.",
   "Packaging: resources.arsc Stored, align before sign."
  ],
  "tabs": [],
@@ -25,6 +25,23 @@
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 818,
+   "ar": [
+    "hijri_preview.png بقت RGBA 1000×440: الكارت هو الجزء المعتم الوحيد، وكل حاجة براه alpha=0.",
+    "نفس شكل الكورنر ونفس الحدود بتاعة wide_preview.webp: alpha bbox (63,3,937,437) بالظبط زيها.",
+    "يعني مفيش مستطيل كحلي معتم حوالين الكارت في الجاليري، والكارت بيبان متوسّط زي باقي الكروت.",
+    "صندوق المعاينة في شاشة الضبط زي 816 (1027×452، هامش 27) والكبسولة مقفولة.",
+    "التغليف: resources.arsc Stored + align قبل sign."
+   ],
+   "en": [
+    "hijri_preview.png is now RGBA 1000x440: only the card is opaque and everything outside it is alpha=0.",
+    "Same corner shape and same bounds as wide_preview.webp: alpha bbox (63,3,937,437).",
+    "So the gallery no longer draws an opaque navy box around the card, and the card reads centred like the other cards.",
+    "The customize preview box is as in 816 (1027x452, margin 27) and the capsule starts closed.",
+    "Packaging: resources.arsc Stored, align before sign."
+   ]
+  },
   {
    "code": 817,
    "ar": [
