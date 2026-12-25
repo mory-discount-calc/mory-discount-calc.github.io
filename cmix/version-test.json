@@ -1,26 +1,43 @@
 {
- "versionCode": 813,
+ "versionCode": 814,
  "versionName": "1.3",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.813.apk",
- "md5": "ee101e48f3897d26223275d4ef974cfc",
- "size": 7150140,
- "notes_ar": "تحديث: ويدجت Hijri Day بقى بالخط الجديد 3MR هجري — الشهر بالعين وتحته سطر التاريخ في نفس الكارت الزجاج.",
- "notes_en": "Update: the Hijri Day widget now uses the new 3MR Hijri font — the month with the ع inside and the date line under it, on the same glass card.",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.814.apk",
+ "md5": "fb838a0d5ea9c56fe636cf6617a4c48c",
+ "size": 7191187,
+ "notes_ar": "تعديل: كارت Hijri Day بقى مالي الإطار ومتوسّط في الجاليري وفي شاشة الضبط، والهاء في سطر التاريخ طلعت صح، وكبسولة ضبط التاريخ بقت مقفولة.",
+ "notes_en": "Fix: the Hijri Day card now fills and centres in the gallery and the customize preview, the date line's heh renders correctly, and the date-adjustment capsule starts closed.",
  "changes_ar": [
-  "الشهور الاثناشر بقوا في فونت 3MR هجري نفسه، وكل شهر فيه العين مدمجة في مكانها المعتمد.",
-  "ويدجت Hijri Day بيعرض الشهر وتحته سطر هـ [السنة] / [اليوم] بالتاريخ الحقيقي، والبلوك متوسّط في نص الكارت.",
-  "صورة المعاينة في الجاليري بقت كارت رمضان بالشكل الجديد."
+  "الجاليري: كارت Hijri Day بقى صورة كارت رمضان الثابتة اللي اتوافق عليها، مالي الإطار ومتوسّط زي باقي الكروت.",
+  "سطر التاريخ: الهاء طلعت في شكلها الصح (هـ) زي الموك أب.",
+  "شاشة الضبط: كارت المعاينة بقى مالي مربع المعاينة بنفس مقاس ومسافات باقي الويدجتات.",
+  "كبسولة ضبط التاريخ الهجري بقت مقفولة في الأول، وتفتح لما تدوس عليها."
  ],
  "changes_en": [
-  "All twelve months now live in the 3MR Hijri font itself, each with the ع built into the glyph at its approved place.",
-  "The Hijri Day widget shows the month with هـ [year] / [day] under it, on today's real date, centred in the card.",
-  "The gallery preview is now the Ramadan card in the new design."
+  "Gallery: the Hijri Day card is now the approved static Ramadan card, filling its frame and centred like the other cards.",
+  "The date line's heh now renders in its correct joined form, as in the approved mock.",
+  "Customize screen: the preview card fills the preview box, the same size and margins as the other widgets.",
+  "The Hijri date adjustment capsule now starts closed and opens when tapped."
  ],
  "tabs": [],
  "delta": 0,
  "deltaText": "",
  "deltaOf": 776,
  "history": [
+  {
+   "code": 814,
+   "ar": [
+    "الجاليري: كارت Hijri Day بقى صورة كارت رمضان الثابتة اللي اتوافق عليها، مالي الإطار ومتوسّط زي باقي الكروت.",
+    "سطر التاريخ: الهاء طلعت في شكلها الصح (هـ) زي الموك أب.",
+    "شاشة الضبط: كارت المعاينة بقى مالي مربع المعاينة بنفس مقاس ومسافات باقي الويدجتات.",
+    "كبسولة ضبط التاريخ الهجري بقت مقفولة في الأول، وتفتح لما تدوس عليها."
+   ],
+   "en": [
+    "Gallery: the Hijri Day card is now the approved static Ramadan card, filling its frame and centred like the other cards.",
+    "The date line's heh now renders in its correct joined form, as in the approved mock.",
+    "Customize screen: the preview card fills the preview box, the same size and margins as the other widgets.",
+    "The Hijri date adjustment capsule now starts closed and opens when tapped."
+   ]
+  },
   {
    "code": 813,
    "ar": [
