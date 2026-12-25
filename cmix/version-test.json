@@ -1,23 +1,40 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.833.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.834.apk",
  "changes_ar": [
-  "طول كارت آيات وايد بقى زي كارت الطقس بالظبط في نفس الخانة: نفس العرض، ونفس المسافة الشفافة فوق وتحت.",
-  "الآية لوحدها — اللي بين القوسين — بقت في نص الكارت بالظبط، من فوق لتحت ومن يمين لشمال، في الـ٨٠ آية كلها.",
-  "السطر (سورة كذا • آية كذا) ما اتغيّرش: مكانه وطوله زي ما هما في ٨٣١ بالظبط.",
-  "صورة المعاينة في «إضافة للشاشة الرئيسية» بقت كارت آيات وايد نفسه بخلفية شفافة، من غير أي إطار غامق أو صورة شاشة وراه.",
-  "مفيش أي حاجة تانية اتغيّرت: ويدجت الآيات الصغير والكبسولات والزوايا وكل الويدجتات التانية زي ما هي."
+  "السطر تحت الآية بقى أصغر: ارتفاع حبره ٣٩/٩٨ من حبر الآية بدل ٤٧/٩٨، ومركزه بقى عند ٠٫٨٥٥ من طول الكارت بدل ٠٫٨٨٣، فبعد عن حرف الكارت.",
+  "الآية بين القوسين بقت مرفوعة ٤٪ من طول الكارت فوق نص الكارت، عشان تبان متوسطة للعين مش بس بالمسطرة، وده على الـ٨٠ آية كلها.",
+  "الكبسولات في شاشة آيات وايد بقت تظهر على الويدجت في الشاشة الرئيسية على طول: الشاشة بقت تحدّث كارت آيات وايد نفسه وتعيد ضبط مؤقت التغيير بتاعه.",
+  "صورة المعاينة في «إضافة للشاشة الرئيسية» هي كارت آيات وايد نفسه بخلفية شفافة، من غير إطار غامق.",
+  "الكارت طوله زي كارت الطقس في نفس الخانة، والآية في نص الكارت، ومفيش أي تغيير في ويدجت الآيات الصغير ولا الكبسولات ولا الزوايا ولا أي ويدجت تاني."
  ],
  "changes_en": [
-  "Ayaat Wide's card is now exactly Weather Wide's height in the same cell: same width, same transparent space above and below.",
-  "The verse alone — the line between the brackets — now sits exactly in the card's centre, both ways, for all 80 verses.",
-  "The caption line (surah • ayah) is untouched: same anchor and same size as 831.",
-  "The Add-to-home-screen preview art is Ayaat Wide's own card on a transparent background, with no dark frame and no screenshot behind it.",
-  "Nothing else changed: the small Ayaat widget, the capsules, the corners and every other widget are as they were."
+  "The caption line is smaller: its ink is 39/98 of the verse's ink instead of 47/98, and its ink centre sits at 0.855 of the card height instead of 0.883, so it is clear of the card's edge.",
+  "The verse between the brackets is lifted 4% of the card height above the card's centre, so it reads centred to the eye and not only to the ruler, on all 80.",
+  "The capsules on Ayaat Wide's screen now reach the home-screen widget at once: the screen updates Ayaat Wide's own card and re-arms its rotation timer.",
+  "The Add-to-home-screen preview art is Ayaat Wide's own card on a transparent background, with no dark frame.",
+  "The card is Weather Wide's height in the same cell and the verse is centred in it; the small Ayaat widget, the capsules, the corners and every other widget are unchanged."
  ],
- "delta": 77823,
- "deltaOf": 832,
- "deltaText": "76 KB",
+ "delta": 0,
+ "deltaOf": 833,
+ "deltaText": "0 B",
  "history": [
+  {
+   "ar": [
+    "السطر تحت الآية بقى أصغر: ارتفاع حبره ٣٩/٩٨ من حبر الآية بدل ٤٧/٩٨، ومركزه بقى عند ٠٫٨٥٥ من طول الكارت بدل ٠٫٨٨٣، فبعد عن حرف الكارت.",
+    "الآية بين القوسين بقت مرفوعة ٤٪ من طول الكارت فوق نص الكارت، عشان تبان متوسطة للعين مش بس بالمسطرة، وده على الـ٨٠ آية كلها.",
+    "الكبسولات في شاشة آيات وايد بقت تظهر على الويدجت في الشاشة الرئيسية على طول: الشاشة بقت تحدّث كارت آيات وايد نفسه وتعيد ضبط مؤقت التغيير بتاعه.",
+    "صورة المعاينة في «إضافة للشاشة الرئيسية» هي كارت آيات وايد نفسه بخلفية شفافة، من غير إطار غامق.",
+    "الكارت طوله زي كارت الطقس في نفس الخانة، والآية في نص الكارت، ومفيش أي تغيير في ويدجت الآيات الصغير ولا الكبسولات ولا الزوايا ولا أي ويدجت تاني."
+   ],
+   "code": 834,
+   "en": [
+    "The caption line is smaller: its ink is 39/98 of the verse's ink instead of 47/98, and its ink centre sits at 0.855 of the card height instead of 0.883, so it is clear of the card's edge.",
+    "The verse between the brackets is lifted 4% of the card height above the card's centre, so it reads centred to the eye and not only to the ruler, on all 80.",
+    "The capsules on Ayaat Wide's screen now reach the home-screen widget at once: the screen updates Ayaat Wide's own card and re-arms its rotation timer.",
+    "The Add-to-home-screen preview art is Ayaat Wide's own card on a transparent background, with no dark frame.",
+    "The card is Weather Wide's height in the same cell and the verse is centred in it; the small Ayaat widget, the capsules, the corners and every other widget are unchanged."
+   ]
+  },
   {
    "ar": [
     "طول كارت آيات وايد بقى زي كارت الطقس بالظبط في نفس الخانة: نفس العرض، ونفس المسافة الشفافة فوق وتحت.",
@@ -5575,12 +5592,12 @@
    ]
   }
  ],
- "md5": "11a0bef505e301659f2f33d9ae2e8d5b",
- "notes_ar": "ويدجت آيات وايد (٤×٢): طول الكارت بقى زي ويدجت الطقس في نفس الخانة، والآية لوحدها بقت في نص الكارت بالظبط من فوق لتحت ومن يمين لشمال، والسطر زي ما هو مكانه ما اتغيّرش، وصورة المعاينة بقت الكارت نفسه بخلفية شفافة.",
- "notes_en": "Ayaat Wide (4x2): the card is now Weather Wide's height in the same cell, the verse alone sits exactly in the card's centre both ways, the caption stays where it was, and the preview art is the card itself on a transparent background.",
+ "md5": "314f740cfc1cec5b2c0c0611acd5e2ba",
+ "notes_ar": "ويدجت آيات وايد (٤×٢): السطر بقى أصغر وبقى أعلى شوية، والآية بقت مرفوعة ٤٪ من طول الكارت عشان تبان في النص بالظبط، وأي تغيير في الكبسولات بقى يظهر على الويدجت في الشاشة الرئيسية على طول.",
+ "notes_en": "Ayaat Wide (4x2): the caption is smaller and sits a little higher, the verse is lifted 4% of the card height so it reads centred, and a capsule change now reaches the home-screen widget at once.",
  "required": false,
  "size": 11239459,
  "tabs": [],
- "versionCode": 833,
+ "versionCode": 834,
  "versionName": "1.3"
 }
