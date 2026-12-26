@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.851.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.852.apk",
  "changes_ar": [
-  "badge «جديد» بقى أكبر على التلات كروت (آيات وأذكار، آيات، مواقيت الصلاة) والنص جواه بقى متوسّط بالظبط، وكبشن الأذكار اترفع يبقى على نفس خط كبشن الآيات."
+  "كبشن الأذكار نزل شوية تحت (من 85.5% لـ 88.5% من ارتفاع الكارت) عشان مايبقاش لازق في الدعاء لما يبقى تلات سطور، ورقم الإصدار بقى 1.3.1."
  ],
  "changes_en": [
-  "The NEW badge is bigger on the three cards and its label is now centred exactly, and the adhkar caption moved up onto the same line as the verse caption."
+  "The adhkar caption moved down a little (85.5% to 88.5% of the card height) so it no longer sits on the text of a three-line dhikr, and the version number is now 1.3.1."
  ],
  "delta": 0,
- "deltaOf": 850,
+ "deltaOf": 851,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 852,
+   "ar": [
+    "كبشن الأذكار نزل شوية تحت (من 85.5% لـ 88.5% من ارتفاع الكارت) عشان مايبقاش لازق في الدعاء لما يبقى تلات سطور، ورقم الإصدار بقى 1.3.1."
+   ],
+   "en": [
+    "The adhkar caption moved down a little (85.5% to 88.5% of the card height) so it no longer sits on the text of a three-line dhikr, and the version number is now 1.3.1."
+   ]
+  },
   {
    "code": 851,
    "ar": [
@@ -5770,12 +5779,12 @@
    ]
   }
  ],
- "md5": "ca184003bcbf6c5845c23f0f65c004ca",
- "notes_ar": "badge أكبر ونصه متوسّط على التلات كروت، وكبشن الأذكار على نفس خط كبشن الآيات.",
- "notes_en": "Bigger badge with a centred label on the three cards, and the adhkar caption on the same line as the verse caption.",
+ "md5": "754259e45f1c7f81d3b14226b647e117",
+ "notes_ar": "كبشن الأذكار بقى على 88.5% من ارتفاع الكارت، والإصدار 1.3.1.",
+ "notes_en": "The adhkar caption sits at 88.5% of the card height, and the version is 1.3.1.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 851,
- "versionName": "1.3"
+ "versionCode": 852,
+ "versionName": "1.3.1"
 }
