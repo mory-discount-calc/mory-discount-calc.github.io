@@ -1,10 +1,10 @@
 {
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.869.apk",
  "changes_ar": [
-  "الآية بقت على سطر واحد في كل الآيات (80 آية) وقربت من سطر الاسم، ومفتاح الإظهار بقى «إظهار اسم السورة» بس ويتبع لغة التطبيق، وصورة المعاينة في المعرض بقت بالاسم ورقم الآية. باقي التطبيق زي ما هو."
+  "الآية نزلت شوية بسيطة في الودجت وبقت على سطر واحد لكل الآيات (80 آية)، وصورة المعاينة في المعرض اتظبطت: الآية طلعت لفوق شوية والأقواس ﴿ ﴾ بقت في اتجاهها الصح. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "Every verse now sits on one fixed line, closer to the caption; the switch reads \"Show surah name\" and follows the app language; and the gallery preview shows the surah and ayah line. Nothing else in the app changed."
+  "The verse in the widget comes down a very small amount and sits on one fixed line for all 80; in the gallery preview the verse moves up a little and the ﴿ ﴾ ornaments now open inward. Nothing else in the app changed."
  ],
  "delta": 0,
  "deltaOf": 868,
@@ -13,10 +13,10 @@
   {
    "code": 869,
    "ar": [
-    "الآية بقت على سطر واحد في كل الآيات (80 آية) وقربت من سطر الاسم، ومفتاح الإظهار بقى «إظهار اسم السورة» بس ويتبع لغة التطبيق، وصورة المعاينة في المعرض بقت بالاسم ورقم الآية. باقي التطبيق زي ما هو."
+    "الآية نزلت شوية بسيطة في الودجت وبقت على سطر واحد لكل الآيات (80 آية)، وصورة المعاينة في المعرض اتظبطت: الآية طلعت لفوق شوية والأقواس ﴿ ﴾ بقت في اتجاهها الصح. باقي التطبيق زي ما هو."
    ],
    "en": [
-    "Every verse now sits on one fixed line, closer to the caption; the switch reads \"Show surah name\" and follows the app language; and the gallery preview shows the surah and ayah line. Nothing else in the app changed."
+    "The verse in the widget comes down a very small amount and sits on one fixed line for all 80; in the gallery preview the verse moves up a little and the ﴿ ﴾ ornaments now open inward. Nothing else in the app changed."
    ]
   },
   {
@@ -5744,8 +5744,8 @@
   }
  ],
  "md5": "e8a3be9eed35174589cbf81653f556b7",
- "notes_ar": "ودجت الآيات الصغير: كل الآية على سطر واحد ثابت وقريب من السطر، والمفتاح بقى اسم السورة بس ويتبع لغة التطبيق، وصورة المعاينة اتحدثت. الإصدار لسه 1.3.1.",
- "notes_en": "Small Ayaat widget: every verse sits on one fixed line nearer the caption, the switch is surah-name only and follows the app language, and the preview image is updated. Version stays 1.3.1.",
+ "notes_ar": "ودجت الآيات الصغير: الآية نزلت شوية بسيطة وعلى سطر واحد لكل الآيات، وصورة المعاينة اتظبطت (الآية أعلى شوية والأقواس صح). الإصدار لسه 1.3.1.",
+ "notes_en": "Small Ayaat widget: the verse sits a touch lower on one fixed line for every verse, and the preview image is corrected (verse a little higher, brackets the right way round). Version stays 1.3.1.",
  "required": false,
  "size": 6717605,
  "tabs": [],
