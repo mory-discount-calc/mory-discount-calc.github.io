@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.870.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.871.apk",
  "changes_ar": [
-  "صورة الكارت في المعرض بقت سورة الرحمن • آية ٧٨ «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» بدل الآية القديمة، بنفس شكل المعاينة: الآية كبيرة والسطر تحتها أصغر وأخف. باقي التطبيق زي ما هو."
+  "صورة الكارت في المعرض بقت سورة الرحمن • آية ٧٨ «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» بنفس مقاس المعاينة: الآية كبيرة بعرض الكارت والسطر تحتها أصغر وأخف. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "The gallery card now shows Ar-Rahman 78 «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» instead of the old frozen verse, drawn like the customize preview: full-size verse with a smaller, fainter surah line under it. Nothing else in the app changed."
+  "The gallery card now shows Ar-Rahman 78 «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» at the customize preview's own proportions - full-width verse with a smaller, fainter surah line under it. Nothing else in the app changed."
  ],
- "delta": 20480,
- "deltaOf": 869,
- "deltaText": "+20 KB",
+ "delta": 12288,
+ "deltaOf": 870,
+ "deltaText": "+12 KB",
  "history": [
+  {
+   "code": 871,
+   "ar": [
+    "صورة الكارت في المعرض بقت سورة الرحمن • آية ٧٨ «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» بنفس مقاس المعاينة: الآية كبيرة بعرض الكارت والسطر تحتها أصغر وأخف. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "The gallery card now shows Ar-Rahman 78 «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» at the customize preview's own proportions - full-width verse with a smaller, fainter surah line under it. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 870,
    "ar": [
@@ -5726,25 +5735,14 @@
     "The App developer page in the new look at the old size",
     "Fixed the stutter when a section opens and closes"
    ]
-  },
-  {
-   "ar": [
-    "رجعنا لشكل المرجعية 278: قائمة الإعدادات زي ما كانت بالظبط",
-    "النسخة التجريبية 279 اتشالت من القناة"
-   ],
-   "code": 280,
-   "en": [
-    "Back to the 278 reference look: the settings list is exactly as it was",
-    "The 279 experiment is gone from the channel"
-   ]
   }
  ],
- "md5": "d835012ded95fd2af11993e603ce1ebe",
- "notes_ar": "كارت المعرض بقى سورة الرحمن • آية ٧٨ بنفس شكل المعاينة. الإصدار لسه 1.3.1.",
- "notes_en": "Gallery card is now Ar-Rahman 78, drawn like the customize preview. Version stays 1.3.1.",
+ "md5": "1489182bf3cb6f13a27012ea2754ae27",
+ "notes_ar": "كارت المعرض بقى سورة الرحمن • آية ٧٨ بمقاس المعاينة. الإصدار لسه 1.3.1.",
+ "notes_en": "Gallery card is now Ar-Rahman 78 at the preview's proportions. Version stays 1.3.1.",
  "required": false,
- "size": 6738085,
+ "size": 6750373,
  "tabs": [],
- "versionCode": 870,
+ "versionCode": 871,
  "versionName": "1.3.1"
 }
