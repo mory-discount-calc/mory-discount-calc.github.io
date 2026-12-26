@@ -1,17 +1,28 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.844.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.845.apk",
  "changes_ar": [
-  "خط الأذكار بقى ٥٤ بكسل (بيترسم ٥٣.٧) في الـ٦٩ كلهم — أصغر من خط الآية اللي فاضل ٥٩.٣٦ زي ما هو. الآيات صفر تغيير.",
-  "كابشن الأذكار كله على ٩٢٪ من ارتفاع الكارت في سطر واتنين وتلاتة، ونص الذكر مركزه في منتصف الكارت بالظبط (٥٠٪) — كابشن الآيات فاضل على ٨٥.٥٪."
+  "آيات وايد بقت أول كارت في تاب New، فوق مواقيت الصلاة.",
+  "آيات وايد اتضافت في تاب Arabic بين مواقيت الصلاة والكالندر."
  ],
  "changes_en": [
-  "The adhkar's letter size is now 54 px (drawn 53.7) across all 69 — smaller than the verse's 59.36, which is unchanged. Verses: zero change.",
-  "Every adhkar caption sits at 92% of the card height whether the text is one, two or three lines, and the text block is centred on the card's exact middle (50%) — verse captions stay at 85.5%."
+  "Ayaat Wide is now the first card in the New tab, above Prayer Times.",
+  "Ayaat Wide is now in the Arabic tab too, between Prayer Times and Calendar."
  ],
  "delta": 0,
- "deltaOf": 843,
+ "deltaOf": 844,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 845,
+   "ar": [
+    "آيات وايد بقت أول كارت في تاب New، فوق مواقيت الصلاة.",
+    "آيات وايد اتضافت في تاب Arabic بين مواقيت الصلاة والكالندر."
+   ],
+   "en": [
+    "Ayaat Wide is now the first card in the New tab, above Prayer Times.",
+    "Ayaat Wide is now in the Arabic tab too, between Prayer Times and Calendar."
+   ]
+  },
   {
    "ar": [
     "خط الأذكار بقى ٥٤ بكسل (بيترسم ٥٣.٧) في الـ٦٩ كلهم — أصغر من خط الآية اللي فاضل ٥٩.٣٦ زي ما هو. الآيات صفر تغيير.",
@@ -5703,12 +5714,12 @@
    ]
   }
  ],
- "md5": "d258c6f92f3b77a39573c386c4e25cb9",
- "notes_ar": "خط الأذكار ٥٤ بكسل، كابشن الأذكار ٩٢٪، والنص في منتصف الكارت. الآيات زي ما هي.",
- "notes_en": "Adhkar at 54 px, adhkar caption at 92%, text centred on the card. Verses unchanged.",
+ "md5": "bd1cb1821188fbddd3f3cb988fa57643",
+ "notes_ar": "آيات وايد أول كارت في تاب New، وموجودة كمان في تاب Arabic بين مواقيت الصلاة والكالندر. مفيش أي تغيير تاني.",
+ "notes_en": "Ayaat Wide is the first card in the New tab and sits in the Arabic tab too. Nothing else changed.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 844,
+ "versionCode": 845,
  "versionName": "1.3"
 }
