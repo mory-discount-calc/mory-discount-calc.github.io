@@ -30,7 +30,6 @@
 
       <div class="cta-block">
         <p class="stats" id="stats" hidden>
-          <span class="stat" hidden><b id="stat-visits">0</b> زيارة</span>
           <span class="stat" hidden><b id="stat-downloads">0</b> تحميل</span>
         </p>
       </div>
@@ -187,8 +186,7 @@
 
     function paint(d) {
       if (!d) return;
-      if (typeof d.installs === 'number' && typeof d.clicks === 'number') show('stat-downloads', d.installs + d.clicks);
-      if (typeof d.visits === 'number') show('stat-visits', d.visits);
+      if (typeof d.installs === 'number') show('stat-downloads', d.installs);
     }
 
     paint(state);
@@ -197,23 +195,11 @@
       .then(function (r) { return r.ok ? r.json() : null; })
       .catch(function () { return null; })
       .then(function (d) {
-        if (d && typeof d.visits === 'number') {
+        if (d && typeof d.installs === 'number') {
           try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
           paint(d);
         }
       });
-
-    var links = document.querySelectorAll('a[href="CMix.apk"], a[href$="/CMix.apk"]');
-    for (var i = 0; i < links.length; i++) {
-      links[i].addEventListener('click', function () {
-        fetch(BASE + '/click/' + NS + '/clicks3', { cache: 'no-store', keepalive: true })
-          .then(function (r) { return r.ok ? r.json() : null; })
-          .then(function (d) {
-            if (d && typeof d.value === 'number' && state) { state.clicks = d.value; paint(state); }
-          })
-          .catch(function () {});
-      });
-    }
   })();
 </script>
 
