@@ -1,17 +1,28 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.842.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.843.apk",
  "changes_ar": [
-  "الأذكار بقت ٦٩ ذكرًا كامل بدل ٨٠ مقطعًا ناقصًا، مفيش ذكر قصير ومفيش مكرر، وكل ذكر بيتلفّ على ٢–٣ سطور بنفس حجم خط الآية. والكابشن بقى اسم الفئة (أذكار الصباح، أذكار المساء، أذكار قبل النوم، أذكار الاستيقاظ، أذكار بعد الصلاة، التسبيح، الاستغفار، أدعية مأثورة، أذكار يومية) بدل اسم الموقف.",
-  "كل الكابشنات في التطبيق — الآيات والأذكار — بقى ليها حجم خط واحد ثابت ٣١.١ بكسل، وفاصل مضمون بين آخر سطر والكابشن (٢٢ بكسل في كروت الـ٣ سطور اللي كابشنها بينزل لـ٨٨.٥٪ من ارتفاع الكارت). مفيش أسماء كتب ولا أرقام أحاديث ظاهرة في التطبيق."
+  "بلوك نص الذكر بقى متوازن رأسيًا في الكارت: الهوا فوقه زي الهوا اللي بينه وبين الكابشن بالظبط، فمفيش ذكر ٣ سطور نازل لتحت خلاص — التوازن اتعمل لكل الكروت (٣ سطور، سطرين، سطر).",
+  "كابشن كروت الـ٣ سطور على ٨٨.٥٪ من ارتفاع الكارت (استثناء واحد معلن عشان الفاصل)، والباقي — الآيات والأذكار اللي سطر أو سطرين — على ٨٥.٥٪، والكل بحجم خط واحد ٣١.١ بكسل."
  ],
  "changes_en": [
-  "The adhkar are now 69 complete texts instead of 80 fragments: nothing short, nothing repeated, and every dhikr wraps over 2–3 lines at the verse's own letter size. The caption is the category name (أذكار الصباح، أذكار المساء، أذكار قبل النوم، أذكار الاستيقاظ، أذكار بعد الصلاة، التسبيح، الاستغفار، أدعية مأثورة، أذكار يومية) instead of the occasion.",
-  "Every caption in the app — verses and adhkar — now has one fixed font size, 31.1 px, with a guaranteed gap between the last line and the caption (22 px on three-line cards, whose caption drops to 88.5% of the card height). No book names or hadith numbers are shown in the app."
+  "A dhikr's text block is now balanced vertically in the card: the air above it matches the air between it and the caption, so no three-line dhikr sits low any more — applied to every card (three lines, two, one).",
+  "Three-line cards put their caption at 88.5% of the card height (one declared exception, for the gap), everything else — verses and one- or two-line adhkar — at 85.5%, all at the same 31.1 px."
  ],
  "delta": 0,
- "deltaOf": 840,
+ "deltaOf": 842,
  "deltaText": "0 B",
  "history": [
+  {
+   "ar": [
+    "بلوك نص الذكر بقى متوازن رأسيًا في الكارت: الهوا فوقه زي الهوا اللي بينه وبين الكابشن بالظبط، فمفيش ذكر ٣ سطور نازل لتحت خلاص — التوازن اتعمل لكل الكروت (٣ سطور، سطرين، سطر).",
+    "كابشن كروت الـ٣ سطور على ٨٨.٥٪ من ارتفاع الكارت (استثناء واحد معلن عشان الفاصل)، والباقي — الآيات والأذكار اللي سطر أو سطرين — على ٨٥.٥٪، والكل بحجم خط واحد ٣١.١ بكسل."
+   ],
+   "code": 843,
+   "en": [
+    "A dhikr's text block is now balanced vertically in the card: the air above it matches the air between it and the caption, so no three-line dhikr sits low any more — applied to every card (three lines, two, one).",
+    "Three-line cards put their caption at 88.5% of the card height (one declared exception, for the gap), everything else — verses and one- or two-line adhkar — at 85.5%, all at the same 31.1 px."
+   ]
+  },
   {
    "ar": [
     "الأذكار بقت ٦٩ ذكرًا كامل بدل ٨٠ مقطعًا ناقصًا، مفيش ذكر قصير ومفيش مكرر، وكل ذكر بيتلفّ على ٢–٣ سطور بنفس حجم خط الآية. والكابشن بقى اسم الفئة (أذكار الصباح، أذكار المساء، أذكار قبل النوم، أذكار الاستيقاظ، أذكار بعد الصلاة، التسبيح، الاستغفار، أدعية مأثورة، أذكار يومية) بدل اسم الموقف.",
@@ -5681,12 +5692,12 @@
    ]
   }
  ],
- "md5": "6f2c95139dc2baf0377a4060eff6aeec",
- "notes_ar": "أذكار كاملة ٢–٣ سطور، كابشن باسم الفئة، وحجم كابشن واحد لكل التطبيق.",
- "notes_en": "Complete 2–3 line adhkar, category captions, and one caption size across the app.",
+ "md5": "d9954d14ed885b573ae67743530d1b58",
+ "notes_ar": "توازن رأسي لنص الذكر، وكابشن موحّد ٣١.١ بكسل (٨٨.٥٪ للـ٣ سطور، ٨٥.٥٪ للباقي).",
+ "notes_en": "Vertically balanced dhikr text, and one caption size 31.1 px (88.5% on three-line cards, 85.5% elsewhere).",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 842,
+ "versionCode": 843,
  "versionName": "1.3"
 }
