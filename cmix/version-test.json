@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.850.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.851.apk",
  "changes_ar": [
-  "الويدجت الكبيرة التلاتة (آيات وأذكار، آيات، مواقيت الصلاة) بقى جنب اسمها badge صغير بإطار أزرق مكتوب فيه «جديد»، والمسافة بينه وبين الاسم 18px. باقي الودجز زي ما هي."
+  "badge «جديد» بقى أكبر على التلات كروت (آيات وأذكار، آيات، مواقيت الصلاة) والنص جواه بقى متوسّط بالظبط، وكبشن الأذكار اترفع يبقى على نفس خط كبشن الآيات."
  ],
  "changes_en": [
-  "The three big cards Ayaat & Azkar, Ayaat and Prayer Times now show a small outline \"NEW\" badge beside the name. Every other widget is unchanged."
+  "The NEW badge is bigger on the three cards and its label is now centred exactly, and the adhkar caption moved up onto the same line as the verse caption."
  ],
  "delta": 0,
- "deltaOf": 849,
+ "deltaOf": 850,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 851,
+   "ar": [
+    "badge «جديد» بقى أكبر على التلات كروت (آيات وأذكار، آيات، مواقيت الصلاة) والنص جواه بقى متوسّط بالظبط، وكبشن الأذكار اترفع يبقى على نفس خط كبشن الآيات."
+   ],
+   "en": [
+    "The NEW badge is bigger on the three cards and its label is now centred exactly, and the adhkar caption moved up onto the same line as the verse caption."
+   ]
+  },
   {
    "code": 850,
    "ar": [
@@ -5761,12 +5770,12 @@
    ]
   }
  ],
- "md5": "9f5960b8b480f67a5b84a1714a1b962d",
- "notes_ar": "badge «جديد» بإطار أزرق على تلات ودجز بس: آيات وأذكار، آيات، ومواقيت الصلاة.",
- "notes_en": "An outline NEW badge on three cards only: Ayaat & Azkar, Ayaat and Prayer Times.",
+ "md5": "ca184003bcbf6c5845c23f0f65c004ca",
+ "notes_ar": "badge أكبر ونصه متوسّط على التلات كروت، وكبشن الأذكار على نفس خط كبشن الآيات.",
+ "notes_en": "Bigger badge with a centred label on the three cards, and the adhkar caption on the same line as the verse caption.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 850,
+ "versionCode": 851,
  "versionName": "1.3"
 }
