@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.867.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.868.apk",
  "changes_ar": [
-  "سطر اسم السورة والآية اتثبت في مكان واحد في كل الآيات (80 آية) وارتفع شوية، ومفتاح الإظهار بقى «إظهار اسم السورة» بس، وصورة المعاينة في المعرض بقت بنفس الشكل. باقي التطبيق زي ما هو."
+  "الآية بقت على سطر واحد في كل الآيات (80 آية) وقربت من سطر الاسم، ومفتاح الإظهار بقى «إظهار اسم السورة» بس ويتبع لغة التطبيق، وصورة المعاينة في المعرض بقت بالاسم ورقم الآية. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "The surah/ayah line is now pinned at one fixed height for all 80 verses and sits a little higher, the switch is just \"Show surah name\" now, and the gallery preview image matches. Nothing else in the app changed."
+  "Every verse now sits on one fixed line, closer to the caption; the switch reads \"Show surah name\" and follows the app language; and the gallery preview shows the surah and ayah line. Nothing else in the app changed."
  ],
- "delta": 8192,
- "deltaOf": 866,
- "deltaText": "+8 KB",
+ "delta": 24576,
+ "deltaOf": 867,
+ "deltaText": "+24 KB",
  "history": [
+  {
+   "code": 868,
+   "ar": [
+    "الآية بقت على سطر واحد في كل الآيات (80 آية) وقربت من سطر الاسم، ومفتاح الإظهار بقى «إظهار اسم السورة» بس ويتبع لغة التطبيق، وصورة المعاينة في المعرض بقت بالاسم ورقم الآية. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "Every verse now sits on one fixed line, closer to the caption; the switch reads \"Show surah name\" and follows the app language; and the gallery preview shows the surah and ayah line. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 867,
    "ar": [
@@ -5734,31 +5743,14 @@
     "The Test channel now needs a 4-digit code after holding the version line, in a card styled like the update card",
     "The app checks for updates every minute while it is open"
    ]
-  },
-  {
-   "ar": [
-    "حُذف سجل التشخيص نهائيًا",
-    "سطر الإصدار صار تحت البطاقة بخط أكبر",
-    "نقطة تذكير بالتحديث على أيقونة الإعدادات وبجانب «البحث عن تحديث» تختفي بعد التحديث",
-    "رسالة «أنت على أحدث إصدار» صارت بيضاوية فوق شريط التنقل",
-    "نقطة «جديد» في المنتصف تمامًا على النص بالعربية والإنجليزية"
-   ],
-   "code": 276,
-   "en": [
-    "The diagnostics log is removed",
-    "The version line sits below the card in a bigger font",
-    "An update reminder dot on the Settings tab and beside Check for updates, gone once updated",
-    "The You're up to date message is now a pill above the bottom bar",
-    "The New chip dot is centred on the text in Arabic and English"
-   ]
   }
  ],
- "md5": "8b2922878f9fffb4c3f527bb91066abd",
- "notes_ar": "ودجت الآيات الصغير: السطر بقى مثبت في مكان واحد لكل الآيات وارتفع 7 بكسل، والمفتاح اتقصر لاسم السورة بس، وصورة المعاينة اتحدثت. الإصدار لسه 1.3.1.",
- "notes_en": "Small Ayaat widget: the line is pinned at one height for every verse and sits 7 px higher, the switch is shorter, and the preview image is updated. Version stays 1.3.1.",
+ "md5": "8a524bf14ce9cf9d4b8f9f2ed48d58af",
+ "notes_ar": "ودجت الآيات الصغير: كل الآية على سطر واحد ثابت وقريب من السطر، والمفتاح بقى اسم السورة بس ويتبع لغة التطبيق، وصورة المعاينة اتحدثت. الإصدار لسه 1.3.1.",
+ "notes_en": "Small Ayaat widget: every verse sits on one fixed line nearer the caption, the switch is surah-name only and follows the app language, and the preview image is updated. Version stays 1.3.1.",
  "required": false,
- "size": 6693029,
+ "size": 6717605,
  "tabs": [],
- "versionCode": 867,
+ "versionCode": 868,
  "versionName": "1.3.1"
 }
