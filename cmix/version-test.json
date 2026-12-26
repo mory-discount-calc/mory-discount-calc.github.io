@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.864.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.865.apk",
  "changes_ar": [
-  "ودجت الآيات الصغير (4×1) بقى فيه سطر تحت الآية فيه اسم السورة ورقم الآية، زي كارت آيات وأذكار الكبير. الآية اترفعت شوية والسطرين بقوا متوسّطين مع بعض في نص الكارت، ونفس مقاس الخط لكل التمانين آية. باقي التطبيق زي ما هو، ومفيش أي حاجة تانية اتغيرت."
+  "الآية والسطر اللي تحتها نزلوا ١٠ بكسل جوه كارت الآيات الصغير (4×1) — المسافة فوق بقت أكبر والمسافة تحت بقت أقل بنفس المقدار. نفس مقاس الخط ونفس المسافة بين الآية والسطر ونفس اللون، ومفيش أي حاجة تانية اتغيرت."
  ],
  "changes_en": [
-  "The small Ayaat widget (4x1) now draws the surah name and ayah number under the verse, the way the big Ayaat & Azkar card does. The verse sits a little higher and the two lines are centred together as one block, at one type size for all 80 verses. Nothing else in the app changed."
+  "The verse and its caption line sit 10 px lower inside the small Ayaat widget (4x1): the air above grew and the air below shrank by the same amount. Same type sizes, same gap between the verse and the line, same colour, and nothing else in the app changed."
  ],
- "delta": 4096,
- "deltaOf": 863,
- "deltaText": "4 KB",
+ "delta": 0,
+ "deltaOf": 864,
+ "deltaText": "0 B",
  "history": [
+  {
+   "code": 865,
+   "ar": [
+    "الآية والسطر اللي تحتها نزلوا ١٠ بكسل جوه كارت الآيات الصغير (4×1) — المسافة فوق بقت أكبر والمسافة تحت بقت أقل بنفس المقدار. نفس مقاس الخط ونفس المسافة بين الآية والسطر ونفس اللون، ومفيش أي حاجة تانية اتغيرت."
+   ],
+   "en": [
+    "The verse and its caption line sit 10 px lower inside the small Ayaat widget (4x1): the air above grew and the air below shrank by the same amount. Same type sizes, same gap between the verse and the line, same colour, and nothing else in the app changed."
+   ]
+  },
   {
    "code": 864,
    "ar": [
@@ -5748,23 +5757,14 @@
     "The gap between the title, version and bullets now matches the design",
     "New Settings row, Check for updates, brings the update card back"
    ]
-  },
-  {
-   "ar": [
-    "حُذف شريط التحديث القديم من أعلى صفحة الودجات نهائيًا، والبطاقة هي الشكل الوحيد للتحديث"
-   ],
-   "code": 273,
-   "en": [
-    "The old update bar at the top of the Widgets page is removed for good; the card is the only update screen"
-   ]
   }
  ],
- "md5": "c2cb855e1e89e40153906e06a6c6e235",
- "notes_ar": "ودجت الآيات الصغير بقى فيه اسم السورة ورقم الآية تحت الآية. الإصدار لسه 1.3.1.",
- "notes_en": "The small Ayaat widget now shows the surah name and ayah number under the verse. Version stays 1.3.1.",
+ "md5": "cbe141023568e5ca70685aec7929bfcc",
+ "notes_ar": "الآية والسطر اللي تحتها نزلوا شوية في ودجت الآيات الصغير. الإصدار لسه 1.3.1.",
+ "notes_en": "The verse and its caption sit a little lower in the small Ayaat widget. Version stays 1.3.1.",
  "required": false,
  "size": 6684837,
  "tabs": [],
- "versionCode": 864,
+ "versionCode": 865,
  "versionName": "1.3.1"
 }
