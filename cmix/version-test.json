@@ -1,17 +1,28 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.843.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.844.apk",
  "changes_ar": [
-  "بلوك نص الذكر بقى متوازن رأسيًا في الكارت: الهوا فوقه زي الهوا اللي بينه وبين الكابشن بالظبط، فمفيش ذكر ٣ سطور نازل لتحت خلاص — التوازن اتعمل لكل الكروت (٣ سطور، سطرين، سطر).",
-  "كابشن كروت الـ٣ سطور على ٨٨.٥٪ من ارتفاع الكارت (استثناء واحد معلن عشان الفاصل)، والباقي — الآيات والأذكار اللي سطر أو سطرين — على ٨٥.٥٪، والكل بحجم خط واحد ٣١.١ بكسل."
+  "خط الأذكار بقى ٥٤ بكسل (بيترسم ٥٣.٧) في الـ٦٩ كلهم — أصغر من خط الآية اللي فاضل ٥٩.٣٦ زي ما هو. الآيات صفر تغيير.",
+  "كابشن الأذكار كله على ٩٢٪ من ارتفاع الكارت في سطر واتنين وتلاتة، ونص الذكر مركزه في منتصف الكارت بالظبط (٥٠٪) — كابشن الآيات فاضل على ٨٥.٥٪."
  ],
  "changes_en": [
-  "A dhikr's text block is now balanced vertically in the card: the air above it matches the air between it and the caption, so no three-line dhikr sits low any more — applied to every card (three lines, two, one).",
-  "Three-line cards put their caption at 88.5% of the card height (one declared exception, for the gap), everything else — verses and one- or two-line adhkar — at 85.5%, all at the same 31.1 px."
+  "The adhkar's letter size is now 54 px (drawn 53.7) across all 69 — smaller than the verse's 59.36, which is unchanged. Verses: zero change.",
+  "Every adhkar caption sits at 92% of the card height whether the text is one, two or three lines, and the text block is centred on the card's exact middle (50%) — verse captions stay at 85.5%."
  ],
  "delta": 0,
- "deltaOf": 842,
+ "deltaOf": 843,
  "deltaText": "0 B",
  "history": [
+  {
+   "ar": [
+    "خط الأذكار بقى ٥٤ بكسل (بيترسم ٥٣.٧) في الـ٦٩ كلهم — أصغر من خط الآية اللي فاضل ٥٩.٣٦ زي ما هو. الآيات صفر تغيير.",
+    "كابشن الأذكار كله على ٩٢٪ من ارتفاع الكارت في سطر واتنين وتلاتة، ونص الذكر مركزه في منتصف الكارت بالظبط (٥٠٪) — كابشن الآيات فاضل على ٨٥.٥٪."
+   ],
+   "code": 844,
+   "en": [
+    "The adhkar's letter size is now 54 px (drawn 53.7) across all 69 — smaller than the verse's 59.36, which is unchanged. Verses: zero change.",
+    "Every adhkar caption sits at 92% of the card height whether the text is one, two or three lines, and the text block is centred on the card's exact middle (50%) — verse captions stay at 85.5%."
+   ]
+  },
   {
    "ar": [
     "بلوك نص الذكر بقى متوازن رأسيًا في الكارت: الهوا فوقه زي الهوا اللي بينه وبين الكابشن بالظبط، فمفيش ذكر ٣ سطور نازل لتحت خلاص — التوازن اتعمل لكل الكروت (٣ سطور، سطرين، سطر).",
@@ -5692,12 +5703,12 @@
    ]
   }
  ],
- "md5": "d9954d14ed885b573ae67743530d1b58",
- "notes_ar": "توازن رأسي لنص الذكر، وكابشن موحّد ٣١.١ بكسل (٨٨.٥٪ للـ٣ سطور، ٨٥.٥٪ للباقي).",
- "notes_en": "Vertically balanced dhikr text, and one caption size 31.1 px (88.5% on three-line cards, 85.5% elsewhere).",
+ "md5": "d258c6f92f3b77a39573c386c4e25cb9",
+ "notes_ar": "خط الأذكار ٥٤ بكسل، كابشن الأذكار ٩٢٪، والنص في منتصف الكارت. الآيات زي ما هي.",
+ "notes_en": "Adhkar at 54 px, adhkar caption at 92%, text centred on the card. Verses unchanged.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 843,
+ "versionCode": 844,
  "versionName": "1.3"
 }
