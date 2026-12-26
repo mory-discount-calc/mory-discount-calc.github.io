@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.856.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.857.apk",
  "changes_ar": [
-  "ودجت آيات وأذكار (الشريط الصغير والكارت الكبير) بقى على سلّم التحديث زي باقي الودجتات: بياخد كارت فورًا بعد البوت أو بعد تحديث التطبيق بدل ما يفضل على شاشة الخطأ لحد ما دورته تجي."
+  "الخلفيات بقت تعرض عدد المشاهدات على كل خلفية في بادج صغير زي الأول (عين + الرقم فوق شمال الكارت)، والأرقام بتتحدّث لوحدها كل 45 ثانية وهي على الشاشة، وبتزيد واحد لما تفتح خلفية."
  ],
  "changes_en": [
-  "Both Ayaat & Adhkar widgets (the 4x1 strip and the 4x2 card) now join the update recovery ladder: they get a card immediately after a boot or an app update instead of sitting on the launcher error view until their own cycle."
+  "Wallpaper tiles show their view count in the original small badge again (an eye and the number, top-left of the card). The numbers refresh on their own every 45 seconds while the tab is open, and go up by one when a wallpaper is opened."
  ],
  "delta": 0,
- "deltaOf": 855,
+ "deltaOf": 856,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 857,
+   "ar": [
+    "الخلفيات بقت تعرض عدد المشاهدات على كل خلفية في بادج صغير زي الأول (عين + الرقم فوق شمال الكارت)، والأرقام بتتحدّث لوحدها كل 45 ثانية وهي على الشاشة، وبتزيد واحد لما تفتح خلفية."
+   ],
+   "en": [
+    "Wallpaper tiles show their view count in the original small badge again (an eye and the number, top-left of the card). The numbers refresh on their own every 45 seconds while the tab is open, and go up by one when a wallpaper is opened."
+   ]
+  },
   {
    "code": 856,
    "ar": [
@@ -5798,33 +5807,14 @@
     "The bottom tab names follow the language",
     "Filter chips: only the grey fill moves, the ring stays put"
    ]
-  },
-  {
-   "ar": [
-    "شريط تحديث جديد، واضغط عليه تشوف الجديد في التحديث",
-    "نقطة صغيرة على التبويب اللي فيه جديد",
-    "انتقال أنعم بين الصفحات",
-    "الأقسام تفتح وتقفل بسلاسة",
-    "عنوان صفحة الإعدادات في وسط السهم",
-    "الودجتات ترجع ترسم نفسها بعد إعادة تشغيل الجهاز"
-   ],
-   "code": 264,
-   "en": [
-    "New update bar - tap it to see what's new",
-    "A small dot on a tab that has something new",
-    "Smoother page slide",
-    "Sections open and close without stutter",
-    "Settings title lined up with the back arrow",
-    "Widgets redraw themselves after a restart"
-   ]
   }
  ],
- "md5": "ddd8bdfffe9602ac50cb2406aaad499e",
- "notes_ar": "ودجت الآيات بقى على سلّم التحديث زي الباقيين. التصميم والفريم زي 855 بالظبط.",
- "notes_en": "The Ayaat widgets are on the update ladder like the rest. Design and frame exactly as 855.",
+ "md5": "a961232bf09068a081609c527a677a0c",
+ "notes_ar": "بادج المشاهدات رجع على الخلفيات بأرقام حقيقية بتتحدّث لوحدها. الإصدار لسه 1.3.1.",
+ "notes_en": "The views badge is back on the wallpapers with real numbers that keep themselves up to date. The version stays 1.3.1.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 856,
+ "versionCode": 857,
  "versionName": "1.3.1"
 }
