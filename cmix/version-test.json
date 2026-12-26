@@ -1,17 +1,28 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.840.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.842.apk",
  "changes_ar": [
-  "كل ذكر بقى له كابشن على موقفه بالظبط («بعد الأكل»، «دخول البيت»، «لبس ثوب جديد»، «توديع مسافر»… بدل اسم الفئة)، وكل الكابشنات بحجم كابشن الآية نفسه، ونص الذكر متوسّط في نفس مكان الآية بالظبط.",
-  "اتصحّحت مصادر ستة أذكار: #33، #42، #43، #57، #71، و#52 اللي كان منسوب غلط فاتبدّل بـ«ربِّ اغفر لي ولوالديَّ» (نوح ٢٨)."
+  "الأذكار بقت ٦٩ ذكرًا كامل بدل ٨٠ مقطعًا ناقصًا، مفيش ذكر قصير ومفيش مكرر، وكل ذكر بيتلفّ على ٢–٣ سطور بنفس حجم خط الآية. والكابشن بقى اسم الفئة (أذكار الصباح، أذكار المساء، أذكار قبل النوم، أذكار الاستيقاظ، أذكار بعد الصلاة، التسبيح، الاستغفار، أدعية مأثورة، أذكار يومية) بدل اسم الموقف.",
+  "كل الكابشنات في التطبيق — الآيات والأذكار — بقى ليها حجم خط واحد ثابت ٣١.١ بكسل، وفاصل مضمون بين آخر سطر والكابشن (٢٢ بكسل في كروت الـ٣ سطور اللي كابشنها بينزل لـ٨٨.٥٪ من ارتفاع الكارت). مفيش أسماء كتب ولا أرقام أحاديث ظاهرة في التطبيق."
  ],
  "changes_en": [
-  "Every dhikr now has its own caption naming its occasion («بعد الأكل»، «دخول البيت»، «لبس ثوب جديد»، «توديع مسافر»… instead of a category name), all at the verse caption's own size, with the dhikr centred exactly where a verse sits.",
-  "Six citations were corrected: #33, #42, #43, #57, #71, and #52, which was misattributed and is replaced with «ربِّ اغفر لي ولوالديَّ» (نوح ٢٨)."
+  "The adhkar are now 69 complete texts instead of 80 fragments: nothing short, nothing repeated, and every dhikr wraps over 2–3 lines at the verse's own letter size. The caption is the category name (أذكار الصباح، أذكار المساء، أذكار قبل النوم، أذكار الاستيقاظ، أذكار بعد الصلاة، التسبيح، الاستغفار، أدعية مأثورة، أذكار يومية) instead of the occasion.",
+  "Every caption in the app — verses and adhkar — now has one fixed font size, 31.1 px, with a guaranteed gap between the last line and the caption (22 px on three-line cards, whose caption drops to 88.5% of the card height). No book names or hadith numbers are shown in the app."
  ],
  "delta": 0,
- "deltaOf": 839,
+ "deltaOf": 840,
  "deltaText": "0 B",
  "history": [
+  {
+   "ar": [
+    "الأذكار بقت ٦٩ ذكرًا كامل بدل ٨٠ مقطعًا ناقصًا، مفيش ذكر قصير ومفيش مكرر، وكل ذكر بيتلفّ على ٢–٣ سطور بنفس حجم خط الآية. والكابشن بقى اسم الفئة (أذكار الصباح، أذكار المساء، أذكار قبل النوم، أذكار الاستيقاظ، أذكار بعد الصلاة، التسبيح، الاستغفار، أدعية مأثورة، أذكار يومية) بدل اسم الموقف.",
+    "كل الكابشنات في التطبيق — الآيات والأذكار — بقى ليها حجم خط واحد ثابت ٣١.١ بكسل، وفاصل مضمون بين آخر سطر والكابشن (٢٢ بكسل في كروت الـ٣ سطور اللي كابشنها بينزل لـ٨٨.٥٪ من ارتفاع الكارت). مفيش أسماء كتب ولا أرقام أحاديث ظاهرة في التطبيق."
+   ],
+   "code": 842,
+   "en": [
+    "The adhkar are now 69 complete texts instead of 80 fragments: nothing short, nothing repeated, and every dhikr wraps over 2–3 lines at the verse's own letter size. The caption is the category name (أذكار الصباح، أذكار المساء، أذكار قبل النوم، أذكار الاستيقاظ، أذكار بعد الصلاة، التسبيح، الاستغفار، أدعية مأثورة، أذكار يومية) instead of the occasion.",
+    "Every caption in the app — verses and adhkar — now has one fixed font size, 31.1 px, with a guaranteed gap between the last line and the caption (22 px on three-line cards, whose caption drops to 88.5% of the card height). No book names or hadith numbers are shown in the app."
+   ]
+  },
   {
    "ar": [
     "كل ذكر بقى له كابشن على موقفه بالظبط («بعد الأكل»، «دخول البيت»، «لبس ثوب جديد»، «توديع مسافر»… بدل اسم الفئة)، وكل الكابشنات بحجم كابشن الآية نفسه، ونص الذكر متوسّط في نفس مكان الآية بالظبط.",
@@ -5670,12 +5681,12 @@
    ]
   }
  ],
- "md5": "9ccadd29dcb2ca999ee1092d6fb0af1e",
- "notes_ar": "كابشن لكل ذكر على موقفه، بحجم كابشن الآية، والنص متوسّط زي الآية. ومصادر ستة أذكار اتصحّحت.",
- "notes_en": "A caption for every dhikr naming its occasion, at the verse caption's size, with the text centred like a verse. Six citations corrected.",
+ "md5": "6f2c95139dc2baf0377a4060eff6aeec",
+ "notes_ar": "أذكار كاملة ٢–٣ سطور، كابشن باسم الفئة، وحجم كابشن واحد لكل التطبيق.",
+ "notes_en": "Complete 2–3 line adhkar, category captions, and one caption size across the app.",
  "required": false,
- "size": 6684838,
+ "size": 6688934,
  "tabs": [],
- "versionCode": 840,
+ "versionCode": 842,
  "versionName": "1.3"
 }
