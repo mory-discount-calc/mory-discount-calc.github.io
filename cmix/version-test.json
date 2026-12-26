@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.857.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.858.apk",
  "changes_ar": [
-  "الخلفيات بقت تعرض عدد المشاهدات على كل خلفية في بادج صغير زي الأول (عين + الرقم فوق شمال الكارت)، والأرقام بتتحدّث لوحدها كل 45 ثانية وهي على الشاشة، وبتزيد واحد لما تفتح خلفية."
+  "إصلاح عدد المشاهدات: الرقم بقى ما ينزلش لصفر تاني. كل خلفية بتفتحها بتزيد واحد والرقم بيثبت، والتحديث التلقائي بياخد الأعلى فقط (لو السيرفر لسه ما استلمش الزيادة، الرقم اللي على الشاشة بيفضل زي ما هو)، والأرقام بتتجيب من السيرفر في طلب واحد أول ما تفتح التاب."
  ],
  "changes_en": [
-  "Wallpaper tiles show their view count in the original small badge again (an eye and the number, top-left of the card). The numbers refresh on their own every 45 seconds while the tab is open, and go up by one when a wallpaper is opened."
+  "View counts no longer fall back to zero: opening a wallpaper raises the number and it stays, and the automatic refresh only ever takes the higher value, so a hit the server has not recorded yet can not reset the tile. Every tile loads its number from the server in one request as soon as the tab opens."
  ],
  "delta": 0,
- "deltaOf": 856,
+ "deltaOf": 857,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 858,
+   "ar": [
+    "إصلاح عدد المشاهدات: الرقم بقى ما ينزلش لصفر تاني. كل خلفية بتفتحها بتزيد واحد والرقم بيثبت، والتحديث التلقائي بياخد الأعلى فقط (لو السيرفر لسه ما استلمش الزيادة، الرقم اللي على الشاشة بيفضل زي ما هو)، والأرقام بتتجيب من السيرفر في طلب واحد أول ما تفتح التاب."
+   ],
+   "en": [
+    "View counts no longer fall back to zero: opening a wallpaper raises the number and it stays, and the automatic refresh only ever takes the higher value, so a hit the server has not recorded yet can not reset the tile. Every tile loads its number from the server in one request as soon as the tab opens."
+   ]
+  },
   {
    "code": 857,
    "ar": [
@@ -5792,29 +5801,14 @@
     "Tighter spacing: title to subtitle, widget name to picture and to its description",
     "Sections open and close smoothly, without re-drawing every row"
    ]
-  },
-  {
-   "ar": [
-    "اللغة والمظهر يتغيروا في نفس اللحظة، من غير أي وميض",
-    "الأقسام تفتح وتقفل بسلاسة، والكارت بيقفل مع السطور",
-    "أسماء التبويبات تحت بتتغير مع اللغة",
-    "شرايط الفلتر: الرمادي بس اللي بيتحرك، والإطار ثابت على كل زر"
-   ],
-   "code": 265,
-   "en": [
-    "Language and theme change on the spot, with no flash",
-    "Sections open and close smoothly, the card closing with its rows",
-    "The bottom tab names follow the language",
-    "Filter chips: only the grey fill moves, the ring stays put"
-   ]
   }
  ],
- "md5": "a961232bf09068a081609c527a677a0c",
- "notes_ar": "بادج المشاهدات رجع على الخلفيات بأرقام حقيقية بتتحدّث لوحدها. الإصدار لسه 1.3.1.",
- "notes_en": "The views badge is back on the wallpapers with real numbers that keep themselves up to date. The version stays 1.3.1.",
+ "md5": "74b6fbadfa32d6d31bac15d9f5cc1a82",
+ "notes_ar": "عدد المشاهدات بقى ثابت وما يرجعش صفر، وبيزيد مع كل فتحة. الإصدار لسه 1.3.1.",
+ "notes_en": "View counts stay put now and grow with every open. The version stays 1.3.1.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 857,
+ "versionCode": 858,
  "versionName": "1.3.1"
 }

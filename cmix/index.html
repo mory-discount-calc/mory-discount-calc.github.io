@@ -191,7 +191,7 @@
 
     paint(state);
 
-    fetch(BASE + '/page/' + NS + '/installs3/visits3/clicks3', { cache: 'no-store' })
+    fetch(BASE + '/page/' + NS + '/installs3/clicks3', { cache: 'no-store' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .catch(function () { return null; })
       .then(function (d) {
