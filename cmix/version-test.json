@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.848.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.849.apk",
  "changes_ar": [
-  "اسم ودجت «آيات وأذكار» بالإنجليزي بقى «Ayaat & Azkar». العربي والوصف زي ما هما."
+  "شيلنا سطر الوصف من تحت اسم الودجز الكبيرة (١٥ ودجت)، وقصّرنا المسافة فوق وتحت الاسم جوه الكارت. العرض زي ما هو، ومفيش أي تغيير تاني."
  ],
  "changes_en": [
-  "The wide widget is now spelled \"Ayaat & Azkar\" in English. The Arabic name and the subtitle are unchanged."
+  "The description line under the name is gone from the 15 big widget cards, and the card is a little tighter above and below the name. Same width, nothing else changed."
  ],
  "delta": 0,
- "deltaOf": 847,
+ "deltaOf": 848,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 849,
+   "ar": [
+    "شيلنا سطر الوصف من تحت اسم الودجز الكبيرة (١٥ ودجت)، وقصّرنا المسافة فوق وتحت الاسم جوه الكارت. العرض زي ما هو، ومفيش أي تغيير تاني."
+   ],
+   "en": [
+    "The description line under the name is gone from the 15 big widget cards, and the card is a little tighter above and below the name. Same width, nothing else changed."
+   ]
+  },
   {
    "code": 848,
    "ar": [
@@ -5743,12 +5752,12 @@
    ]
   }
  ],
- "md5": "3c3f046e47c9fd9e8cf112a752b0ba72",
- "notes_ar": "تصحيح إملائي لاسم الودجت بالإنجليزي بس: Ayaat & Azkar.",
- "notes_en": "English spelling of the widget name only: Ayaat & Azkar.",
+ "md5": "700657702d9bc4573e4bb6a329f4539c",
+ "notes_ar": "الوصف اتشال من الودجز الكبيرة، والكارت بقى أقصر شوية من فوق ومن تحت.",
+ "notes_en": "Subtitle removed from the big cards, and the card is slightly shorter above and below.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 848,
+ "versionCode": 849,
  "versionName": "1.3"
 }
