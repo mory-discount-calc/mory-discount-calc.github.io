@@ -1,17 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.845.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.846.apk",
  "changes_ar": [
-  "آيات وايد بقت أول كارت في تاب New، فوق مواقيت الصلاة.",
-  "آيات وايد اتضافت في تاب Arabic بين مواقيت الصلاة والكالندر."
+  "ودجت مواقيت الصلاة (الست مربعات) بقت بتتحدّث على طول لما البلد يتغيّر في الإعدادات، زي باقي ودجز المواقيت."
  ],
  "changes_en": [
-  "Ayaat Wide is now the first card in the New tab, above Prayer Times.",
-  "Ayaat Wide is now in the Arabic tab too, between Prayer Times and Calendar."
+  "The six-squares Prayer Times widget now redraws as soon as the country is changed in the settings, like the other prayer widgets."
  ],
  "delta": 0,
- "deltaOf": 844,
+ "deltaOf": 845,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 846,
+   "ar": [
+    "ودجت مواقيت الصلاة (الست مربعات) بقت بتتحدّث على طول لما البلد يتغيّر في الإعدادات، زي باقي ودجز المواقيت."
+   ],
+   "en": [
+    "The six-squares Prayer Times widget now redraws as soon as the country is changed in the settings, like the other prayer widgets."
+   ]
+  },
   {
    "code": 845,
    "ar": [
@@ -5714,12 +5721,12 @@
    ]
   }
  ],
- "md5": "bd1cb1821188fbddd3f3cb988fa57643",
- "notes_ar": "آيات وايد أول كارت في تاب New، وموجودة كمان في تاب Arabic بين مواقيت الصلاة والكالندر. مفيش أي تغيير تاني.",
- "notes_en": "Ayaat Wide is the first card in the New tab and sits in the Arabic tab too. Nothing else changed.",
+ "md5": "29529e9ecaf4dd7fe1c08db8da5eb818",
+ "notes_ar": "ودجت مواقيت الصلاة بقت بتتحدّث لما البلد يتغيّر. مفيش أي تغيير تاني.",
+ "notes_en": "The Prayer Times widget now redraws when the country changes. Nothing else changed.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 845,
+ "versionCode": 846,
  "versionName": "1.3"
 }
