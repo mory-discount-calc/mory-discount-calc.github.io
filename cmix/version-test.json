@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.865.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.866.apk",
  "changes_ar": [
-  "الآية والسطر اللي تحتها نزلوا ١٠ بكسل جوه كارت الآيات الصغير (4×1) — المسافة فوق بقت أكبر والمسافة تحت بقت أقل بنفس المقدار. نفس مقاس الخط ونفس المسافة بين الآية والسطر ونفس اللون، ومفيش أي حاجة تانية اتغيرت."
+  "ودجت الآيات الصغير بقى آيات بس: كبسولة آيات/أذكار اتشالت من قسم المحتوى، وفضل مفتاح إظهار اسم السورة ورقمه، وبقى شغال فعلاً — لما تقفله السطر يختفي والآية تتوسط الكارت بالتساوي فوق وتحت. والآية والسطر نزلوا شوية كمان. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "The verse and its caption line sit 10 px lower inside the small Ayaat widget (4x1): the air above grew and the air below shrank by the same amount. Same type sizes, same gap between the verse and the line, same colour, and nothing else in the app changed."
+  "The small Ayaat widget is Ayaat only now: the Ayaat/Azkar capsule is gone from its Content section, the show-surah-name switch stays and now really works - turning it off hides the line and centres the verse in the card with equal air above and below. The verse and the line also sit a little lower. Nothing else in the app changed."
  ],
  "delta": 0,
- "deltaOf": 864,
+ "deltaOf": 865,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 866,
+   "ar": [
+    "ودجت الآيات الصغير بقى آيات بس: كبسولة آيات/أذكار اتشالت من قسم المحتوى، وفضل مفتاح إظهار اسم السورة ورقمه، وبقى شغال فعلاً — لما تقفله السطر يختفي والآية تتوسط الكارت بالتساوي فوق وتحت. والآية والسطر نزلوا شوية كمان. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "The small Ayaat widget is Ayaat only now: the Ayaat/Azkar capsule is gone from its Content section, the show-surah-name switch stays and now really works - turning it off hides the line and centres the verse in the card with equal air above and below. The verse and the line also sit a little lower. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 865,
    "ar": [
@@ -5744,27 +5753,14 @@
     "Update card: the title, version and first bullet sit closer and the card is a little shorter",
     "Opening and closing See the rest of the updates is smoother"
    ]
-  },
-  {
-   "ar": [
-    "زر «حدّث الآن»: النص كله بحجم واحد ويتصغّر ليبقى داخل الزر، مع النسبة أثناء التنزيل",
-    "المسافة بين العنوان والإصدار والنقاط أصبحت كما في التصميم",
-    "صف جديد في الإعدادات «البحث عن تحديث» يُرجع بطاقة التحديث"
-   ],
-   "code": 274,
-   "en": [
-    "Update now button: the label is one size and shrinks to stay inside the button, with a percent while downloading",
-    "The gap between the title, version and bullets now matches the design",
-    "New Settings row, Check for updates, brings the update card back"
-   ]
   }
  ],
- "md5": "cbe141023568e5ca70685aec7929bfcc",
- "notes_ar": "الآية والسطر اللي تحتها نزلوا شوية في ودجت الآيات الصغير. الإصدار لسه 1.3.1.",
- "notes_en": "The verse and its caption sit a little lower in the small Ayaat widget. Version stays 1.3.1.",
+ "md5": "3f59c16d63161774c76eff139fce81d0",
+ "notes_ar": "ودجت الآيات الصغير: مفتاح اسم السورة بقى شغال، والكبسولة اتشالت، والآية والسطر نزلوا شوية. الإصدار لسه 1.3.1.",
+ "notes_en": "Small Ayaat widget: the surah-name switch now works, the capsule is gone, and the verse and line sit a little lower. Version stays 1.3.1.",
  "required": false,
  "size": 6684837,
  "tabs": [],
- "versionCode": 865,
+ "versionCode": 866,
  "versionName": "1.3.1"
 }
