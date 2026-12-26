@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.853.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.854.apk",
  "changes_ar": [
-  "زرار سُمك الفريم (− و +) بقى بيوصل للودجت على الهوم فورًا بدل ما يحدّث المعاينة بس، والكارت العريض بقى بيتّرسم بمقاس الودجت الحقيقي فسُمك الفريم رجع 1dp زي الطقس العريض بالظبط والكارت بقى أحدّ. رقم الإصدار لسه 1.3.1."
+  "فريم الشريط الصغير (4×1) بقى حرفه الخارجي على حد الكارت بالظبط وبيلف مع القوس الخارجي زي ودجت الطقس العريض، بدل ما كان نص سُمكه طالع برّه الكارت. التدرّج والسُمك واللون والـradius زي ما هم، والكارت العريض ما اتلمسش. رقم الإصدار لسه 1.3.1."
  ],
  "changes_en": [
-  "The frame thickness stepper (- and +) now reaches the home widget immediately instead of only refreshing the preview, and the wide card is drawn at the widget real size, so the frame is back to 1dp like Weather Wide and the card is sharper. The version stays 1.3.1."
+  "The 4x1 strip frame now sits with its outer edge exactly on the card edge and follows the outer arc, the way Weather Wide does, instead of half its thickness falling outside the card. The gradient, thickness, colour and radius are unchanged, and the wide card is untouched. The version stays 1.3.1."
  ],
  "delta": 0,
- "deltaOf": 852,
+ "deltaOf": 853,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 854,
+   "ar": [
+    "فريم الشريط الصغير (4×1) بقى حرفه الخارجي على حد الكارت بالظبط وبيلف مع القوس الخارجي زي ودجت الطقس العريض، بدل ما كان نص سُمكه طالع برّه الكارت. التدرّج والسُمك واللون والـradius زي ما هم، والكارت العريض ما اتلمسش. رقم الإصدار لسه 1.3.1."
+   ],
+   "en": [
+    "The 4x1 strip frame now sits with its outer edge exactly on the card edge and follows the outer arc, the way Weather Wide does, instead of half its thickness falling outside the card. The gradient, thickness, colour and radius are unchanged, and the wide card is untouched. The version stays 1.3.1."
+   ]
+  },
   {
    "code": 853,
    "ar": [
@@ -5788,12 +5797,12 @@
    ]
   }
  ],
- "md5": "874220e0c369a6c060bcd3402d8eac8f",
- "notes_ar": "سُمك الفريم بيوصل للودجت على طول، والفريم رجع 1dp زي الطقس، والإصدار 1.3.1.",
- "notes_en": "The frame thickness reaches the widget now, the frame is back to 1dp like Weather Wide, and the version is 1.3.1.",
+ "md5": "cdca96b0f9728c504274dfaf71dfab46",
+ "notes_ar": "فريم الشريط بقى على حد الكارت من برّه زي الطقس العريض. الإصدار لسه 1.3.1.",
+ "notes_en": "The strip frame now sits on the card edge like Weather Wide. The version stays 1.3.1.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 853,
+ "versionCode": 854,
  "versionName": "1.3.1"
 }
