@@ -1,15 +1,32 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.846.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.847.apk",
  "changes_ar": [
-  "ودجت مواقيت الصلاة (الست مربعات) بقت بتتحدّث على طول لما البلد يتغيّر في الإعدادات، زي باقي ودجز المواقيت."
+  "ودجت مواقيت الصلاة (الست مربعات) بقى بيرجع لوحده بعد تحديث التطبيق، زي باقي الودجز.",
+  "تاب New بقى ترتيبه: آيات وأذكار، آيات، مواقيت الصلاة.",
+  "ودجت «آيات وايد» اسمه بقى «آيات وأذكار» في كل مكان — الشكل والمحتوى زي ما هما."
  ],
  "changes_en": [
-  "The six-squares Prayer Times widget now redraws as soon as the country is changed in the settings, like the other prayer widgets."
+  "The Prayer Times widget (six squares) now comes back by itself after an app update, like the other widgets.",
+  "The New tab order is now Ayaat & Adhkar, Ayaat, Prayer Times.",
+  "The \"Ayaat Wide\" widget is now named \"Ayaat & Adhkar\" everywhere; its look and content are unchanged."
  ],
  "delta": 0,
- "deltaOf": 845,
+ "deltaOf": 846,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 847,
+   "ar": [
+    "ودجت مواقيت الصلاة (الست مربعات) بقى بيرجع لوحده بعد تحديث التطبيق، زي باقي الودجز.",
+    "تاب New بقى ترتيبه: آيات وأذكار، آيات، مواقيت الصلاة.",
+    "ودجت «آيات وايد» اسمه بقى «آيات وأذكار» في كل مكان — الشكل والمحتوى زي ما هما."
+   ],
+   "en": [
+    "The Prayer Times widget (six squares) now comes back by itself after an app update, like the other widgets.",
+    "The New tab order is now Ayaat & Adhkar, Ayaat, Prayer Times.",
+    "The \"Ayaat Wide\" widget is now named \"Ayaat & Adhkar\" everywhere; its look and content are unchanged."
+   ]
+  },
   {
    "code": 846,
    "ar": [
@@ -5721,12 +5738,12 @@
    ]
   }
  ],
- "md5": "29529e9ecaf4dd7fe1c08db8da5eb818",
- "notes_ar": "ودجت مواقيت الصلاة بقت بتتحدّث لما البلد يتغيّر. مفيش أي تغيير تاني.",
- "notes_en": "The Prayer Times widget now redraws when the country changes. Nothing else changed.",
+ "md5": "557dfce47ad3646ff8cb5c6f50191f21",
+ "notes_ar": "ودجت المواقيت بيرجع لوحده بعد التحديث، ترتيب تاب New اتظبط، واسم ودجت «آيات وأذكار» اتغيّر.",
+ "notes_en": "The Prayer Times widget recovers after an update, the New tab is reordered, and the wide widget is renamed Ayaat & Adhkar.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 846,
+ "versionCode": 847,
  "versionName": "1.3"
 }
