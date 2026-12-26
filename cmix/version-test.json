@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.869.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.870.apk",
  "changes_ar": [
-  "الآية نزلت شوية بسيطة في الودجت وبقت على سطر واحد لكل الآيات (80 آية)، وصورة المعاينة في المعرض اتظبطت: الآية طلعت لفوق شوية والأقواس ﴿ ﴾ بقت في اتجاهها الصح. باقي التطبيق زي ما هو."
+  "صورة الكارت في المعرض بقت سورة الرحمن • آية ٧٨ «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» بدل الآية القديمة، بنفس شكل المعاينة: الآية كبيرة والسطر تحتها أصغر وأخف. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "The verse in the widget comes down a very small amount and sits on one fixed line for all 80; in the gallery preview the verse moves up a little and the ﴿ ﴾ ornaments now open inward. Nothing else in the app changed."
+  "The gallery card now shows Ar-Rahman 78 «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» instead of the old frozen verse, drawn like the customize preview: full-size verse with a smaller, fainter surah line under it. Nothing else in the app changed."
  ],
- "delta": 0,
- "deltaOf": 868,
- "deltaText": "0 B",
+ "delta": 20480,
+ "deltaOf": 869,
+ "deltaText": "+20 KB",
  "history": [
+  {
+   "code": 870,
+   "ar": [
+    "صورة الكارت في المعرض بقت سورة الرحمن • آية ٧٨ «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» بدل الآية القديمة، بنفس شكل المعاينة: الآية كبيرة والسطر تحتها أصغر وأخف. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "The gallery card now shows Ar-Rahman 78 «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» instead of the old frozen verse, drawn like the customize preview: full-size verse with a smaller, fainter surah line under it. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 869,
    "ar": [
@@ -5728,27 +5737,14 @@
     "Back to the 278 reference look: the settings list is exactly as it was",
     "The 279 experiment is gone from the channel"
    ]
-  },
-  {
-   "ar": [
-    "بطاقة الرمز أصغر: أربع خانات فقط بلا أزرار، تتحقق من الرمز عند الرقم الرابع وتتبع الثيم",
-    "بطاقة التحديث: «لاحقًا» أقرب لزر التحديث ومسافة أقل أسفل البطاقة",
-    "بطاقة التحديث تعرض الآن ما جدّ منذ إصدارك فقط"
-   ],
-   "code": 278,
-   "en": [
-    "Code card is smaller: just the four boxes, no buttons; it checks on the 4th digit and follows the theme",
-    "Update card: Later sits closer to the Update now button and the bottom space is shorter",
-    "The update card now lists only what is new since your version"
-   ]
   }
  ],
- "md5": "e8a3be9eed35174589cbf81653f556b7",
- "notes_ar": "ودجت الآيات الصغير: الآية نزلت شوية بسيطة وعلى سطر واحد لكل الآيات، وصورة المعاينة اتظبطت (الآية أعلى شوية والأقواس صح). الإصدار لسه 1.3.1.",
- "notes_en": "Small Ayaat widget: the verse sits a touch lower on one fixed line for every verse, and the preview image is corrected (verse a little higher, brackets the right way round). Version stays 1.3.1.",
+ "md5": "d835012ded95fd2af11993e603ce1ebe",
+ "notes_ar": "كارت المعرض بقى سورة الرحمن • آية ٧٨ بنفس شكل المعاينة. الإصدار لسه 1.3.1.",
+ "notes_en": "Gallery card is now Ar-Rahman 78, drawn like the customize preview. Version stays 1.3.1.",
  "required": false,
- "size": 6717605,
+ "size": 6738085,
  "tabs": [],
- "versionCode": 869,
+ "versionCode": 870,
  "versionName": "1.3.1"
 }
