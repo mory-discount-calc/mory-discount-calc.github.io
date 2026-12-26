@@ -1,19 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.847.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.848.apk",
  "changes_ar": [
-  "ودجت مواقيت الصلاة (الست مربعات) بقى بيرجع لوحده بعد تحديث التطبيق، زي باقي الودجز.",
-  "تاب New بقى ترتيبه: آيات وأذكار، آيات، مواقيت الصلاة.",
-  "ودجت «آيات وايد» اسمه بقى «آيات وأذكار» في كل مكان — الشكل والمحتوى زي ما هما."
+  "اسم ودجت «آيات وأذكار» بالإنجليزي بقى «Ayaat & Azkar». العربي والوصف زي ما هما."
  ],
  "changes_en": [
-  "The Prayer Times widget (six squares) now comes back by itself after an app update, like the other widgets.",
-  "The New tab order is now Ayaat & Adhkar, Ayaat, Prayer Times.",
-  "The \"Ayaat Wide\" widget is now named \"Ayaat & Adhkar\" everywhere; its look and content are unchanged."
+  "The wide widget is now spelled \"Ayaat & Azkar\" in English. The Arabic name and the subtitle are unchanged."
  ],
  "delta": 0,
- "deltaOf": 846,
+ "deltaOf": 847,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 848,
+   "ar": [
+    "اسم ودجت «آيات وأذكار» بالإنجليزي بقى «Ayaat & Azkar». العربي والوصف زي ما هما."
+   ],
+   "en": [
+    "The wide widget is now spelled \"Ayaat & Azkar\" in English. The Arabic name and the subtitle are unchanged."
+   ]
+  },
   {
    "code": 847,
    "ar": [
@@ -5738,12 +5743,12 @@
    ]
   }
  ],
- "md5": "557dfce47ad3646ff8cb5c6f50191f21",
- "notes_ar": "ودجت المواقيت بيرجع لوحده بعد التحديث، ترتيب تاب New اتظبط، واسم ودجت «آيات وأذكار» اتغيّر.",
- "notes_en": "The Prayer Times widget recovers after an update, the New tab is reordered, and the wide widget is renamed Ayaat & Adhkar.",
+ "md5": "3c3f046e47c9fd9e8cf112a752b0ba72",
+ "notes_ar": "تصحيح إملائي لاسم الودجت بالإنجليزي بس: Ayaat & Azkar.",
+ "notes_en": "English spelling of the widget name only: Ayaat & Azkar.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 847,
+ "versionCode": 848,
  "versionName": "1.3"
 }
