@@ -1,17 +1,28 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.839.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.840.apk",
  "changes_ar": [
-  "كبسولة المحتوى بقت شكل ٣: إطار رفيع حوالينها والزرار الأزرق جواه، والقص من تحت اتصلّح والمسافة تحت كلمة Content اتظبطت.",
-  "قسم «Verse» بقى اسمه «Timer» / «المؤقت»، لأنه هو اللي جواه التوقيتات."
+  "كل ذكر بقى له كابشن على موقفه بالظبط («بعد الأكل»، «دخول البيت»، «لبس ثوب جديد»، «توديع مسافر»… بدل اسم الفئة)، وكل الكابشنات بحجم كابشن الآية نفسه، ونص الذكر متوسّط في نفس مكان الآية بالظبط.",
+  "اتصحّحت مصادر ستة أذكار: #33، #42، #43، #57، #71، و#52 اللي كان منسوب غلط فاتبدّل بـ«ربِّ اغفر لي ولوالديَّ» (نوح ٢٨)."
  ],
  "changes_en": [
-  "The Content capsule is design 3: a thin outline around it with the blue button inside, the bottom clipping is fixed, and the space under the Content label is tightened.",
-  "The «Verse» section is now called «Timer» (المؤقت), because that is where the timings are."
+  "Every dhikr now has its own caption naming its occasion («بعد الأكل»، «دخول البيت»، «لبس ثوب جديد»، «توديع مسافر»… instead of a category name), all at the verse caption's own size, with the dhikr centred exactly where a verse sits.",
+  "Six citations were corrected: #33, #42, #43, #57, #71, and #52, which was misattributed and is replaced with «ربِّ اغفر لي ولوالديَّ» (نوح ٢٨)."
  ],
- "delta": 4096,
- "deltaOf": 838,
- "deltaText": "+4.00 KB",
+ "delta": 0,
+ "deltaOf": 839,
+ "deltaText": "0 B",
  "history": [
+  {
+   "ar": [
+    "كل ذكر بقى له كابشن على موقفه بالظبط («بعد الأكل»، «دخول البيت»، «لبس ثوب جديد»، «توديع مسافر»… بدل اسم الفئة)، وكل الكابشنات بحجم كابشن الآية نفسه، ونص الذكر متوسّط في نفس مكان الآية بالظبط.",
+    "اتصحّحت مصادر ستة أذكار: #33، #42، #43، #57، #71، و#52 اللي كان منسوب غلط فاتبدّل بـ«ربِّ اغفر لي ولوالديَّ» (نوح ٢٨)."
+   ],
+   "code": 840,
+   "en": [
+    "Every dhikr now has its own caption naming its occasion («بعد الأكل»، «دخول البيت»، «لبس ثوب جديد»، «توديع مسافر»… instead of a category name), all at the verse caption's own size, with the dhikr centred exactly where a verse sits.",
+    "Six citations were corrected: #33, #42, #43, #57, #71, and #52, which was misattributed and is replaced with «ربِّ اغفر لي ولوالديَّ» (نوح ٢٨)."
+   ]
+  },
   {
    "ar": [
     "كبسولة المحتوى بقت شكل ٣: إطار رفيع حوالينها والزرار الأزرق جواه، والقص من تحت اتصلّح والمسافة تحت كلمة Content اتظبطت.",
@@ -5659,12 +5670,12 @@
    ]
   }
  ],
- "md5": "d9e40621f8808b809f129e076758d60c",
- "notes_ar": "تعديلين بس على ٨٣٨: شكل الكبسولة والمسافات، واسم قسم Verse بقى Timer. مفيش أي حاجة تانية اتغيّرت.",
- "notes_en": "Two changes on 838 only: the capsule's look and spacing, and the Verse section renamed Timer. Nothing else changed.",
+ "md5": "9ccadd29dcb2ca999ee1092d6fb0af1e",
+ "notes_ar": "كابشن لكل ذكر على موقفه، بحجم كابشن الآية، والنص متوسّط زي الآية. ومصادر ستة أذكار اتصحّحت.",
+ "notes_en": "A caption for every dhikr naming its occasion, at the verse caption's size, with the text centred like a verse. Six citations corrected.",
  "required": false,
  "size": 6684838,
  "tabs": [],
- "versionCode": 839,
+ "versionCode": 840,
  "versionName": "1.3"
 }
