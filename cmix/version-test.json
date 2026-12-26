@@ -1,19 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.855.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.856.apk",
  "changes_ar": [
-  "الشريط الصغير: الفريم بقى حرفه الخارجي على حد الكارت ويلف مع القوس الخارجي زي ودجت الطقس العريض، بدل ما كان نص سُمكه طالع برّه الكارت.",
-  "الكارت العريض: بِتماب الودجت رجع تحت حد الـBinder (727KB بدل 1.70MB) عشان الودجت يحمّل من أول تحديث زي باقي الودجتات، وسُمك الفريم بقى مضبوط بالحساب (مقسوم على معامل تكبير اللانشر) فبيفضل 1dp على الشاشة زي ما كان.",
-  "حماية: لو تحديث ودجت فشل لأي سبب، بيتعمله رسم بديل بسيط بحجم صغير بدل ما الودجت يفضل على شاشة الخطأ."
+  "ودجت آيات وأذكار (الشريط الصغير والكارت الكبير) بقى على سلّم التحديث زي باقي الودجتات: بياخد كارت فورًا بعد البوت أو بعد تحديث التطبيق بدل ما يفضل على شاشة الخطأ لحد ما دورته تجي."
  ],
  "changes_en": [
-  "The 4x1 strip frame now sits with its outer edge on the card edge and follows the outer arc like Weather Wide.",
-  "The wide card widget bitmap is back under the binder budget (727KB instead of 1.70MB) so the widget loads on the first update like the others, and the frame thickness is compensated by the launcher scale factor so it stays 1dp on screen.",
-  "A safety net: if a widget update fails for any reason, a small plain card is drawn instead of leaving the widget on the launcher error view."
+  "Both Ayaat & Adhkar widgets (the 4x1 strip and the 4x2 card) now join the update recovery ladder: they get a card immediately after a boot or an app update instead of sitting on the launcher error view until their own cycle."
  ],
  "delta": 0,
- "deltaOf": 854,
+ "deltaOf": 855,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 856,
+   "ar": [
+    "ودجت آيات وأذكار (الشريط الصغير والكارت الكبير) بقى على سلّم التحديث زي باقي الودجتات: بياخد كارت فورًا بعد البوت أو بعد تحديث التطبيق بدل ما يفضل على شاشة الخطأ لحد ما دورته تجي."
+   ],
+   "en": [
+    "Both Ayaat & Adhkar widgets (the 4x1 strip and the 4x2 card) now join the update recovery ladder: they get a card immediately after a boot or an app update instead of sitting on the launcher error view until their own cycle."
+   ]
+  },
   {
    "code": 855,
    "ar": [
@@ -5814,12 +5819,12 @@
    ]
   }
  ],
- "md5": "a9c09f2d0888c9862d1c4d976981b34e",
- "notes_ar": "فريم الشريط على حد الكارت، وبِتماب الكارت العريض رجع تحت حد الـBinder مع فريم 1dp بالحساب. الإصدار 1.3.1.",
- "notes_en": "The strip frame sits on the card edge, and the wide card bitmap is back under the binder budget with the 1dp frame kept by arithmetic. Version 1.3.1.",
+ "md5": "ddd8bdfffe9602ac50cb2406aaad499e",
+ "notes_ar": "ودجت الآيات بقى على سلّم التحديث زي الباقيين. التصميم والفريم زي 855 بالظبط.",
+ "notes_en": "The Ayaat widgets are on the update ladder like the rest. Design and frame exactly as 855.",
  "required": false,
  "size": 6688934,
  "tabs": [],
- "versionCode": 855,
+ "versionCode": 856,
  "versionName": "1.3.1"
 }
