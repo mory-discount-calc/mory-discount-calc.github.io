@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.888.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.889.apk",
  "changes_ar": [
-  "تلات إصلاحات: مسار المقاس بقى بيتنفذ فعلاً (كان شرطين معكوسين بيمنعوه)، والعرض الافتراضي للكارت بقى زي كارت التحديثات، والنص بقى في نص الصندوق. باقي التطبيق زي ما هو."
+  "تعديلين: حدود العرض والطول بقت بتقص وتكبر صح في الاتجاهين، وقراءة المقاسات من الملف بقت تقبل الرقم سواء مكتوب رقم أو نص ومابتطلعش فاضية. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "Three fixes: the sizing path now actually runs (two conditions were inverted and blocked it), the card defaults to the updates card width, and the text sits in the middle of the box. Nothing else in the app changed."
+  "Two fixes: the width and height limits now clamp correctly in both directions, and the size values in the file are read whether they are written as numbers or as text, never coming back empty. Nothing else in the app changed."
  ],
  "delta": 0,
- "deltaOf": 887,
+ "deltaOf": 888,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 889,
+   "ar": [
+    "تعديلين: حدود العرض والطول بقت بتقص وتكبر صح في الاتجاهين، وقراءة المقاسات من الملف بقت تقبل الرقم سواء مكتوب رقم أو نص ومابتطلعش فاضية. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "Two fixes: the width and height limits now clamp correctly in both directions, and the size values in the file are read whether they are written as numbers or as text, never coming back empty. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 888,
    "ar": [
@@ -5820,12 +5829,12 @@
    ]
   }
  ],
- "md5": "685ba73ebb802d28b04a90da9ed3f357",
+ "md5": "b1e66199cdced711455e5081061095b2",
  "notes_ar": "ودجت الآيات: تصحيح آية ٢:٢٨٦ في نص الودجت، رجعت كلمة «أَوْ». باقي التطبيق زي ما هو.",
  "notes_en": "Ayaat widget: verse 2:286 corrected in the widget text, the word «أَوْ» is back. Nothing else in the app changed.",
  "required": false,
  "size": 6779045,
  "tabs": [],
- "versionCode": 888,
+ "versionCode": 889,
  "versionName": "1.4"
 }
