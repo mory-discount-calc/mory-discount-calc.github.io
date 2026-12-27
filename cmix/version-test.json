@@ -1,10 +1,10 @@
 {
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.883.apk",
  "changes_ar": [
-  "كارت الإعلان اللي من غير زرار بقى من غير زرار فعلاً: العنوان والنص بس، ويتقفل بالضغط بره أو زرار الرجوع. الكارت اللي له زرار زي ما هو. باقي التطبيق زي ما هو."
+  "كارت الإعلان اللي من غير زرار بقى من غير زرار فعلاً: العنوان والنص بس، ويتقفل بالضغط بره أو زرار الرجوع. والكارت بقى يظهر أول ما تفتح التطبيق. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "A card with no button now really has no button: title and text only, closed by tapping outside or the back button. Cards with a button are unchanged. Nothing else in the app changed."
+  "A card with no button now really has no button: title and text only, closed by tapping outside or the back button. The card also appears as soon as the app opens. Nothing else in the app changed."
  ],
  "delta": 0,
  "deltaOf": 882,
@@ -13,10 +13,10 @@
   {
    "code": 883,
    "ar": [
-    "كارت الإعلان اللي من غير زرار بقى من غير زرار فعلاً: العنوان والنص بس، ويتقفل بالضغط بره أو زرار الرجوع. الكارت اللي له زرار زي ما هو. باقي التطبيق زي ما هو."
+    "كارت الإعلان اللي من غير زرار بقى من غير زرار فعلاً: العنوان والنص بس، ويتقفل بالضغط بره أو زرار الرجوع. والكارت بقى يظهر أول ما تفتح التطبيق. باقي التطبيق زي ما هو."
    ],
    "en": [
-    "A card with no button now really has no button: title and text only, closed by tapping outside or the back button. Cards with a button are unchanged. Nothing else in the app changed."
+    "A card with no button now really has no button: title and text only, closed by tapping outside or the back button. The card also appears as soon as the app opens. Nothing else in the app changed."
    ]
   },
   {
@@ -5775,7 +5775,7 @@
    ]
   }
  ],
- "md5": "30ddb93366b7e59945f4fa5317f637ed",
+ "md5": "fca26a9439763756c0910eeebacfc287",
  "notes_ar": "ودجت الآيات: تصحيح آية ٢:٢٨٦ في نص الودجت، رجعت كلمة «أَوْ». باقي التطبيق زي ما هو.",
  "notes_en": "Ayaat widget: verse 2:286 corrected in the widget text, the word «أَوْ» is back. Nothing else in the app changed.",
  "required": false,
