@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.872.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.873.apk",
  "changes_ar": [
-  "تحديث صغير: رقم الإصدار بس. صورة كارت الآيات في المعرض زي ما هي بسورة الرحمن • آية ٧٨."
+  "صورة كارت الآيات في المعرض بقت بنفس خط المعاينة بالظبط: «تَبَٰرَكَ ٱسْمُ رَبِّكَ ذِى ٱلْجَلَٰلِ وَٱلْإِكْرَامِ» بالرسم العثماني زي ما التطبيق بيرسمها، والسطر تحتها «سورة الرحمن • آية ٧٨» بنفس المقاس والمكان. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "Small update: version number only. The Ayaat gallery card is unchanged, still Ar-Rahman 78."
+  "The Ayaat gallery card now uses the app's own AmiriQuran text exactly as the customize preview draws it - Ar-Rahman 78 in the Uthmanic spelling, with the surah line at the preview's own size and place under it. Nothing else in the app changed."
  ],
- "delta": 0,
- "deltaOf": 871,
- "deltaText": "0 B",
+ "delta": 20480,
+ "deltaOf": 872,
+ "deltaText": "+20 KB",
  "history": [
+  {
+   "code": 873,
+   "ar": [
+    "صورة كارت الآيات في المعرض بقت بنفس خط المعاينة بالظبط: «تَبَٰرَكَ ٱسْمُ رَبِّكَ ذِى ٱلْجَلَٰلِ وَٱلْإِكْرَامِ» بالرسم العثماني زي ما التطبيق بيرسمها، والسطر تحتها «سورة الرحمن • آية ٧٨» بنفس المقاس والمكان. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "The Ayaat gallery card now uses the app's own AmiriQuran text exactly as the customize preview draws it - Ar-Rahman 78 in the Uthmanic spelling, with the surah line at the preview's own size and place under it. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 872,
    "ar": [
@@ -5706,31 +5715,14 @@
     "The section arrow is now the round back-button shape, pointing down when closed and up when open",
     "Fixed the cards overlapping while a section opens or closes"
    ]
-  },
-  {
-   "ar": [
-    "عناوين الأقسام بقت سطر واحد بخط أكبر، من غير سطر اضغط للفتح، والحبّة بقت أقصر وأطرافها مدورة زي شريط التنقل",
-    "كبسولة أضف الويدجت بقت نفس شكل ولون باقي الحبّات",
-    "صفحة المطوّر: الكلام أبيض والأيقونات بلون التطبيق",
-    "كارت التحديثات بقى على قد كلامه من غير فراغ",
-    "إصلاح الكروت اللي كانت تطير فوق معاينة الويدجت وقت فتح وقفل الأقسام"
-   ],
-   "code": 282,
-   "en": [
-    "Section titles are one line and bigger, with no TAP TO OPEN line, and the pill is shorter with fully rounded ends like the nav bar",
-    "The Add widget capsule is now the same shape and colour as the other pills",
-    "App developer page: white label, icons in the app colour",
-    "The update card now fits its own text, with no empty gap",
-    "Fixed the cards that flew over the widget preview when a section opened or closed"
-   ]
   }
  ],
- "md5": "bc8a817c5ccce95f0946e1c06d65024f",
- "notes_ar": "رقم الإصدار 1.3.2 - مفيش أي تغيير في الشكل عن 1.3.1.",
- "notes_en": "Version 1.3.2 - no visual change from 1.3.1.",
+ "md5": "5bb88e5ef23174da1b7863328badea4a",
+ "notes_ar": "ودجت الآيات: صورة الكارت في المعرض بقت بنفس خط المعاينة والرسم العثماني، والسطر «سورة الرحمن • آية ٧٨» بنفس مقاسه ومكانه. باقي التطبيق زي ما هو.",
+ "notes_en": "Ayaat widget: the gallery card now uses the customize preview's own AmiriQuran text and Uthmanic spelling, with the surah line at the same size and place. Nothing else in the app changed.",
  "required": false,
- "size": 6742181,
+ "size": 6762661,
  "tabs": [],
- "versionCode": 872,
- "versionName": "1.3.2"
+ "versionCode": 873,
+ "versionName": "1.3.3"
 }
