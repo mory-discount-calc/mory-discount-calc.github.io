@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.874.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.875.apk",
  "changes_ar": [
-  "صورة ودجت الآيات في قائمة الودجات بقت بنفس صورة المعرض: «تَبَٰرَكَ ٱسْمُ رَبِّكَ ذِى ٱلْجَلَٰلِ وَٱلْإِكْرَامِ» بالرسم العثماني والسطر «سورة الرحمن • آية ٧٨» تحتها. باقي التطبيق زي ما هو."
+  "تصحيح في نص آية ٢:٢٨٦: الكلمة الناقصة «أَوْ» رجعت، وبقت «رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا» زي المصحف العثماني. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "The Ayaat widget's thumbnail in the Android widget picker now carries the same Ar-Rahman 78 card as the gallery - the Uthmanic verse with the surah line under it. Nothing else in the app changed."
+  "Text fix in verse 2:286: the missing word «أَوْ» is back, so it reads «رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا» as in the Uthmani mushaf. Nothing else in the app changed."
  ],
- "delta": 16384,
- "deltaOf": 873,
- "deltaText": "+16 KB",
+ "delta": 0,
+ "deltaOf": 874,
+ "deltaText": "0 B",
  "history": [
+  {
+   "code": 875,
+   "ar": [
+    "تصحيح في نص آية ٢:٢٨٦: الكلمة الناقصة «أَوْ» رجعت، وبقت «رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا» زي المصحف العثماني. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "Text fix in verse 2:286: the missing word «أَوْ» is back, so it reads «رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا» as in the Uthmani mushaf. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 874,
    "ar": [
@@ -5692,31 +5701,14 @@
     "Rows now move on their own: each one settles into its place as the section opens, first row first",
     "Fixed the section arrow's ring - it was cut on the right side and is now a whole circle, centred in the capsule's end"
    ]
-  },
-  {
-   "ar": [
-    "إصلاح الحلقة حوالين سهم القسم — كانت مقطوعة من ناحية اليمين",
-    "زرار أضف الويدجت بقى بنفس مقاس الأقسام، مدوّر بالكامل وأصغر",
-    "فتح وقفل الأقسام بقى أنعم: الصفوف بتتحرك مع حرف الكارت بدل ما تظهر في مكانها",
-    "إصلاح القسم اللي كان بيفضل مقطوع لو اتقفل تاني وهو بيتحرك",
-    "الويدجتس بتتحدث لوحدها أول ما التطبيق يفتح بعد التحديث"
-   ],
-   "code": 284,
-   "en": [
-    "Fixed the ring around the section arrow - it was cut off on the right side",
-    "The add-widget button is now the size of the sections, fully rounded and smaller",
-    "Sections open and close more smoothly - the rows move with the card's edge instead of appearing in place",
-    "Fixed a section staying cut off when it was closed again while it was still moving",
-    "Widgets refresh on their own as soon as the app opens after an update"
-   ]
   }
  ],
- "md5": "1748717950c41c925d75995ad5cce1cb",
- "notes_ar": "ودجت الآيات: صورة الودجت في قائمة الودجات بقت سورة الرحمن • آية ٧٨ زي صورة المعرض. باقي التطبيق زي ما هو.",
- "notes_en": "Ayaat widget: the picker thumbnail is now Ar-Rahman 78, the same card as the gallery. Nothing else in the app changed.",
+ "md5": "09761342f4a3ae62b1381d269c8c7282",
+ "notes_ar": "ودجت الآيات: تصحيح آية ٢:٢٨٦ في نص الودجت، رجعت كلمة «أَوْ». باقي التطبيق زي ما هو.",
+ "notes_en": "Ayaat widget: verse 2:286 corrected in the widget text, the word «أَوْ» is back. Nothing else in the app changed.",
  "required": false,
  "size": 6779045,
  "tabs": [],
- "versionCode": 874,
- "versionName": "1.3.4"
+ "versionCode": 875,
+ "versionName": "1.3.5"
 }
