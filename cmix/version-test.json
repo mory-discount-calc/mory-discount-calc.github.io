@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.892.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.893.apk",
  "changes_ar": [
-  "الكارت بقى بيمشي على الأرقام اللي في الملف زي ما هي: حجم العنوان وحجم النص والعرض والطول. أي رقم تكتبه بيتنفذ، والحد الوحيد إن الكارت ما يبقىش أكبر من الشاشة. باقي التطبيق زي ما هو."
+  "الكارت بقى بيقرا آخر نسخة من الملف كل مرة، فمفيش كارت قديم بيتخزن. الكارت بيتسجل إنه اتشاف أول ما يظهر وعند الخروج من التطبيق، فمش بيرجع تاني. وكارت المناسبة مش بيظهر في نفس المرة اللي فيها كارت تحديث، وكارت التحديث مش بيطلع فوقه. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "The card now uses the numbers in the file exactly as written: title size, body size, width and height. Any value is honoured, and the only limit is that the card cannot be larger than the screen. Nothing else in the app changed."
+  "The card now always comes from the newest served file, so no old card is held. It is recorded as seen the moment it appears and again when the app goes to the background, so it never returns. An occasion card is never shown in a launch that has an update card, and no update card is raised over it. Nothing else in the app changed."
  ],
  "delta": 0,
- "deltaOf": 891,
+ "deltaOf": 892,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 893,
+   "ar": [
+    "الكارت بقى بيقرا آخر نسخة من الملف كل مرة، فمفيش كارت قديم بيتخزن. الكارت بيتسجل إنه اتشاف أول ما يظهر وعند الخروج من التطبيق، فمش بيرجع تاني. وكارت المناسبة مش بيظهر في نفس المرة اللي فيها كارت تحديث، وكارت التحديث مش بيطلع فوقه. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "The card now always comes from the newest served file, so no old card is held. It is recorded as seen the moment it appears and again when the app goes to the background, so it never returns. An occasion card is never shown in a launch that has an update card, and no update card is raised over it. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 892,
    "ar": [
@@ -5856,12 +5865,12 @@
    ]
   }
  ],
- "md5": "3f9cbf49cef03d3565b34f9a6d3951e8",
+ "md5": "407d62db3746a9f34ae2c8c4d088bd50",
  "notes_ar": "ودجت الآيات: تصحيح آية ٢:٢٨٦ في نص الودجت، رجعت كلمة «أَوْ». باقي التطبيق زي ما هو.",
  "notes_en": "Ayaat widget: verse 2:286 corrected in the widget text, the word «أَوْ» is back. Nothing else in the app changed.",
  "required": false,
  "size": 6779045,
  "tabs": [],
- "versionCode": 892,
+ "versionCode": 893,
  "versionName": "1.4"
 }
