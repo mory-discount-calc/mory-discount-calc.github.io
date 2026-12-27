@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.891.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.892.apk",
  "changes_ar": [
-  "تعديل واحد: الكارت بيتسجل إنه اتشاف أول ما يظهر، وعند الخروج من التطبيق كمان، فمش هيرجع تاني لو قفلت التطبيق وهو مفتوح. باقي التطبيق زي ما هو."
+  "الكارت بقى بيمشي على الأرقام اللي في الملف زي ما هي: حجم العنوان وحجم النص والعرض والطول. أي رقم تكتبه بيتنفذ، والحد الوحيد إن الكارت ما يبقىش أكبر من الشاشة. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "One change: the card is recorded as seen the moment it appears, and again when the app goes to the background, so closing the app with the card open no longer brings it back. Nothing else in the app changed."
+  "The card now uses the numbers in the file exactly as written: title size, body size, width and height. Any value is honoured, and the only limit is that the card cannot be larger than the screen. Nothing else in the app changed."
  ],
  "delta": 0,
- "deltaOf": 890,
+ "deltaOf": 891,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 892,
+   "ar": [
+    "الكارت بقى بيمشي على الأرقام اللي في الملف زي ما هي: حجم العنوان وحجم النص والعرض والطول. أي رقم تكتبه بيتنفذ، والحد الوحيد إن الكارت ما يبقىش أكبر من الشاشة. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "The card now uses the numbers in the file exactly as written: title size, body size, width and height. Any value is honoured, and the only limit is that the card cannot be larger than the screen. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 891,
    "ar": [
@@ -5847,12 +5856,12 @@
    ]
   }
  ],
- "md5": "6383f46754decd30f91f30de7e3a0149",
+ "md5": "3f9cbf49cef03d3565b34f9a6d3951e8",
  "notes_ar": "ودجت الآيات: تصحيح آية ٢:٢٨٦ في نص الودجت، رجعت كلمة «أَوْ». باقي التطبيق زي ما هو.",
  "notes_en": "Ayaat widget: verse 2:286 corrected in the widget text, the word «أَوْ» is back. Nothing else in the app changed.",
  "required": false,
  "size": 6779045,
  "tabs": [],
- "versionCode": 891,
+ "versionCode": 892,
  "versionName": "1.4"
 }
