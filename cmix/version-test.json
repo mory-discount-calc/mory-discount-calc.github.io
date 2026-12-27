@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.871.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.872.apk",
  "changes_ar": [
-  "صورة الكارت في المعرض بقت سورة الرحمن • آية ٧٨ «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» بنفس مقاس المعاينة: الآية كبيرة بعرض الكارت والسطر تحتها أصغر وأخف. باقي التطبيق زي ما هو."
+  "تحديث صغير: رقم الإصدار بس. صورة كارت الآيات في المعرض زي ما هي بسورة الرحمن • آية ٧٨."
  ],
  "changes_en": [
-  "The gallery card now shows Ar-Rahman 78 «تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلَالِ وَالْإِكْرَامِ» at the customize preview's own proportions - full-width verse with a smaller, fainter surah line under it. Nothing else in the app changed."
+  "Small update: version number only. The Ayaat gallery card is unchanged, still Ar-Rahman 78."
  ],
- "delta": 12288,
- "deltaOf": 870,
- "deltaText": "+12 KB",
+ "delta": 0,
+ "deltaOf": 871,
+ "deltaText": "0 B",
  "history": [
+  {
+   "code": 872,
+   "ar": [
+    "تحديث صغير: رقم الإصدار بس. صورة كارت الآيات في المعرض زي ما هي بسورة الرحمن • آية ٧٨."
+   ],
+   "en": [
+    "Small update: version number only. The Ayaat gallery card is unchanged, still Ar-Rahman 78."
+   ]
+  },
   {
    "code": 871,
    "ar": [
@@ -5714,35 +5723,14 @@
     "The update card now fits its own text, with no empty gap",
     "Fixed the cards that flew over the widget preview when a section opened or closed"
    ]
-  },
-  {
-   "ar": [
-    "أقسام الإعدادات بقت حبّة واحدة مدورة، والعنوان في النص مع سطر اضغط للفتح",
-    "شيلنا الأسهم من كل الأقسام، وخط رفيع واحد حوالين كل حبّة",
-    "كبسولة أضف الويدجت بقت بنفس شكل الأقسام",
-    "كل تحكّم ألوان بقى نفس الكبسولة: الخلفية والنص وكل ألوان الويدجت",
-    "نافذة اختيار اللون بقت زي كارت التحديثات: عنوان في النص، كبسولة لون واحدة، ومن غير كود اللون",
-    "صفحة المطوّر بنفس الشكل الجديد وبالمقاس القديم",
-    "إصلاح تهنيج فتح وقفل الأقسام"
-   ],
-   "code": 281,
-   "en": [
-    "Settings sections are one rounded pill, title centred with a TAP TO OPEN line",
-    "The arrows are gone from every section, with one thin outline around each pill",
-    "The Add widget capsule now matches the section pills",
-    "Every colour control is the same capsule: background, text and every widget colour",
-    "The colour window now matches the update card: centred title, one colour capsule, no colour code",
-    "The App developer page in the new look at the old size",
-    "Fixed the stutter when a section opens and closes"
-   ]
   }
  ],
- "md5": "5950ae6e84beb6e8ea3c6c983f81521d",
- "notes_ar": "كارت المعرض بقى سورة الرحمن • آية ٧٨ بمقاس المعاينة. الإصدار لسه 1.3.1.",
- "notes_en": "Gallery card is now Ar-Rahman 78 at the preview's proportions. Version stays 1.3.1.",
+ "md5": "bc8a817c5ccce95f0946e1c06d65024f",
+ "notes_ar": "رقم الإصدار 1.3.2 - مفيش أي تغيير في الشكل عن 1.3.1.",
+ "notes_en": "Version 1.3.2 - no visual change from 1.3.1.",
  "required": false,
  "size": 6742181,
  "tabs": [],
- "versionCode": 871,
- "versionName": "1.3.1"
+ "versionCode": 872,
+ "versionName": "1.3.2"
 }
