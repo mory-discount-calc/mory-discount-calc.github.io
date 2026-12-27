@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.884.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.885.apk",
  "changes_ar": [
-  "كارت الإعلان بقى له تحكم من الملف: محاذاة النص، مكانه رأسياً، وحجم العنوان. والكارت اللي من غير نص بقى عنوانه في نص الكارت بالظبط. باقي التطبيق زي ما هو."
+  "كارت الإعلان بقى حجمه ومقاسه من الملف: ارتفاع وعرض، وحجم العنوان وحجم النص، ومحاذاة أفقية ورأسية. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "The in-app card can now be controlled from the entry: text alignment, vertical placement and title size. A card with no body now centres its title in the card. Nothing else in the app changed."
+  "The in-app card can now be given its own size from the entry: height, width, title size, body size, horizontal and vertical alignment. Nothing else in the app changed."
  ],
  "delta": 0,
- "deltaOf": 883,
+ "deltaOf": 884,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 885,
+   "ar": [
+    "كارت الإعلان بقى حجمه ومقاسه من الملف: ارتفاع وعرض، وحجم العنوان وحجم النص، ومحاذاة أفقية ورأسية. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "The in-app card can now be given its own size from the entry: height, width, title size, body size, horizontal and vertical alignment. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 884,
    "ar": [
@@ -5784,7 +5793,7 @@
    ]
   }
  ],
- "md5": "83fe1115e5fc8e3267958881784a350a",
+ "md5": "56b8ed499a3f9d610b908f7b74b3f0cc",
  "notes_ar": "ودجت الآيات: تصحيح آية ٢:٢٨٦ في نص الودجت، رجعت كلمة «أَوْ». باقي التطبيق زي ما هو.",
  "notes_en": "Ayaat widget: verse 2:286 corrected in the widget text, the word «أَوْ» is back. Nothing else in the app changed.",
  "required": false,
