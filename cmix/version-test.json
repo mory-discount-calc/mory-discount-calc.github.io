@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.879.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.880.apk",
  "changes_ar": [
-  "كارت الإعلان جوه التطبيق بقى يظهر فعلاً أول ما تفتح التطبيق، ومش بيظهر تاني بعد ما تشوفه. باقي التطبيق زي ما هو."
+  "كارت الإعلان جوه التطبيق: الزرار بقى هو اللي بيفتح اللينك ويقفل الكارت، ومفيش كلمة لاحقًا تحته. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "The in-app announcement card now appears when the app opens and only once per person. Nothing else in the app changed."
+  "In-app announcement card: the capsule button itself opens the link and closes the card, with no secondary label under it. Nothing else in the app changed."
  ],
  "delta": 0,
- "deltaOf": 878,
+ "deltaOf": 879,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 880,
+   "ar": [
+    "كارت الإعلان جوه التطبيق: الزرار بقى هو اللي بيفتح اللينك ويقفل الكارت، ومفيش كلمة لاحقًا تحته. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "In-app announcement card: the capsule button itself opens the link and closes the card, with no secondary label under it. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 879,
    "ar": [
@@ -5739,12 +5748,12 @@
    ]
   }
  ],
- "md5": "9654e845af768468cfdada71558f6d28",
+ "md5": "63e789b59f3ab93034b4f147dbee885a",
  "notes_ar": "ودجت الآيات: تصحيح آية ٢:٢٨٦ في نص الودجت، رجعت كلمة «أَوْ». باقي التطبيق زي ما هو.",
  "notes_en": "Ayaat widget: verse 2:286 corrected in the widget text, the word «أَوْ» is back. Nothing else in the app changed.",
  "required": false,
  "size": 6779045,
  "tabs": [],
- "versionCode": 879,
+ "versionCode": 880,
  "versionName": "1.4"
 }
