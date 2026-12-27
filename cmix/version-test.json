@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.878.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.879.apk",
  "changes_ar": [
-  "الإشعارات بقت تشتغل: أي رسالة ننزلها في التطبيق هتوصلك في شريط إشعارات الموبايل، ولما تدوس عليها تفتح صفحة الخلفيات في النسخة اللي عندك. وكمان كارت إعلان جوه التطبيق بزرار بيفتح لينك. باقي التطبيق زي ما هو."
+  "كارت الإعلان جوه التطبيق بقى يظهر فعلاً أول ما تفتح التطبيق، ومش بيظهر تاني بعد ما تشوفه. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "Notices now work: a message we publish arrives in the phone's notification shade and opens the Wallpapers page of the installed version when tapped. An in-app card with a button that opens a link is added. Nothing else in the app changed."
+  "The in-app announcement card now appears when the app opens and only once per person. Nothing else in the app changed."
  ],
  "delta": 0,
- "deltaOf": 877,
+ "deltaOf": 878,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 879,
+   "ar": [
+    "كارت الإعلان جوه التطبيق بقى يظهر فعلاً أول ما تفتح التطبيق، ومش بيظهر تاني بعد ما تشوفه. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "The in-app announcement card now appears when the app opens and only once per person. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 878,
    "ar": [
@@ -5730,12 +5739,12 @@
    ]
   }
  ],
- "md5": "c5e0c7224044ae430e81bc735abae742",
+ "md5": "9654e845af768468cfdada71558f6d28",
  "notes_ar": "ودجت الآيات: تصحيح آية ٢:٢٨٦ في نص الودجت، رجعت كلمة «أَوْ». باقي التطبيق زي ما هو.",
  "notes_en": "Ayaat widget: verse 2:286 corrected in the widget text, the word «أَوْ» is back. Nothing else in the app changed.",
  "required": false,
  "size": 6779045,
  "tabs": [],
- "versionCode": 878,
+ "versionCode": 879,
  "versionName": "1.4"
 }
