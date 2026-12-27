@@ -1,15 +1,24 @@
 {
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.886.apk",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.887.apk",
  "changes_ar": [
-  "إصلاحين: الكارت بقى مايتكررش — بيتسجل إنك شفته أول ما تقفله. ومقاسات الكارت لو بايظة بترجع للمقاس الافتراضي بدل ما التطبيق يقفل. باقي التطبيق زي ما هو."
+  "إصلاحين: الكبسولة الذهبية مابقتش تظهر خالص لو مفيش نص زرار أو لينك. ومقاس الكارت (العرض والطول) اللي في الملف بقى بيتطبق فعلاً على الصندوق. باقي التطبيق زي ما هو."
  ],
  "changes_en": [
-  "Two fixes: the card is shown once and recorded when you close it, and a bad card size falls back to the default card instead of closing the app. Nothing else in the app changed."
+  "Two fixes: the gold capsule no longer appears at all when there is no button text or link, and the card width and height in the file now actually size the card box. Nothing else in the app changed."
  ],
  "delta": 0,
- "deltaOf": 885,
+ "deltaOf": 886,
  "deltaText": "0 B",
  "history": [
+  {
+   "code": 887,
+   "ar": [
+    "إصلاحين: الكبسولة الذهبية مابقتش تظهر خالص لو مفيش نص زرار أو لينك. ومقاس الكارت (العرض والطول) اللي في الملف بقى بيتطبق فعلاً على الصندوق. باقي التطبيق زي ما هو."
+   ],
+   "en": [
+    "Two fixes: the gold capsule no longer appears at all when there is no button text or link, and the card width and height in the file now actually size the card box. Nothing else in the app changed."
+   ]
+  },
   {
    "code": 886,
    "ar": [
@@ -5802,12 +5811,12 @@
    ]
   }
  ],
- "md5": "d021b6f2b98e7373099bc8d746d3626b",
+ "md5": "21b7b8ee7c1b0f6ae03044589a7a605b",
  "notes_ar": "ودجت الآيات: تصحيح آية ٢:٢٨٦ في نص الودجت، رجعت كلمة «أَوْ». باقي التطبيق زي ما هو.",
  "notes_en": "Ayaat widget: verse 2:286 corrected in the widget text, the word «أَوْ» is back. Nothing else in the app changed.",
  "required": false,
  "size": 6779045,
  "tabs": [],
- "versionCode": 886,
+ "versionCode": 887,
  "versionName": "1.4"
 }
