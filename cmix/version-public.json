@@ -1,0 +1,39 @@
+{
+ "versionCode": 905,
+ "versionName": "1.5",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.905.apk",
+ "md5": "967e89b3ca9fed70ed3d326fd6b1ecb0",
+ "size": 6779045,
+ "notes_ar": "تحديث: التطبيق بقى يفتح عادي على التثبيت الجديد، ومعاه خيار آيات/أذكار في ودجت الآيات الكبير واسم ودجت مواقيت الصلاة الجديد.",
+ "notes_en": "Update: the app now opens properly on a fresh install, and includes the آيات / أذكار choice in the big ayaat widget and the new Prayer Times widget name.",
+ "changes_ar": [
+  "التطبيق بقى يفتح صح على التثبيت الجديد، من غير ما يعلّق على بطاقة الصلاحيات.",
+  "رجع خيار آيات/أذكار جوه قسم المحتوى في إعدادات ودجت الآيات الكبير.",
+  "اسم ودجت مواقيت الصلاة بقى «الأيام مع مواقيت الصلاة» / Days with prayer times."
+ ],
+ "changes_en": [
+  "The app now opens properly on a fresh install, without getting stuck on the permissions card.",
+  "The آيات / أذكار choice is back in the Content section of the big ayaat widget settings.",
+  "The Prayer Times widget is renamed Days with prayer times (Arabic: الأيام مع مواقيت الصلاة)."
+ ],
+ "tabs": [],
+ "delta": 6779045,
+ "deltaText": "",
+ "deltaOf": 895,
+ "history": [
+  {
+   "code": 905,
+   "ar": [
+    "التطبيق بقى يفتح صح على التثبيت الجديد، من غير ما يعلّق على بطاقة الصلاحيات.",
+    "رجع خيار آيات/أذكار جوه قسم المحتوى في إعدادات ودجت الآيات الكبير.",
+    "اسم ودجت مواقيت الصلاة بقى «الأيام مع مواقيت الصلاة» / Days with prayer times."
+   ],
+   "en": [
+    "The app now opens properly on a fresh install, without getting stuck on the permissions card.",
+    "The آيات / أذكار choice is back in the Content section of the big ayaat widget settings.",
+    "The Prayer Times widget is renamed Days with prayer times (Arabic: الأيام مع مواقيت الصلاة)."
+   ]
+  }
+ ],
+ "required": true
+}
