@@ -1,20 +1,24 @@
 {
- "versionCode": 917,
+ "versionCode": 918,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.917.apk",
- "md5": "cf7441a17bc67c705b9dbba3467abfd3",
- "size": 6774949,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.918.apk",
+ "md5": "6774217b93e5d0b14466ecd837d533ab",
+ "size": 6750373,
  "required": false,
- "notes_ar": "نسخة ٩١٧ هي نسخة ٩١٥ بالظبط، ما اتغيرش فيها أي حاجة غير رقم البنية، عشان تنزّل فوق ٩١٦ من غير ما تمسح التطبيق. مفيش أي تغيير في الودجات.",
- "notes_en": "Build 917 is exactly build 915 with only the build number raised, so it installs over 916 without uninstalling. No widget changes at all.",
+ "notes_ar": "نسخة تجريبية: في إعدادات التطبيق بقى فيه صف اسمه «عرض الودجات العريضة» بأربع خطوات، وكل خطوة معروضة بصورة حقيقية من نفس الرسم اللي بيرسم الودج. اضغط على اللي يملأ شاشتك. لحد ما تختار، كل حاجة زي ٩١٧ بالظبط.",
+ "notes_en": "Test build: the app settings now have a 'Wide widget width' row with four steps, each shown as a real drawing from the same renderer that draws the widget. Tap the one that fills your screen. Until you tap anything, everything behaves exactly like 917.",
  "changes_ar": [
-  "نفس كود ٩١٥ بالحرف: نفس الودجات ونفس السلوك.",
-  "التغيير الوحيد هو رقم البنية ٩١٧ عشان التحديث ينزل فوق ٩١٦."
+  "إعدادات التطبيق: صف جديد «عرض الودجات العريضة» فيه أربع خطوات: زي ما هو، أعرض، أعرض أكتر، الأعرض. كل خطوة معروضة بصورة مرسومة بنفس الكود اللي بيرسم الودج، مش صورة معدّلة.",
+  "الضغط على خطوة يطبقها على الودجات العريضة كلها ويعيد رسمها فوراً.",
+  "الافتراضي «زي ما هو»، يعني قبل ما تختار أي حاجة السلوك زي ٩١٧ بالظبط.",
+  "ودجات ٢×٢ الاثنا عشر وشريط مشغل الوسائط العريض ما اتلمسوش."
  ],
  "changes_en": [
-  "Same code as 915 exactly: same widgets, same behaviour.",
-  "The only change is the build number 917 so the update installs over 916."
+  "App settings: a new 'Wide widget width' row with four steps: as now, wider, wider still, widest. Each step is drawn by the same renderer that draws the widget, not a doctored image.",
+  "Tapping a step applies it to all wide widgets and redraws them immediately.",
+  "Default is 'as now', so until you choose, behaviour is exactly 917.",
+  "The twelve 2x2 widgets and the wide media bar are untouched."
  ],
- "delta": 6774949,
+ "delta": 6750373,
  "deltaText": ""
 }
