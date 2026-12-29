@@ -1,21 +1,21 @@
 {
- "versionCode": 923,
+ "versionCode": 924,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.923.apk",
- "md5": "e60b24e9aea9aad40f11c289f00a10de",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.924.apk",
+ "md5": "9bf11ccf98bf9a6e763d3ac779c144c9",
  "size": 6783141,
  "required": false,
- "notes_ar": "الودجتات العريضة بقت تملا الخلية كلها على شاشات هونر، مفيش فراغ على اليمين والشمال زي الأول. الودجتات المربعة والمشغل الموسيقي ما اتلمسوش.",
- "notes_en": "The wide widgets now fill their whole cell on HONOR screens, with no empty space left on the sides. The square widgets and the music bar are unchanged.",
+ "notes_ar": "كروت صفحة الودجتات العريضة بقت واسعة زي كارت الساعة العريضة بالظبط، مفيش فراغ على اليمين والشمال. الودجتات نفسها على الشاشة ما اتغيرتش.",
+ "notes_en": "The wide cards on the Widgets page now fill their card like the Clock Wide one, with no empty space on the sides. The widgets themselves are unchanged.",
  "changes_ar": [
-  "الودجتات العريضة كلها (الساعة العريضة، الطقس، التقويم، تقويم الشهرين، مواقيت الصلاة، آية اليوم، الأيام، الصورة العريضة) بقت تملا الخلية بالكامل على هونر.",
-  "أحجام الودجتات العريضة اتظبطت على مقاس خلية هونر ٤×٢ و٤×١، فبقت تاخد مكانها الصح من أول مرة.",
-  "الودجتات المربعة (٢×٢) والمشغل الموسيقي العريض ما اتغيرش فيهم أي حاجة."
+  "كروت صفحة الودجتات العريضة (الصورة العريضة، الطقس العريض، التقويم، تقويم الشهرين، الأيام مع مواقيت الصلاة) بقت واسعة زي كارت الساعة العريضة.",
+  "الودجتات المربعة (٢×٢) زي ما هي، والمشغل الموسيقي العريض كمان.",
+  "الودجتات على الشاشة الرئيسية ما اتلمسوش في التحديث ده."
  ],
  "changes_en": [
-  "All the wide widgets (clock wide, weather, calendar, two-month calendar, prayer times, Quran verse, weekdays, wide photo) now fill the whole cell on HONOR.",
-  "The wide widgets' sizes now match the HONOR 4x2 and 4x1 cell, so they land in the right place the first time.",
-  "The square 2x2 widgets and the wide music bar are unchanged."
+  "The wide cards on the Widgets page (Photo Wide, Weather Wide, Calendar, Two-Month Calendar, Days with prayer times) now fill their card like Clock Wide does.",
+  "The square 2x2 widgets and the wide music bar are unchanged.",
+  "The widgets on the home screen are untouched in this update."
  ],
  "delta": 6783141,
  "deltaText": ""
