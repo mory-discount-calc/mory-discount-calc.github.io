@@ -1,20 +1,22 @@
 {
- "versionCode": 915,
+ "versionCode": 916,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.915.apk",
- "md5": "30a0d2ddabf2ed24a76100bf513ce65d",
- "size": 6774949,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.916.apk",
+ "md5": "4d332b39d5286571e03b2df5f3d365b7",
+ "size": 6758720,
  "required": false,
- "notes_ar": "نسخة تجريبية: النصوص الثابتة في شريط مشغل الوسائط العريض ٤×١ بقت إنجليزي زي المعاينة، وعلى الشاشة الرئيسية كمان. حالة التشغيل زي ما هي.",
- "notes_en": "Test build: the fixed labels in the wide 4x1 media player bar are now English like the preview, on the home screen too. Playing state unchanged.",
+ "notes_ar": "نسخة تجريبية: الودجات العريضة ٤×٢ بقت تقيس حجم الخلية الحقيقي على اللانشر وترسم بالمقاس ده بالظبط، فبقت تملأ الخلية بدون تمدد وبدون هوامش على الجانبين. ودجات ٢×٢ وشريط مشغل الوسائط العريض ما اتغيروش.",
+ "notes_en": "Test build: the wide 4x2 widgets now measure their real cell on the launcher and draw at exactly that size, so they fill the cell with no stretch and no side margins. The 2x2 widgets and the wide media bar are unchanged.",
  "changes_ar": [
-  "شريط مشغل الوسائط ٤×١: النصوص الثابتة (لا يوجد تشغيل الآن، اضغط للتشغيل، السماح بالوصول للإشعارات) بقت إنجليزي على الشاشة الرئيسية زي المعاينة بالظبط.",
-  "حالة التشغيل ما اتغيرتش: اسم الأغنية والفنان والأزرار زي ما هي."
+  "الودجات العريضة ٤×٢ (اليوم، الساعة العريضة، الطقس، التقويم، كارت الصلاة، آية ٤×٢، صورة عريضة، تقويم شهرين، الزجاج، الساعة الطويلة، ساعة الصلاة، أسبوع الصلاة، آية ٤×١، مواقيت الصلاة) بقت تاخد مقاس الخلية الحقيقي وتترسم عليه، فمفيش فراغات على اليمين والشمال ومفيش تمدد.",
+  "لو القياس ماوصلش للتطبيق لأي سبب، الودج يرجع يرسم زي النسخة اللي قبلها بالظبط من غير أي تمدد.",
+  "ودجات ٢×٢ الاثنا عشر زي ما هي بالحرف، وشريط مشغل الوسائط العريض زي ما هو."
  ],
  "changes_en": [
-  "Wide 4x1 media bar: the fixed idle labels (No Music Playing, Tap to Play, allow notification access) are now English on the home screen, exactly as the preview shows them.",
-  "The playing state is unchanged: song title, artist and buttons as they are."
+  "All wide 4x2 widgets (Yawm, wide clock, weather, calendar, prayer card, 4x2 verse, wide photo, two-month calendar, glass, tall clock, prayer clock, prayer week, 4x1 verse, prayer times) now take the cell's real size and draw at it, so no side gaps and no stretching.",
+  "If the measurement does not reach the app for any reason, the widget draws exactly like the previous build, with nothing stretched.",
+  "The twelve 2x2 widgets are unchanged, and so is the wide media bar."
  ],
- "delta": 6774949,
+ "delta": 6758720,
  "deltaText": ""
 }
