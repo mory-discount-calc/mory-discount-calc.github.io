@@ -1,21 +1,19 @@
 {
- "versionCode": 924,
+ "versionCode": 925,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.924.apk",
- "md5": "9bf11ccf98bf9a6e763d3ac779c144c9",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.925.apk",
+ "md5": "843936f9543d4c45d2d3dbf3ecd03dc8",
  "size": 6783141,
  "required": false,
- "notes_ar": "كروت صفحة الودجتات العريضة بقت واسعة زي كارت الساعة العريضة بالظبط، مفيش فراغ على اليمين والشمال. الودجتات نفسها على الشاشة ما اتغيرتش.",
- "notes_en": "The wide cards on the Widgets page now fill their card like the Clock Wide one, with no empty space on the sides. The widgets themselves are unchanged.",
+ "notes_ar": "كارت الصورة العريضة في صفحة الودجتات بقى واسع زي باقي الكروت العريضة. الودجتات نفسها على الشاشة ما اتغيرتش.",
+ "notes_en": "The Photo Wide card on the Widgets page now fills its card like the other wide cards. The widgets themselves are unchanged.",
  "changes_ar": [
-  "كروت صفحة الودجتات العريضة (الصورة العريضة، الطقس العريض، التقويم، تقويم الشهرين، الأيام مع مواقيت الصلاة) بقت واسعة زي كارت الساعة العريضة.",
-  "الودجتات المربعة (٢×٢) زي ما هي، والمشغل الموسيقي العريض كمان.",
-  "الودجتات على الشاشة الرئيسية ما اتلمسوش في التحديث ده."
+  "كارت الصورة العريضة بقى واسع زي باقي الكروت العريضة، مفيش فراغ على اليمين والشمال.",
+  "باقي الكروت زي ما هي، والودجتات على الشاشة الرئيسية ما اتلمستش."
  ],
  "changes_en": [
-  "The wide cards on the Widgets page (Photo Wide, Weather Wide, Calendar, Two-Month Calendar, Days with prayer times) now fill their card like Clock Wide does.",
-  "The square 2x2 widgets and the wide music bar are unchanged.",
-  "The widgets on the home screen are untouched in this update."
+  "The Photo Wide card now fills its card like the other wide cards, with no empty space on the sides.",
+  "Every other card is unchanged, and the home-screen widgets are untouched."
  ],
  "delta": 6783141,
  "deltaText": ""
