@@ -1,20 +1,22 @@
 {
- "versionCode": 922,
+ "versionCode": 923,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.922.apk",
- "md5": "7d6aeecb99c2366c744cb8e6bd6f243c",
- "size": 6774949,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.923.apk",
+ "md5": "e60b24e9aea9aad40f11c289f00a10de",
+ "size": 6783141,
  "required": false,
- "notes_ar": "نسخة ٩٢٢ هي نسخة ٩١٥ بالحرف، ما اتغيرش فيها أي حاجة غير رقم البنية عشان تنزل فوق النسخة اللي عندك من غير ما تمسح التطبيق. مفيش أي تغيير في الودجات ولا في الإعدادات.",
- "notes_en": "Build 922 is build 915 exactly, with nothing changed except the build number so it installs over the version you have without uninstalling. No widget changes and no settings changes.",
+ "notes_ar": "الودجتات العريضة بقت تملا الخلية كلها على شاشات هونر، مفيش فراغ على اليمين والشمال زي الأول. الودجتات المربعة والمشغل الموسيقي ما اتلمسوش.",
+ "notes_en": "The wide widgets now fill their whole cell on HONOR screens, with no empty space left on the sides. The square widgets and the music bar are unchanged.",
  "changes_ar": [
-  "نفس كود ٩١٥ بالحرف: نفس الودجات، نفس الإعدادات، نفس كل حاجة.",
-  "التغيير الوحيد هو رقم البنية ٩٢٢ عشان التحديث ينزل فوق النسخة الحالية."
+  "الودجتات العريضة كلها (الساعة العريضة، الطقس، التقويم، تقويم الشهرين، مواقيت الصلاة، آية اليوم، الأيام، الصورة العريضة) بقت تملا الخلية بالكامل على هونر.",
+  "أحجام الودجتات العريضة اتظبطت على مقاس خلية هونر ٤×٢ و٤×١، فبقت تاخد مكانها الصح من أول مرة.",
+  "الودجتات المربعة (٢×٢) والمشغل الموسيقي العريض ما اتغيرش فيهم أي حاجة."
  ],
  "changes_en": [
-  "Same code as 915 exactly: same widgets, same settings, everything identical.",
-  "The only change is the build number 922 so the update installs over the current build."
+  "All the wide widgets (clock wide, weather, calendar, two-month calendar, prayer times, Quran verse, weekdays, wide photo) now fill the whole cell on HONOR.",
+  "The wide widgets' sizes now match the HONOR 4x2 and 4x1 cell, so they land in the right place the first time.",
+  "The square 2x2 widgets and the wide music bar are unchanged."
  ],
- "delta": 6774949,
+ "delta": 6783141,
  "deltaText": ""
 }
