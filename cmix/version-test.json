@@ -1,28 +1,20 @@
 {
- "versionCode": 921,
+ "versionCode": 922,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.921.apk",
- "md5": "1e9063e81bd04e4e44c6ccfaef53b652",
- "size": 6750373,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.922.apk",
+ "md5": "7d6aeecb99c2366c744cb8e6bd6f243c",
+ "size": 6774949,
  "required": false,
- "notes_ar": "نسخة تجريبية: صف «عرض الودجات العريضة» بقى بيتضاف بعد ما صفحة الإعدادات تتركب وتتعرض، فوق «Test channel» مباشرة. وفي علامة صغيرة · W جنب كلام Test channel عشان نعرف إن الكود اشتغل.",
- "notes_en": "Test build: the 'Wide widget width' row is now added after the settings page is built and attached, directly above 'Test channel'. There is also a small marker · W next to the Test channel text so we can see whether this code ran.",
+ "notes_ar": "نسخة ٩٢٢ هي نسخة ٩١٥ بالحرف، ما اتغيرش فيها أي حاجة غير رقم البنية عشان تنزل فوق النسخة اللي عندك من غير ما تمسح التطبيق. مفيش أي تغيير في الودجات ولا في الإعدادات.",
+ "notes_en": "Build 922 is build 915 exactly, with nothing changed except the build number so it installs over the version you have without uninstalling. No widget changes and no settings changes.",
  "changes_ar": [
-  "الصف بيتضاف دلوقتي بعد ما الصفحة تتركب وتتضاف للعرض، مش أثناء بناء الصفحة، وفوق «Test channel» مباشرة.",
-  "علامة صغيرة « · W» جنب كلام Test channel: وجودها معناه إن كود ٩٢١ شغال على جهازه.",
-  "أربع خطوات: زي ما هو، أعرض، أعرض أكتر، الأعرض، كل واحدة مرسومة بنفس كود رسم الودج.",
-  "الضغط على خطوة يطبقها على الودجات العريضة كلها ويعيد رسمها فوراً.",
-  "الافتراضي «زي ما هو»، يعني قبل ما تختار أي حاجة السلوك زي ٩١٧.",
-  "ودجات ٢×٢ الاثنا عشر وشريط مشغل الوسائط العريض ما اتلمسوش."
+  "نفس كود ٩١٥ بالحرف: نفس الودجات، نفس الإعدادات، نفس كل حاجة.",
+  "التغيير الوحيد هو رقم البنية ٩٢٢ عشان التحديث ينزل فوق النسخة الحالية."
  ],
  "changes_en": [
-  "The row is now added after the page is built and attached, not during the build, directly above 'Test channel'.",
-  "A small ' · W' marker next to the Test channel text: if it is there, this build's code is running on his phone.",
-  "Four steps: as now, wider, wider still, widest, each drawn by the same renderer that draws the widget.",
-  "Tapping a step applies it to all wide widgets and redraws them immediately.",
-  "Default is 'as now', so until you choose, behaviour is 917.",
-  "The twelve 2x2 widgets and the wide media bar are untouched."
+  "Same code as 915 exactly: same widgets, same settings, everything identical.",
+  "The only change is the build number 922 so the update installs over the current build."
  ],
- "delta": 6750373,
+ "delta": 6774949,
  "deltaText": ""
 }
