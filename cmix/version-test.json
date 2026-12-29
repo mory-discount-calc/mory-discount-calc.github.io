@@ -2,8 +2,8 @@
  "versionCode": 916,
  "versionName": "1.5",
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.916.apk",
- "md5": "4d332b39d5286571e03b2df5f3d365b7",
- "size": 6758720,
+ "md5": "19a7d28ef7160f815ae49d9a1243b0d2",
+ "size": 6750528,
  "required": false,
  "notes_ar": "نسخة تجريبية: الودجات العريضة ٤×٢ بقت تقيس حجم الخلية الحقيقي على اللانشر وترسم بالمقاس ده بالظبط، فبقت تملأ الخلية بدون تمدد وبدون هوامش على الجانبين. ودجات ٢×٢ وشريط مشغل الوسائط العريض ما اتغيروش.",
  "notes_en": "Test build: the wide 4x2 widgets now measure their real cell on the launcher and draw at exactly that size, so they fill the cell with no stretch and no side margins. The 2x2 widgets and the wide media bar are unchanged.",
@@ -17,6 +17,6 @@
   "If the measurement does not reach the app for any reason, the widget draws exactly like the previous build, with nothing stretched.",
   "The twelve 2x2 widgets are unchanged, and so is the wide media bar."
  ],
- "delta": 6758720,
+ "delta": 6750528,
  "deltaText": ""
 }
