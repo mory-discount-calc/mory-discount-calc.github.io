@@ -1,1 +1,20 @@
-{"versionCode": 914, "versionName": "1.5", "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.914.apk", "md5": "07b079b286b90f67f92c392e16d72b08", "size": 6774949, "required": false, "notes_ar": "نسخة تجريبية: كل الودجت بقت بتعرض الصورة بنسبتها الحقيقية جوه الخلية (fitCenter) زي ودجت البطاريات 4، فالشكل ما بيتمططش في خلية أطول. مفيش أي تغيير في كود الرسم.", "notes_en": "Test build: every widget now shows its image at its true ratio inside the cell (fitCenter), the same as the four-icon battery widget, so shapes are no longer stretched in a taller cell. No drawing code changed.", "changes_ar": ["كل الودجت الـ27 بقى عرضها fitCenter بدل fitXY، فالصورة بتتحفظ بنسبتها وتتوسط بدل ما تتمطط."], "changes_en": ["All 27 widgets now use fitCenter instead of fitXY, so the image keeps its ratio and is centred instead of being stretched."], "delta": 6774949, "deltaText": ""}
+{
+ "versionCode": 915,
+ "versionName": "1.5",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.915.apk",
+ "md5": "30a0d2ddabf2ed24a76100bf513ce65d",
+ "size": 6774949,
+ "required": false,
+ "notes_ar": "نسخة تجريبية: النصوص الثابتة في شريط مشغل الوسائط العريض ٤×١ بقت إنجليزي زي المعاينة، وعلى الشاشة الرئيسية كمان. حالة التشغيل زي ما هي.",
+ "notes_en": "Test build: the fixed labels in the wide 4x1 media player bar are now English like the preview, on the home screen too. Playing state unchanged.",
+ "changes_ar": [
+  "شريط مشغل الوسائط ٤×١: النصوص الثابتة (لا يوجد تشغيل الآن، اضغط للتشغيل، السماح بالوصول للإشعارات) بقت إنجليزي على الشاشة الرئيسية زي المعاينة بالظبط.",
+  "حالة التشغيل ما اتغيرتش: اسم الأغنية والفنان والأزرار زي ما هي."
+ ],
+ "changes_en": [
+  "Wide 4x1 media bar: the fixed idle labels (No Music Playing, Tap to Play, allow notification access) are now English on the home screen, exactly as the preview shows them.",
+  "The playing state is unchanged: song title, artist and buttons as they are."
+ ],
+ "delta": 6774949,
+ "deltaText": ""
+}
