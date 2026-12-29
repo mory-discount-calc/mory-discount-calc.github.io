@@ -1,19 +1,19 @@
 {
- "versionCode": 915,
+ "versionCode": 917,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.915.apk",
- "md5": "30a0d2ddabf2ed24a76100bf513ce65d",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.917.apk",
+ "md5": "cf7441a17bc67c705b9dbba3467abfd3",
  "size": 6774949,
  "required": false,
- "notes_ar": "نسخة تجريبية: النصوص الثابتة في شريط مشغل الوسائط العريض ٤×١ بقت إنجليزي زي المعاينة، وعلى الشاشة الرئيسية كمان. حالة التشغيل زي ما هي.",
- "notes_en": "Test build: the fixed labels in the wide 4x1 media player bar are now English like the preview, on the home screen too. Playing state unchanged.",
+ "notes_ar": "نسخة ٩١٧ هي نسخة ٩١٥ بالظبط، ما اتغيرش فيها أي حاجة غير رقم البنية، عشان تنزّل فوق ٩١٦ من غير ما تمسح التطبيق. مفيش أي تغيير في الودجات.",
+ "notes_en": "Build 917 is exactly build 915 with only the build number raised, so it installs over 916 without uninstalling. No widget changes at all.",
  "changes_ar": [
-  "شريط مشغل الوسائط ٤×١: النصوص الثابتة (لا يوجد تشغيل الآن، اضغط للتشغيل، السماح بالوصول للإشعارات) بقت إنجليزي على الشاشة الرئيسية زي المعاينة بالظبط.",
-  "حالة التشغيل ما اتغيرتش: اسم الأغنية والفنان والأزرار زي ما هي."
+  "نفس كود ٩١٥ بالحرف: نفس الودجات ونفس السلوك.",
+  "التغيير الوحيد هو رقم البنية ٩١٧ عشان التحديث ينزل فوق ٩١٦."
  ],
  "changes_en": [
-  "Wide 4x1 media bar: the fixed idle labels (No Music Playing, Tap to Play, allow notification access) are now English on the home screen, exactly as the preview shows them.",
-  "The playing state is unchanged: song title, artist and buttons as they are."
+  "Same code as 915 exactly: same widgets, same behaviour.",
+  "The only change is the build number 917 so the update installs over 916."
  ],
  "delta": 6774949,
  "deltaText": ""
