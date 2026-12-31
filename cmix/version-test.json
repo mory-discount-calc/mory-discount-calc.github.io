@@ -1,22 +1,22 @@
 {
- "versionCode": 927,
+ "versionCode": 928,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.927.apk",
- "md5": "f98fa535b9117cea173682a027d46769",
- "size": 6783141,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.928.apk",
+ "md5": "d580e762e6c2d877367d41e4d1da46d2",
+ "size": 6980126,
  "required": false,
- "notes_ar": "الصورة الصغيرة والصورة العريضة بقى كل واحد ليه صورته لوحده. تغيير الصورة في واحدة مش بيغيّر التانية، والمسح كمان.",
- "notes_en": "The small Photo widget and Photo Wide now keep their own picture. Changing one no longer changes the other, and clearing one leaves the other alone.",
+ "notes_ar": "ويدجت جديد: شريط الصلاة. شريط مواقيت الصلاة مع العد التنازلي للصلاة القادمة، بنفس مقاس ويدجت آيات وايد.",
+ "notes_en": "New widget: Prayer Bar. A prayer timeline with a countdown to the next prayer, at the same size as the Ayaat wide widget.",
  "changes_ar": [
-  "ويدجت الصورة الصغيرة وويدجت الصورة العريضة بقى لكل واحد ملف صورة مستقل، فمش بيتشاركوا نفس الصورة.",
-  "أي صورة انت مختارها دلوقتي على الصورة العريضة بتتنقل لوحدها أول ما التحديث يشتغل، فمش هتخسر حاجة.",
-  "زر مسح الصورة في العريضة بقى بيمسح صورة العريضة بس، ومش بيعيد رسم الصورة الصغيرة."
+  "ويدجت جديد «شريط الصلاة»: شريط مواقيت الصلاة مع العد التنازلي للصلاة القادمة، بنفس مقاس وحواف ويدجت آيات وايد.",
+  "الكارت بياخد ألوان التطبيق، ومعاه إطار الزجاج اللي في باقي الويدجتات، وتحكّم في لون الكبسولة اللي فيها الساعة.",
+  "شاشة ضبط شريط الصلاة بنفس أقسام شاشة آيات وايد: الحجم واللون وتأثير الزجاج والحواف والمحتوى."
  ],
  "changes_en": [
-  "The small Photo widget and Photo Wide now use separate image files instead of sharing one.",
-  "Any picture you already picked on Photo Wide is carried over automatically the first time the update runs, so nothing is lost.",
-  "The clear button on Photo Wide now clears only the wide picture and no longer repaints the small widget."
+  "New \"Prayer Bar\" widget: a prayer timeline with a countdown to the next prayer, at the same size and corners as the Ayaat wide widget.",
+  "The card follows the app colours, keeps the shared glass frame, and has a colour control for the clock capsule.",
+  "Its settings screen has the same sections as the Ayaat wide screen: Size, Color, Glass effect, Widget corners and Content."
  ],
- "delta": 6783141,
+ "delta": 581440,
  "deltaText": ""
 }
