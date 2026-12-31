@@ -1,26 +1,28 @@
 {
- "versionCode": 937,
+ "versionCode": 938,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.937.apk",
- "md5": "010de2c334186aeb324d77474e66ad0b",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.938.apk",
+ "md5": "fc61d2deefee66dc4c84208f86c17fab",
  "size": 6894110,
  "required": false,
- "notes_ar": "كارت الصلاة بقى بنفس حجم كارت شريط الصلاة بالظبط: 250×125، بنفس الإطار المضيء وبنفس هوامش 16dp من اليمين والشمال وحوالين الكبسولة، وصورة الكارت في الجاليري اتجدّدت على الشكل الجديد.",
- "notes_en": "The Prayer Card now matches the Prayer Bar card: 250x125, the same lit frame, and the same 16 dp margins on both sides and around the capsule. Its gallery card image was regenerated to match.",
+ "notes_ar": "شاشة تخصيص كارت الصلاة بقت بترسم المعاينة بنفس طريقة شاشة شريط الصلاة بالظبط: بنفس مقاس الكارت الحقيقي وبنفس الإطار، فالكارت في المعاينة بقى زي اللي على الشاشة الرئيسية.",
+ "notes_en": "The Prayer Card's Customize screen now draws its preview exactly the way the Prayer Bar's screen does: the real card size, the same frame, and no forced scaling, so the preview matches the card on the home screen.",
  "changes_ar": [
-  "كارت الصلاة بقى 250×125 زي شريط الصلاة بالظبط (كان 141 ارتفاع)، فبقى بيقعد في خانته بنفس الفراغ فوق وتحت، ونصف قطر الحواف بقى 21dp زي الشريط.",
-  "الإطار المضيء بقى هو نفسه بتاع شريط الصلاة: نفس السماكة 1dp ونفس التلاشي، لأنه بقى مرسوم على نفس حجم الكارت.",
-  "الهوامش بقت زي الشريط: أعمدة المواقيت اتحركت لجوه لحد ما أطراف أوقات الصلاة تبقى على 16dp و234dp، والخط الفاصل بقى من 16 لـ234، وحشو الكبسولة بقى 8dp زي كبسولة الشريط.",
-  "كل المحتوى بيكبر ويصغر مع ارتفاع الكارت، فالتاريخ والخط العربي وأسماء الصلوات والمواقيت والعد التنازلي بقوا أصغر بـ11% من قبل، ومفيش أي عنصر اتشال، بالعربي والإنجليزي.",
-  "صورة الكارت في الجاليري اتجدّدت بنفس الشكل الجديد وبنفس طريقة كارت شريط الصلاة، فالصورة والودجت مابقوش يختلفوا."
+  "المعاينة مابقتش تمر على المسار القديم: بترسم الكارت بعرض الشاشة ناقص 24dp من كل ناحية وارتفاع نص العرض، بدل صورة صغيرة كانت بتتكبر بعد كده.",
+  "الإطار في المعاينة رجع الشكل المضيء بتاع الزوايا (أعلى شمال وأسفل يمين) بدل الوضع اللي كان بيرسم الإطار متساوي وتقيل على الأربع جوانب.",
+  "المعاينة بقت بترسم بمقياس 1.0 بدل المقياس المكبّر، فالنص رجع بنفس حجمه الحقيقي زي الودجت بدل ما يبان أكبر.",
+  "الصورة بقت بحجم الشاشة الكامل ومن غير أي إعادة تحجيم، فالتبكسلة (pixelation) اختفت.",
+  "المعاينة بتتحدّث مع أي تغيير في أي كنترول على الشاشة، زي شاشة شريط الصلاة بالظبط.",
+  "مقاسات المعاينة بقت هي هي بتاعة شريط الصلاة: 24dp مسافة من كل ناحية، ارتفاع نص العرض، و6dp فوق وتحت جوه حاوية بارتفاع الصورة +12dp."
  ],
  "changes_en": [
-  "The Prayer Card is now 250x125 like the Prayer Bar (it was 141 tall), so it sits in its cell with the same air above and below, and its corner radius is 21 dp like the bar's.",
-  "Its lit frame is now identical to the Prayer Bar's: same 1 dp thickness and same fade, because it is drawn on the same card size.",
-  "Margins now match: the prayer columns moved out until the times sit on 16 dp and 234 dp, the divider runs 16 to 234, and the capsule's padding is 8 dp like the bar's.",
-  "Everything scales with the card height, so the date, calligraphy, prayer names, times and countdown are 11% smaller than before. Nothing was removed, in either language.",
-  "The gallery card image was regenerated with the new shape and the Prayer Bar's recipe, so the image and the widget can no longer disagree."
+  "The preview no longer uses the old shared path: it draws the card at the screen width minus 24 dp on each side and half that as its height, instead of a small bitmap that was scaled up afterwards.",
+  "The frame in the preview is the lit-corner frame again (bright top-left and bottom-right) instead of the edge-fit mode that drew a heavy, even edge on all four sides.",
+  "The preview draws at a 1.0 scale instead of the inflated scale, so the text is the card's real text size instead of the old bigger one.",
+  "The bitmap is now full screen width with no resampling, so the pixelation is gone.",
+  "The preview refreshes on every control change, exactly like the Prayer Bar's screen.",
+  "Its measurements are now identical to the Prayer Bar preview's: 24 dp inset each side, height half the width, and 6 dp above and below inside a container 12 dp taller than the picture."
  ],
- "delta": 73008,
+ "delta": 0,
  "deltaText": ""
 }
