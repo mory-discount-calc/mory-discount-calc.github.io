@@ -1,25 +1,25 @@
 {
- "versionCode": 944,
+ "versionCode": 945,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.944.apk",
- "md5": "2963858c7194b3b49debd1451b35ffd7",
- "size": 6877726,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.945.apk",
+ "md5": "1b39bf8e9db852646b1b2ddd52205736",
+ "size": 6894110,
  "required": false,
- "notes_ar": "الشرطة تحت وقت الصلاة القادمة بقت بيضا بالكامل وبنفس المسافة اللي بين اسم الصلاة ووقتها، فالسطرين والشرطة بقوا متساويين. وكارت المعرض في صفحة الودجتس بقى بيرسم الودجت نفسه ببيانات النهارده، ومقاسه بقى 2:1 كامل زي باقي الكروت فمحتواه بقى بنفس حجم الكروت التانية.",
- "notes_en": "The underline under the next prayer's time is now full white with the same gap as between the prayer name and its time, so name, time and line read as three evenly spaced rows. The gallery card in the widgets page now draws the widget itself with today's date and times, at a full 2:1 size like the sibling cards, so its contents read at the same size as theirs.",
+ "notes_ar": "الشرطة تحت وقت الصلاة القادمة بقت تخينه وبيضا بالكامل، وباينة على قدها في الودجت وفي شاشة التخصيص مش شعرة رمادي. والمسافة بينها وبين الوقت زي المسافة بين اسم الصلاة والوقت بالظبط. وصورة الودجت في نافذة الإضافة للشاشة الرئيسية بقت نفس كارت المعرض: نفس التصميم، نفس الشرطة البيضا، ومواقيت النهارده، مش الصورة القديمة الباهتة.",
+ "notes_en": "The underline under the next prayer's time is now thick enough to read at the real widget size and full white, not a faint grey hairline, with the same gap below the time as the gap between the prayer name and its time. The Add-to-Home-screen preview is now the same card as the gallery: same design, same white line, today's data, instead of the old washed-out picture.",
  "changes_ar": [
-  "الشرطة بقت بيضا بالكامل زي الوقت واسم الصلاة، مش شفافة.",
-  "المسافة بين الوقت والشرطة بقت نفس المسافة بين اسم الصلاة والوقت.",
-  "كارت المعرض في التطبيق بقى بيرسم الودجت الحقيقي: تاريخ ومواقيت النهارده، والشرطة تحت الصلاة القادمة، مش بيانات نموذج قديمة.",
-  "مقاس صورة كارت المعرض بقى 2:1 بالظبط زي مكانه، فالكارت بقى بعرض باقي الكروت ومحتواه مش مصغّر.",
-  "صورة الودجت في پيكر اللانشر اتعملت من جديد بنفس الشكل."
+  "الشرطة تحت الوقت بقت تخينة (حوالي 6 بكسل على كارت 960) وبيضا بالكامل، فباينة في الودجت على الشاشة الرئيسية وفي شاشة التخصيص.",
+  "المسافة بين الوقت والشرطة اتظبطت على نفس مسافة اسم الصلاة والوقت.",
+  "الشرطة متمركزة تحت الوقت بالظبط وواخدة حوالي نص عرض الأرقام.",
+  "صورة الودجت اللي بتظهر في نافذة (إضافة للشاشة الرئيسية) بقت بتتعمل من نفس كارت المعرض: كارت غامق، نفس الخط الأبيض، ومواقيت النهارده.",
+  "الصورة دي بتتعاد كل بناء فمش بتفضل على تصميم قديم."
  ],
  "changes_en": [
-  "The underline is now full white like the time and the prayer name, not translucent.",
-  "The gap between the time and the underline equals the gap between the prayer name and the time.",
-  "The in-app gallery card now draws the real widget: today's date and prayer times with the underline under the next prayer, instead of old sample data.",
-  "The gallery card bitmap is now exactly 2:1 to match its slot, so the card is as wide as the sibling cards and its contents are no longer shrunk.",
-  "The launcher picker image was rebuilt with the same look."
+  "The underline is now thick enough to survive at the real widget size (about 6 px on a 960 card) and pure white, so it reads on the home widget and on the Customize screen.",
+  "Its gap below the time now equals the gap between the prayer name and the time.",
+  "It is centred under the time at about half the width of the digits.",
+  "The Add-to-Home-screen preview is generated from the same gallery card: dark card, same white line, today's date and times, instead of the old washed-out image.",
+  "That image is regenerated on every build, so it cannot keep an old design."
  ],
  "delta": 0,
  "deltaText": ""
