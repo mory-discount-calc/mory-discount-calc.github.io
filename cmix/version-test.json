@@ -1,23 +1,23 @@
 {
- "versionCode": 941,
+ "versionCode": 942,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.941.apk",
- "md5": "a2427eaa15a174611d9fe4e2d07ba4d1",
- "size": 6898206,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.942.apk",
+ "md5": "e36db2ebcccaf67b9e4d679ea762035f",
+ "size": 6873630,
  "required": false,
- "notes_ar": "فصل إعدادات ودجت الطقس 4×2 عن ودجت الطقس العادي اتعمل من غير أي هاندل مترجم: الودجت 4×2 بقى بياخد بادئة مفاتيح خاصة (w4_) هو وريندرره، والقيم القديمة بتتنسخ مرة واحدة.",
- "notes_en": "The 4x2 weather widget's settings are now separate from the plain weather widget's without any translating handle: the 4x2 uses its own key prefix (w4_) in its screen and its renderer, and the old values are copied across once.",
+ "notes_ar": "ودجت أيام الأسبوع مع مواقيت الصلاة بقى بنفس حجم شريط الصلاة بالظبط: نفس العرض ونفس الهوامش ونفس استدارة الحواف، والارتفاع بس اللي قل من 141 لـ 125. والمربع اللي حوالين الصلاة القادمة بقى مستطيل باستدارة خفيفة حوالين اسم الصلاة والوقت اللي تحته، زي الكارت الصح.",
+ "notes_en": "The weekdays-with-prayer-times widget now matches the Prayer Bar exactly: same width, same margins, same corner radius, with only the height reduced from 141 to 125. The next-prayer highlight is now a slightly rounded rectangle wrapping the prayer name and the time under it, like the correct card.",
  "changes_ar": [
-  "الودجت 4×2 بقى بياخد بادئة مفاتيح خاصة بيه (w4_) بدل ما يشارك بادئة الطقس العادي (wx_): الحجم، الزجاج، تشغيل الزجاج، لون الزجاج، سماكة الزجاج، لون المحتوى، الحواف، الشفافية، الخلفية، شكل اللوحة.",
-  "الريندرر بيقرا نفس المفاتيح العشرة بالاسم، من غير أي طبقة تحويل على البريفرنسات.",
-  "النسخة الأولى بقت أبسط: القيمة بتتنسخ من wx_ لـ w4_ بس لو مفتاح w4_ لسه مش موجود، من غير أي مفتاح إضافي في البريفرنسات.",
-  "بيانات الطقس نفسها (الحرارة والتوقعات ووقت التحديث) فضلت مشتركة زي ما هي."
+  "الارتفاع قل من 141 لـ 125، والعرض والهوامش واستدارة الحواف زي كارت شريط الصلاة بالظبط.",
+  "المحتوى اتصغّر بنفس النسبة واتوسّط في الكارت الجديد، والتصميم نفسه ما اتغيرش.",
+  "مربع الصلاة القادمة بقى مستطيل باستدارة خفيفة حوالين اسم الصلاة والوقت تحته، مش حوالين الوقت لوحده.",
+  "كارت المعرض اتعمل من جديد على المقاس الجديد 2:1 عشان يطلع زي شريط الصلاة في صفحة الودجتس."
  ],
  "changes_en": [
-  "The 4x2 weather widget now uses its own key prefix (w4_) instead of sharing the plain weather widget's (wx_): size, glass, glass on/off, glass colour, glass width, ink, corners, transparency, background and dashboard style.",
-  "Its renderer reads those same ten keys by name, with no translating layer over the preferences at all.",
-  "The first-time copy is simpler now: a value moves from wx_ to w4_ only while the w4_ key is still missing, and no extra key is written.",
-  "The weather data itself (temperature, forecast, update time) stays shared as before."
+  "Height reduced from 141 to 125; width, margins and corner radius now match the Prayer Bar card exactly.",
+  "The content is scaled down to match and centred in the new card; the design itself is unchanged.",
+  "The next-prayer highlight is a slightly rounded rectangle around the prayer name and the time under it, not around the time alone.",
+  "The gallery card was regenerated at the new 2:1 geometry so it looks like the Prayer Bar's in the widgets page."
  ],
  "delta": 0,
  "deltaText": ""
