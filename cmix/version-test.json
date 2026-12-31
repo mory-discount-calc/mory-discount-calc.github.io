@@ -1,22 +1,22 @@
 {
- "versionCode": 931,
+ "versionCode": 932,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.931.apk",
- "md5": "d11457a2782b9d17299fb99a6cf7d8d2",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.932.apk",
+ "md5": "5b874a611cb5ba8f3ab219f262754921",
  "size": 6861342,
  "required": false,
- "notes_ar": "كارت شريط الصلاة في الجاليري بقى زي كارت آيات وأذكار بالظبط: نفس الجلاس الفاتح ونفس الإطار المضيء اللي في الركنين.",
- "notes_en": "The Prayer Bar card in the gallery now looks exactly like the Ayaat & Azkar card: same light glass and the same lit frame at the corners.",
+ "notes_ar": "شريط الصلاة: لون المحتوى ولون الأكسنت بقوا تحكّمين لوحدهم، ولون الكبسولة بقى للكبسولة بس، وزرار الرجوع للوضع الافتراضي بيرجّع سماكة الإطار لـ1.",
+ "notes_en": "Prayer Bar: Content color and Accent color are now separate controls, Capsule color covers the capsule only, and Reset to default puts Frame thickness back to 1.",
  "changes_ar": [
-  "كارت شريط الصلاة في الجاليري بقى بنفس جلاس كارت آيات وأذكار الفاتح، مش صورة عليها خلفية.",
-  "الإطار المضيء بقى بنفس سماكة كارت آيات وأذكار، وماشي على حواف الكارت المستديرة من بره.",
-  "الإطار بيضيء عند الركن الشمال فوق والركن اليمين تحت وبيخفّ بينهم بنفس شكل كارت آيات وأذكار، والكبسولة بقت فاتحة زي التصميم."
+  "في شريط الصلاة، قسم اللون بقى فيه: لون الخلفية، لون المحتوى (العد التنازلي والساعة والمدينة والتاريخ وأسماء الصلوات)، لون الأكسنت (شريط المواقيت والنقطة)، لون الكبسولة، والشفافية.",
+  "لون الكبسولة بقى بيلوّن الكبسولة بس، والساعة اللي جواها بقت تتبع لون المحتوى.",
+  "الرجوع للوضع الافتراضي في تأثير الزجاج بقى بيرجّع سماكة الإطار لـ1 ويفتح الإطار من تاني، زي شاشة آيات وايد."
  ],
  "changes_en": [
-  "The Prayer Bar gallery card now uses the same light glass as the Ayaat & Azkar card instead of a picture with a background in it.",
-  "The lit frame is now the same thickness as the Ayaat & Azkar card's and follows the card's rounded corners from the outside.",
-  "The frame lights the top-left and bottom-right corners and fades between them exactly like the Ayaat & Azkar card, and the clock capsule is light again."
+  "Prayer Bar's Color section now reads: Background color, Content color (the countdown, clock, city and Hijri line, and prayer names), Accent color (the timeline and the dot), Capsule color, and Transparency.",
+  "Capsule color now colours only the capsule, and the clock inside it follows Content color.",
+  "Reset to default in Glass effect now puts Frame thickness back to 1 and switches the frame back on, the same as the Ayaat wide screen."
  ],
- "delta": 130170,
+ "delta": 36222,
  "deltaText": ""
 }
