@@ -2,20 +2,20 @@
  "versionCode": 961,
  "versionName": "1.6",
  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.961.apk",
- "md5": "016ce13142ef48b86df6088be338eefd",
- "size": 6943321,
+ "md5": "85582c650c7e7863c5cc6d895cf70923",
+ "size": 6947358,
  "required": false,
- "notes_ar": "معاينة ودجت أيام الأسبوع بقت بتحسب عرضها بنفس طريقة شريط الصلاة: عرض الشاشة ناقص حشو الأب ناقص 24dp من كل ناحية، وبدون هامش.",
- "notes_en": "The Arabic Weekdays preview now derives its width the same way the Prayer Bar's does: screen width minus the parent's padding minus 24dp a side, with no margin added.",
+ "notes_ar": "رجوع كامل لـ 949: نفس الملفات بالحرف، الفرق الوحيد رقم الإصدار 961.",
+ "notes_en": "Full return to 949: identical files, the only difference is versionCode 961. Nothing from tonight is in it.",
  "changes_ar": [
-  "عرض المعاينة بقى محسوب من حشو الأب وقت التشغيل، زي شريط الصلاة.",
-  "الهامش صفر للودجت ده.",
-  "الفرق عن 960: كلاس المساعد بس — الصفحة والرسم والإعلان زي ما هما."
+  "949 زي ما هي.",
+  "الفرق الوحيد: versionCode 961.",
+  "اتأكد: كل الكلاسات والمانيفست وجدول الموارد مطابقة لـ 949."
  ],
  "changes_en": [
-  "Preview width is now derived from the parent's padding at runtime, the way the Prayer Bar's is.",
-  "Margin is zero for this widget.",
-  "Difference from 960: the helper class only - page, render and declaration are unchanged."
+  "949 as it was.",
+  "Only versionCode 961 differs.",
+  "Verified: all classes, the manifest and the resource table match 949."
  ],
  "delta": 0,
  "deltaText": ""
