@@ -1,25 +1,23 @@
 {
- "versionCode": 945,
+ "versionCode": 946,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.945.apk",
- "md5": "1b39bf8e9db852646b1b2ddd52205736",
- "size": 6894110,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.946.apk",
+ "md5": "775bb08c8ce213bf02238b748ee40d91",
+ "size": 6890014,
  "required": false,
- "notes_ar": "الشرطة تحت وقت الصلاة القادمة بقت تخينه وبيضا بالكامل، وباينة على قدها في الودجت وفي شاشة التخصيص مش شعرة رمادي. والمسافة بينها وبين الوقت زي المسافة بين اسم الصلاة والوقت بالظبط. وصورة الودجت في نافذة الإضافة للشاشة الرئيسية بقت نفس كارت المعرض: نفس التصميم، نفس الشرطة البيضا، ومواقيت النهارده، مش الصورة القديمة الباهتة.",
- "notes_en": "The underline under the next prayer's time is now thick enough to read at the real widget size and full white, not a faint grey hairline, with the same gap below the time as the gap between the prayer name and its time. The Add-to-Home-screen preview is now the same card as the gallery: same design, same white line, today's data, instead of the old washed-out picture.",
+ "notes_ar": "الصلاة الجاية بقت هي الوحيدة البيضا الكاملة، والخمسة التانية باهتين شوية، ومفيش أي شرطة أو علامة تحت الوقت. الكارت بقى أنضف وأهدى، والعين بتروح على الصلاة الجاية لوحدها.",
+ "notes_en": "The next prayer is now the only one at full white; the other five names and times sit at 55%, and there is no underline or mark under the time at all. The card reads cleaner and calmer, and the eye lands on the next prayer by itself.",
  "changes_ar": [
-  "الشرطة تحت الوقت بقت تخينة (حوالي 6 بكسل على كارت 960) وبيضا بالكامل، فباينة في الودجت على الشاشة الرئيسية وفي شاشة التخصيص.",
-  "المسافة بين الوقت والشرطة اتظبطت على نفس مسافة اسم الصلاة والوقت.",
-  "الشرطة متمركزة تحت الوقت بالظبط وواخدة حوالي نص عرض الأرقام.",
-  "صورة الودجت اللي بتظهر في نافذة (إضافة للشاشة الرئيسية) بقت بتتعمل من نفس كارت المعرض: كارت غامق، نفس الخط الأبيض، ومواقيت النهارده.",
-  "الصورة دي بتتعاد كل بناء فمش بتفضل على تصميم قديم."
+  "الشرطة اللي كانت تحت وقت الصلاة الجاية اتشالت من الريندرر بالكامل، ومفيش أي أثر ليها في الكود.",
+  "اسم ووقت الصلاة الجاية زي ما هما: أبيض كامل، نفس المقاس.",
+  "الخمس صلوات التانية بقت على 55% شفافية (باهتة وباينة، مش مطفية).",
+  "كارت المعرض جوه التطبيق وصورة نافذة (إضافة للشاشة الرئيسية) اتعملوا من نفس الريندر، فالاتنين فيهم نفس التمييز ومواقيت النهارده."
  ],
  "changes_en": [
-  "The underline is now thick enough to survive at the real widget size (about 6 px on a 960 card) and pure white, so it reads on the home widget and on the Customize screen.",
-  "Its gap below the time now equals the gap between the prayer name and the time.",
-  "It is centred under the time at about half the width of the digits.",
-  "The Add-to-Home-screen preview is generated from the same gallery card: dark card, same white line, today's date and times, instead of the old washed-out image.",
-  "That image is regenerated on every build, so it cannot keep an old design."
+  "The underline under the next prayer's time is removed from the renderer completely, with no trace of it left in the code path.",
+  "The next prayer's name and time are untouched: full white, same sizes.",
+  "The other five prayers sit at 55% opacity: faded but readable, not switched off.",
+  "The in-app gallery card and the Add-to-Home-screen preview are generated from the same render, so both carry the same highlight and today's data."
  ],
  "delta": 0,
  "deltaText": ""
