@@ -1,22 +1,22 @@
 {
- "versionCode": 932,
+ "versionCode": 935,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.932.apk",
- "md5": "5b874a611cb5ba8f3ab219f262754921",
- "size": 6861342,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.935.apk",
+ "md5": "c261b7cb6a319d193b4f1d59162e9047",
+ "size": 6865438,
  "required": false,
- "notes_ar": "شريط الصلاة: لون المحتوى ولون الأكسنت بقوا تحكّمين لوحدهم، ولون الكبسولة بقى للكبسولة بس، وزرار الرجوع للوضع الافتراضي بيرجّع سماكة الإطار لـ1.",
- "notes_en": "Prayer Bar: Content color and Accent color are now separate controls, Capsule color covers the capsule only, and Reset to default puts Frame thickness back to 1.",
+ "notes_ar": "شريط الصلاة بقى ياخد المواقيت من المدينة المختارة في إعدادات المواقيت، فتغيير المدينة بيغيّر المواقيت وسطر المدينة مع بعض. وأسماء الصلوات بقت جوّه الهوامش زي سطر العد التنازلي، وصورة الشريط في الجاليري بقت زي الشريط وعليها شارة NEW.",
+ "notes_en": "Prayer Bar now takes its times from the city chosen in the app's prayer-times settings, so changing the city moves the times and the city line together. The prayer names now sit inside the margins, lined up with the countdown row, and the gallery card matches the widget and carries the NEW badge.",
  "changes_ar": [
-  "في شريط الصلاة، قسم اللون بقى فيه: لون الخلفية، لون المحتوى (العد التنازلي والساعة والمدينة والتاريخ وأسماء الصلوات)، لون الأكسنت (شريط المواقيت والنقطة)، لون الكبسولة، والشفافية.",
-  "لون الكبسولة بقى بيلوّن الكبسولة بس، والساعة اللي جواها بقت تتبع لون المحتوى.",
-  "الرجوع للوضع الافتراضي في تأثير الزجاج بقى بيرجّع سماكة الإطار لـ1 ويفتح الإطار من تاني، زي شاشة آيات وايد."
+  "شريط الصلاة بقى يقرأ مدينة المواقيت من إعدادات المواقيت في التطبيق ويحسب بيها مع طريقة الحساب وقاعدة العصر وقاعدة خطوط العرض العالية وتعديلات الدقايق، وبيرجع لموقع الجهاز بس لو مفيش مدينة مختارة. تغيير المدينة بيظهر على الشريط في الدقيقة اللي بعدها.",
+  "أسماء الصلوات ونقاطها بقت متزحزحة لجوه بنص اسم من كل ناحية: أول اسم على نفس هامش العد التنازلي وسطر المدينة، وآخر اسم على نفس حرف الكبسولة، وكل اسم لسه في نص نقطته.",
+  "صورة الشريط في الجاليري بقت بنفس التزحيز الجديد، وبقى عليها شارة NEW الزرقاء جنب اسم «شريط الصلاة» زي آيات وآيات وأذكار."
  ],
  "changes_en": [
-  "Prayer Bar's Color section now reads: Background color, Content color (the countdown, clock, city and Hijri line, and prayer names), Accent color (the timeline and the dot), Capsule color, and Transparency.",
-  "Capsule color now colours only the capsule, and the clock inside it follows Content color.",
-  "Reset to default in Glass effect now puts Frame thickness back to 1 and switches the frame back on, the same as the Ayaat wide screen."
+  "Prayer Bar now reads the prayer city from the app's prayer-times settings and computes with it, together with the calculation method, Asr rule, high-latitude rule and per-prayer minute adjustments, falling back to the device location only when no city is chosen. A city change shows on the widget on the next minute.",
+  "The prayer names and their dots are inset by half a name on each side: the first name lines up with the countdown and city row's margin, the last name with the capsule's edge, and every name stays centred on its dot.",
+  "The gallery card now uses the same inset, and it carries the blue NEW badge next to the Prayer Bar name, the same as Ayaat and Ayaat & Azkar."
  ],
- "delta": 36222,
+ "delta": 4096,
  "deltaText": ""
 }
