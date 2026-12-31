@@ -1,25 +1,25 @@
 {
- "versionCode": 953,
+ "versionCode": 952,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.953.apk",
- "md5": "eccdf0964df92196c09f333cf6baa2cf",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.952.apk",
+ "md5": "79471071f906098175af441e974e6da4",
  "size": 6943262,
  "required": false,
- "notes_ar": "معاينة ودجت أيام الأسبوع بقت بنفس مستطيل معاينة شريط الصلاة بالظبط (51–1029 عرض 978) على شاشته: العرض بيتحسب من عرض الشاشة ناقص 24dp + 1.5dp من كل ناحية، واتشال الإطار الشفاف اللي كان بيزوّد 20px حوالين الكارت.",
- "notes_en": "The Arabic Weekdays preview now sits on the Prayer Bar's exact rect (x 51-1029, 978 wide): the box is the screen width minus 24dp + 1.5dp a side, and the transparent ring that padded the card by 20px a side is gone.",
+ "notes_ar": "رجعت شاشة تخصيص ودجت أيام الأسبوع زي ما كانت في 949 بالحرف — نفس الأقسام ونفس مفاتيح الحفظ — والتغيير بقى جوه الشاشة نفسها: المعاينة بتتحسب بعرض الشاشة ناقص 24dp من كل ناحية وارتفاع نص العرض (978×486)، والكارت بيملا الصندوق (cardScale=1) فبقى بعرض الخلية كامل.",
+ "notes_en": "The Arabic Weekdays Customize screen is back to exactly what 949 had - same sections, same settings keys - and the change now lives inside that screen: the preview is measured as screen width minus 24dp a side with half-width height (978x486), and the card fills the box (cardScale=1) so it spans the full cell width.",
  "changes_ar": [
-  "معاينة أيام الأسبوع: العرض = عرض الشاشة ناقص (24dp + 1.5dp) من كل ناحية = 978px على شاشته، والارتفاع نص العرض = 486.",
-  "الإطار الشفاف اللي كان بيحيط الكارت بـ20px من كل ناحية اتشال لودجت أيام الأسبوع بس، فالكارت بقى بيملا الصندوق.",
-  "النتيجة: x من 51 لـ 1029 — نفس مستطيل معاينة شريط الصلاة بالظبط.",
-  "شاشة التخصيص وأقسامها زي 949 بالحرف (buildTallUi مطابق بايت-بايت).",
-  "الكارت على الشاشة الرئيسية 928×464 بعرض الخلية كامل، وكارت المعرض 958×479."
+  "اتشالت شاشة YawmActivity اللي كانت بتخلي أقسام التخصيص ميتة — الشاشة رجعت لشاشة 949 الأصلية بالحرف.",
+  "تأكيد: buildTallUi وbuildClockPrayerUi مطابقين بايت-بايت لـ949 في الـAPK المبني، فكل الأقسام ومعالجات الضغط زي ما هي.",
+  "المعاينة بقت 978×486 بعرض الشاشة ناقص 24dp، جوه الشاشة الأصلية نفسها.",
+  "الكارت بيملا الصندوق (cardScale=1) فبقى بعرض الخلية كامل على الشاشة الرئيسية، وكارت المعرض 958×479.",
+  "مفيش أي تغيير في أي ودجت تاني."
  ],
  "changes_en": [
-  "Arabic Weekdays preview: width = screen width minus (24dp + 1.5dp) a side = 978px on his screen, height = half the width = 486.",
-  "The transparent 20px ring around the card is removed for this widget only, so the card fills the box.",
-  "Result: x 51-1029, the Prayer Bar preview's exact rect.",
-  "The Customize screen and its sections are exactly 949's (buildTallUi byte-identical).",
-  "Home card 928x464 at full cell width, gallery tile 958x479."
+  "The YawmActivity screen that left the Customize sections dead is gone - the screen is back to 949's original one.",
+  "Verified: buildTallUi and buildClockPrayerUi are byte-identical to 949 in the built APK, so every section and click handler is as it was.",
+  "The preview is now 978x486 (screen width minus 24dp a side) inside that original screen.",
+  "The card fills its box (cardScale=1), so it spans the full cell width on the home screen and 958x479 in the gallery tile.",
+  "No other widget was touched."
  ],
  "delta": 0,
  "deltaText": ""
