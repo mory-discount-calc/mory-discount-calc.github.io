@@ -1,23 +1,25 @@
 {
- "versionCode": 943,
+ "versionCode": 944,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.943.apk",
- "md5": "4b2ac8e8771870c958aa3ada04ecf398",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.944.apk",
+ "md5": "2963858c7194b3b49debd1451b35ffd7",
  "size": 6877726,
  "required": false,
- "notes_ar": "الكبسولة اللي حوالين الصلاة القادمة اتشالت، وبقى فيه شرطة صغيرة خفيفة تحت وقت الصلاة القادمة بس. كارت المعرض بقى فيه نفس تاريخ ومواقيت النهارده والشرطة تحت الصلاة القادمة، والخط بتاع التاريخ جوه الكارت. وحجم التاريخ في إعدادات الودجت دي بقى 95% افتراضي.",
- "notes_en": "The capsule around the next prayer is gone: just a short, light underline under the next prayer's time. The gallery card now carries the same date and prayer times as the widget with the underline under the next prayer, and the date line sits fully inside the card. The date size in this widget's settings now defaults to 95%.",
+ "notes_ar": "الشرطة تحت وقت الصلاة القادمة بقت بيضا بالكامل وبنفس المسافة اللي بين اسم الصلاة ووقتها، فالسطرين والشرطة بقوا متساويين. وكارت المعرض في صفحة الودجتس بقى بيرسم الودجت نفسه ببيانات النهارده، ومقاسه بقى 2:1 كامل زي باقي الكروت فمحتواه بقى بنفس حجم الكروت التانية.",
+ "notes_en": "The underline under the next prayer's time is now full white with the same gap as between the prayer name and its time, so name, time and line read as three evenly spaced rows. The gallery card in the widgets page now draws the widget itself with today's date and times, at a full 2:1 size like the sibling cards, so its contents read at the same size as theirs.",
  "changes_ar": [
-  "المربع اللي حوالين اسم الصلاة ووقتها اتشال خالص.",
-  "بقى فيه شرطة قصيرة خفيفة تحت وقت الصلاة القادمة بس، حوالي نص عرض الوقت ومتوسطة تحته بالظبط.",
-  "كارت المعرض اتعمل من جديد بنفس تاريخ ومواقيت الودجت، والشرطة تحت الصلاة القادمة، وسطر التاريخ جوه الكارت.",
-  "حجم التاريخ في إعدادات الودجت دي بقى افتراضيًا 95% بدل 100%، وباقي القيم زي ما هي."
+  "الشرطة بقت بيضا بالكامل زي الوقت واسم الصلاة، مش شفافة.",
+  "المسافة بين الوقت والشرطة بقت نفس المسافة بين اسم الصلاة والوقت.",
+  "كارت المعرض في التطبيق بقى بيرسم الودجت الحقيقي: تاريخ ومواقيت النهارده، والشرطة تحت الصلاة القادمة، مش بيانات نموذج قديمة.",
+  "مقاس صورة كارت المعرض بقى 2:1 بالظبط زي مكانه، فالكارت بقى بعرض باقي الكروت ومحتواه مش مصغّر.",
+  "صورة الودجت في پيكر اللانشر اتعملت من جديد بنفس الشكل."
  ],
  "changes_en": [
-  "The box around the prayer name and time is removed completely.",
-  "A short, light underline now sits under the next prayer's time only, about half the width of the time and centred on it.",
-  "The gallery card was rebuilt with the widget's own date and prayer times, the underline under the next prayer, and the date line fully inside the card.",
-  "The date size in this widget's settings now defaults to 95% instead of 100%; every other default is unchanged."
+  "The underline is now full white like the time and the prayer name, not translucent.",
+  "The gap between the time and the underline equals the gap between the prayer name and the time.",
+  "The in-app gallery card now draws the real widget: today's date and prayer times with the underline under the next prayer, instead of old sample data.",
+  "The gallery card bitmap is now exactly 2:1 to match its slot, so the card is as wide as the sibling cards and its contents are no longer shrunk.",
+  "The launcher picker image was rebuilt with the same look."
  ],
  "delta": 0,
  "deltaText": ""
