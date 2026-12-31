@@ -1,21 +1,21 @@
 {
- "versionCode": 958,
+ "versionCode": 960,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.958.apk",
- "md5": "c2f5f2cbc634a0a6edeae6acb3a77b91",
- "size": 6947358,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.960.apk",
+ "md5": "c7d7d447b7818309fb4ce8679830d1a5",
+ "size": 6943321,
  "required": false,
- "notes_ar": "تعديل واحد على ودجت أيام الأسبوع: الكارت على الشاشة الرئيسية بقى بيترسم بنفس طريقة كارت شريط الصلاة — كارت 2:1 متوسّط جوه الخلية — بدل ما كان بيملا الخلية كلها. مفيش أي تغيير في المعاينة ولا في المعرض ولا في أي ودجت تاني.",
- "notes_en": "One change to the Arabic Weekdays widget: the home-screen card is now drawn the way the Prayer Bar card is - a 2:1 card fitted and centred in its cell - instead of filling the whole cell. No change to the preview, the gallery, or any other widget.",
+ "notes_ar": "تعديل حجم ودجت أيام الأسبوع: إعلان الودجت بقى مثل إعلان شريط الصلاة بالحرف (ممكن تغيير الارتفاع كما العرض)، والكارت بيترسم 2:1 متوسّط جوه الخلية، واتشال الهامش من المعاينة.",
+ "notes_en": "Size change for the Arabic Weekdays widget: its declaration now matches the Prayer Bar's exactly (vertical resize allowed, as the bar already had), the home card is drawn 2:1 centred in its cell, and the extra margin is gone from the preview.",
  "changes_ar": [
-  "الكارت على الشاشة الرئيسية بقى 2:1 متوسّط في الخلية زي شريط الصلاة.",
-  "الفرق عن 957: تعليمة واحدة في WidgetRenderer.renderFit.",
-  "المعاينة والمعرض لسه ما اتعدلوش — دول البناء الجاي."
+  "إعلان الودجت: resizeMode بقى horizontal|vertical زي شريط الصلاة — باقي الحقول كانت متطابقة أصلاً.",
+  "الكارت على الشاشة الرئيسية 2:1 متوسّط جوه الخلية.",
+  "المعاينة: الهامش بقى صفر للودجت ده بس — العرض لسه 984 وهيجي 978 في البناء الجاي."
  ],
  "changes_en": [
-  "Home-screen card is now 2:1 and centred in its cell, like the Prayer Bar.",
-  "Difference from 957: one instruction in WidgetRenderer.renderFit.",
-  "The Customize preview and the gallery are not in this build - they are next."
+  "Widget declaration: resizeMode is now horizontal|vertical like the Prayer Bar's - every other field already matched.",
+  "Home-screen card is drawn 2:1 and centred in its cell.",
+  "Preview: the extra margin is gone for this widget; the width is 984 in this build and becomes 978 in the next one."
  ],
  "delta": 0,
  "deltaText": ""
