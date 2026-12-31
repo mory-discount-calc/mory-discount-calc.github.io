@@ -1,25 +1,27 @@
 {
- "versionCode": 952,
+ "versionCode": 954,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.952.apk",
- "md5": "79471071f906098175af441e974e6da4",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.954.apk",
+ "md5": "b4e1596274cd3a2a2d9869ef5af1506b",
  "size": 6943262,
  "required": false,
- "notes_ar": "رجعت شاشة تخصيص ودجت أيام الأسبوع زي ما كانت في 949 بالحرف — نفس الأقسام ونفس مفاتيح الحفظ — والتغيير بقى جوه الشاشة نفسها: المعاينة بتتحسب بعرض الشاشة ناقص 24dp من كل ناحية وارتفاع نص العرض (978×486)، والكارت بيملا الصندوق (cardScale=1) فبقى بعرض الخلية كامل.",
- "notes_en": "The Arabic Weekdays Customize screen is back to exactly what 949 had - same sections, same settings keys - and the change now lives inside that screen: the preview is measured as screen width minus 24dp a side with half-width height (978x486), and the card fills the box (cardScale=1) so it spans the full cell width.",
+ "notes_ar": "نسخة إصلاح بعد 953 اللي كانت بتعمل كراش. 954 هي 952 بالحرف مع تغيير رقم واحد: صندوق معاينة ودجت أيام الأسبوع بقى عرض الشاشة ناقص 25.5dp من كل ناحية وارتفاع نص العرض (978×486). مفيش أي فلاج جديد ولا فرع جديد ولا كود ميت، وشاشة التخصيص كلها مطابقة لـ949.",
+ "notes_en": "A fix build after 953's crash. 954 is 952 exactly, with one number changed: the Arabic Weekdays preview box is now screen width minus 25.5dp a side with half-width height (978x486). No new flag, no new branch, no dead code, and the whole Customize screen is identical to 949.",
  "changes_ar": [
-  "اتشالت شاشة YawmActivity اللي كانت بتخلي أقسام التخصيص ميتة — الشاشة رجعت لشاشة 949 الأصلية بالحرف.",
-  "تأكيد: buildTallUi وbuildClockPrayerUi مطابقين بايت-بايت لـ949 في الـAPK المبني، فكل الأقسام ومعالجات الضغط زي ما هي.",
-  "المعاينة بقت 978×486 بعرض الشاشة ناقص 24dp، جوه الشاشة الأصلية نفسها.",
-  "الكارت بيملا الصندوق (cardScale=1) فبقى بعرض الخلية كامل على الشاشة الرئيسية، وكارت المعرض 958×479.",
-  "مفيش أي تغيير في أي ودجت تاني."
+  "953 اتشالت من Test ورجعنا 952 فوراً بعد بلاغ الكراش.",
+  "954 مبني على 952 نفسه: فرق واحد بس في الـdex كله — ثابت عرض المعاينة من 24dp لـ25.5dp.",
+  "مفيش فلاج static جديد، ولا فرع جديد بمكان قفز، ولا كود ميت — عشان مفيش احتمال يتكرر فيه اللي حصل في 953.",
+  "buildTallUi وbuildClockPrayerUi مطابقين بايت-بايت لـ949 في الـAPK المبني.",
+  "الكارت بيملا الصندوق (cardScale=1) فبقى 978 عرض جوه خلية الشاشة الرئيسية، والارتفاع 486.",
+  "مفيش أي تغيير في أي ودجت تاني، والقناة العامة ما اتلمستش."
  ],
  "changes_en": [
-  "The YawmActivity screen that left the Customize sections dead is gone - the screen is back to 949's original one.",
-  "Verified: buildTallUi and buildClockPrayerUi are byte-identical to 949 in the built APK, so every section and click handler is as it was.",
-  "The preview is now 978x486 (screen width minus 24dp a side) inside that original screen.",
-  "The card fills its box (cardScale=1), so it spans the full cell width on the home screen and 958x479 in the gallery tile.",
-  "No other widget was touched."
+  "953 was pulled from Test and 952 restored immediately after the crash report.",
+  "954 is built on 952 itself: the entire dex differs by one constant - the preview width margin, 24dp to 25.5dp.",
+  "No new static flag, no new branch with a jump target, no dead code, so nothing of what happened in 953 can repeat.",
+  "buildTallUi and buildClockPrayerUi are byte-identical to 949 in the built APK.",
+  "The card fills the box (cardScale=1), so it is 978 wide inside the home-screen cell, 486 tall.",
+  "No other widget changed, and the public channel was not touched."
  ],
  "delta": 0,
  "deltaText": ""
