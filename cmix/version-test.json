@@ -1,21 +1,21 @@
 {
- "versionCode": 957,
+ "versionCode": 958,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.957.apk",
- "md5": "8dcb60f722393edad8a409faf6489dec",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.958.apk",
+ "md5": "c2f5f2cbc634a0a6edeae6acb3a77b91",
  "size": 6947358,
  "required": false,
- "notes_ar": "رجوع كامل لـ٩٤٩: نفس الملفات بالحرف، الفرق الوحيد رقم الإصدار 957.",
- "notes_en": "Full return to 949: identical files, the only difference is versionCode 957. Nothing from today is in it - no size change, no preview change, no settings route.",
+ "notes_ar": "تعديل واحد على ودجت أيام الأسبوع: الكارت على الشاشة الرئيسية بقى بيترسم بنفس طريقة كارت شريط الصلاة — كارت 2:1 متوسّط جوه الخلية — بدل ما كان بيملا الخلية كلها. مفيش أي تغيير في المعاينة ولا في المعرض ولا في أي ودجت تاني.",
+ "notes_en": "One change to the Arabic Weekdays widget: the home-screen card is now drawn the way the Prayer Bar card is - a 2:1 card fitted and centred in its cell - instead of filling the whole cell. No change to the preview, the gallery, or any other widget.",
  "changes_ar": [
-  "949 as it was.",
-  "Only versionCode 957 differs.",
-  "Verified: all classes, the manifest and the resource table match 949."
+  "الكارت على الشاشة الرئيسية بقى 2:1 متوسّط في الخلية زي شريط الصلاة.",
+  "الفرق عن 957: تعليمة واحدة في WidgetRenderer.renderFit.",
+  "المعاينة والمعرض لسه ما اتعدلوش — دول البناء الجاي."
  ],
  "changes_en": [
-  "949 as it was.",
-  "Only versionCode 957 differs.",
-  "Verified: all classes, the manifest and the resource table match 949."
+  "Home-screen card is now 2:1 and centred in its cell, like the Prayer Bar.",
+  "Difference from 957: one instruction in WidgetRenderer.renderFit.",
+  "The Customize preview and the gallery are not in this build - they are next."
  ],
  "delta": 0,
  "deltaText": ""
