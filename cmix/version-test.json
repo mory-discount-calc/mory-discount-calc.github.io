@@ -1,21 +1,21 @@
 {
- "versionCode": 960,
+ "versionCode": 961,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.960.apk",
- "md5": "c7d7d447b7818309fb4ce8679830d1a5",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.961.apk",
+ "md5": "016ce13142ef48b86df6088be338eefd",
  "size": 6943321,
  "required": false,
- "notes_ar": "تعديل حجم ودجت أيام الأسبوع: إعلان الودجت بقى مثل إعلان شريط الصلاة بالحرف (ممكن تغيير الارتفاع كما العرض)، والكارت بيترسم 2:1 متوسّط جوه الخلية، واتشال الهامش من المعاينة.",
- "notes_en": "Size change for the Arabic Weekdays widget: its declaration now matches the Prayer Bar's exactly (vertical resize allowed, as the bar already had), the home card is drawn 2:1 centred in its cell, and the extra margin is gone from the preview.",
+ "notes_ar": "معاينة ودجت أيام الأسبوع بقت بتحسب عرضها بنفس طريقة شريط الصلاة: عرض الشاشة ناقص حشو الأب ناقص 24dp من كل ناحية، وبدون هامش.",
+ "notes_en": "The Arabic Weekdays preview now derives its width the same way the Prayer Bar's does: screen width minus the parent's padding minus 24dp a side, with no margin added.",
  "changes_ar": [
-  "إعلان الودجت: resizeMode بقى horizontal|vertical زي شريط الصلاة — باقي الحقول كانت متطابقة أصلاً.",
-  "الكارت على الشاشة الرئيسية 2:1 متوسّط جوه الخلية.",
-  "المعاينة: الهامش بقى صفر للودجت ده بس — العرض لسه 984 وهيجي 978 في البناء الجاي."
+  "عرض المعاينة بقى محسوب من حشو الأب وقت التشغيل، زي شريط الصلاة.",
+  "الهامش صفر للودجت ده.",
+  "الفرق عن 960: كلاس المساعد بس — الصفحة والرسم والإعلان زي ما هما."
  ],
  "changes_en": [
-  "Widget declaration: resizeMode is now horizontal|vertical like the Prayer Bar's - every other field already matched.",
-  "Home-screen card is drawn 2:1 and centred in its cell.",
-  "Preview: the extra margin is gone for this widget; the width is 984 in this build and becomes 978 in the next one."
+  "Preview width is now derived from the parent's padding at runtime, the way the Prayer Bar's is.",
+  "Margin is zero for this widget.",
+  "Difference from 960: the helper class only - page, render and declaration are unchanged."
  ],
  "delta": 0,
  "deltaText": ""
