@@ -1,19 +1,21 @@
 {
- "versionCode": 925,
- "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.925.apk",
- "md5": "843936f9543d4c45d2d3dbf3ecd03dc8",
+ "versionCode": 927,
+ "versionName": "1.6",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.927.apk",
+ "md5": "f98fa535b9117cea173682a027d46769",
  "size": 6783141,
  "required": false,
- "notes_ar": "كارت الصورة العريضة في صفحة الودجتات بقى واسع زي باقي الكروت العريضة. الودجتات نفسها على الشاشة ما اتغيرتش.",
- "notes_en": "The Photo Wide card on the Widgets page now fills its card like the other wide cards. The widgets themselves are unchanged.",
+ "notes_ar": "الصورة الصغيرة والصورة العريضة بقى كل واحد ليه صورته لوحده. تغيير الصورة في واحدة مش بيغيّر التانية، والمسح كمان.",
+ "notes_en": "The small Photo widget and Photo Wide now keep their own picture. Changing one no longer changes the other, and clearing one leaves the other alone.",
  "changes_ar": [
-  "كارت الصورة العريضة بقى واسع زي باقي الكروت العريضة، مفيش فراغ على اليمين والشمال.",
-  "باقي الكروت زي ما هي، والودجتات على الشاشة الرئيسية ما اتلمستش."
+  "ويدجت الصورة الصغيرة وويدجت الصورة العريضة بقى لكل واحد ملف صورة مستقل، فمش بيتشاركوا نفس الصورة.",
+  "أي صورة انت مختارها دلوقتي على الصورة العريضة بتتنقل لوحدها أول ما التحديث يشتغل، فمش هتخسر حاجة.",
+  "زر مسح الصورة في العريضة بقى بيمسح صورة العريضة بس، ومش بيعيد رسم الصورة الصغيرة."
  ],
  "changes_en": [
-  "The Photo Wide card now fills its card like the other wide cards, with no empty space on the sides.",
-  "Every other card is unchanged, and the home-screen widgets are untouched."
+  "The small Photo widget and Photo Wide now use separate image files instead of sharing one.",
+  "Any picture you already picked on Photo Wide is carried over automatically the first time the update runs, so nothing is lost.",
+  "The clear button on Photo Wide now clears only the wide picture and no longer repaints the small widget."
  ],
  "delta": 6783141,
  "deltaText": ""
