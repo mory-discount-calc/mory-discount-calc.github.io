@@ -1,21 +1,23 @@
 {
- "versionCode": 940,
+ "versionCode": 941,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.940.apk",
- "md5": "a42a918e5659c3d34d0b43672ba1d3fb",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.941.apk",
+ "md5": "a2427eaa15a174611d9fe4e2d07ba4d1",
  "size": 6898206,
  "required": false,
- "notes_ar": "ودجت الطقس 4×2 بقى ليه إعداداته الخاصة، فمابقاش يشارك الحجم والألوان والزجاج مع ودجت الطقس العادي: تغيير واحد فيهم مابقاش بيغيّر التاني.",
- "notes_en": "The 4x2 weather widget now has its own settings, so it no longer shares size, colours or glass with the plain weather widget: changing one no longer changes the other.",
+ "notes_ar": "فصل إعدادات ودجت الطقس 4×2 عن ودجت الطقس العادي اتعمل من غير أي هاندل مترجم: الودجت 4×2 بقى بياخد بادئة مفاتيح خاصة (w4_) هو وريندرره، والقيم القديمة بتتنسخ مرة واحدة.",
+ "notes_en": "The 4x2 weather widget's settings are now separate from the plain weather widget's without any translating handle: the 4x2 uses its own key prefix (w4_) in its screen and its renderer, and the old values are copied across once.",
  "changes_ar": [
-  "ودجت الطقس 4×2 بقى بيقرا ويكتب عشرة مفاتيح إعدادات خاصة بيه (w4_*) بدل ما يشاركها مع ودجت الطقس العادي (wx_*): الحجم، الزجاج، تشغيل الزجاج، لون الزجاج، سماكة الزجاج، لون المحتوى، الحواف، الشفافية، الخلفية، شكل اللوحة.",
-  "أول تشغيل بعد التحديث بينسخ قيمك الحالية من wx_* لـ w4_* مرة واحدة، فشكل الودجت الحالي مابيتغيرش.",
-  "بيانات الطقس نفسها (درجة الحرارة والتوقعات ووقت آخر تحديث) فضلت مشتركة عن قصد، لأن الودجتين بيقروا نفس الجلب، وودجت 4×2 مابيجيبش الطقس لوحده."
+  "الودجت 4×2 بقى بياخد بادئة مفاتيح خاصة بيه (w4_) بدل ما يشارك بادئة الطقس العادي (wx_): الحجم، الزجاج، تشغيل الزجاج، لون الزجاج، سماكة الزجاج، لون المحتوى، الحواف، الشفافية، الخلفية، شكل اللوحة.",
+  "الريندرر بيقرا نفس المفاتيح العشرة بالاسم، من غير أي طبقة تحويل على البريفرنسات.",
+  "النسخة الأولى بقت أبسط: القيمة بتتنسخ من wx_ لـ w4_ بس لو مفتاح w4_ لسه مش موجود، من غير أي مفتاح إضافي في البريفرنسات.",
+  "بيانات الطقس نفسها (الحرارة والتوقعات ووقت التحديث) فضلت مشتركة زي ما هي."
  ],
  "changes_en": [
-  "The 4x2 weather widget now reads and writes ten settings of its own (w4_*) instead of sharing them with the plain weather widget (wx_*): size, glass, glass on/off, glass colour, glass width, ink, corners, transparency, background and dashboard style.",
-  "The first run after the update copies your current values from wx_* to w4_* once, so the widget's current look does not change.",
-  "The weather data itself (temperature, forecast, last update time) stays shared on purpose, because both widgets read the same fetch and the 4x2 widget does not fetch on its own."
+  "The 4x2 weather widget now uses its own key prefix (w4_) instead of sharing the plain weather widget's (wx_): size, glass, glass on/off, glass colour, glass width, ink, corners, transparency, background and dashboard style.",
+  "Its renderer reads those same ten keys by name, with no translating layer over the preferences at all.",
+  "The first-time copy is simpler now: a value moves from wx_ to w4_ only while the w4_ key is still missing, and no extra key is written.",
+  "The weather data itself (temperature, forecast, update time) stays shared as before."
  ],
  "delta": 0,
  "deltaText": ""
