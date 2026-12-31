@@ -1,23 +1,23 @@
 {
- "versionCode": 949,
+ "versionCode": 950,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.949.apk",
- "md5": "a6b00c0069d1a9c0feac9171b76f4047",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.950.apk",
+ "md5": "6757957c8e7413394e41a11c5a143f61",
  "size": 6943262,
  "required": false,
- "notes_ar": "صورة الودجت في نافذة الإضافة بقت هي كارت المعرض نفسه: نفس الزجاج الفاتح ونفس الألوان ونفس التعتيم، ومفيش أي خلفية زرقاء متولدة. اتعملت بنفس طريقة صور باقي الودجتس.",
- "notes_en": "The Add-to-Home-screen thumbnail is now the gallery card itself: same light glass, same colours, same fade, with no generated background. It is built the same way the other widgets' previews are.",
+ "notes_ar": "ودجت أيام الأسبوع بالعربي بقى بنفس مقاس شريط الصلاة: الكارت 250x125 في نص الخلية، والمعاينة في شاشة التخصيص بنفس مقاس وموضع معاينة شريط الصلاة، وكارت المعرض بقى 2:1 زي كارت شريط الصلاة بالظبط.",
+ "notes_en": "The Arabic Weekdays widget now matches the Prayer Bar: its card is the 250x125 box centred in the cell, its Customize preview uses the Prayer Bar's size and position, and its gallery card is the same 2:1 tile.",
  "changes_ar": [
-  "صورة الإضافة كانت كارت غامق بخلفية الصفحة متولدة جواها؛ اتشالت بالكامل.",
-  "الصورة بقت الكارت نفسه: أبيض بشفافية 81 على خلفية شفافة مع إطار أبيض، زي prayercard_preview وباقي صور الودجتس.",
-  "نفس الرسم بالظبط اللي كارت المعرض بيستخدمه، مفيش أي عينات ألوان من صور الشاشة.",
-  "التعتيم ولون التمييز موجودين في الصورة زي الكارت."
+  "كارت الودجت على الشاشة الرئيسية بقى 250x125 زي شريط الصلاة بدل ما كان بيملا الخلية 250x141.",
+  "شاشة التخصيص بقت بتحسب المعاينة بنفس معادلة شريط الصلاة: عرض الشاشة ناقص 24dp من كل ناحية، والارتفاع نص العرض.",
+  "كارت المعرض بقى بنفس مقاس وموضع كارت شريط الصلاة جوه البلاطة (2:1).",
+  "مفيش أي تغيير تاني في الودجت ولا في أي ودجت تاني."
  ],
  "changes_en": [
-  "The preview was a dark card with the page background baked in; that is gone.",
-  "It is now the card itself: white at alpha 81 on a transparent canvas with a white rim, the same construction as prayercard_preview and the other widget previews.",
-  "Generated from the same render the gallery card uses; no colour sampling from screenshots.",
-  "The fade and the highlight colour are in the image, as on the card."
+  "The home-screen card is now the 250x125 box, like the Prayer Bar, instead of filling the 250x141 cell.",
+  "The Customize preview now measures with the Prayer Bar's formula: screen width minus 24dp a side, height half the width.",
+  "The gallery card is now the same 2:1 tile and placement as the Prayer Bar's.",
+  "Nothing else in the widget changed, and no other widget was touched."
  ],
  "delta": 0,
  "deltaText": ""
