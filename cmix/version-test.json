@@ -1,23 +1,23 @@
 {
- "versionCode": 942,
+ "versionCode": 943,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.942.apk",
- "md5": "e36db2ebcccaf67b9e4d679ea762035f",
- "size": 6873630,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.943.apk",
+ "md5": "4b2ac8e8771870c958aa3ada04ecf398",
+ "size": 6877726,
  "required": false,
- "notes_ar": "ودجت أيام الأسبوع مع مواقيت الصلاة بقى بنفس حجم شريط الصلاة بالظبط: نفس العرض ونفس الهوامش ونفس استدارة الحواف، والارتفاع بس اللي قل من 141 لـ 125. والمربع اللي حوالين الصلاة القادمة بقى مستطيل باستدارة خفيفة حوالين اسم الصلاة والوقت اللي تحته، زي الكارت الصح.",
- "notes_en": "The weekdays-with-prayer-times widget now matches the Prayer Bar exactly: same width, same margins, same corner radius, with only the height reduced from 141 to 125. The next-prayer highlight is now a slightly rounded rectangle wrapping the prayer name and the time under it, like the correct card.",
+ "notes_ar": "الكبسولة اللي حوالين الصلاة القادمة اتشالت، وبقى فيه شرطة صغيرة خفيفة تحت وقت الصلاة القادمة بس. كارت المعرض بقى فيه نفس تاريخ ومواقيت النهارده والشرطة تحت الصلاة القادمة، والخط بتاع التاريخ جوه الكارت. وحجم التاريخ في إعدادات الودجت دي بقى 95% افتراضي.",
+ "notes_en": "The capsule around the next prayer is gone: just a short, light underline under the next prayer's time. The gallery card now carries the same date and prayer times as the widget with the underline under the next prayer, and the date line sits fully inside the card. The date size in this widget's settings now defaults to 95%.",
  "changes_ar": [
-  "الارتفاع قل من 141 لـ 125، والعرض والهوامش واستدارة الحواف زي كارت شريط الصلاة بالظبط.",
-  "المحتوى اتصغّر بنفس النسبة واتوسّط في الكارت الجديد، والتصميم نفسه ما اتغيرش.",
-  "مربع الصلاة القادمة بقى مستطيل باستدارة خفيفة حوالين اسم الصلاة والوقت تحته، مش حوالين الوقت لوحده.",
-  "كارت المعرض اتعمل من جديد على المقاس الجديد 2:1 عشان يطلع زي شريط الصلاة في صفحة الودجتس."
+  "المربع اللي حوالين اسم الصلاة ووقتها اتشال خالص.",
+  "بقى فيه شرطة قصيرة خفيفة تحت وقت الصلاة القادمة بس، حوالي نص عرض الوقت ومتوسطة تحته بالظبط.",
+  "كارت المعرض اتعمل من جديد بنفس تاريخ ومواقيت الودجت، والشرطة تحت الصلاة القادمة، وسطر التاريخ جوه الكارت.",
+  "حجم التاريخ في إعدادات الودجت دي بقى افتراضيًا 95% بدل 100%، وباقي القيم زي ما هي."
  ],
  "changes_en": [
-  "Height reduced from 141 to 125; width, margins and corner radius now match the Prayer Bar card exactly.",
-  "The content is scaled down to match and centred in the new card; the design itself is unchanged.",
-  "The next-prayer highlight is a slightly rounded rectangle around the prayer name and the time under it, not around the time alone.",
-  "The gallery card was regenerated at the new 2:1 geometry so it looks like the Prayer Bar's in the widgets page."
+  "The box around the prayer name and time is removed completely.",
+  "A short, light underline now sits under the next prayer's time only, about half the width of the time and centred on it.",
+  "The gallery card was rebuilt with the widget's own date and prayer times, the underline under the next prayer, and the date line fully inside the card.",
+  "The date size in this widget's settings now defaults to 95% instead of 100%; every other default is unchanged."
  ],
  "delta": 0,
  "deltaText": ""
