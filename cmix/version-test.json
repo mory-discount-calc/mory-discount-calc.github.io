@@ -1,25 +1,25 @@
 {
- "versionCode": 955,
+ "versionCode": 956,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.955.apk",
- "md5": "45787760737cd2b517e678cafe56b1c2",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.956.apk",
+ "md5": "4812f7c944870e4efefe0dcf35da2eae",
  "size": 6943262,
  "required": false,
- "notes_ar": "إصلاح حقيقي: شاشة تخصيص ودجت أيام الأسبوع كانت بتكتب إعداداتها في ملف تفضيلات تاني (yawm_pb) بدل ملف الودجت (yawm)، فكانت كل الأدوات بتتحرك ومفيش أي إعداد بيوصل للودجت ولا للمعاينة. السبب فلاج عام كان بيتفعّل أول ما تفتح صفحة شريط الصلاة ويفضل شغال لآخر تشغيل التطبيق. اتصلح: الفلاج بقى مربوط بحياة صفحة الشريط نفسها.",
- "notes_en": "A real fix: the Arabic Weekdays Customize page was writing its settings into a different preferences file (yawm_pb) instead of the widget's own (yawm), so every control moved and no setting ever reached the widget or the preview. The cause was a global flag that switched on the first time the Prayer Bar page was opened and stayed on for the life of the app. Fixed: the flag now follows that page's own lifecycle.",
+ "notes_ar": "حجم معاينة ودجت أيام الأسبوع بقى زي شريط الصلاة بالحرف: العرض = عرض الشاشة ناقص حشو الأب ناقص 24dp من كل ناحية، والارتفاع نص العرض — 978×489 على شاشته، والصورة مرسومة بنفس المقاس بدون أي هامش. الصفحة نفسها ما اتلمستش، اتغيرت طريقة رسم المعاينة بس.",
+ "notes_en": "The Arabic Weekdays preview now matches the Prayer Bar exactly: width = screen width minus the parent's padding minus 24dp a side, height = half the width - 978x489 on his screen - with the image rendered at exactly that size and no margin. The page itself is untouched; only the preview drawing changed.",
  "changes_ar": [
-  "الشاشة نفسها ما اتلمستش: نفس الأقسام، نفس الترتيب، نفس المفاتيح، نفس القيم الافتراضية.",
-  "الإصلاح في صفحة شريط الصلاة: فلاج PB بقى بيتقفل أول ما الصفحة تخرج من المقدمة وبيتقفل كمان عند إغلاقها، بدل ما يفضل شغال لآخر التشغيل.",
-  "النتيجة: شاشة ودجت أيام الأسبوع بترجع تكتب في ملف الودجت الصح، فأي إعداد بقى بيوصل للمعاينة وللشاشة الرئيسية.",
-  "التحقق: MainActivity مطابق بايت-بايت لـ954، وFx\\$Capsule مطابق، وكل كلاسات التطبيق التانية مطابقة — الفرق الوحيد في الكلاسات اللي كتبتها أنا (أرقام السطور).",
-  "مفيش أي تغيير في الحجم ولا في أي ودجت تاني، والقناة العامة ما اتلمستش."
+  "اتضاف YawmActivity: بيورث صفحة التخصيص كلها زي ما هي، وبيعيد تعريف رسم المعاينة بس.",
+  "pageFor بقى يوجّه ودجت أيام الأسبوع لـYawmActivity بدل MainActivity — تعليمة واحدة، بدون أي فرع أو قفز جديد.",
+  "المعاينة: العرض = عرض الشاشة ناقص حشو الأب ناقص 2×24dp، والارتفاع نص العرض، والصورة بنفس المقاس، وبدون هامش — نفس حساب صفحة الشريط.",
+  "التحقق: MainActivity مطابق لـ955 ما عدا التعليمة الواحدة، وYawmActivity فيه المُنشئ ودالة المعاينة بس، وكل الكلاسات التانية مطابقة.",
+  "ملاحظة: تحديث الودجت على الشاشة الرئيسية لسه مش بيتطبق — السبب لسه مفتوح وبنشتغل عليه."
  ],
  "changes_en": [
-  "The page itself is untouched: same sections, same order, same keys, same defaults.",
-  "The fix is in the Prayer Bar page: its PB flag now clears as soon as that page leaves the foreground and again when it closes, instead of staying on for the life of the app.",
-  "Result: the Arabic Weekdays page writes to the widget's own preferences again, so every setting reaches both the preview and the home screen.",
-  "Verified: MainActivity is byte-identical to 954, Fx\\$Capsule is identical, every other app class is identical - the only differences are line numbers inside my own classes.",
-  "No size change, no other widget touched, public channel untouched."
+  "Added YawmActivity: it inherits the whole Customize page unchanged and overrides only the preview drawing.",
+  "pageFor now sends the Arabic Weekdays widget to YawmActivity instead of MainActivity - one instruction, no new branch or jump.",
+  "Preview: width = screen width minus the parent's padding minus 2x24dp, height = half the width, image at that exact size, no margin - the same arithmetic the Prayer Bar page uses.",
+  "Verified: MainActivity differs from 955 by that single instruction, YawmActivity contains only a constructor and the preview method, every other class is identical.",
+  "Note: the home-screen widget still does not pick up changes - that cause is still open and being worked on."
  ],
  "delta": 0,
  "deltaText": ""
