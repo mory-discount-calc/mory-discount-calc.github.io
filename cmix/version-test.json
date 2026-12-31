@@ -1,19 +1,17 @@
 {
- "versionCode": 966,
+ "versionCode": 967,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.966.apk",
- "md5": "c62669f6b01f91e4eb2347e213c29f67",
- "size": 6816152,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.967.apk",
+ "md5": "6e67bf3e83e856dd52cf40e66fd2ea82",
+ "size": 6820248,
  "required": false,
- "notes_ar": "كارت شريط الصلاة بقى ظاهر في صفحة الودجتات.",
- "notes_en": "The Prayer Bar's card now appears in the widgets gallery page.",
+ "notes_ar": "صورة كارت شريط الصلاة في صفحة الودجتات بقت صورة الودجت الحقيقية.",
+ "notes_en": "The Prayer Bar card in the widgets gallery now shows the real widget picture.",
  "changes_ar": [
-  "اتضافت دعوة عرض الكارت في صفحة الودجتات.",
-  "التغيير الوحيد في HomeActivity: خمس أسطر إضافة."
+  "استبدلت صورة المعاينة الفارغة بصورة الودجت."
  ],
  "changes_en": [
-  "The card is now registered in the widgets gallery.",
-  "The only change in HomeActivity is five added lines."
+  "The blank preview was replaced with a snapshot of the widget."
  ],
  "delta": 0,
  "deltaText": ""
