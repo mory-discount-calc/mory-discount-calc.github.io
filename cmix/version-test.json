@@ -1,28 +1,24 @@
 {
- "versionCode": 938,
+ "versionCode": 939,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.938.apk",
- "md5": "fc61d2deefee66dc4c84208f86c17fab",
- "size": 6894110,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.939.apk",
+ "md5": "906f83b20d7be1f83b76c82ba6c366f9",
+ "size": 6898206,
  "required": false,
- "notes_ar": "شاشة تخصيص كارت الصلاة بقت بترسم المعاينة بنفس طريقة شاشة شريط الصلاة بالظبط: بنفس مقاس الكارت الحقيقي وبنفس الإطار، فالكارت في المعاينة بقى زي اللي على الشاشة الرئيسية.",
- "notes_en": "The Prayer Card's Customize screen now draws its preview exactly the way the Prayer Bar's screen does: the real card size, the same frame, and no forced scaling, so the preview matches the card on the home screen.",
+ "notes_ar": "كارت الصلاة بقى ليه مفاتيحه الخاصة، فمابقاش يشارك الإعدادات مع ودجت الأسبوع (أيام الأسبوع والمواقيت): تغيير حجم الكارت مابقاش بيغيّر الودجت التاني، والعكس.",
+ "notes_en": "The Prayer Card now has its own settings, so it no longer shares them with the Weekdays widget: changing the card's size no longer resizes the other widget, or the other way round.",
  "changes_ar": [
-  "المعاينة مابقتش تمر على المسار القديم: بترسم الكارت بعرض الشاشة ناقص 24dp من كل ناحية وارتفاع نص العرض، بدل صورة صغيرة كانت بتتكبر بعد كده.",
-  "الإطار في المعاينة رجع الشكل المضيء بتاع الزوايا (أعلى شمال وأسفل يمين) بدل الوضع اللي كان بيرسم الإطار متساوي وتقيل على الأربع جوانب.",
-  "المعاينة بقت بترسم بمقياس 1.0 بدل المقياس المكبّر، فالنص رجع بنفس حجمه الحقيقي زي الودجت بدل ما يبان أكبر.",
-  "الصورة بقت بحجم الشاشة الكامل ومن غير أي إعادة تحجيم، فالتبكسلة (pixelation) اختفت.",
-  "المعاينة بتتحدّث مع أي تغيير في أي كنترول على الشاشة، زي شاشة شريط الصلاة بالظبط.",
-  "مقاسات المعاينة بقت هي هي بتاعة شريط الصلاة: 24dp مسافة من كل ناحية، ارتفاع نص العرض، و6dp فوق وتحت جوه حاوية بارتفاع الصورة +12dp."
+  "كارت الصلاة بقى بيقرا ويكتب في عائلة مفاتيح خاصة بيه (pc_*) بدل ما يشارك عائلة الأسبوع (pw_*).",
+  "أول تشغيل بعد التحديث بينسخ قيمك الحالية من pw_* لـ pc_* مرة واحدة، فالشكل اللي متعوّد عليه مابيتغيرش.",
+  "شاشة تخصيص الكارت بقت تكتب في مفاتيح الكارت، وشاشة الأسبوع فضلت على مفاتيحها زي ما هي.",
+  "النتيجة: تغيير الحجم أو الألوان أو الزجاج في الكارت مابيأثرش على ودجت أيام الأسبوع، والعكس."
  ],
  "changes_en": [
-  "The preview no longer uses the old shared path: it draws the card at the screen width minus 24 dp on each side and half that as its height, instead of a small bitmap that was scaled up afterwards.",
-  "The frame in the preview is the lit-corner frame again (bright top-left and bottom-right) instead of the edge-fit mode that drew a heavy, even edge on all four sides.",
-  "The preview draws at a 1.0 scale instead of the inflated scale, so the text is the card's real text size instead of the old bigger one.",
-  "The bitmap is now full screen width with no resampling, so the pixelation is gone.",
-  "The preview refreshes on every control change, exactly like the Prayer Bar's screen.",
-  "Its measurements are now identical to the Prayer Bar preview's: 24 dp inset each side, height half the width, and 6 dp above and below inside a container 12 dp taller than the picture."
+  "The Prayer Card now reads and writes its own key family (pc_*) instead of sharing the week widget's family (pw_*).",
+  "The first run after the update copies your current values from pw_* to pc_* once, so nothing about the card's look resets.",
+  "The card's Customize screen writes the card's own keys; the week's screen keeps its own keys unchanged.",
+  "Result: changing the card's size, colours or glass no longer affects the weekdays widget, or the other way round."
  ],
- "delta": 0,
+ "delta": 4096,
  "deltaText": ""
 }
