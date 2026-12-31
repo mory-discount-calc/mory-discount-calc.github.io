@@ -1,23 +1,23 @@
 {
- "versionCode": 948,
+ "versionCode": 949,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.948.apk",
- "md5": "c8f835a99a9dabebac600bf92bd62b7f",
- "size": 6898206,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.949.apk",
+ "md5": "a6b00c0069d1a9c0feac9171b76f4047",
+ "size": 6943262,
  "required": false,
- "notes_ar": "الصلاة اللي عليها الدور بقت بلون التمييز اللي في الإعدادات (أبيض عنده دلوقتي)، والخمسة التانية باهتين بفرق واضح. وكارت المعرض وصورة الإضافة بقوا نفس الشكل بالظبط.",
- "notes_en": "The next prayer takes the current-prayer highlight colour from the settings (white for him now) and the other five are clearly faded. The gallery card and the Add-to-Home-screen thumbnail are the same look.",
+ "notes_ar": "صورة الودجت في نافذة الإضافة بقت هي كارت المعرض نفسه: نفس الزجاج الفاتح ونفس الألوان ونفس التعتيم، ومفيش أي خلفية زرقاء متولدة. اتعملت بنفس طريقة صور باقي الودجتس.",
+ "notes_en": "The Add-to-Home-screen thumbnail is now the gallery card itself: same light glass, same colours, same fade, with no generated background. It is built the same way the other widgets' previews are.",
  "changes_ar": [
-  "اتصلح سبب إن الكارت كان بيطلع فاضي: الريجستر اللي كنت بستخدمه للون كان بيبوّظ مؤشر بداية النص في لوب المواقيت، فكان بيحصل خطأ وقت الرسم.",
-  "الشرط اللي كان بيمنع التعتيم اتصلح (كان مقلوب)، فالتعتيم بقى واصل فعلًا للجهاز.",
-  "الصلاة الجاية بتاخد لون التمييز من الإعدادات بدل الأبيض الثابت، والخمسة التانية على 55%.",
-  "كارت المعرض وصورة الإضافة نفس الرسم ونفس الزجاج والألوان."
+  "صورة الإضافة كانت كارت غامق بخلفية الصفحة متولدة جواها؛ اتشالت بالكامل.",
+  "الصورة بقت الكارت نفسه: أبيض بشفافية 81 على خلفية شفافة مع إطار أبيض، زي prayercard_preview وباقي صور الودجتس.",
+  "نفس الرسم بالظبط اللي كارت المعرض بيستخدمه، مفيش أي عينات ألوان من صور الشاشة.",
+  "التعتيم ولون التمييز موجودين في الصورة زي الكارت."
  ],
  "changes_en": [
-  "Fixed the empty card: the register I used for the colour was corrupting the text start index in the times loop, which threw during drawing.",
-  "Fixed the inverted condition that kept the fade from reaching the device.",
-  "The next prayer takes the highlight colour from the setting instead of hardcoded white; the other five sit at 55%.",
-  "The gallery card and the Add-to-Home-screen preview are the same render, same glass, same colours."
+  "The preview was a dark card with the page background baked in; that is gone.",
+  "It is now the card itself: white at alpha 81 on a transparent canvas with a white rim, the same construction as prayercard_preview and the other widget previews.",
+  "Generated from the same render the gallery card uses; no colour sampling from screenshots.",
+  "The fade and the highlight colour are in the image, as on the card."
  ],
  "delta": 0,
  "deltaText": ""
