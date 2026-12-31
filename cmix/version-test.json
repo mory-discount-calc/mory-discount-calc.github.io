@@ -1,21 +1,21 @@
 {
- "versionCode": 961,
- "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.961.apk",
- "md5": "85582c650c7e7863c5cc6d895cf70923",
- "size": 6947358,
+ "versionCode": 964,
+ "versionName": "1.5",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.964.apk",
+ "md5": "43244f3f90c43624c7f09cd0f346f017",
+ "size": 6779045,
  "required": false,
- "notes_ar": "رجوع كامل لـ 949: نفس الملفات بالحرف، الفرق الوحيد رقم الإصدار 961.",
- "notes_en": "Full return to 949: identical files, the only difference is versionCode 961. Nothing from tonight is in it.",
+ "notes_ar": "البناء العام 905 زي ما هو، بس برقم إصدار أعلى عشان يتنصّب.",
+ "notes_en": "The public build 905 exactly as it is, with a higher version number so it installs.",
  "changes_ar": [
-  "949 زي ما هي.",
-  "الفرق الوحيد: versionCode 961.",
-  "اتأكد: كل الكلاسات والمانيفست وجدول الموارد مطابقة لـ 949."
+  "905 زي ما هو.",
+  "الفرق الوحيد: versionCode 964.",
+  "versionName فضل 1.5 زي 905."
  ],
  "changes_en": [
-  "949 as it was.",
-  "Only versionCode 961 differs.",
-  "Verified: all classes, the manifest and the resource table match 949."
+  "905 as it was.",
+  "Only versionCode 964 differs.",
+  "versionName stays 1.5, as 905 has it."
  ],
  "delta": 0,
  "deltaText": ""
