@@ -1,21 +1,21 @@
 {
- "versionCode": 964,
+ "versionCode": 965,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.964.apk",
- "md5": "43244f3f90c43624c7f09cd0f346f017",
- "size": 6779045,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.965.apk",
+ "md5": "111455773f290d3e3d1ecd0f9bc2a980",
+ "size": 6816152,
  "required": false,
- "notes_ar": "البناء العام 905 زي ما هو، بس برقم إصدار أعلى عشان يتنصّب.",
- "notes_en": "The public build 905 exactly as it is, with a higher version number so it installs.",
+ "notes_ar": "اتضاف ودجت شريط الصلاة على البناء العام 905، بدون أي تغيير في أي ودجت آخر.",
+ "notes_en": "The Prayer Bar widget added to the public 905 base, with no change to any other widget.",
  "changes_ar": [
-  "905 زي ما هو.",
-  "الفرق الوحيد: versionCode 964.",
-  "versionName فضل 1.5 زي 905."
+  "اتضاف ودجت شريط الصلاة كما هو في 949.",
+  "مفيش أي كلاس قديم اتغير — التغييرات إضافات بس.",
+  "الإعدادات بتبدأ بالقيم الافتراضية."
  ],
  "changes_en": [
-  "905 as it was.",
-  "Only versionCode 964 differs.",
-  "versionName stays 1.5, as 905 has it."
+  "The Prayer Bar widget added as it is in 949.",
+  "No existing class changed - additions only.",
+  "Its settings start on their defaults."
  ],
  "delta": 0,
  "deltaText": ""
