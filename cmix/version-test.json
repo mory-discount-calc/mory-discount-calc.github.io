@@ -1,27 +1,25 @@
 {
- "versionCode": 954,
+ "versionCode": 955,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.954.apk",
- "md5": "b4e1596274cd3a2a2d9869ef5af1506b",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.955.apk",
+ "md5": "45787760737cd2b517e678cafe56b1c2",
  "size": 6943262,
  "required": false,
- "notes_ar": "نسخة إصلاح بعد 953 اللي كانت بتعمل كراش. 954 هي 952 بالحرف مع تغيير رقم واحد: صندوق معاينة ودجت أيام الأسبوع بقى عرض الشاشة ناقص 25.5dp من كل ناحية وارتفاع نص العرض (978×486). مفيش أي فلاج جديد ولا فرع جديد ولا كود ميت، وشاشة التخصيص كلها مطابقة لـ949.",
- "notes_en": "A fix build after 953's crash. 954 is 952 exactly, with one number changed: the Arabic Weekdays preview box is now screen width minus 25.5dp a side with half-width height (978x486). No new flag, no new branch, no dead code, and the whole Customize screen is identical to 949.",
+ "notes_ar": "إصلاح حقيقي: شاشة تخصيص ودجت أيام الأسبوع كانت بتكتب إعداداتها في ملف تفضيلات تاني (yawm_pb) بدل ملف الودجت (yawm)، فكانت كل الأدوات بتتحرك ومفيش أي إعداد بيوصل للودجت ولا للمعاينة. السبب فلاج عام كان بيتفعّل أول ما تفتح صفحة شريط الصلاة ويفضل شغال لآخر تشغيل التطبيق. اتصلح: الفلاج بقى مربوط بحياة صفحة الشريط نفسها.",
+ "notes_en": "A real fix: the Arabic Weekdays Customize page was writing its settings into a different preferences file (yawm_pb) instead of the widget's own (yawm), so every control moved and no setting ever reached the widget or the preview. The cause was a global flag that switched on the first time the Prayer Bar page was opened and stayed on for the life of the app. Fixed: the flag now follows that page's own lifecycle.",
  "changes_ar": [
-  "953 اتشالت من Test ورجعنا 952 فوراً بعد بلاغ الكراش.",
-  "954 مبني على 952 نفسه: فرق واحد بس في الـdex كله — ثابت عرض المعاينة من 24dp لـ25.5dp.",
-  "مفيش فلاج static جديد، ولا فرع جديد بمكان قفز، ولا كود ميت — عشان مفيش احتمال يتكرر فيه اللي حصل في 953.",
-  "buildTallUi وbuildClockPrayerUi مطابقين بايت-بايت لـ949 في الـAPK المبني.",
-  "الكارت بيملا الصندوق (cardScale=1) فبقى 978 عرض جوه خلية الشاشة الرئيسية، والارتفاع 486.",
-  "مفيش أي تغيير في أي ودجت تاني، والقناة العامة ما اتلمستش."
+  "الشاشة نفسها ما اتلمستش: نفس الأقسام، نفس الترتيب، نفس المفاتيح، نفس القيم الافتراضية.",
+  "الإصلاح في صفحة شريط الصلاة: فلاج PB بقى بيتقفل أول ما الصفحة تخرج من المقدمة وبيتقفل كمان عند إغلاقها، بدل ما يفضل شغال لآخر التشغيل.",
+  "النتيجة: شاشة ودجت أيام الأسبوع بترجع تكتب في ملف الودجت الصح، فأي إعداد بقى بيوصل للمعاينة وللشاشة الرئيسية.",
+  "التحقق: MainActivity مطابق بايت-بايت لـ954، وFx\\$Capsule مطابق، وكل كلاسات التطبيق التانية مطابقة — الفرق الوحيد في الكلاسات اللي كتبتها أنا (أرقام السطور).",
+  "مفيش أي تغيير في الحجم ولا في أي ودجت تاني، والقناة العامة ما اتلمستش."
  ],
  "changes_en": [
-  "953 was pulled from Test and 952 restored immediately after the crash report.",
-  "954 is built on 952 itself: the entire dex differs by one constant - the preview width margin, 24dp to 25.5dp.",
-  "No new static flag, no new branch with a jump target, no dead code, so nothing of what happened in 953 can repeat.",
-  "buildTallUi and buildClockPrayerUi are byte-identical to 949 in the built APK.",
-  "The card fills the box (cardScale=1), so it is 978 wide inside the home-screen cell, 486 tall.",
-  "No other widget changed, and the public channel was not touched."
+  "The page itself is untouched: same sections, same order, same keys, same defaults.",
+  "The fix is in the Prayer Bar page: its PB flag now clears as soon as that page leaves the foreground and again when it closes, instead of staying on for the life of the app.",
+  "Result: the Arabic Weekdays page writes to the widget's own preferences again, so every setting reaches both the preview and the home screen.",
+  "Verified: MainActivity is byte-identical to 954, Fx\\$Capsule is identical, every other app class is identical - the only differences are line numbers inside my own classes.",
+  "No size change, no other widget touched, public channel untouched."
  ],
  "delta": 0,
  "deltaText": ""
