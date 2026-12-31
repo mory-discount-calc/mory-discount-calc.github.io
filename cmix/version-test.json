@@ -1,21 +1,19 @@
 {
- "versionCode": 965,
+ "versionCode": 966,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.965.apk",
- "md5": "111455773f290d3e3d1ecd0f9bc2a980",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.966.apk",
+ "md5": "c62669f6b01f91e4eb2347e213c29f67",
  "size": 6816152,
  "required": false,
- "notes_ar": "اتضاف ودجت شريط الصلاة على البناء العام 905، بدون أي تغيير في أي ودجت آخر.",
- "notes_en": "The Prayer Bar widget added to the public 905 base, with no change to any other widget.",
+ "notes_ar": "كارت شريط الصلاة بقى ظاهر في صفحة الودجتات.",
+ "notes_en": "The Prayer Bar's card now appears in the widgets gallery page.",
  "changes_ar": [
-  "اتضاف ودجت شريط الصلاة كما هو في 949.",
-  "مفيش أي كلاس قديم اتغير — التغييرات إضافات بس.",
-  "الإعدادات بتبدأ بالقيم الافتراضية."
+  "اتضافت دعوة عرض الكارت في صفحة الودجتات.",
+  "التغيير الوحيد في HomeActivity: خمس أسطر إضافة."
  ],
  "changes_en": [
-  "The Prayer Bar widget added as it is in 949.",
-  "No existing class changed - additions only.",
-  "Its settings start on their defaults."
+  "The card is now registered in the widgets gallery.",
+  "The only change in HomeActivity is five added lines."
  ],
  "delta": 0,
  "deltaText": ""
