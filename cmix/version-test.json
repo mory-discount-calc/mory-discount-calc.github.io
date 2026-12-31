@@ -1,23 +1,23 @@
 {
- "versionCode": 946,
+ "versionCode": 947,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.946.apk",
- "md5": "775bb08c8ce213bf02238b748ee40d91",
- "size": 6890014,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.947.apk",
+ "md5": "a612a0621bc1d0216c903d55e0d98e35",
+ "size": 6898206,
  "required": false,
- "notes_ar": "الصلاة الجاية بقت هي الوحيدة البيضا الكاملة، والخمسة التانية باهتين شوية، ومفيش أي شرطة أو علامة تحت الوقت. الكارت بقى أنضف وأهدى، والعين بتروح على الصلاة الجاية لوحدها.",
- "notes_en": "The next prayer is now the only one at full white; the other five names and times sit at 55%, and there is no underline or mark under the time at all. The card reads cleaner and calmer, and the eye lands on the next prayer by itself.",
+ "notes_ar": "الصلاة اللي عليها الدور بقت هي البيضا (أو بلون التمييز اللي انت مختاره من الإعدادات)، والخمسة التانية باهتين بفرق واضح. التعتيم بقى واصل فعلًا للودجت ولشاشة التخصيص. وصورة الإضافة للشاشة الرئيسية بقت نفس كارت المعرض بالظبط: نفس الزجاج ونفس الألوان، مش أزرق ولا صورة تانية.",
+ "notes_en": "The next prayer now takes the current-prayer highlight colour from the settings, and the other five are faded with a clear, measurable difference that actually reaches the widget and the Customize screen. The Add-to-Home-screen thumbnail is now the gallery card itself: same glass, same colours, no blue tint.",
  "changes_ar": [
-  "الشرطة اللي كانت تحت وقت الصلاة الجاية اتشالت من الريندرر بالكامل، ومفيش أي أثر ليها في الكود.",
-  "اسم ووقت الصلاة الجاية زي ما هما: أبيض كامل، نفس المقاس.",
-  "الخمس صلوات التانية بقت على 55% شفافية (باهتة وباينة، مش مطفية).",
-  "كارت المعرض جوه التطبيق وصورة نافذة (إضافة للشاشة الرئيسية) اتعملوا من نفس الريندر، فالاتنين فيهم نفس التمييز ومواقيت النهارده."
+  "سبب إن التعتيم ما كانش بيوصل: شرط في الكود كان مقلوب، فكل الصلوات كانت بتترسم أبيض كامل. اتصلح.",
+  "اسم ووقت الصلاة الجاية بياخدوا لون التمييز من إعداد (لون تمييز الصلاة الحالية) بدل الأبيض الثابت.",
+  "الخمس صلوات التانية على 55% (140 من 255) — باينة ومقروءة بس متعتمة.",
+  "كارت المعرض وصورة الإضافة بقوا نفس الرسم بنفس الزجاج والألوان، والتعتيم في الاتنين."
  ],
  "changes_en": [
-  "The underline under the next prayer's time is removed from the renderer completely, with no trace of it left in the code path.",
-  "The next prayer's name and time are untouched: full white, same sizes.",
-  "The other five prayers sit at 55% opacity: faded but readable, not switched off.",
-  "The in-app gallery card and the Add-to-Home-screen preview are generated from the same render, so both carry the same highlight and today's data."
+  "Why the fade never reached the phone: an inverted branch condition meant every prayer was drawn at full white. Fixed.",
+  "The next prayer's name and time take the current-prayer highlight colour from the setting instead of hardcoded white.",
+  "The other five sit at 55% (140 of 255): readable, but clearly set back.",
+  "The gallery card and the Add-to-Home-screen preview are the same render, same glass and colours, and both carry the fade."
  ],
  "delta": 0,
  "deltaText": ""
