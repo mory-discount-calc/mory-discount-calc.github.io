@@ -1,24 +1,22 @@
 {
- "versionCode": 939,
+ "versionCode": 940,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.939.apk",
- "md5": "906f83b20d7be1f83b76c82ba6c366f9",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.940.apk",
+ "md5": "a42a918e5659c3d34d0b43672ba1d3fb",
  "size": 6898206,
  "required": false,
- "notes_ar": "كارت الصلاة بقى ليه مفاتيحه الخاصة، فمابقاش يشارك الإعدادات مع ودجت الأسبوع (أيام الأسبوع والمواقيت): تغيير حجم الكارت مابقاش بيغيّر الودجت التاني، والعكس.",
- "notes_en": "The Prayer Card now has its own settings, so it no longer shares them with the Weekdays widget: changing the card's size no longer resizes the other widget, or the other way round.",
+ "notes_ar": "ودجت الطقس 4×2 بقى ليه إعداداته الخاصة، فمابقاش يشارك الحجم والألوان والزجاج مع ودجت الطقس العادي: تغيير واحد فيهم مابقاش بيغيّر التاني.",
+ "notes_en": "The 4x2 weather widget now has its own settings, so it no longer shares size, colours or glass with the plain weather widget: changing one no longer changes the other.",
  "changes_ar": [
-  "كارت الصلاة بقى بيقرا ويكتب في عائلة مفاتيح خاصة بيه (pc_*) بدل ما يشارك عائلة الأسبوع (pw_*).",
-  "أول تشغيل بعد التحديث بينسخ قيمك الحالية من pw_* لـ pc_* مرة واحدة، فالشكل اللي متعوّد عليه مابيتغيرش.",
-  "شاشة تخصيص الكارت بقت تكتب في مفاتيح الكارت، وشاشة الأسبوع فضلت على مفاتيحها زي ما هي.",
-  "النتيجة: تغيير الحجم أو الألوان أو الزجاج في الكارت مابيأثرش على ودجت أيام الأسبوع، والعكس."
+  "ودجت الطقس 4×2 بقى بيقرا ويكتب عشرة مفاتيح إعدادات خاصة بيه (w4_*) بدل ما يشاركها مع ودجت الطقس العادي (wx_*): الحجم، الزجاج، تشغيل الزجاج، لون الزجاج، سماكة الزجاج، لون المحتوى، الحواف، الشفافية، الخلفية، شكل اللوحة.",
+  "أول تشغيل بعد التحديث بينسخ قيمك الحالية من wx_* لـ w4_* مرة واحدة، فشكل الودجت الحالي مابيتغيرش.",
+  "بيانات الطقس نفسها (درجة الحرارة والتوقعات ووقت آخر تحديث) فضلت مشتركة عن قصد، لأن الودجتين بيقروا نفس الجلب، وودجت 4×2 مابيجيبش الطقس لوحده."
  ],
  "changes_en": [
-  "The Prayer Card now reads and writes its own key family (pc_*) instead of sharing the week widget's family (pw_*).",
-  "The first run after the update copies your current values from pw_* to pc_* once, so nothing about the card's look resets.",
-  "The card's Customize screen writes the card's own keys; the week's screen keeps its own keys unchanged.",
-  "Result: changing the card's size, colours or glass no longer affects the weekdays widget, or the other way round."
+  "The 4x2 weather widget now reads and writes ten settings of its own (w4_*) instead of sharing them with the plain weather widget (wx_*): size, glass, glass on/off, glass colour, glass width, ink, corners, transparency, background and dashboard style.",
+  "The first run after the update copies your current values from wx_* to w4_* once, so the widget's current look does not change.",
+  "The weather data itself (temperature, forecast, last update time) stays shared on purpose, because both widgets read the same fetch and the 4x2 widget does not fetch on its own."
  ],
- "delta": 4096,
+ "delta": 0,
  "deltaText": ""
 }
