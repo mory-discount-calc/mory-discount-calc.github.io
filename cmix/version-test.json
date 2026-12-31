@@ -1,22 +1,22 @@
 {
- "versionCode": 928,
+ "versionCode": 931,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.928.apk",
- "md5": "d580e762e6c2d877367d41e4d1da46d2",
- "size": 6980126,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.931.apk",
+ "md5": "d11457a2782b9d17299fb99a6cf7d8d2",
+ "size": 6861342,
  "required": false,
- "notes_ar": "ويدجت جديد: شريط الصلاة. شريط مواقيت الصلاة مع العد التنازلي للصلاة القادمة، بنفس مقاس ويدجت آيات وايد.",
- "notes_en": "New widget: Prayer Bar. A prayer timeline with a countdown to the next prayer, at the same size as the Ayaat wide widget.",
+ "notes_ar": "كارت شريط الصلاة في الجاليري بقى زي كارت آيات وأذكار بالظبط: نفس الجلاس الفاتح ونفس الإطار المضيء اللي في الركنين.",
+ "notes_en": "The Prayer Bar card in the gallery now looks exactly like the Ayaat & Azkar card: same light glass and the same lit frame at the corners.",
  "changes_ar": [
-  "ويدجت جديد «شريط الصلاة»: شريط مواقيت الصلاة مع العد التنازلي للصلاة القادمة، بنفس مقاس وحواف ويدجت آيات وايد.",
-  "الكارت بياخد ألوان التطبيق، ومعاه إطار الزجاج اللي في باقي الويدجتات، وتحكّم في لون الكبسولة اللي فيها الساعة.",
-  "شاشة ضبط شريط الصلاة بنفس أقسام شاشة آيات وايد: الحجم واللون وتأثير الزجاج والحواف والمحتوى."
+  "كارت شريط الصلاة في الجاليري بقى بنفس جلاس كارت آيات وأذكار الفاتح، مش صورة عليها خلفية.",
+  "الإطار المضيء بقى بنفس سماكة كارت آيات وأذكار، وماشي على حواف الكارت المستديرة من بره.",
+  "الإطار بيضيء عند الركن الشمال فوق والركن اليمين تحت وبيخفّ بينهم بنفس شكل كارت آيات وأذكار، والكبسولة بقت فاتحة زي التصميم."
  ],
  "changes_en": [
-  "New \"Prayer Bar\" widget: a prayer timeline with a countdown to the next prayer, at the same size and corners as the Ayaat wide widget.",
-  "The card follows the app colours, keeps the shared glass frame, and has a colour control for the clock capsule.",
-  "Its settings screen has the same sections as the Ayaat wide screen: Size, Color, Glass effect, Widget corners and Content."
+  "The Prayer Bar gallery card now uses the same light glass as the Ayaat & Azkar card instead of a picture with a background in it.",
+  "The lit frame is now the same thickness as the Ayaat & Azkar card's and follows the card's rounded corners from the outside.",
+  "The frame lights the top-left and bottom-right corners and fades between them exactly like the Ayaat & Azkar card, and the clock capsule is light again."
  ],
- "delta": 581440,
+ "delta": 130170,
  "deltaText": ""
 }
