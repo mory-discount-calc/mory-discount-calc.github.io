@@ -1,25 +1,21 @@
 {
- "versionCode": 956,
+ "versionCode": 957,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.956.apk",
- "md5": "4812f7c944870e4efefe0dcf35da2eae",
- "size": 6943262,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.957.apk",
+ "md5": "8dcb60f722393edad8a409faf6489dec",
+ "size": 6947358,
  "required": false,
- "notes_ar": "حجم معاينة ودجت أيام الأسبوع بقى زي شريط الصلاة بالحرف: العرض = عرض الشاشة ناقص حشو الأب ناقص 24dp من كل ناحية، والارتفاع نص العرض — 978×489 على شاشته، والصورة مرسومة بنفس المقاس بدون أي هامش. الصفحة نفسها ما اتلمستش، اتغيرت طريقة رسم المعاينة بس.",
- "notes_en": "The Arabic Weekdays preview now matches the Prayer Bar exactly: width = screen width minus the parent's padding minus 24dp a side, height = half the width - 978x489 on his screen - with the image rendered at exactly that size and no margin. The page itself is untouched; only the preview drawing changed.",
+ "notes_ar": "رجوع كامل لـ٩٤٩: نفس الملفات بالحرف، الفرق الوحيد رقم الإصدار 957.",
+ "notes_en": "Full return to 949: identical files, the only difference is versionCode 957. Nothing from today is in it - no size change, no preview change, no settings route.",
  "changes_ar": [
-  "اتضاف YawmActivity: بيورث صفحة التخصيص كلها زي ما هي، وبيعيد تعريف رسم المعاينة بس.",
-  "pageFor بقى يوجّه ودجت أيام الأسبوع لـYawmActivity بدل MainActivity — تعليمة واحدة، بدون أي فرع أو قفز جديد.",
-  "المعاينة: العرض = عرض الشاشة ناقص حشو الأب ناقص 2×24dp، والارتفاع نص العرض، والصورة بنفس المقاس، وبدون هامش — نفس حساب صفحة الشريط.",
-  "التحقق: MainActivity مطابق لـ955 ما عدا التعليمة الواحدة، وYawmActivity فيه المُنشئ ودالة المعاينة بس، وكل الكلاسات التانية مطابقة.",
-  "ملاحظة: تحديث الودجت على الشاشة الرئيسية لسه مش بيتطبق — السبب لسه مفتوح وبنشتغل عليه."
+  "949 as it was.",
+  "Only versionCode 957 differs.",
+  "Verified: all classes, the manifest and the resource table match 949."
  ],
  "changes_en": [
-  "Added YawmActivity: it inherits the whole Customize page unchanged and overrides only the preview drawing.",
-  "pageFor now sends the Arabic Weekdays widget to YawmActivity instead of MainActivity - one instruction, no new branch or jump.",
-  "Preview: width = screen width minus the parent's padding minus 2x24dp, height = half the width, image at that exact size, no margin - the same arithmetic the Prayer Bar page uses.",
-  "Verified: MainActivity differs from 955 by that single instruction, YawmActivity contains only a constructor and the preview method, every other class is identical.",
-  "Note: the home-screen widget still does not pick up changes - that cause is still open and being worked on."
+  "949 as it was.",
+  "Only versionCode 957 differs.",
+  "Verified: all classes, the manifest and the resource table match 949."
  ],
  "delta": 0,
  "deltaText": ""
