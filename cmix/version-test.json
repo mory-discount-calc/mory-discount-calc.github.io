@@ -1,21 +1,23 @@
 {
- "versionCode": 979,
+ "versionCode": 980,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.979.apk",
- "md5": "ad49d6657b8b7f579332532fda78cbb0",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.980.apk",
+ "md5": "366369242f14e784b8db72591ea49897",
  "size": 6955922,
  "required": false,
- "notes_ar": "ساعة كبيرة بقت 4×5 تاخد نص الشاشة بالطول، والأرقام أطول شوية، والتاريخ نزل حتة صغيرة.",
- "notes_en": "Big Clock is now a 4x5 widget taking half the screen height, with slightly taller digits and the date a touch lower.",
+ "notes_ar": "إصلاحات: كبسولة اللون بقت شغالة (الشفافية بتخفّف الساعة ولون المحتوى بيلوّن الأرقام)، وسلايدر حجم الودجت بقى بيكبّر ويصغّر الساعة، والويدجت بقى ينزل 4×5 على طول.",
+ "notes_en": "Fixes: the colour capsule works again (transparency dims the clock, content colour colours the digits), the widget-size slider now resizes the clock, and the widget lands at 4x5 straight away.",
  "changes_ar": [
-  "الويدجت بقى 4×5 افتراضيًا وياخد نص الشاشة بالطول، ولسه ينفع يترجع 4×4 بالسحب.",
-  "الأرقام بقت أطول شوية بنفس العرض ونفس سماكة الخط.",
-  "التاريخ نزل حتة صغيرة لتحت."
+  "كبسولة اللون: اتشال صف لون الخلفية اللي مابقاش له معنى، والشفافية بقت بتخفّف الأرقام والتاريخ، ولون المحتوى زي ما هو.",
+  "سلايدر حجم الودجت بقى بيكبّر ويصغّر الساعة نفسها من 50% لـ100%.",
+  "سلايدر الحواف بقى بيتحكم في قطر زوايا الإطار.",
+  "الويدجت بقى ينزل 4×5 من أول إضافة من غير سحب."
  ],
  "changes_en": [
-  "The widget now defaults to a 4x5 span taking half the screen height, and can still be dragged back to 4x4.",
-  "Digits are a little taller at the same width and stroke.",
-  "The date sits a touch lower."
+  "Colour capsule: the dead background-colour row is gone, transparency now dims the digits and date, content colour unchanged.",
+  "The widget-size slider now scales the clock itself from 50% to 100%.",
+  "The corners slider now controls the frame's corner radius.",
+  "The widget now lands at 4x5 on first add, no dragging."
  ],
  "delta": 0,
  "deltaText": ""
