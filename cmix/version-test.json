@@ -1,25 +1,25 @@
 {
- "versionCode": 985,
+ "versionCode": 987,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.985.apk",
- "md5": "5874900ccc46c1c586fcfd05e982d9d2",
- "size": 6980498,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.987.apk",
+ "md5": "4b7ffcf5fd25e389c1d5662001e8fa96",
+ "size": 6972306,
  "required": false,
- "notes_ar": "كارت الجاليري بقى أقصر، وفريمه بقى منوّر عند الركن العلوي الشمال والسفلي اليمين بس زي المعاينة، والساعة والتاريخ اتوسّطوا في الفريم، والودجت خرج من التاب العربي.",
- "notes_en": "The gallery card is shorter, its frame is lit only at the top-left and bottom-right corners like the preview, the clock and date are centred in the frame, and the widget is out of the Arabic tab.",
+ "notes_ar": "كارت الجاليري بقى 05:05، والساعة والتاريخ أصغر شوية جوه الفريم، والكارت أقصر، وشفافية الساعة افتراضيها بقت 85 والريسِت بيرجّعها 85، وشفافية التاريخ زي ما هي 68.",
+ "notes_en": "The gallery card shows 05:05 with the clock and date a bit smaller inside the frame and a shorter card, and the clock transparency default is now 85 (reset returns 85) while the date stays at 68.",
  "changes_ar": [
-  "كارت الجاليري بقى 0.86× العرض بدل 0.92×.",
-  "فريم الكارت بقى بنفس حساب الودجت: منوّر عند الركن العلوي الشمال والسفلي اليمين باللفة بتاعتهم، ومش كامل.",
-  "الساعة والتاريخ في الكارت بقوا متوسّطين رأسيًا في الفريم.",
-  "على الهوم سكرين عند 4×4 الساعة والتاريخ بيتوسّطوا ومش بيروحوا على الفريم؛ 4×5 زي ما هو.",
-  "الودجت خرج من التاب العربي وفضل زي ما هو في تاب New."
+  "كارت الجاليري بقى 05:05 بدل 06:06.",
+  "الساعة والتاريخ جوه فريم الكارت بقوا أصغر شوية.",
+  "الكارت بقى 0.80× العرض بدل 0.86×.",
+  "شفافية الساعة افتراضيها بقت 85، والريسِت بيرجّعها 85.",
+  "شفافية التاريخ زي ما هي، افتراضيها 68 والريسِت بيرجّعها 68."
  ],
  "changes_en": [
-  "The gallery card is 0.86x its width instead of 0.92x.",
-  "The card frame uses the widget's own maths: lit at the top-left and bottom-right corners including their curves, not a complete ring.",
-  "The clock and date are centred vertically in the card's frame.",
-  "At 4x4 on the home screen the clock and date are centred instead of running into the frame; 4x5 is unchanged.",
-  "The widget is out of the Arabic tab and stays as it is in the New tab."
+  "The gallery card shows 05:05 instead of 06:06.",
+  "The clock and date inside the card's frame are a bit smaller.",
+  "The card is 0.80x its width instead of 0.86x.",
+  "Clock transparency now defaults to 85, and reset returns it to 85.",
+  "Date transparency is unchanged: default 68, reset returns 68."
  ],
  "delta": 0,
  "deltaText": ""
