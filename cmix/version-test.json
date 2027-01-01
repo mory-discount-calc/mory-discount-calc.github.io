@@ -1,17 +1,17 @@
 {
- "versionCode": 971,
+ "versionCode": 972,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.971.apk",
- "md5": "87a603c65c7a43ee22e98d0e93df7a20",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.972.apk",
+ "md5": "ea48ef83008039e0cfe3d2cb42e630e7",
  "size": 6898147,
  "required": false,
- "notes_ar": "النصوص الثابتة في شريط الموسيقى العريض بقت إنجليزي وقت التوقف.",
- "notes_en": "The Media wide 4x1 widget's static texts now read in English when idle.",
+ "notes_ar": "ودجت شريط الصلاة بقىت ترسم فورًا بعد التحديث والإعادة التشغيل من غير ما تنتظر.",
+ "notes_en": "The Prayer Bar widget now redraws immediately after an update or restart instead of showing the loading placeholder.",
  "changes_ar": [
-  "النصوص الثابتة في شريط الموسيقى العريض بقت إنجليزي وقت التوقف زي المعاينة."
+  "ودجت شريط الصلاة بقى يرسم فورًا بعد التحديث."
  ],
  "changes_en": [
-  "The Media wide 4x1 widget's static texts now read in English when idle, matching its preview."
+  "The Prayer Bar widget redraws immediately after an update."
  ],
  "delta": 0,
  "deltaText": ""
