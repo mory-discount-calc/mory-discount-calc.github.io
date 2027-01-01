@@ -1,25 +1,21 @@
 {
- "versionCode": 987,
+ "versionCode": 988,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.987.apk",
- "md5": "4b7ffcf5fd25e389c1d5662001e8fa96",
- "size": 6972306,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.988.apk",
+ "md5": "b6cf5ac5d22ea82dab1335aeebca1f9e",
+ "size": 6968210,
  "required": false,
- "notes_ar": "كارت الجاليري بقى 05:05، والساعة والتاريخ أصغر شوية جوه الفريم، والكارت أقصر، وشفافية الساعة افتراضيها بقت 85 والريسِت بيرجّعها 85، وشفافية التاريخ زي ما هي 68.",
- "notes_en": "The gallery card shows 05:05 with the clock and date a bit smaller inside the frame and a shorter card, and the clock transparency default is now 85 (reset returns 85) while the date stays at 68.",
+ "notes_ar": "كارت الجاليري بقى أقصر شوية، والساعة بعدت عن التاريخ بمسافة واضحة، ولون الساعة في الكارت بقى بنفس شفافية الودجت (85) زي المعاينة.",
+ "notes_en": "The gallery card is a little shorter, the clock sits lower with a clear gap under the date, and the card's clock now uses the widget's transparency (85) so it matches the preview.",
  "changes_ar": [
-  "كارت الجاليري بقى 05:05 بدل 06:06.",
-  "الساعة والتاريخ جوه فريم الكارت بقوا أصغر شوية.",
-  "الكارت بقى 0.80× العرض بدل 0.86×.",
-  "شفافية الساعة افتراضيها بقت 85، والريسِت بيرجّعها 85.",
-  "شفافية التاريخ زي ما هي، افتراضيها 68 والريسِت بيرجّعها 68."
+  "الكارت بقى 0.76× العرض بدل 0.80×.",
+  "الساعة في الكارت نزلت شوية، وبقى فيه مسافة واضحة بين التاريخ والأرقام.",
+  "لون الساعة في الكارت بقى بشفافية 85 زي الودجت والمعاينة، مش أبيض مصمت."
  ],
  "changes_en": [
-  "The gallery card shows 05:05 instead of 06:06.",
-  "The clock and date inside the card's frame are a bit smaller.",
-  "The card is 0.80x its width instead of 0.86x.",
-  "Clock transparency now defaults to 85, and reset returns it to 85.",
-  "Date transparency is unchanged: default 68, reset returns 68."
+  "The card is 0.76x its width instead of 0.80x.",
+  "The clock in the card sits a little lower, with a clear gap between the date and the digits.",
+  "The card's clock now carries the widget's 85 transparency, so it matches the preview instead of solid white."
  ],
  "delta": 0,
  "deltaText": ""
