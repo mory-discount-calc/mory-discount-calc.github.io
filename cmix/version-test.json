@@ -1,19 +1,21 @@
 {
- "versionCode": 974,
+ "versionCode": 975,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.974.apk",
- "md5": "71bfa143a62219c397adcbde8ed0146d",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.975.apk",
+ "md5": "c077d0c5755dcb4321af2807be1a3bd4",
  "size": 6947730,
  "required": false,
- "notes_ar": "ساعة كبيرة بقت قد نص الشاشة زي ساعة الآيفون: الأرقام والتاريخ على الخلفية على طول، من غير كارت شفاف وراها، والإطار المضيء زي ما هو.",
- "notes_en": "Big Clock now fills the widget like the iPhone clock: digits and date straight on the wallpaper, no glass panel behind them, lit frame unchanged.",
+ "notes_ar": "ساعة كبيرة بقت واقفة لوحدها على الخلفية: من غير زجاج ومن غير إطار. التاريخ فوق أصغر وبمسافة تحته، والأرقام أطول شوية وبتبدأ من فوق.",
+ "notes_en": "Big Clock now stands alone on the wallpaper: no glass, no frame. The date is smaller with air under it, and the digits are a little taller and start from the top.",
  "changes_ar": [
-  "اتشال الكارت الزجاجي من الودجت ومن المعاينة جوه التطبيق، والأرقام بقت على الخلفية على طول.",
-  "الودجت بقى بيملا مساحته: التاريخ فوق والأرقام بتاخد باقي الارتفاع، وحجمها بيتحسب من مقاس الودجت الحقيقي."
+  "اتشال الإطار المضيء من الودجت ومن المعاينة، والساعة بقت على الخلفية لوحدها.",
+  "التاريخ بقى أصغر وبارتفاع أعلى، والأرقام بتبدأ من فوق والفراغ كله تحت.",
+  "الأرقام بقت أطول بـ9% بنفس العرض ونفس سماكة الخط."
  ],
  "changes_en": [
-  "The glass card is gone from the widget and from the in-app preview; digits sit straight on the wallpaper.",
-  "The widget now fills its area: date on top, digits take the rest of the height, sized from the widget's real bounds."
+  "The lit frame is gone from the widget and the preview; the clock stands alone on the wallpaper.",
+  "The date is smaller and higher up, and the block starts from the top with the slack at the bottom.",
+  "Digits are 9% taller at the same width and the same stroke weight."
  ],
  "delta": 0,
  "deltaText": ""
