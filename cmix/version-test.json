@@ -1,23 +1,23 @@
 {
- "versionCode": 976,
+ "versionCode": 977,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.976.apk",
- "md5": "5ce79b12935ec3142dd6c08d0193650d",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.977.apk",
+ "md5": "76c07785313aa65ca7be17961a34eb72",
  "size": 6951826,
  "required": false,
- "notes_ar": "ساعة كبيرة من غير زجاج، والإطار بقى رفيع زي إطار عداد السنة. التاريخ أصغر وفوق، والأرقام أطول وبتبدأ من فوق، وفي مفتاح في الإعدادات يخفي الإطار.",
- "notes_en": "Big Clock without the glass, with a hairline frame like the year counter. The date is smaller and higher, the digits are taller and start from the top, and a settings switch can hide the frame.",
+ "notes_ar": "ساعة كبيرة من غير زجاج: التاريخ أصغر وفوق بمسافة، والأرقام أطول وبتبدأ من تحت الفريم بشوية، والإطار بقى أرفع حاجة بسيطة.",
+ "notes_en": "Big Clock without the glass: smaller date with air under it, taller digits starting just below the frame, and a slightly thinner frame.",
  "changes_ar": [
   "اتشال الكارت الزجاجي من الودجت ومن المعاينة، والساعة بقت على الخلفية على طول.",
-  "الإطار بقى رفيع (2 بيكسل) زي إطار عداد السنة، وفيه مفتاح لإظهاره أو إخفائه.",
-  "التاريخ أصغر وبمسافة تحته، والكتلة كلها بقت ملزوقة من فوق والفراغ تحت.",
-  "الأرقام أطول بـ9% بنفس العرض ونفس سماكة الخط."
+  "التاريخ بقى أصغر وبمسافة تحته، والكتلة نزلت شوية تحت الفريم.",
+  "الأرقام بقت أطول بـ20% بنفس العرض ونفس سماكة الخط، وبتملا الودجت.",
+  "الإطار بقى أرفع حاجة بسيطة (1.5 بيكسل) بنفس لونه ونفس لمعانه، وفيه مفتاح لإظهاره أو إخفائه."
  ],
  "changes_en": [
-  "The glass card is gone from the widget and the preview; the clock sits straight on the wallpaper.",
-  "The frame is a 2 px hairline like the year counter, with a switch to show or hide it.",
-  "The date is smaller with air under it, and the whole block is anchored to the top.",
-  "Digits are 9% taller at the same width and the same stroke weight."
+  "The glass card is gone from the widget and the preview; the clock sits on the wallpaper.",
+  "The date is smaller with air under it, and the block sits just below the frame.",
+  "Digits are 20% taller at the same width and stroke weight, filling the widget.",
+  "The frame is a touch thinner (1.5 px) with the same colour and glow, and a switch shows or hides it."
  ],
  "delta": 0,
  "deltaText": ""
