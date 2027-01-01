@@ -1,21 +1,21 @@
 {
- "versionCode": 982,
+ "versionCode": 983,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.982.apk",
- "md5": "82f42f48f9f7fbe4dd5f970db36d5ea9",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.983.apk",
+ "md5": "4aa59a1b4d48e5103d47eb15acf4f621",
  "size": 6964114,
  "required": false,
- "notes_ar": "إصلاحات: الرجوع للافتراضي بيرجّع لون الساعة بضغطة واحدة، الويدجت ينفع يتصغّر ويكبر من الشاشة الرئيسية، كارت الجاليري بقى 4×5 وبيملا الحاوية، وبقى تاني كارت بعد «الساعة مع مواقيت الصلاة».",
- "notes_en": "Fixes: reset-to-default restores the clock colour in one press, the widget resizes both ways from the home screen, the gallery card is 4x5 and fills its container, and it now sits second, right after Clock with Prayer Times.",
+ "notes_ar": "الإطار بقى بيكبر ويصغر مع سلايدر حجم الودجت، والشفافية افتراضيها 68 وبقت هي الشكل العادي، وكارت الجاليري بقى أقصر ومن غير زجاج وفيه مسافة بين التاريخ والأرقام.",
+ "notes_en": "The frame now scales with the widget-size slider, transparency defaults to 68 as the normal look, and the gallery card is shorter with no glass and a gap between the date and the digits.",
  "changes_ar": [
-  "الرجوع للافتراضي بيرجّع أبيض بشفافية صفر بضغطة واحدة.",
-  "الويدجت بينزل 4×5 وينفع تسحبه أصغر (لحد 4 صفوف) أو أكبر، وبيتبع مقاس الخلية.",
-  "كارت الجاليري بقى 4×5 والساعة جواه بتملا الحاوية، واتنقل ليكون تاني كارت."
+  "الإطار بيكبر ويصغر مع سلايدر حجم الودجت.",
+  "الشفافية بقت 68 افتراضي، وهي الشكل العادي، وأعلى من كده بتخفّف الساعة.",
+  "كارت الجاليري بقى أقصر (1.05 عرض)، ومن غير زجاج، وفيه مسافة بين التاريخ والأرقام."
  ],
  "changes_en": [
-  "Reset to default restores white at full opacity in one press.",
-  "The widget lands at 4x5, can be dragged smaller or bigger, and follows the cell size.",
-  "The gallery card is 4x5 with the clock filling it, and it moved to second position."
+  "The frame scales with the widget-size slider.",
+  "Transparency defaults to 68, which is the normal look; above 68 the clock fades.",
+  "The gallery card is shorter (1.05x width), has no glass, and has a gap between the date and the digits."
  ],
  "delta": 0,
  "deltaText": ""
