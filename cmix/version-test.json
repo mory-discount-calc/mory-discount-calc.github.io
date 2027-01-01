@@ -1,23 +1,21 @@
 {
-  "versionCode": 1007,
+  "versionCode": 1008,
   "versionName": "1.6",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1007.apk",
-  "md5": "c53e592bdf4ff9580a728b80c6eee0ca",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1008.apk",
+  "md5": "a30f15da1bb595a4ad61a3a046a1c5f9",
   "size": 7041938,
   "required": false,
-  "notes_ar": "معاينة الساعة الكبيرة مبقتش تترسم تاني لما تكون الصورة اللي على الشاشة هي نفس الصورة الصح، فمفيش إعادة تحميل بعد الفتح. واسم الإصدار بقى 1.6، وكارت صلاة الجماعة في صفحة الجاليري بقى مكتوب عليه Mansoura بدل London، ومساحة معاينة ميديا وايد بقت زي مساحة معاينة صلاة الأسبوع.",
-  "notes_en": "The big clock preview no longer re-renders when the picture already on screen is the right one, so nothing reloads after it opens. Version name is now 1.6, the prayer bar gallery card reads Mansoura instead of London, and the Media Wide preview block is trimmed to match the prayer-times preview.",
+  "notes_ar": "صفحة معاينة ميديا وايد بقت بنفس مسافات صفحة صلاة الأسبوع: الودجت بيبدأ تحت الهيدر بنفس المكان، وشريط الصفوف بييجي بعد الودجت على طول. وخط \"No Music Playing\" جوه ودجت ميديا وايد بقى أصغر شوية.",
+  "notes_en": "The Media Wide preview page now has the same spacing as the prayer-times page: the widget starts right under the header where the prayer squares start, and the row of settings follows the widget immediately. The \"No Music Playing\" line inside the Media Wide widget is now a bit smaller.",
   "changes_ar": [
-    "الساعة الكبيرة: لو الصورة اللي على الشاشة مطابقة (نفس المقاس والإعدادات والدقيقة) الريفريش بيخرج من غير رسم ومن غير تحميل تاني، فمفيش إعادة رسم بعد الفتح.",
-    "اسم الإصدار بقى 1.6.",
-    "كارت شريط الصلاة في صفحة الجاليري: المدينة بقت Mansoura بدل London.",
-    "ميديا وايد: مساحة المعاينة اتقلّت من فوق ومن تحت بنفس هوامش معاينة صلاة الأسبوع (المعاينة بس، الودجت على الهوم سكرين زي ما هو)."
+    "ميديا وايد: مساحة المعاينة فوق الودجت اتقلّت 19dp، فالودجت بقى يبدأ عند نفس خط بداية مربعات صلاة الأسبوع (108 بكسل تحت الهيدر زيها بالظبط).",
+    "ميديا وايد: المسافة تحت الودجت قبل أول صف اتقلّت 33dp، فأول صف بقى ييجي بعد الودجت بنفس مسافة صفحة صلاة الأسبوع (72 بكسل).",
+    "خط \"No Music Playing\" جوه ودجت ميديا وايد بقى أصغر 20% (من 0.26 لـ0.208 من ارتفاع الكارت)، وبيتطبق في المعاينة وعلى الهوم سكرين."
   ],
   "changes_en": [
-    "Big clock: when the picture on screen already matches (same size, settings and minute) the refresh returns without rendering or attaching again, so nothing is redrawn after the page opens.",
-    "Version name is now 1.6.",
-    "Prayer bar gallery card: the city now reads Mansoura instead of London.",
-    "Media Wide: the preview block is trimmed top and bottom with the same margins the prayer-times preview uses (preview only, the home-screen widget is untouched)."
+    "Media Wide: the space above the widget in the preview is cut by 19dp, so the widget now starts on the same line the prayer-times squares start on (108px under the header).",
+    "Media Wide: the space under the widget before the first row is cut by 33dp, so the first row follows the widget with the same 72px gap the prayer-times page has.",
+    "The \"No Music Playing\" line inside the Media Wide widget is 20% smaller (0.26 to 0.208 of the card height); it applies in the preview and on the home screen."
   ],
   "delta": 0,
   "deltaText": ""
