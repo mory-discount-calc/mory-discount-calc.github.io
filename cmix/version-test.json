@@ -1,19 +1,21 @@
 {
   "versionCode": 994,
   "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.993.apk",
-  "md5": "14e291284f3f51bde6bcc46b14d4cc31",
-  "size": 6968210,
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.994.apk",
+  "md5": "97fc1edfd2992793206b3c665041c742",
+  "size": 6976402,
   "required": false,
-  "notes_ar": "\u0643\u0627\u0631\u062a \u0627\u0644\u062c\u0627\u0644\u064a\u0631\u064a \u0628\u0642\u0649 05:35 \u0648\u0623\u0642\u0635\u0631 \u0634\u0648\u064a\u0629\u060c \u0648\u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u0627\u0644\u062a\u0627\u0631\u064a\u062e \u062c\u0648\u0627\u0647 \u0628\u0646\u0641\u0633 \u062d\u062c\u0645\u0647\u0645 \u0648\u0627\u0644\u0645\u0633\u0627\u0641\u0629 \u0648\u0627\u0644\u0641\u0631\u064a\u0645 \u0648\u0627\u0644\u0634\u0641\u0627\u0641\u064a\u0629 \u0632\u064a \u0645\u0627 \u0647\u064a.",
-  "notes_en": "The gallery card shows 05:35 and is shorter, with the clock, the date, the gap, the frame and the transparency all unchanged.",
+  "notes_ar": "حواف الساعة بقت خط رفيع على حد الحرف نفسه، منوّر من فوق ومن تحت على كل الأرقام من 0 لـ 9 وبوسطوع زي الصورة. وكمان مفتاح حجم الودجت بقى بيكبّر ويصغّر الفريم والساعة والتاريخ مع بعض جوه الكبسولة.",
+  "notes_en": "The clock digits now carry a thin lit edge on the glyph outline itself, lit on the top and again on the bottom of every digit 0-9, at his picture's brightness. The widget-size control now scales the frame, the clock and the date together inside the capsule.",
   "changes_ar": [
-    "\u0627\u0644\u0648\u0642\u062a \u0641\u064a \u0627\u0644\u0643\u0627\u0631\u062a \u0628\u0642\u0649 05:35 \u0628\u062f\u0644 05:38.",
-    "\u0627\u0644\u0643\u0627\u0631\u062a \u0628\u0642\u0649 0.68\u00d7 \u0627\u0644\u0639\u0631\u0636 \u0628\u062f\u0644 0.70\u00d7\u060c \u0648\u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u0627\u0644\u062a\u0627\u0631\u064a\u062e \u0628\u0646\u0641\u0633 \u062d\u062c\u0645\u0647\u0645 \u062c\u0648\u0647 \u0627\u0644\u0641\u0631\u064a\u0645."
+    "كل الأرقام من 0 لـ 9 بقى لها نفس الحافة المنوّرة: خط رفيع على حد الحرف، منوّر من فوق ومن تحت، وخفيف على الجوانب.",
+    "الحافة بقت أهدى من المحاولة اللي فاتت ومطابقة لسطوع الصورة.",
+    "مفتاح حجم الودجت بقى يصغّر ويكبّر الفريم والساعة والتاريخ مع بعض، وكلهم جوه الكبسولة."
   ],
   "changes_en": [
-    "The card shows 05:35 instead of 05:38.",
-    "The card is 0.68x its width instead of 0.70x, with the clock and date kept at the same size inside the frame."
+    "All digits 0-9 now get the same lit edge: a thin line on the glyph outline, lit on the top and the bottom, faint down the sides.",
+    "The edge is dimmer than the last attempt, matched to his picture.",
+    "The widget-size control now shrinks and grows the frame, the clock and the date together, all inside the capsule."
   ],
   "delta": 0,
   "deltaText": ""
