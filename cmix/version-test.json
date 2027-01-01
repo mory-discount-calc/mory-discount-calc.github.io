@@ -1,20 +1,22 @@
 {
- "versionCode": 975,
+ "versionCode": 976,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.975.apk",
- "md5": "c077d0c5755dcb4321af2807be1a3bd4",
- "size": 6947730,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.976.apk",
+ "md5": "5ce79b12935ec3142dd6c08d0193650d",
+ "size": 6951826,
  "required": false,
- "notes_ar": "ساعة كبيرة بقت واقفة لوحدها على الخلفية: من غير زجاج ومن غير إطار. التاريخ فوق أصغر وبمسافة تحته، والأرقام أطول شوية وبتبدأ من فوق.",
- "notes_en": "Big Clock now stands alone on the wallpaper: no glass, no frame. The date is smaller with air under it, and the digits are a little taller and start from the top.",
+ "notes_ar": "ساعة كبيرة من غير زجاج، والإطار بقى رفيع زي إطار عداد السنة. التاريخ أصغر وفوق، والأرقام أطول وبتبدأ من فوق، وفي مفتاح في الإعدادات يخفي الإطار.",
+ "notes_en": "Big Clock without the glass, with a hairline frame like the year counter. The date is smaller and higher, the digits are taller and start from the top, and a settings switch can hide the frame.",
  "changes_ar": [
-  "اتشال الإطار المضيء من الودجت ومن المعاينة، والساعة بقت على الخلفية لوحدها.",
-  "التاريخ بقى أصغر وبارتفاع أعلى، والأرقام بتبدأ من فوق والفراغ كله تحت.",
-  "الأرقام بقت أطول بـ9% بنفس العرض ونفس سماكة الخط."
+  "اتشال الكارت الزجاجي من الودجت ومن المعاينة، والساعة بقت على الخلفية على طول.",
+  "الإطار بقى رفيع (2 بيكسل) زي إطار عداد السنة، وفيه مفتاح لإظهاره أو إخفائه.",
+  "التاريخ أصغر وبمسافة تحته، والكتلة كلها بقت ملزوقة من فوق والفراغ تحت.",
+  "الأرقام أطول بـ9% بنفس العرض ونفس سماكة الخط."
  ],
  "changes_en": [
-  "The lit frame is gone from the widget and the preview; the clock stands alone on the wallpaper.",
-  "The date is smaller and higher up, and the block starts from the top with the slack at the bottom.",
+  "The glass card is gone from the widget and the preview; the clock sits straight on the wallpaper.",
+  "The frame is a 2 px hairline like the year counter, with a switch to show or hide it.",
+  "The date is smaller with air under it, and the whole block is anchored to the top.",
   "Digits are 9% taller at the same width and the same stroke weight."
  ],
  "delta": 0,
