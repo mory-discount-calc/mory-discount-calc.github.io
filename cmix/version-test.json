@@ -1,19 +1,21 @@
 {
- "versionCode": 978,
+ "versionCode": 979,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.978.apk",
- "md5": "d5e5adfc94c1e990aa1ef9ef8c18114e",
- "size": 6951826,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.979.apk",
+ "md5": "ad49d6657b8b7f579332532fda78cbb0",
+ "size": 6955922,
  "required": false,
- "notes_ar": "ساعة كبيرة بقت بتملا الإطار: الأرقام أطول شوية، والتاريخ نزل حتة صغيرة لتحت.",
- "notes_en": "Big Clock now fills the frame: the digits are a little taller and the date sits a touch lower.",
+ "notes_ar": "ساعة كبيرة بقت 4×5 تاخد نص الشاشة بالطول، والأرقام أطول شوية، والتاريخ نزل حتة صغيرة.",
+ "notes_en": "Big Clock is now a 4x5 widget taking half the screen height, with slightly taller digits and the date a touch lower.",
  "changes_ar": [
-  "الأرقام بقت أطول بنفس العرض ونفس سماكة الخط لحد ما بقت بتملا ارتفاع الإطار.",
-  "التاريخ نزل حتة صغيرة لتحت ولسه قريب من فوق."
+  "الويدجت بقى 4×5 افتراضيًا وياخد نص الشاشة بالطول، ولسه ينفع يترجع 4×4 بالسحب.",
+  "الأرقام بقت أطول شوية بنفس العرض ونفس سماكة الخط.",
+  "التاريخ نزل حتة صغيرة لتحت."
  ],
  "changes_en": [
-  "The digits are taller at the same width and stroke, filling the frame's height.",
-  "The date sits a touch lower and stays near the top."
+  "The widget now defaults to a 4x5 span taking half the screen height, and can still be dragged back to 4x4.",
+  "Digits are a little taller at the same width and stroke.",
+  "The date sits a touch lower."
  ],
  "delta": 0,
  "deltaText": ""
