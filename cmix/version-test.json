@@ -1,21 +1,21 @@
 {
-  "versionCode": 994,
+  "versionCode": 996,
   "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.994.apk",
-  "md5": "97fc1edfd2992793206b3c665041c742",
-  "size": 6976402,
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.996.apk",
+  "md5": "b4f416d843afabcd217d277361a53418",
+  "size": 6980498,
   "required": false,
-  "notes_ar": "حواف الساعة بقت خط رفيع على حد الحرف نفسه، منوّر من فوق ومن تحت على كل الأرقام من 0 لـ 9 وبوسطوع زي الصورة. وكمان مفتاح حجم الودجت بقى بيكبّر ويصغّر الفريم والساعة والتاريخ مع بعض جوه الكبسولة.",
-  "notes_en": "The clock digits now carry a thin lit edge on the glyph outline itself, lit on the top and again on the bottom of every digit 0-9, at his picture's brightness. The widget-size control now scales the frame, the clock and the date together inside the capsule.",
+  "notes_ar": "الفريم الخارجي بقى له حافة منوّرة خفيفة جدًا، وحافة الساعة على حد الحرف زي ما هي. كارت الجاليري رجع لمقاس ما قبل الحافة والساعة جواه بقت جوه الفريم. وكارت التحديث بقى يظهر مرة واحدة لكل إصدار ويفضل مقفول.",
+  "notes_en": "The outer frame now carries a very faint lit edge while the digits keep their rim on the glyph outline. The gallery card is back to its pre-rim content size, so the clock sits inside the frame. The update card shows once per version and stays dismissed.",
   "changes_ar": [
-    "كل الأرقام من 0 لـ 9 بقى لها نفس الحافة المنوّرة: خط رفيع على حد الحرف، منوّر من فوق ومن تحت، وخفيف على الجوانب.",
-    "الحافة بقت أهدى من المحاولة اللي فاتت ومطابقة لسطوع الصورة.",
-    "مفتاح حجم الودجت بقى يصغّر ويكبّر الفريم والساعة والتاريخ مع بعض، وكلهم جوه الكبسولة."
+    "الفريم الخارجي: خط خفيف بحافة منوّرة بسيطة على القطر، مش الحافة القوية القديمة.",
+    "الساعة والتاريخ في كارت الجاليري رجعوا لمقاس ما قبل الحافة، جوه الفريم.",
+    "كارت التحديث: يظهر مرة لكل إصدار جديد ويفضل مقفول بعد ما تقفله أو تحدّث."
   ],
   "changes_en": [
-    "All digits 0-9 now get the same lit edge: a thin line on the glyph outline, lit on the top and the bottom, faint down the sides.",
-    "The edge is dimmer than the last attempt, matched to his picture.",
-    "The widget-size control now shrinks and grows the frame, the clock and the date together, all inside the capsule."
+    "Outer frame: a dim line with a slight lit edge along the diagonal, not the old strong rim.",
+    "The gallery card's clock and date are back to their pre-rim size, inside the frame.",
+    "Update card: shows once per new version and stays dismissed after you close it or update."
   ],
   "delta": 0,
   "deltaText": ""
