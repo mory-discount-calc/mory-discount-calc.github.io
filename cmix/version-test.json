@@ -1,20 +1,20 @@
 {
- "versionCode": 993,
- "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.993.apk",
- "md5": "14e291284f3f51bde6bcc46b14d4cc31",
- "size": 6968210,
- "required": false,
- "notes_ar": "كارت الجاليري بقى 05:35 وأقصر شوية، والساعة والتاريخ جواه بنفس حجمهم والمسافة والفريم والشفافية زي ما هي.",
- "notes_en": "The gallery card shows 05:35 and is shorter, with the clock, the date, the gap, the frame and the transparency all unchanged.",
- "changes_ar": [
-  "الوقت في الكارت بقى 05:35 بدل 05:38.",
-  "الكارت بقى 0.68× العرض بدل 0.70×، والساعة والتاريخ بنفس حجمهم جوه الفريم."
- ],
- "changes_en": [
-  "The card shows 05:35 instead of 05:38.",
-  "The card is 0.68x its width instead of 0.70x, with the clock and date kept at the same size inside the frame."
- ],
- "delta": 0,
- "deltaText": ""
+  "versionCode": 994,
+  "versionName": "1.5",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.993.apk",
+  "md5": "14e291284f3f51bde6bcc46b14d4cc31",
+  "size": 6968210,
+  "required": false,
+  "notes_ar": "\u0643\u0627\u0631\u062a \u0627\u0644\u062c\u0627\u0644\u064a\u0631\u064a \u0628\u0642\u0649 05:35 \u0648\u0623\u0642\u0635\u0631 \u0634\u0648\u064a\u0629\u060c \u0648\u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u0627\u0644\u062a\u0627\u0631\u064a\u062e \u062c\u0648\u0627\u0647 \u0628\u0646\u0641\u0633 \u062d\u062c\u0645\u0647\u0645 \u0648\u0627\u0644\u0645\u0633\u0627\u0641\u0629 \u0648\u0627\u0644\u0641\u0631\u064a\u0645 \u0648\u0627\u0644\u0634\u0641\u0627\u0641\u064a\u0629 \u0632\u064a \u0645\u0627 \u0647\u064a.",
+  "notes_en": "The gallery card shows 05:35 and is shorter, with the clock, the date, the gap, the frame and the transparency all unchanged.",
+  "changes_ar": [
+    "\u0627\u0644\u0648\u0642\u062a \u0641\u064a \u0627\u0644\u0643\u0627\u0631\u062a \u0628\u0642\u0649 05:35 \u0628\u062f\u0644 05:38.",
+    "\u0627\u0644\u0643\u0627\u0631\u062a \u0628\u0642\u0649 0.68\u00d7 \u0627\u0644\u0639\u0631\u0636 \u0628\u062f\u0644 0.70\u00d7\u060c \u0648\u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u0627\u0644\u062a\u0627\u0631\u064a\u062e \u0628\u0646\u0641\u0633 \u062d\u062c\u0645\u0647\u0645 \u062c\u0648\u0647 \u0627\u0644\u0641\u0631\u064a\u0645."
+  ],
+  "changes_en": [
+    "The card shows 05:35 instead of 05:38.",
+    "The card is 0.68x its width instead of 0.70x, with the clock and date kept at the same size inside the frame."
+  ],
+  "delta": 0,
+  "deltaText": ""
 }
