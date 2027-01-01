@@ -1,17 +1,19 @@
 {
- "versionCode": 972,
+ "versionCode": 973,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.972.apk",
- "md5": "ea48ef83008039e0cfe3d2cb42e630e7",
- "size": 6898147,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.973.apk",
+ "md5": "f7f7b5b4ce56eb6cc571363d7a3e8077",
+ "size": 6947730,
  "required": false,
- "notes_ar": "ودجت شريط الصلاة بقىت ترسم فورًا بعد التحديث والإعادة التشغيل من غير ما تنتظر.",
- "notes_en": "The Prayer Bar widget now redraws immediately after an update or restart instead of showing the loading placeholder.",
+ "notes_ar": "ودجت جديدة: ساعة كبيرة ٤×٤. أرقام ممدودة زي ساعة شاشة القفل، والتاريخ فوقها، على زجاج التطبيق وإطاره المضيء.",
+ "notes_en": "New widget: Big Clock 4x4. Tall lock-screen digits with the date above, on the app's glass card and lit frame.",
  "changes_ar": [
-  "ودجت شريط الصلاة بقى يرسم فورًا بعد التحديث."
+  "ودجت ساعة كبيرة ٤×٤ جديدة، بشاشة تخصيص كاملة وكارت في الجاليري وشارة جديد.",
+  "الودجت بيتبع الوقت كل دقيقة، وبيعيد الرسم فورًا بعد التحديث أو إعادة التشغيل."
  ],
  "changes_en": [
-  "The Prayer Bar widget redraws immediately after an update."
+  "New Big Clock 4x4 widget with its own settings screen, gallery card and NEW chip.",
+  "The widget follows the time every minute and redraws immediately after an update or restart."
  ],
  "delta": 0,
  "deltaText": ""
