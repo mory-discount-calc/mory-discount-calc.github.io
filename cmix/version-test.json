@@ -1,23 +1,23 @@
 {
-  "versionCode": 1005,
+  "versionCode": 1006,
   "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1005.apk",
-  "md5": "ba1f462c9320882f2da40e0b252045c8",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1006.apk",
+  "md5": "f5d632a4e0b26d279f576ff5da62f56f",
   "size": 7037842,
   "required": false,
-  "notes_ar": "صفحة معاينة الساعة الكبيرة بقت تفتح على طول: اتشال التأخير 90 مللي ثانية اللي كان قبل الرسم، والرسم نفسه بقى أسرع حوالي 4 مرات (بقى على مقاس واحد بدل ضعف المقاس في المعاينة بس)، والصورة المحفوظة على الجهاز بتتعرض قبل أول فريم فإعادة الفتح فورية.",
-  "notes_en": "The big clock preview page now opens straight away: the 90 ms wait before drawing is gone, the preview render is about four times cheaper (drawn at 1x instead of 2x for the preview only), and the picture kept on the device is shown before the first frame so a repeat open is instant.",
+  "notes_ar": "معاينة الساعة الكبيرة بقت بتفتح من غير أي قراءة وقت الفتح: الصورة بتفضل محفوظة في الذاكرة كبتماپ جاهز، وبتتسخّن من صفحة الجاليري في الخلفية قبل ما يدوس، فبتتحط على الشاشة في onCreate قبل أول فريم. الملف على الجهاز بقى احتياطي لأول فتح بس بعد التسطيب.",
+  "notes_en": "The big clock preview now opens with no read at all: the picture stays decoded in memory, warmed in the background from the gallery page before the tap, and is put on screen in onCreate before the first frame. The stored file is now only a fallback for the first open after installing.",
   "changes_ar": [
-    "اتشال التأخير 90 مللي ثانية اللي كان قبل ما يبدأ رسم المعاينة، بقى بيبدأ فوراً.",
-    "رسم المعاينة بقى على المقاس الأساسي (1x) بدل ضعف المقاس، فالحساب قل حوالي 4 مرات. ودجت الهوم سكرين زي ما هو ومحتفظ بالجودة بتاعته.",
-    "الصورة المحفوظة على الجهاز بتتحمّل وتتعرض قبل أول فريم، والتحديث بيتبدّل بس لو الصورة مختلفة.",
-    "اتأكدت إن مفيش أي حاجة بتخفي المعاينة: مفيش alpha ولا visibility ولا أنيميشن على مسار المعاينة."
+    "الصورة بقت محفوظة في الذاكرة كبتماپ جاهز بعد كل رسم، مش على الملف بس.",
+    "لما صفحة الجاليري بتتبني، الصورة المحفوظة بتتفك في الخلفية (warmPreview) فبتكون جاهزة في الذاكرة قبل ما يدوس على الكارت.",
+    "وقت الفتح مفيش قراءة ولا فك ملف: البتماپ بيتحط على الصورة في onCreate قبل أول فريم.",
+    "الملف على الجهاز بقى احتياطي لأول فتح بعد التسطيب أو لو الكاش اتمسح."
   ],
   "changes_en": [
-    "The 90 ms wait before the preview render starts is gone; it starts immediately.",
-    "The preview is drawn at 1x instead of 2x, roughly four times less work. The home-screen widget keeps its own quality path.",
-    "The picture kept on the device is loaded and shown before the first frame, and the refresh swaps it only when it differs.",
-    "Checked that nothing hides the preview: no alpha, no visibility toggle and no animation on the preview path."
+    "The picture stays decoded in memory after every render, not only in the file.",
+    "When the gallery page is built, the stored picture is decoded in the background, so it is already in memory before the card is tapped.",
+    "At open there is no file read and no decode: the bitmap is set on the view in onCreate before the first frame.",
+    "The stored file is now only a fallback for the first open after installing, or if the cache was cleared."
   ],
   "delta": 0,
   "deltaText": ""
