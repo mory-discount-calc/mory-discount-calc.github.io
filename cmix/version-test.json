@@ -1,23 +1,23 @@
 {
-  "versionCode": 1004,
+  "versionCode": 1005,
   "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1004.apk",
-  "md5": "9e66b8fad8ff39c746ea089b6ef770bd",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1005.apk",
+  "md5": "ba1f462c9320882f2da40e0b252045c8",
   "size": 7037842,
   "required": false,
-  "notes_ar": "صفحة معاينة الساعة الكبيرة بقت تفتح والساعة ظاهرة على طول من غير أي فراغ: آخر صورة اترسمت بتتحفظ على الجهاز بمقاسها وإعداداتها، وبتتعرض قبل أول فريم، والتحديث بيحصل في الخلفية ويتبدّل بس لو الصورة اتغيرت فعلاً.",
-  "notes_en": "The big clock preview page now opens with the clock already there and no blank gap: the last picture drawn is kept on the device for its size and settings, shown before the first frame, and the background refresh swaps it only when the picture really changed.",
+  "notes_ar": "صفحة معاينة الساعة الكبيرة بقت تفتح على طول: اتشال التأخير 90 مللي ثانية اللي كان قبل الرسم، والرسم نفسه بقى أسرع حوالي 4 مرات (بقى على مقاس واحد بدل ضعف المقاس في المعاينة بس)، والصورة المحفوظة على الجهاز بتتعرض قبل أول فريم فإعادة الفتح فورية.",
+  "notes_en": "The big clock preview page now opens straight away: the 90 ms wait before drawing is gone, the preview render is about four times cheaper (drawn at 1x instead of 2x for the preview only), and the picture kept on the device is shown before the first frame so a repeat open is instant.",
   "changes_ar": [
-    "صورة المعاينة بقت بتتحفظ على الجهاز (كاش التطبيق) بمقاسها وإعداداتها من غير الدقيقة، وبتتحمّل وتتعرض قبل أول فريم.",
-    "التحديث في الخلفية بيتبدّل بس لو الصورة الجديدة مختلفة، فمفيش وميض بعد الفتح.",
-    "أول فتح بعد التسطيب بس هو اللي بيرسم في مكانه لو مفيش صورة محفوظة أصلاً.",
-    "صفحة المعاينة بتحسب مقاسها قبل أول فريم، فمفيش قفزة في المقاس كمان."
+    "اتشال التأخير 90 مللي ثانية اللي كان قبل ما يبدأ رسم المعاينة، بقى بيبدأ فوراً.",
+    "رسم المعاينة بقى على المقاس الأساسي (1x) بدل ضعف المقاس، فالحساب قل حوالي 4 مرات. ودجت الهوم سكرين زي ما هو ومحتفظ بالجودة بتاعته.",
+    "الصورة المحفوظة على الجهاز بتتحمّل وتتعرض قبل أول فريم، والتحديث بيتبدّل بس لو الصورة مختلفة.",
+    "اتأكدت إن مفيش أي حاجة بتخفي المعاينة: مفيش alpha ولا visibility ولا أنيميشن على مسار المعاينة."
   ],
   "changes_en": [
-    "The preview picture is now kept on the device (app cache) for its size and settings, without the minute, and is loaded and shown before the first frame.",
-    "The background refresh swaps it only when the new picture is different, so there is no flash after opening.",
-    "Only the very first open after installing draws in place, when no stored picture exists yet.",
-    "The preview page works out its size before the first frame, so there is no size jump either."
+    "The 90 ms wait before the preview render starts is gone; it starts immediately.",
+    "The preview is drawn at 1x instead of 2x, roughly four times less work. The home-screen widget keeps its own quality path.",
+    "The picture kept on the device is loaded and shown before the first frame, and the refresh swaps it only when it differs.",
+    "Checked that nothing hides the preview: no alpha, no visibility toggle and no animation on the preview path."
   ],
   "delta": 0,
   "deltaText": ""
