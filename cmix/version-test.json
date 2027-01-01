@@ -1,23 +1,19 @@
 {
-  "versionCode": 1001,
+  "versionCode": 1002,
   "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1001.apk",
-  "md5": "419ea28c602f7d88a8eee745fdf17730",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1002.apk",
+  "md5": "0bec85837711117f9bb6b672e97bcc79",
   "size": 7037842,
   "required": false,
-  "notes_ar": "صفحة معاينة الودجت جوه التطبيق: الودجت بقى بنفس نسبة كارت الجاليري، فالكبسولات اللي تحت بقت ظاهرة مش مقطوعة. وصورة الودجت في قائمة الإضافة بقت من التصميم الحالي بإطار القوسين المنوّرين. الودجت نفسه على الهوم سكرين زي 1000 بالظبط، وكارت الجاليري ما اتلمسش.",
-  "notes_en": "The widget preview page inside the app now uses the gallery card's ratio, so the capsules below it are no longer cut off. The add-widget thumbnail now shows the current design with the lit-arc frame. The home-screen widget is exactly as in 1000 and the gallery card is untouched.",
+  "notes_ar": "كارت ساعة مع مواقيت الصلاة في الجاليري بقى ليه نفس الكونتينر بتاع باقي الكروت (نفس الخلفية والحواف والحشو، من غير أقواس منوّرة). وصفحة معاينة الساعة الكبيرة بقت تفتح بسرعة زي باقي الودجتس بدل ما ترسم من الأول كل مرة.",
+  "notes_en": "The clock-with-prayer-times card in the gallery now has the same card panel as the other cards (same background, radius and padding, no lit arcs). The big clock preview page now opens as quickly as the other widgets instead of redrawing from scratch each time.",
   "changes_ar": [
-    "صفحة المعاينة: ارتفاع بلوك الودجت بقى 0.64 من العرض بدل 1.25، يعني 607 بكسل بدل 1185 على شاشة 1080، وده بيفضي 578 بكسل للكبسولات تحت.",
-    "صورة الودجت في قائمة الإضافة اتعملت من جديد بالتصميم الحالي بإطار القوسين المنوّرين.",
-    "الودجت على الهوم سكرين ما اتغيّرش: نفسه زي 1000 بالظبط.",
-    "كارت الجاليري ما اتلمسش: نفس الملف بالـmd5 نفسه."
+    "كارت ساعة مع مواقيت الصلاة: بقى بياخد نفس الكونتينر اللي كل الكروت بتاخده (fill #1F1F21، نصف قطر 23.4dp، حد 1 بكسل #33FFFFFF، نفس الحشو)، من غير أقواس منوّرة لأنها أصلاً في صورة الساعة الكبيرة بس.",
+    "صفحة معاينة الساعة الكبيرة: بقت بتحتفظ بآخر بتماپ اترسم لكل مقاس، فلو المقاس والإعدادات ما اتغيروش بتتعرض على طول. وكاش الحواف بقى 24 بدل 8 عشان حواف الودجت وحواف المعاينة ما يزيحوش بعض."
   ],
   "changes_en": [
-    "Preview page: the widget block is now 0.64 of the width instead of 1.25, so 607 px instead of 1185 on a 1080 screen, which frees 578 px for the capsules below.",
-    "The add-widget thumbnail is regenerated from the current design with the lit-arc frame.",
-    "The home-screen widget is untouched, exactly as in 1000.",
-    "The gallery card is untouched, the same file with the same md5."
+    "Clock-with-prayer-times card: it now takes the same container every other card gets (fill #1F1F21, radius 23.4dp, 1px #33FFFFFF edge, same padding), with no lit arcs, which only exist in the big clock's own artwork.",
+    "Big clock preview page: it keeps the last bitmap drawn for each size, so with the same size and settings it is shown straight away, and the edge cache is 24 instead of 8 so the widget's and the preview's outlines stop evicting each other."
   ],
   "delta": 0,
   "deltaText": ""
