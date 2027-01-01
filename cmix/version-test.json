@@ -1,12 +1,12 @@
 {
-  "versionCode": 1013,
+  "versionCode": 1014,
   "versionName": "1.6",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1013.apk",
-  "md5": "bf156f64fab62442feac86ecfe6e1a11",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1014.apk",
+  "md5": "ba110f119ec3ac904d27919d5a5acc3c",
   "size": 7041938,
   "required": false,
-  "notes_ar": "ميديا وايد رجعت بالظبط زي النسخة اللي كانت شغالة قبل التعديلات، ورسمها بقى مطابق تعليمة بتعليمة لنسخة 1007. الساعة الكبيرة زي 1010 بالظبط.",
-  "notes_en": "Media Wide is back to exactly the build that worked, its drawing instruction-identical to build 1007. The big clock is exactly as in 1010.",
+  "notes_ar": "خط \"No Music Playing\" في ودجت ميديا وايد بقى أصغر، والمسافة بينه وبين السطر اللي تحته بقت أوسع شوية. مفيش أي حاجة تانية اتغيرت.",
+  "notes_en": "The \"No Music Playing\" line in the Media Wide widget is smaller, with a wider gap to the line under it. Nothing else changed.",
   "changes_ar": [
     "ميديا وايد: اتشال القص اللي كان بيكسر رسم الكارت وصفحة المعاينة، فالكارت والصفحة رجعوا يرسموا زي الأول.",
     "ميديا وايد: النوتة بقت متزحزحة 5% من ارتفاع الكارت لليمين، فالخط اللي كان بيعدي على حرف الدايرة مشي والنوتة بمقاسها.",
