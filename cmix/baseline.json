@@ -1,0 +1,12 @@
+{
+ "versionCode": 972,
+ "versionName": "1.5",
+ "date": "2027-01-01",
+ "role": "reference-baseline",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.972.apk",
+ "apkPermanentCopy": "https://mory-discount-calc.github.io/cmix/CMix-v1.972-BASELINE.apk",
+ "md5": "ea48ef83008039e0cfe3d2cb42e630e7",
+ "sha256": "db5d99dc0ed778901bcb9b7f45843a0b4b974cbc793e20a310a5e2a69da68571",
+ "size": 6898147,
+ "note": "Build 972 is the reference baseline for CMix. Keep both files: cmix/CMix-v1.972.apk and cmix/CMix-v1.972-BASELINE.apk. Do not delete or overwrite; no release step may remove them. Contents: public build 905 + Prayer Bar widget (gallery card, NEW chip, settings-page fix, city refresh, boot/update redraw protection) + Media wide 4x1 English idle texts + Photo / Photo Wide picture separation. Everything before 972 is superseded."
+}
