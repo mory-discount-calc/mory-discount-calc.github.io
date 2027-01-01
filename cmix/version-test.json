@@ -1,19 +1,19 @@
 {
- "versionCode": 992,
+ "versionCode": 993,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.992.apk",
- "md5": "5908646fe5a2197fd8cb04fcdb70b605",
- "size": 6972306,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.993.apk",
+ "md5": "14e291284f3f51bde6bcc46b14d4cc31",
+ "size": 6968210,
  "required": false,
- "notes_ar": "كارت الجاليري بقى فيه الوقت 05:38، وبقى أقصر شوية كمان، وترتيب الكروت زي ما هو.",
- "notes_en": "The gallery card now shows 05:38 and is a touch shorter, with the gallery order unchanged.",
+ "notes_ar": "كارت الجاليري بقى 05:35 وأقصر شوية، والساعة والتاريخ جواه بنفس حجمهم والمسافة والفريم والشفافية زي ما هي.",
+ "notes_en": "The gallery card shows 05:35 and is shorter, with the clock, the date, the gap, the frame and the transparency all unchanged.",
  "changes_ar": [
-  "الوقت في كارت الجاليري بقى 05:38 بدل 05:05.",
-  "الكارت بقى 0.70× العرض بدل 0.72×."
+  "الوقت في الكارت بقى 05:35 بدل 05:38.",
+  "الكارت بقى 0.68× العرض بدل 0.70×، والساعة والتاريخ بنفس حجمهم جوه الفريم."
  ],
  "changes_en": [
-  "The gallery card shows 05:38 instead of 05:05.",
-  "The card is 0.70x its width instead of 0.72x."
+  "The card shows 05:35 instead of 05:38.",
+  "The card is 0.68x its width instead of 0.70x, with the clock and date kept at the same size inside the frame."
  ],
  "delta": 0,
  "deltaText": ""
