@@ -1,31 +1,23 @@
 {
-  "versionCode": 1000,
+  "versionCode": 1001,
   "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1000.apk",
-  "md5": "6e7256524ef00946c38feb43e4186ba3",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1001.apk",
+  "md5": "419ea28c602f7d88a8eee745fdf17730",
   "size": 7037842,
   "required": false,
-  "notes_ar": "الودجت بقى يتغيّر مع المقاس: الساعة والتاريخ في نص الصندوق على المحورين في أي حجم، وإطار الودجت رجع قوسين منوّرين زي الأول، وحافة الأرقام والنقطتين بقت أرفع، والجودة بقت أعلى في الأرقام والنقطتين والتاريخ. وصورة الودجت في قائمة الإضافة بقت بالتصميم الجديد. كارت الجاليري زي ما هو بالظبط.",
-  "notes_en": "The widget now follows its box: the clock and date centre on both axes at any size. The widget frame is back to its two lit arcs, the digit and dot rim is thinner, and the digits, the dots and the date line all render at higher quality. The add-widget picture now shows the current design. The gallery card is untouched.",
+  "notes_ar": "صفحة معاينة الودجت جوه التطبيق: الودجت بقى بنفس نسبة كارت الجاليري، فالكبسولات اللي تحت بقت ظاهرة مش مقطوعة. وصورة الودجت في قائمة الإضافة بقت من التصميم الحالي بإطار القوسين المنوّرين. الودجت نفسه على الهوم سكرين زي 1000 بالظبط، وكارت الجاليري ما اتلمسش.",
+  "notes_en": "The widget preview page inside the app now uses the gallery card's ratio, so the capsules below it are no longer cut off. The add-widget thumbnail now shows the current design with the lit-arc frame. The home-screen widget is exactly as in 1000 and the gallery card is untouched.",
   "changes_ar": [
-    "إطار الودجت رجع قوسين منوّرين: منوّر عند فوق الشمال وتحت اليمين وبيخف على الجناب، مش إطار كامل.",
-    "حافة الأرقام والنقطتين بقت أرفع (نص العرض) بنفس اللمعة والنعومة.",
-    "جودة أعلى: الودجت بيت رسم على ضعف المقاس وبعدين بيتصغّر بفلتر، والبتماب بيتعمل أكبر من الخلية فالمشغّل بيصغّره بدل ما يكبّره. والتاريخ بقى بيت رسم بنفس مسار الأرقام بدل رسم النص.",
-    "الساعة والتاريخ في نص الصندوق بالظبط على المحورين في أي مقاس، مش مايلين تحت.",
-    "الأرقام في 4x5 بقت أطول بحوالي 4.6% بنفس شكلها ونفس الاستطالة.",
-    "أقل مقاس للودجت بقى خليتين (110dp) بدل 4، فبقى ينفع 2x4 و4x2 و4x4 و5x4 وأي مقاس أكبر.",
-    "صورة الودجت في قائمة الإضافة بقت بالتصميم الجديد بدل الصورة القديمة.",
-    "كارت الجاليري ما اتلمسش: نفسه بالظبط زي 999."
+    "صفحة المعاينة: ارتفاع بلوك الودجت بقى 0.64 من العرض بدل 1.25، يعني 607 بكسل بدل 1185 على شاشة 1080، وده بيفضي 578 بكسل للكبسولات تحت.",
+    "صورة الودجت في قائمة الإضافة اتعملت من جديد بالتصميم الحالي بإطار القوسين المنوّرين.",
+    "الودجت على الهوم سكرين ما اتغيّرش: نفسه زي 1000 بالظبط.",
+    "كارت الجاليري ما اتلمسش: نفس الملف بالـmd5 نفسه."
   ],
   "changes_en": [
-    "The widget frame is back to two lit arcs, bright at the top-left and the bottom-right and fading along the sides, not a full border.",
-    "The digit and colon-dot rim is half as thick, with the same brightness and softness.",
-    "Higher quality: the widget is drawn at twice the size and reduced with filtering, and the bitmap is made larger than the cell so the launcher shrinks it instead of stretching it. The date is drawn through the same path pipeline as the digits.",
-    "The clock and date centre on both axes at every size instead of sitting low.",
-    "The 4x5 digits are about 4.6% taller, with the same shape and stretch.",
-    "The minimum widget size is 2 cells (110dp) instead of 4, so 2x4, 4x2, 4x4 and 5x4 all work.",
-    "The add-widget picture now shows the current design.",
-    "The gallery card is untouched, exactly as in 999."
+    "Preview page: the widget block is now 0.64 of the width instead of 1.25, so 607 px instead of 1185 on a 1080 screen, which frees 578 px for the capsules below.",
+    "The add-widget thumbnail is regenerated from the current design with the lit-arc frame.",
+    "The home-screen widget is untouched, exactly as in 1000.",
+    "The gallery card is untouched, the same file with the same md5."
   ],
   "delta": 0,
   "deltaText": ""
