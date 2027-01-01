@@ -1,19 +1,23 @@
 {
-  "versionCode": 1003,
+  "versionCode": 1004,
   "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1003.apk",
-  "md5": "bed02abd046c2fe6d884eb696691e077",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1004.apk",
+  "md5": "9e66b8fad8ff39c746ea089b6ef770bd",
   "size": 7037842,
   "required": false,
-  "notes_ar": "كارت ساعة مع مواقيت الصلاة في الجاليري بقى محتواه في نص الكارت بالظبط على المحورين. وصفحة معاينة الساعة الكبيرة بقت تفتح من غير ما تختفي لحظة: بقت بتتعرض بمقاسها الصح وبالصورة الجاهزة من أول فريم.",
-  "notes_en": "The clock-with-prayer-times card in the gallery now has its content centred in the card on both axes. The big clock preview page no longer blanks for a moment: it is laid out at its real size and shows the ready picture on the first frame.",
+  "notes_ar": "صفحة معاينة الساعة الكبيرة بقت تفتح والساعة ظاهرة على طول من غير أي فراغ: آخر صورة اترسمت بتتحفظ على الجهاز بمقاسها وإعداداتها، وبتتعرض قبل أول فريم، والتحديث بيحصل في الخلفية ويتبدّل بس لو الصورة اتغيرت فعلاً.",
+  "notes_en": "The big clock preview page now opens with the clock already there and no blank gap: the last picture drawn is kept on the device for its size and settings, shown before the first frame, and the background refresh swaps it only when the picture really changed.",
   "changes_ar": [
-    "كارت ساعة مع مواقيت الصلاة: بلوك الساعة ومواقيت الصلاة بقى بعرض الكارت كامل واتركز في النص أفقي ورأسي، فمبقى مايل على الشمال.",
-    "صفحة معاينة الساعة الكبيرة: السبب إن الصفحة المشتركة بتعمل الصورة بمقاس صغير (100×60dp) والمقاس الحقيقي كان بيتحسب بعد 90 مللي ثانية، فكان بيبان فريم صغير فاضي وبعدها ينط للمقاس الكبير. دلوقتي المقاس بيتحسب فوراً قبل أول رسم، والصورة الجاهزة بتتحط على طول. والكاش بقى 3 بتماپات عشان رسم الودجت كل دقيقة ما يزيحش صورة المعاينة."
+    "صورة المعاينة بقت بتتحفظ على الجهاز (كاش التطبيق) بمقاسها وإعداداتها من غير الدقيقة، وبتتحمّل وتتعرض قبل أول فريم.",
+    "التحديث في الخلفية بيتبدّل بس لو الصورة الجديدة مختلفة، فمفيش وميض بعد الفتح.",
+    "أول فتح بعد التسطيب بس هو اللي بيرسم في مكانه لو مفيش صورة محفوظة أصلاً.",
+    "صفحة المعاينة بتحسب مقاسها قبل أول فريم، فمفيش قفزة في المقاس كمان."
   ],
   "changes_en": [
-    "Clock-with-prayer-times card: the clock and prayer-times block is now full card width and centred horizontally and vertically, so it no longer sits left.",
-    "Big clock preview page: the shared page creates the preview at a small placeholder size (100x60dp) and the real size was only worked out 90 ms later, so a small empty frame showed first and then it jumped to full size. The size is now worked out before the first draw and the ready picture is attached immediately, and the cache holds three bitmaps so the widget's every-minute redraw cannot evict the preview's."
+    "The preview picture is now kept on the device (app cache) for its size and settings, without the minute, and is loaded and shown before the first frame.",
+    "The background refresh swaps it only when the new picture is different, so there is no flash after opening.",
+    "Only the very first open after installing draws in place, when no stored picture exists yet.",
+    "The preview page works out its size before the first frame, so there is no size jump either."
   ],
   "delta": 0,
   "deltaText": ""
