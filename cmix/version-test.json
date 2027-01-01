@@ -1,21 +1,19 @@
 {
-  "versionCode": 998,
+  "versionCode": 999,
   "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.998.apk",
-  "md5": "a34981e9adbd9271eef8fc48636dcbed",
-  "size": 6976402,
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.999.apk",
+  "md5": "26a6bc30cbfbb64c49c79918923c8d10",
+  "size": 6988690,
   "required": false,
-  "notes_ar": "حافة الأرقام بقت على حد الحرف بالظبط على كل الأرقام والنقطتين. وفريم كارت الجاليري رجع زي الأول: منوّر من فوق الشمال ومن تحت اليمين، مش إطار كامل. والساعة والتاريخ في الكارت لسه صغيّرين جوه الفريم.",
-  "notes_en": "The lit edge now sits exactly on every glyph's contour, all ten digits and both colon dots. The gallery card's frame is back to its two lit arcs, top-left and bottom-right, not a full border, with the smaller clock and date kept.",
+  "notes_ar": "كارت الجاليري بقى أقصر شوية من غير ما الساعة والتاريخ يتغيروا. وحافة الأرقام بقت أنعم وأفتح شوية، ولسه على حد الحرف بالظبط.",
+  "notes_en": "The gallery card is a little shorter without changing the clock or the date. The digit rim is a bit brighter and softer, still sitting on each glyph's contour.",
   "changes_ar": [
-    "إصلاح حقيقي للحافة: بقت بتتحسب من نفس مسار الحرف اللي بيت رسم، وبتترسم على بكسلات صحيحة فما فيهاش إزاحة أو تضعيف.",
-    "فريم كارت الجاليري رجع منوّر من فوق الشمال ومن تحت اليمين زي الأول.",
-    "ساعة وتاريخ الكارت لسه بمقاسهم الأصغر جوه الفريم."
+    "كارت الجاليري: الطول بقى 0.64 من عرض الكارت بدل 0.68، يعني أقصر بـ 40 بكسل. الساعة والتاريخ بنفس مقاسهم وفي نص الكارت.",
+    "حافة الأرقام: تدرّج ناعم بدل الخط الحاد، وأفتح شوية، ولسه ماشية على حد الحرف على كل الأرقام والنقطتين."
   ],
   "changes_en": [
-    "Real fix for the rim: it is now built from the same glyph path that gets painted and placed on whole pixels, so it cannot drift or double.",
-    "The gallery card's frame is lit again at the top-left and bottom-right, as before.",
-    "The card's clock and date keep their smaller size inside the frame."
+    "Gallery card: the height is now 0.64 of the card width instead of 0.68, 40 px shorter. The clock and date keep their size and stay centred.",
+    "Digit rim: a soft falloff instead of a hard line, slightly brighter, still following every glyph's contour on all ten digits and both colon dots."
   ],
   "delta": 0,
   "deltaText": ""
