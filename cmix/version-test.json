@@ -1,25 +1,25 @@
 {
- "versionCode": 984,
+ "versionCode": 985,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.984.apk",
- "md5": "4d381ea6182239b5fcbd95ecc5d4ed8f",
- "size": 6960018,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.985.apk",
+ "md5": "5874900ccc46c1c586fcfd05e982d9d2",
+ "size": 6980498,
  "required": false,
- "notes_ar": "كارت الجاليري بقى أقصر وإطاره مولّع من فوق شمال وتحت يمين زي الودجت، والساعة والتاريخ بقى لكل واحد شفافيته ولونه لوحده.",
- "notes_en": "The gallery card is shorter and its frame is lit at the top-left and bottom-right like the widget, and the clock and the date now each have their own colour and transparency.",
+ "notes_ar": "كارت الجاليري بقى أقصر، وفريمه بقى منوّر عند الركن العلوي الشمال والسفلي اليمين بس زي المعاينة، والساعة والتاريخ اتوسّطوا في الفريم، والودجت خرج من التاب العربي.",
+ "notes_en": "The gallery card is shorter, its frame is lit only at the top-left and bottom-right corners like the preview, the clock and date are centred in the frame, and the widget is out of the Arabic tab.",
  "changes_ar": [
-  "كارت الجاليري بقى أقصر (٠٫٩٢ من العرض بدل ١٫٠٥).",
-  "إطار كارت الجاليري بقى مولّع من فوق شمال وتحت يمين بس، زي الودجت.",
-  "شفافية للساعة وشفافية تانية للتاريخ، الاتنين افتراضيهم ٦٨ والريسِت بيرجّعهم ٦٨.",
-  "صف «لون الساعة» وصف «لون التاريخ» منفصلين، ولون التاريخ مش مربوط بلون الأرقام.",
-  "الأرقام اتطوّلت خطوة كمان."
+  "كارت الجاليري بقى 0.86× العرض بدل 0.92×.",
+  "فريم الكارت بقى بنفس حساب الودجت: منوّر عند الركن العلوي الشمال والسفلي اليمين باللفة بتاعتهم، ومش كامل.",
+  "الساعة والتاريخ في الكارت بقوا متوسّطين رأسيًا في الفريم.",
+  "على الهوم سكرين عند 4×4 الساعة والتاريخ بيتوسّطوا ومش بيروحوا على الفريم؛ 4×5 زي ما هو.",
+  "الودجت خرج من التاب العربي وفضل زي ما هو في تاب New."
  ],
  "changes_en": [
-  "The gallery card is shorter (0.92x width instead of 1.05x).",
-  "The gallery card's frame is lit only at the top-left and bottom-right, like the widget.",
-  "One transparency slider for the clock and a second for the date; both default to 68 and reset to 68.",
-  "Separate Clock color and Date color rows, so the date colour is no longer tied to the digits.",
-  "The digits are one stretch step taller."
+  "The gallery card is 0.86x its width instead of 0.92x.",
+  "The card frame uses the widget's own maths: lit at the top-left and bottom-right corners including their curves, not a complete ring.",
+  "The clock and date are centred vertically in the card's frame.",
+  "At 4x4 on the home screen the clock and date are centred instead of running into the frame; 4x5 is unchanged.",
+  "The widget is out of the Arabic tab and stays as it is in the New tab."
  ],
  "delta": 0,
  "deltaText": ""
