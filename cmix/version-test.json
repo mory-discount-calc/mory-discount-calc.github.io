@@ -1,23 +1,23 @@
 {
- "versionCode": 980,
+ "versionCode": 981,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.980.apk",
- "md5": "366369242f14e784b8db72591ea49897",
- "size": 6955922,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.981.apk",
+ "md5": "51cf36918f22cad35ce3463e093de10a",
+ "size": 6964114,
  "required": false,
- "notes_ar": "إصلاحات: كبسولة اللون بقت شغالة (الشفافية بتخفّف الساعة ولون المحتوى بيلوّن الأرقام)، وسلايدر حجم الودجت بقى بيكبّر ويصغّر الساعة، والويدجت بقى ينزل 4×5 على طول.",
- "notes_en": "Fixes: the colour capsule works again (transparency dims the clock, content colour colours the digits), the widget-size slider now resizes the clock, and the widget lands at 4x5 straight away.",
+ "notes_ar": "إصلاحات: زر الرجوع للافتراضي بيرجّع لون الساعة بضغطة واحدة، والويدجت ينفع يتصغّر ويكبر من الشاشة الرئيسية، وكارت الجاليري بقى 4×5 والساعة جواه بتملا الكارت.",
+ "notes_en": "Fixes: reset-to-default restores the clock colour in one press, the widget can be resized smaller or bigger from the home screen, and the gallery card is now 4x5 with the clock filling it.",
  "changes_ar": [
-  "كبسولة اللون: اتشال صف لون الخلفية اللي مابقاش له معنى، والشفافية بقت بتخفّف الأرقام والتاريخ، ولون المحتوى زي ما هو.",
-  "سلايدر حجم الودجت بقى بيكبّر ويصغّر الساعة نفسها من 50% لـ100%.",
-  "سلايدر الحواف بقى بيتحكم في قطر زوايا الإطار.",
-  "الويدجت بقى ينزل 4×5 من أول إضافة من غير سحب."
+  "الرجوع للافتراضي بيرجّع اللون الأبيض والشفافية صفر بضغطة واحدة.",
+  "الويدجت بينزل 4×5 وبعدها ينفع تسحبه أصغر (لحد 4 صفوف) أو أكبر.",
+  "الويدجت بقى بيتبع مقاس الخلية لما تتغيّر.",
+  "كارت الجاليري بقى 4×5 والساعة جواه بتملا الكارت."
  ],
  "changes_en": [
-  "Colour capsule: the dead background-colour row is gone, transparency now dims the digits and date, content colour unchanged.",
-  "The widget-size slider now scales the clock itself from 50% to 100%.",
-  "The corners slider now controls the frame's corner radius.",
-  "The widget now lands at 4x5 on first add, no dragging."
+  "Reset to default restores white at full opacity in one press.",
+  "The widget lands at 4x5 and can then be dragged smaller (down to 4 rows) or bigger.",
+  "The widget follows the cell when it is resized.",
+  "The gallery card is now 4x5 with the clock filling it."
  ],
  "delta": 0,
  "deltaText": ""
