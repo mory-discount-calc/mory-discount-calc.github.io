@@ -1,23 +1,21 @@
 {
-  "versionCode": 997,
+  "versionCode": 998,
   "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.997.apk",
-  "md5": "715361dbe084217ac29023143f167008",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.998.apk",
+  "md5": "a34981e9adbd9271eef8fc48636dcbed",
   "size": 6976402,
   "required": false,
-  "notes_ar": "حافة الساعة بقت أوضح شوية، والفريم بقى خط خفيف ساده من غير أي لمعة، والساعة والتاريخ دخلوا لجوه شوية فبقى بينهم وبين الفريم مسافة واضحة. وكارت الجاليري ساعته وتاريخه صغروا وبقوا جوه الفريم.",
-  "notes_en": "The digits' lit edge is a step brighter, the outer frame is a plain dim line with no sheen, and the clock and date sit in with a clear margin from it. The gallery card's clock and date are smaller and sit inside the frame.",
+  "notes_ar": "حافة الأرقام بقت على حد الحرف بالظبط على كل الأرقام والنقطتين. وفريم كارت الجاليري رجع زي الأول: منوّر من فوق الشمال ومن تحت اليمين، مش إطار كامل. والساعة والتاريخ في الكارت لسه صغيّرين جوه الفريم.",
+  "notes_en": "The lit edge now sits exactly on every glyph's contour, all ten digits and both colon dots. The gallery card's frame is back to its two lit arcs, top-left and bottom-right, not a full border, with the smaller clock and date kept.",
   "changes_ar": [
-    "حافة الأرقام المنوّرة بقت أفتح درجة، على نفس حد الحرف.",
-    "الفريم الخارجي بقى خط خفيف ساده بدون لمعة.",
-    "الساعة والتاريخ دخلوا لجوه 10% فبقى لهم هامش واضح جوه الفريم.",
-    "كارت الجاليري: الساعة والتاريخ صغروا أكتر وبقوا جوه الفريم."
+    "إصلاح حقيقي للحافة: بقت بتتحسب من نفس مسار الحرف اللي بيت رسم، وبتترسم على بكسلات صحيحة فما فيهاش إزاحة أو تضعيف.",
+    "فريم كارت الجاليري رجع منوّر من فوق الشمال ومن تحت اليمين زي الأول.",
+    "ساعة وتاريخ الكارت لسه بمقاسهم الأصغر جوه الفريم."
   ],
   "changes_en": [
-    "The digits' lit edge is one step brighter, on the same glyph contour.",
-    "The outer frame is a plain dim line with no sheen.",
-    "The clock and date are inset by 10%, giving a clear margin inside the frame.",
-    "Gallery card: the clock and date are smaller and sit inside the frame."
+    "Real fix for the rim: it is now built from the same glyph path that gets painted and placed on whole pixels, so it cannot drift or double.",
+    "The gallery card's frame is lit again at the top-left and bottom-right, as before.",
+    "The card's clock and date keep their smaller size inside the frame."
   ],
   "delta": 0,
   "deltaText": ""
