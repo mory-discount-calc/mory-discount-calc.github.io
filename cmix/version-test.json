@@ -1,19 +1,17 @@
 {
- "versionCode": 970,
+ "versionCode": 971,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.970.apk",
- "md5": "9cc3b222fe7c8ea8aa084dfc3af5f1de",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.971.apk",
+ "md5": "87a603c65c7a43ee22e98d0e93df7a20",
  "size": 6898147,
  "required": false,
- "notes_ar": "ودجت المواقيت على الشاشة الرئيسية بقى يتحدّث فورًا مع تغيير البلد أو المنطقة، وويدجت الصورة العريضة بقى ليه صورته الخاصة.",
- "notes_en": "Home-screen prayer widgets now update the moment the country or area changes, and Photo Wide keeps its own picture.",
+ "notes_ar": "النصوص الثابتة في شريط الموسيقى العريض بقت إنجليزي وقت التوقف.",
+ "notes_en": "The Media wide 4x1 widget's static texts now read in English when idle.",
  "changes_ar": [
-  "ودجت المواقيت يتحدّث فورًا مع تغيير البلد أو المنطقة.",
-  "ويدجت الصورة العريضة بقى ليه صورته الخاصة فتغيير صورة واحدة ما يغيرش التانية."
+  "النصوص الثابتة في شريط الموسيقى العريض بقت إنجليزي وقت التوقف زي المعاينة."
  ],
  "changes_en": [
-  "Home-screen prayer widgets refresh the moment the country or area changes.",
-  "Photo Wide keeps its own picture, so changing one photo widget no longer changes the other."
+  "The Media wide 4x1 widget's static texts now read in English when idle, matching its preview."
  ],
  "delta": 0,
  "deltaText": ""
