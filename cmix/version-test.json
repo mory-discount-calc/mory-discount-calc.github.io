@@ -1,21 +1,25 @@
 {
- "versionCode": 983,
+ "versionCode": 984,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.983.apk",
- "md5": "4aa59a1b4d48e5103d47eb15acf4f621",
- "size": 6964114,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.984.apk",
+ "md5": "4d381ea6182239b5fcbd95ecc5d4ed8f",
+ "size": 6960018,
  "required": false,
- "notes_ar": "الإطار بقى بيكبر ويصغر مع سلايدر حجم الودجت، والشفافية افتراضيها 68 وبقت هي الشكل العادي، وكارت الجاليري بقى أقصر ومن غير زجاج وفيه مسافة بين التاريخ والأرقام.",
- "notes_en": "The frame now scales with the widget-size slider, transparency defaults to 68 as the normal look, and the gallery card is shorter with no glass and a gap between the date and the digits.",
+ "notes_ar": "كارت الجاليري بقى أقصر وإطاره مولّع من فوق شمال وتحت يمين زي الودجت، والساعة والتاريخ بقى لكل واحد شفافيته ولونه لوحده.",
+ "notes_en": "The gallery card is shorter and its frame is lit at the top-left and bottom-right like the widget, and the clock and the date now each have their own colour and transparency.",
  "changes_ar": [
-  "الإطار بيكبر ويصغر مع سلايدر حجم الودجت.",
-  "الشفافية بقت 68 افتراضي، وهي الشكل العادي، وأعلى من كده بتخفّف الساعة.",
-  "كارت الجاليري بقى أقصر (1.05 عرض)، ومن غير زجاج، وفيه مسافة بين التاريخ والأرقام."
+  "كارت الجاليري بقى أقصر (٠٫٩٢ من العرض بدل ١٫٠٥).",
+  "إطار كارت الجاليري بقى مولّع من فوق شمال وتحت يمين بس، زي الودجت.",
+  "شفافية للساعة وشفافية تانية للتاريخ، الاتنين افتراضيهم ٦٨ والريسِت بيرجّعهم ٦٨.",
+  "صف «لون الساعة» وصف «لون التاريخ» منفصلين، ولون التاريخ مش مربوط بلون الأرقام.",
+  "الأرقام اتطوّلت خطوة كمان."
  ],
  "changes_en": [
-  "The frame scales with the widget-size slider.",
-  "Transparency defaults to 68, which is the normal look; above 68 the clock fades.",
-  "The gallery card is shorter (1.05x width), has no glass, and has a gap between the date and the digits."
+  "The gallery card is shorter (0.92x width instead of 1.05x).",
+  "The gallery card's frame is lit only at the top-left and bottom-right, like the widget.",
+  "One transparency slider for the clock and a second for the date; both default to 68 and reset to 68.",
+  "Separate Clock color and Date color rows, so the date colour is no longer tied to the digits.",
+  "The digits are one stretch step taller."
  ],
  "delta": 0,
  "deltaText": ""
