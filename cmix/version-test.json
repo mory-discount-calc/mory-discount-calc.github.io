@@ -1,19 +1,19 @@
 {
- "versionCode": 973,
+ "versionCode": 974,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.973.apk",
- "md5": "f7f7b5b4ce56eb6cc571363d7a3e8077",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.974.apk",
+ "md5": "71bfa143a62219c397adcbde8ed0146d",
  "size": 6947730,
  "required": false,
- "notes_ar": "ودجت جديدة: ساعة كبيرة ٤×٤. أرقام ممدودة زي ساعة شاشة القفل، والتاريخ فوقها، على زجاج التطبيق وإطاره المضيء.",
- "notes_en": "New widget: Big Clock 4x4. Tall lock-screen digits with the date above, on the app's glass card and lit frame.",
+ "notes_ar": "ساعة كبيرة بقت قد نص الشاشة زي ساعة الآيفون: الأرقام والتاريخ على الخلفية على طول، من غير كارت شفاف وراها، والإطار المضيء زي ما هو.",
+ "notes_en": "Big Clock now fills the widget like the iPhone clock: digits and date straight on the wallpaper, no glass panel behind them, lit frame unchanged.",
  "changes_ar": [
-  "ودجت ساعة كبيرة ٤×٤ جديدة، بشاشة تخصيص كاملة وكارت في الجاليري وشارة جديد.",
-  "الودجت بيتبع الوقت كل دقيقة، وبيعيد الرسم فورًا بعد التحديث أو إعادة التشغيل."
+  "اتشال الكارت الزجاجي من الودجت ومن المعاينة جوه التطبيق، والأرقام بقت على الخلفية على طول.",
+  "الودجت بقى بيملا مساحته: التاريخ فوق والأرقام بتاخد باقي الارتفاع، وحجمها بيتحسب من مقاس الودجت الحقيقي."
  ],
  "changes_en": [
-  "New Big Clock 4x4 widget with its own settings screen, gallery card and NEW chip.",
-  "The widget follows the time every minute and redraws immediately after an update or restart."
+  "The glass card is gone from the widget and from the in-app preview; digits sit straight on the wallpaper.",
+  "The widget now fills its area: date on top, digits take the rest of the height, sized from the widget's real bounds."
  ],
  "delta": 0,
  "deltaText": ""
