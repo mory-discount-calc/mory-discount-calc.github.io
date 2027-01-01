@@ -1,19 +1,19 @@
 {
- "versionCode": 990,
+ "versionCode": 992,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.990.apk",
- "md5": "1c61c0553f777c81b62b9bb6209635d0",
- "size": 6968210,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.992.apk",
+ "md5": "5908646fe5a2197fd8cb04fcdb70b605",
+ "size": 6972306,
  "required": false,
- "notes_ar": "ترتيب الكروت اتظبط: تاب جديد بقى «الساعة كبيرة» ثم «شريط المواقيت» ثم «آيات وأذكار»، وصفحة الكل بتبدأ بـ«ساعة مع مواقيت الصلاة» ثم «الساعة كبيرة» ثم «شريط المواقيت» ثم «آيات وأذكار» ثم «آيات» ثم «مواقيت الصلاة».",
- "notes_en": "The gallery order is set: the New tab now starts with Big Clock, then the Prayer bar, then Ayaat & Azkar, and the All page starts with Clock with Prayer Times, Big Clock, Prayer Bar, Ayaat & Azkar, Ayaat, then Prayer Times.",
+ "notes_ar": "كارت الجاليري بقى فيه الوقت 05:38، وبقى أقصر شوية كمان، وترتيب الكروت زي ما هو.",
+ "notes_en": "The gallery card now shows 05:38 and is a touch shorter, with the gallery order unchanged.",
  "changes_ar": [
-  "تاب جديد: «الساعة كبيرة» الأول، بعده «شريط المواقيت»، بعده «آيات وأذكار».",
-  "صفحة الكل: «ساعة مع مواقيت الصلاة»، «الساعة كبيرة»، «شريط المواقيت»، «آيات وأذكار»، «آيات»، «مواقيت الصلاة»، وبعدهم الباقي زي ما هو."
+  "الوقت في كارت الجاليري بقى 05:38 بدل 05:05.",
+  "الكارت بقى 0.70× العرض بدل 0.72×."
  ],
  "changes_en": [
-  "New tab: Big Clock first, then the Prayer bar, then Ayaat & Azkar.",
-  "All page: Clock with Prayer Times, Big Clock, Prayer Bar, Ayaat & Azkar, Ayaat, Prayer Times, then the rest as they were."
+  "The gallery card shows 05:38 instead of 05:05.",
+  "The card is 0.70x its width instead of 0.72x."
  ],
  "delta": 0,
  "deltaText": ""
