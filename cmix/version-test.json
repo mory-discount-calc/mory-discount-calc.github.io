@@ -1,19 +1,31 @@
 {
-  "versionCode": 999,
+  "versionCode": 1000,
   "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.999.apk",
-  "md5": "26a6bc30cbfbb64c49c79918923c8d10",
-  "size": 6988690,
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1000.apk",
+  "md5": "6e7256524ef00946c38feb43e4186ba3",
+  "size": 7037842,
   "required": false,
-  "notes_ar": "كارت الجاليري بقى أقصر شوية من غير ما الساعة والتاريخ يتغيروا. وحافة الأرقام بقت أنعم وأفتح شوية، ولسه على حد الحرف بالظبط.",
-  "notes_en": "The gallery card is a little shorter without changing the clock or the date. The digit rim is a bit brighter and softer, still sitting on each glyph's contour.",
+  "notes_ar": "الودجت بقى يتغيّر مع المقاس: الساعة والتاريخ في نص الصندوق على المحورين في أي حجم، وإطار الودجت رجع قوسين منوّرين زي الأول، وحافة الأرقام والنقطتين بقت أرفع، والجودة بقت أعلى في الأرقام والنقطتين والتاريخ. وصورة الودجت في قائمة الإضافة بقت بالتصميم الجديد. كارت الجاليري زي ما هو بالظبط.",
+  "notes_en": "The widget now follows its box: the clock and date centre on both axes at any size. The widget frame is back to its two lit arcs, the digit and dot rim is thinner, and the digits, the dots and the date line all render at higher quality. The add-widget picture now shows the current design. The gallery card is untouched.",
   "changes_ar": [
-    "كارت الجاليري: الطول بقى 0.64 من عرض الكارت بدل 0.68، يعني أقصر بـ 40 بكسل. الساعة والتاريخ بنفس مقاسهم وفي نص الكارت.",
-    "حافة الأرقام: تدرّج ناعم بدل الخط الحاد، وأفتح شوية، ولسه ماشية على حد الحرف على كل الأرقام والنقطتين."
+    "إطار الودجت رجع قوسين منوّرين: منوّر عند فوق الشمال وتحت اليمين وبيخف على الجناب، مش إطار كامل.",
+    "حافة الأرقام والنقطتين بقت أرفع (نص العرض) بنفس اللمعة والنعومة.",
+    "جودة أعلى: الودجت بيت رسم على ضعف المقاس وبعدين بيتصغّر بفلتر، والبتماب بيتعمل أكبر من الخلية فالمشغّل بيصغّره بدل ما يكبّره. والتاريخ بقى بيت رسم بنفس مسار الأرقام بدل رسم النص.",
+    "الساعة والتاريخ في نص الصندوق بالظبط على المحورين في أي مقاس، مش مايلين تحت.",
+    "الأرقام في 4x5 بقت أطول بحوالي 4.6% بنفس شكلها ونفس الاستطالة.",
+    "أقل مقاس للودجت بقى خليتين (110dp) بدل 4، فبقى ينفع 2x4 و4x2 و4x4 و5x4 وأي مقاس أكبر.",
+    "صورة الودجت في قائمة الإضافة بقت بالتصميم الجديد بدل الصورة القديمة.",
+    "كارت الجاليري ما اتلمسش: نفسه بالظبط زي 999."
   ],
   "changes_en": [
-    "Gallery card: the height is now 0.64 of the card width instead of 0.68, 40 px shorter. The clock and date keep their size and stay centred.",
-    "Digit rim: a soft falloff instead of a hard line, slightly brighter, still following every glyph's contour on all ten digits and both colon dots."
+    "The widget frame is back to two lit arcs, bright at the top-left and the bottom-right and fading along the sides, not a full border.",
+    "The digit and colon-dot rim is half as thick, with the same brightness and softness.",
+    "Higher quality: the widget is drawn at twice the size and reduced with filtering, and the bitmap is made larger than the cell so the launcher shrinks it instead of stretching it. The date is drawn through the same path pipeline as the digits.",
+    "The clock and date centre on both axes at every size instead of sitting low.",
+    "The 4x5 digits are about 4.6% taller, with the same shape and stretch.",
+    "The minimum widget size is 2 cells (110dp) instead of 4, so 2x4, 4x2, 4x4 and 5x4 all work.",
+    "The add-widget picture now shows the current design.",
+    "The gallery card is untouched, exactly as in 999."
   ],
   "delta": 0,
   "deltaText": ""
