@@ -1,17 +1,19 @@
 {
- "versionCode": 968,
+ "versionCode": 969,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.968.apk",
- "md5": "6703834ffaadbec3458f0ed5c58e3ff5",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.969.apk",
+ "md5": "35daebb669b12d68f47d82127ee629fa",
  "size": 6898147,
  "required": false,
- "notes_ar": "صورة كارت شريط الصلاة في صفحة الودجتات بقت صورة الودجت الحقيقية.",
- "notes_en": "The Prayer Bar card in the widgets gallery now shows the real widget picture.",
+ "notes_ar": "شاشة تخصيص شريط الصلاة بقت تشتغل، وشارة جديد ظهرت على كارته في المعرض.",
+ "notes_en": "The Prayer Bar's Customize page now works, and its gallery card shows the New badge.",
  "changes_ar": [
-  "استبدلت صورة المعاينة الفارغة بصورة الودجت."
+  "شاشة تخصيص شريط الصلاة بقت تقرأ وتكتب في ملف إعداداتها الخاص.",
+  "شارة جديد على كارت شريط الصلاة في المعرض."
  ],
  "changes_en": [
-  "The blank preview was replaced with a snapshot of the widget."
+  "The Prayer Bar's Customize page now reads and writes its own settings file.",
+  "The New badge appears on the Prayer Bar's gallery card."
  ],
  "delta": 0,
  "deltaText": ""
