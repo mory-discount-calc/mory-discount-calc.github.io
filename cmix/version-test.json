@@ -1,21 +1,17 @@
 {
- "versionCode": 988,
+ "versionCode": 989,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.988.apk",
- "md5": "b6cf5ac5d22ea82dab1335aeebca1f9e",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.989.apk",
+ "md5": "4b4740057cafa2a4d323537388c23ed9",
  "size": 6968210,
  "required": false,
- "notes_ar": "كارت الجاليري بقى أقصر شوية، والساعة بعدت عن التاريخ بمسافة واضحة، ولون الساعة في الكارت بقى بنفس شفافية الودجت (85) زي المعاينة.",
- "notes_en": "The gallery card is a little shorter, the clock sits lower with a clear gap under the date, and the card's clock now uses the widget's transparency (85) so it matches the preview.",
+ "notes_ar": "كارت الجاليري بقى أقصر شوية كمان بنفس الشكل، من غير أي تغيير تاني.",
+ "notes_en": "The gallery card is a little shorter again, with the same look and nothing else changed.",
  "changes_ar": [
-  "الكارت بقى 0.76× العرض بدل 0.80×.",
-  "الساعة في الكارت نزلت شوية، وبقى فيه مسافة واضحة بين التاريخ والأرقام.",
-  "لون الساعة في الكارت بقى بشفافية 85 زي الودجت والمعاينة، مش أبيض مصمت."
+  "الكارت بقى 0.72× العرض بدل 0.76×."
  ],
  "changes_en": [
-  "The card is 0.76x its width instead of 0.80x.",
-  "The clock in the card sits a little lower, with a clear gap between the date and the digits.",
-  "The card's clock now carries the widget's 85 transparency, so it matches the preview instead of solid white."
+  "The card is 0.72x its width instead of 0.76x."
  ],
  "delta": 0,
  "deltaText": ""
