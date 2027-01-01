@@ -1,19 +1,19 @@
 {
-  "versionCode": 1002,
+  "versionCode": 1003,
   "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1002.apk",
-  "md5": "0bec85837711117f9bb6b672e97bcc79",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1003.apk",
+  "md5": "bed02abd046c2fe6d884eb696691e077",
   "size": 7037842,
   "required": false,
-  "notes_ar": "كارت ساعة مع مواقيت الصلاة في الجاليري بقى ليه نفس الكونتينر بتاع باقي الكروت (نفس الخلفية والحواف والحشو، من غير أقواس منوّرة). وصفحة معاينة الساعة الكبيرة بقت تفتح بسرعة زي باقي الودجتس بدل ما ترسم من الأول كل مرة.",
-  "notes_en": "The clock-with-prayer-times card in the gallery now has the same card panel as the other cards (same background, radius and padding, no lit arcs). The big clock preview page now opens as quickly as the other widgets instead of redrawing from scratch each time.",
+  "notes_ar": "كارت ساعة مع مواقيت الصلاة في الجاليري بقى محتواه في نص الكارت بالظبط على المحورين. وصفحة معاينة الساعة الكبيرة بقت تفتح من غير ما تختفي لحظة: بقت بتتعرض بمقاسها الصح وبالصورة الجاهزة من أول فريم.",
+  "notes_en": "The clock-with-prayer-times card in the gallery now has its content centred in the card on both axes. The big clock preview page no longer blanks for a moment: it is laid out at its real size and shows the ready picture on the first frame.",
   "changes_ar": [
-    "كارت ساعة مع مواقيت الصلاة: بقى بياخد نفس الكونتينر اللي كل الكروت بتاخده (fill #1F1F21، نصف قطر 23.4dp، حد 1 بكسل #33FFFFFF، نفس الحشو)، من غير أقواس منوّرة لأنها أصلاً في صورة الساعة الكبيرة بس.",
-    "صفحة معاينة الساعة الكبيرة: بقت بتحتفظ بآخر بتماپ اترسم لكل مقاس، فلو المقاس والإعدادات ما اتغيروش بتتعرض على طول. وكاش الحواف بقى 24 بدل 8 عشان حواف الودجت وحواف المعاينة ما يزيحوش بعض."
+    "كارت ساعة مع مواقيت الصلاة: بلوك الساعة ومواقيت الصلاة بقى بعرض الكارت كامل واتركز في النص أفقي ورأسي، فمبقى مايل على الشمال.",
+    "صفحة معاينة الساعة الكبيرة: السبب إن الصفحة المشتركة بتعمل الصورة بمقاس صغير (100×60dp) والمقاس الحقيقي كان بيتحسب بعد 90 مللي ثانية، فكان بيبان فريم صغير فاضي وبعدها ينط للمقاس الكبير. دلوقتي المقاس بيتحسب فوراً قبل أول رسم، والصورة الجاهزة بتتحط على طول. والكاش بقى 3 بتماپات عشان رسم الودجت كل دقيقة ما يزيحش صورة المعاينة."
   ],
   "changes_en": [
-    "Clock-with-prayer-times card: it now takes the same container every other card gets (fill #1F1F21, radius 23.4dp, 1px #33FFFFFF edge, same padding), with no lit arcs, which only exist in the big clock's own artwork.",
-    "Big clock preview page: it keeps the last bitmap drawn for each size, so with the same size and settings it is shown straight away, and the edge cache is 24 instead of 8 so the widget's and the preview's outlines stop evicting each other."
+    "Clock-with-prayer-times card: the clock and prayer-times block is now full card width and centred horizontally and vertically, so it no longer sits left.",
+    "Big clock preview page: the shared page creates the preview at a small placeholder size (100x60dp) and the real size was only worked out 90 ms later, so a small empty frame showed first and then it jumped to full size. The size is now worked out before the first draw and the ready picture is attached immediately, and the cache holds three bitmaps so the widget's every-minute redraw cannot evict the preview's."
   ],
   "delta": 0,
   "deltaText": ""
