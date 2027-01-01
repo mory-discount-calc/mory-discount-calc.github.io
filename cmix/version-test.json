@@ -1,23 +1,19 @@
 {
- "versionCode": 977,
+ "versionCode": 978,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.977.apk",
- "md5": "76c07785313aa65ca7be17961a34eb72",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.978.apk",
+ "md5": "d5e5adfc94c1e990aa1ef9ef8c18114e",
  "size": 6951826,
  "required": false,
- "notes_ar": "ساعة كبيرة من غير زجاج: التاريخ أصغر وفوق بمسافة، والأرقام أطول وبتبدأ من تحت الفريم بشوية، والإطار بقى أرفع حاجة بسيطة.",
- "notes_en": "Big Clock without the glass: smaller date with air under it, taller digits starting just below the frame, and a slightly thinner frame.",
+ "notes_ar": "ساعة كبيرة بقت بتملا الإطار: الأرقام أطول شوية، والتاريخ نزل حتة صغيرة لتحت.",
+ "notes_en": "Big Clock now fills the frame: the digits are a little taller and the date sits a touch lower.",
  "changes_ar": [
-  "اتشال الكارت الزجاجي من الودجت ومن المعاينة، والساعة بقت على الخلفية على طول.",
-  "التاريخ بقى أصغر وبمسافة تحته، والكتلة نزلت شوية تحت الفريم.",
-  "الأرقام بقت أطول بـ20% بنفس العرض ونفس سماكة الخط، وبتملا الودجت.",
-  "الإطار بقى أرفع حاجة بسيطة (1.5 بيكسل) بنفس لونه ونفس لمعانه، وفيه مفتاح لإظهاره أو إخفائه."
+  "الأرقام بقت أطول بنفس العرض ونفس سماكة الخط لحد ما بقت بتملا ارتفاع الإطار.",
+  "التاريخ نزل حتة صغيرة لتحت ولسه قريب من فوق."
  ],
  "changes_en": [
-  "The glass card is gone from the widget and the preview; the clock sits on the wallpaper.",
-  "The date is smaller with air under it, and the block sits just below the frame.",
-  "Digits are 20% taller at the same width and stroke weight, filling the widget.",
-  "The frame is a touch thinner (1.5 px) with the same colour and glow, and a switch shows or hides it."
+  "The digits are taller at the same width and stroke, filling the frame's height.",
+  "The date sits a touch lower and stays near the top."
  ],
  "delta": 0,
  "deltaText": ""
