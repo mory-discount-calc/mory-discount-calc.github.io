@@ -1,23 +1,23 @@
 {
-  "versionCode": 1006,
-  "versionName": "1.5",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1006.apk",
-  "md5": "f5d632a4e0b26d279f576ff5da62f56f",
-  "size": 7037842,
+  "versionCode": 1007,
+  "versionName": "1.6",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1007.apk",
+  "md5": "c53e592bdf4ff9580a728b80c6eee0ca",
+  "size": 7041938,
   "required": false,
-  "notes_ar": "معاينة الساعة الكبيرة بقت بتفتح من غير أي قراءة وقت الفتح: الصورة بتفضل محفوظة في الذاكرة كبتماپ جاهز، وبتتسخّن من صفحة الجاليري في الخلفية قبل ما يدوس، فبتتحط على الشاشة في onCreate قبل أول فريم. الملف على الجهاز بقى احتياطي لأول فتح بس بعد التسطيب.",
-  "notes_en": "The big clock preview now opens with no read at all: the picture stays decoded in memory, warmed in the background from the gallery page before the tap, and is put on screen in onCreate before the first frame. The stored file is now only a fallback for the first open after installing.",
+  "notes_ar": "معاينة الساعة الكبيرة مبقتش تترسم تاني لما تكون الصورة اللي على الشاشة هي نفس الصورة الصح، فمفيش إعادة تحميل بعد الفتح. واسم الإصدار بقى 1.6، وكارت صلاة الجماعة في صفحة الجاليري بقى مكتوب عليه Mansoura بدل London، ومساحة معاينة ميديا وايد بقت زي مساحة معاينة صلاة الأسبوع.",
+  "notes_en": "The big clock preview no longer re-renders when the picture already on screen is the right one, so nothing reloads after it opens. Version name is now 1.6, the prayer bar gallery card reads Mansoura instead of London, and the Media Wide preview block is trimmed to match the prayer-times preview.",
   "changes_ar": [
-    "الصورة بقت محفوظة في الذاكرة كبتماپ جاهز بعد كل رسم، مش على الملف بس.",
-    "لما صفحة الجاليري بتتبني، الصورة المحفوظة بتتفك في الخلفية (warmPreview) فبتكون جاهزة في الذاكرة قبل ما يدوس على الكارت.",
-    "وقت الفتح مفيش قراءة ولا فك ملف: البتماپ بيتحط على الصورة في onCreate قبل أول فريم.",
-    "الملف على الجهاز بقى احتياطي لأول فتح بعد التسطيب أو لو الكاش اتمسح."
+    "الساعة الكبيرة: لو الصورة اللي على الشاشة مطابقة (نفس المقاس والإعدادات والدقيقة) الريفريش بيخرج من غير رسم ومن غير تحميل تاني، فمفيش إعادة رسم بعد الفتح.",
+    "اسم الإصدار بقى 1.6.",
+    "كارت شريط الصلاة في صفحة الجاليري: المدينة بقت Mansoura بدل London.",
+    "ميديا وايد: مساحة المعاينة اتقلّت من فوق ومن تحت بنفس هوامش معاينة صلاة الأسبوع (المعاينة بس، الودجت على الهوم سكرين زي ما هو)."
   ],
   "changes_en": [
-    "The picture stays decoded in memory after every render, not only in the file.",
-    "When the gallery page is built, the stored picture is decoded in the background, so it is already in memory before the card is tapped.",
-    "At open there is no file read and no decode: the bitmap is set on the view in onCreate before the first frame.",
-    "The stored file is now only a fallback for the first open after installing, or if the cache was cleared."
+    "Big clock: when the picture on screen already matches (same size, settings and minute) the refresh returns without rendering or attaching again, so nothing is redrawn after the page opens.",
+    "Version name is now 1.6.",
+    "Prayer bar gallery card: the city now reads Mansoura instead of London.",
+    "Media Wide: the preview block is trimmed top and bottom with the same margins the prayer-times preview uses (preview only, the home-screen widget is untouched)."
   ],
   "delta": 0,
   "deltaText": ""
