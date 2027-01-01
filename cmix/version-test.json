@@ -1,23 +1,21 @@
 {
- "versionCode": 981,
+ "versionCode": 982,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.981.apk",
- "md5": "51cf36918f22cad35ce3463e093de10a",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.982.apk",
+ "md5": "82f42f48f9f7fbe4dd5f970db36d5ea9",
  "size": 6964114,
  "required": false,
- "notes_ar": "إصلاحات: زر الرجوع للافتراضي بيرجّع لون الساعة بضغطة واحدة، والويدجت ينفع يتصغّر ويكبر من الشاشة الرئيسية، وكارت الجاليري بقى 4×5 والساعة جواه بتملا الكارت.",
- "notes_en": "Fixes: reset-to-default restores the clock colour in one press, the widget can be resized smaller or bigger from the home screen, and the gallery card is now 4x5 with the clock filling it.",
+ "notes_ar": "إصلاحات: الرجوع للافتراضي بيرجّع لون الساعة بضغطة واحدة، الويدجت ينفع يتصغّر ويكبر من الشاشة الرئيسية، كارت الجاليري بقى 4×5 وبيملا الحاوية، وبقى تاني كارت بعد «الساعة مع مواقيت الصلاة».",
+ "notes_en": "Fixes: reset-to-default restores the clock colour in one press, the widget resizes both ways from the home screen, the gallery card is 4x5 and fills its container, and it now sits second, right after Clock with Prayer Times.",
  "changes_ar": [
-  "الرجوع للافتراضي بيرجّع اللون الأبيض والشفافية صفر بضغطة واحدة.",
-  "الويدجت بينزل 4×5 وبعدها ينفع تسحبه أصغر (لحد 4 صفوف) أو أكبر.",
-  "الويدجت بقى بيتبع مقاس الخلية لما تتغيّر.",
-  "كارت الجاليري بقى 4×5 والساعة جواه بتملا الكارت."
+  "الرجوع للافتراضي بيرجّع أبيض بشفافية صفر بضغطة واحدة.",
+  "الويدجت بينزل 4×5 وينفع تسحبه أصغر (لحد 4 صفوف) أو أكبر، وبيتبع مقاس الخلية.",
+  "كارت الجاليري بقى 4×5 والساعة جواه بتملا الحاوية، واتنقل ليكون تاني كارت."
  ],
  "changes_en": [
   "Reset to default restores white at full opacity in one press.",
-  "The widget lands at 4x5 and can then be dragged smaller (down to 4 rows) or bigger.",
-  "The widget follows the cell when it is resized.",
-  "The gallery card is now 4x5 with the clock filling it."
+  "The widget lands at 4x5, can be dragged smaller or bigger, and follows the cell size.",
+  "The gallery card is 4x5 with the clock filling it, and it moved to second position."
  ],
  "delta": 0,
  "deltaText": ""
