@@ -1,23 +1,21 @@
 {
-  "versionCode": 1010,
+  "versionCode": 1011,
   "versionName": "1.6",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1010.apk",
-  "md5": "260dab2ac633cba7c79a0767a9f30927",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1011.apk",
+  "md5": "7591f761fc7d5e7f196d8aff45f22ded",
   "size": 7041938,
   "required": false,
-  "notes_ar": "الساعة الكبيرة بقت بتفتح وصورتها موجودة من أول لحظة، بدل ما تفضل فاضية لحد ما تترسم. وفي ميديا وايد اتشال الخط الغامق اللي كان طالع على حرف دايرة الأيقونة.",
-  "notes_en": "The big clock preview now opens with its picture already there instead of being empty until it renders, and the stray dark mark on the edge of the Media Wide music circle is gone.",
+  "notes_ar": "ميديا وايد رجعت زي ما كانت، والتغيير الوحيد إن الخط اللي كان بيعدي على دايرة النوتة اتشال. الساعة الكبيرة زي 1010 بالظبط.",
+  "notes_en": "Media Wide is back to how it was, with one change: the line that crossed the music-note circle is gone. The big clock is exactly as in 1010.",
   "changes_ar": [
-    "الساعة الكبيرة: الصورة المحفوظة بقت تتلاقى فعلاً (اسم الملف بقى بالمقاس بس، والمفتاح بالمقاس والإعدادات من غير الدقيقة)، فبتتحط على الصفحة قبل أول فريم بمقاسها الصح.",
-    "الساعة الكبيرة: الصفحة بتدي الصورة مقاسها الصح قبل ما تحطها، فمفيش تصغير ولا تكبير بعد الفتح.",
-    "الساعة الكبيرة: التحديث التلقائي بقى بيحصل بس لما الدقيقة أو الإعدادات تتغير فعلاً.",
-    "ميديا وايد: النوتة بقت متقصورة على دايرة الأيقونة، فمفيش أي جزء منها بيطلع على الحرف."
+    "ميديا وايد: اتشال القص اللي كان بيكسر رسم الكارت وصفحة المعاينة، فالكارت والصفحة رجعوا يرسموا زي الأول.",
+    "ميديا وايد: النوتة بقت متزحزحة 5% من ارتفاع الكارت لليمين، فالخط اللي كان بيعدي على حرف الدايرة مشي والنوتة بمقاسها.",
+    "الساعة الكبيرة: مفيش أي تغيير عن 1010."
   ],
   "changes_en": [
-    "Big clock: the stored picture is actually found now (file name by size only, key by size and settings without the minute), so it is put on the page before the first frame at its real size.",
-    "Big clock: the page gives the picture its own size before setting it, so nothing shrinks or grows after the page opens.",
-    "Big clock: the automatic refresh only runs when the minute or the settings really changed.",
-    "Media Wide: the note is clipped to the icon circle, so no part of it crosses the rim."
+    "Media Wide: the clipping that broke its drawing is gone, so the gallery card and the preview page render as before.",
+    "Media Wide: the note is shifted right by 5% of the card height, so the line that crossed the circle's edge is gone and the note keeps its size.",
+    "Big clock: no change from 1010."
   ],
   "delta": 0,
   "deltaText": ""
