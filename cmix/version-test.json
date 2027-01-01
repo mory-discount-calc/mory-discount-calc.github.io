@@ -1,19 +1,19 @@
 {
- "versionCode": 969,
+ "versionCode": 970,
  "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.969.apk",
- "md5": "35daebb669b12d68f47d82127ee629fa",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.970.apk",
+ "md5": "9cc3b222fe7c8ea8aa084dfc3af5f1de",
  "size": 6898147,
  "required": false,
- "notes_ar": "شاشة تخصيص شريط الصلاة بقت تشتغل، وشارة جديد ظهرت على كارته في المعرض.",
- "notes_en": "The Prayer Bar's Customize page now works, and its gallery card shows the New badge.",
+ "notes_ar": "ودجت المواقيت على الشاشة الرئيسية بقى يتحدّث فورًا مع تغيير البلد أو المنطقة، وويدجت الصورة العريضة بقى ليه صورته الخاصة.",
+ "notes_en": "Home-screen prayer widgets now update the moment the country or area changes, and Photo Wide keeps its own picture.",
  "changes_ar": [
-  "شاشة تخصيص شريط الصلاة بقت تقرأ وتكتب في ملف إعداداتها الخاص.",
-  "شارة جديد على كارت شريط الصلاة في المعرض."
+  "ودجت المواقيت يتحدّث فورًا مع تغيير البلد أو المنطقة.",
+  "ويدجت الصورة العريضة بقى ليه صورته الخاصة فتغيير صورة واحدة ما يغيرش التانية."
  ],
  "changes_en": [
-  "The Prayer Bar's Customize page now reads and writes its own settings file.",
-  "The New badge appears on the Prayer Bar's gallery card."
+  "Home-screen prayer widgets refresh the moment the country or area changes.",
+  "Photo Wide keeps its own picture, so changing one photo widget no longer changes the other."
  ],
  "delta": 0,
  "deltaText": ""
