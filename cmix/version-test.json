@@ -1,12 +1,12 @@
 {
-  "versionCode": 1011,
+  "versionCode": 1012,
   "versionName": "1.6",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1011.apk",
-  "md5": "7591f761fc7d5e7f196d8aff45f22ded",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1012.apk",
+  "md5": "93ead213a9fc4813430b38fa2b516868",
   "size": 7041938,
   "required": false,
-  "notes_ar": "ميديا وايد رجعت زي ما كانت، والتغيير الوحيد إن الخط اللي كان بيعدي على دايرة النوتة اتشال. الساعة الكبيرة زي 1010 بالظبط.",
-  "notes_en": "Media Wide is back to how it was, with one change: the line that crossed the music-note circle is gone. The big clock is exactly as in 1010.",
+  "notes_ar": "ميديا وايد: رجع سهم الرجوع اللي كان ناقص، والخط اللي كان بيعدي على دايرة النوتة اتشال، من غير أي تغيير في أي مقاس. الساعة الكبيرة زي 1010 بالظبط.",
+  "notes_en": "Media Wide: the rewind arrow is back and the line across the music circle is gone, with no size change anywhere. The big clock is exactly as in 1010.",
   "changes_ar": [
     "ميديا وايد: اتشال القص اللي كان بيكسر رسم الكارت وصفحة المعاينة، فالكارت والصفحة رجعوا يرسموا زي الأول.",
     "ميديا وايد: النوتة بقت متزحزحة 5% من ارتفاع الكارت لليمين، فالخط اللي كان بيعدي على حرف الدايرة مشي والنوتة بمقاسها.",
