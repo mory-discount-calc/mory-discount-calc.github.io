@@ -1,21 +1,23 @@
 {
-  "versionCode": 1009,
+  "versionCode": 1010,
   "versionName": "1.6",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1009.apk",
-  "md5": "51b55690557ac41a8412a7b11e5d6203",
+  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1010.apk",
+  "md5": "260dab2ac633cba7c79a0767a9f30927",
   "size": 7041938,
   "required": false,
-  "notes_ar": "خط عنوان ودجت ميديا وايد بقى أصغر، والسطرين بتوعه رجع بينهم مسافة واضحة وهما متوسّطين على دايرة الأيقونة بالظبط. باقي البناء زي 1008.",
-  "notes_en": "The Media Wide widget title is smaller, with a clear gap to the line under it, and the two lines are centred on the music circle. Everything else is the same as 1008.",
+  "notes_ar": "الساعة الكبيرة بقت بتفتح وصورتها موجودة من أول لحظة، بدل ما تفضل فاضية لحد ما تترسم. وفي ميديا وايد اتشال الخط الغامق اللي كان طالع على حرف دايرة الأيقونة.",
+  "notes_en": "The big clock preview now opens with its picture already there instead of being empty until it renders, and the stray dark mark on the edge of the Media Wide music circle is gone.",
   "changes_ar": [
-    "ميديا وايد: مسافة السطر التاني بقت قيمة لوحدها (0.26 من ارتفاع الكارت) بدل ما تتبع حجم العنوان، فالمسافة بين السطرين رجعت زي الأول (حوالي 13 بكسل).",
-    "العنوان لسه على 0.208 من ارتفاع الكارت (أصغر 20% زي 1008).",
-    "السطرين متوسّطين على مركز دايرة الأيقونة بالظبط."
+    "الساعة الكبيرة: الصورة المحفوظة بقت تتلاقى فعلاً (اسم الملف بقى بالمقاس بس، والمفتاح بالمقاس والإعدادات من غير الدقيقة)، فبتتحط على الصفحة قبل أول فريم بمقاسها الصح.",
+    "الساعة الكبيرة: الصفحة بتدي الصورة مقاسها الصح قبل ما تحطها، فمفيش تصغير ولا تكبير بعد الفتح.",
+    "الساعة الكبيرة: التحديث التلقائي بقى بيحصل بس لما الدقيقة أو الإعدادات تتغير فعلاً.",
+    "ميديا وايد: النوتة بقت متقصورة على دايرة الأيقونة، فمفيش أي جزء منها بيطلع على الحرف."
   ],
   "changes_en": [
-    "Media Wide: the second line's pitch is its own value (0.26 of the card height) instead of following the title size, so the gap between the lines is back to what it was (about 13px).",
-    "The title stays at 0.208 of the card height, the smaller size from 1008.",
-    "The two lines are centred exactly on the music circle's centre."
+    "Big clock: the stored picture is actually found now (file name by size only, key by size and settings without the minute), so it is put on the page before the first frame at its real size.",
+    "Big clock: the page gives the picture its own size before setting it, so nothing shrinks or grows after the page opens.",
+    "Big clock: the automatic refresh only runs when the minute or the settings really changed.",
+    "Media Wide: the note is clipped to the icon circle, so no part of it crosses the rim."
   ],
   "delta": 0,
   "deltaText": ""
