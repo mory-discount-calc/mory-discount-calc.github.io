@@ -1,23 +1,19 @@
 {
-    "versionCode": 1023,
+    "versionCode": 1024,
     "versionName": "1.6",
-    "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1023.apk",
-    "md5": "12e659053814dae3b196b95a5026d136",
+    "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1024.apk",
+    "md5": "4bfadb728272c752d6825f683182cd1d",
     "size": 7017362,
     "required": false,
-    "notes_ar": "معاينة الودجتس العريضة بقت بتترسم مرة واحدة على المقاس النهائي بدل تلات مرات، فالصفحة بتفتح أسرع. الشكل زي ما هو بالحرف: نفس الكارت ونفس المقاس ونفس الإطار.",
-    "notes_en": "Wide widget previews are now drawn once at their final size instead of three times, so the customize page opens faster. Nothing looks different: same card, same size, same frame.",
+    "notes_ar": "إصدار استرجاع: نفس كود 1022 بالحرف (اللي كان شغال تمام)، برقم إصدار أعلى عشان يتركب فوق 1023. مفيش أي تغيير في الشكل أو السلوك.",
+    "notes_en": "Restore build: exactly 1022's code (the one that worked), with a higher version code so it installs over 1023. No visual or behaviour change.",
     "changes_ar": [
-        "معاينة الودجت العريض بقت رسمة واحدة على المقاس اللي بتتعرض بيه، بدل رسمتين زيادة على مقاس صغير كانوا بيترموا.",
-        "ده بيقلل شغل الرسم حوالي التلت للودجتس العريضة: الطقس العريض، الزجاج، الطويل، التقويم، تقويم الشهرين، الساعة العريضة، كارت الصلاة، Photo Wide، وودجت الأيام بالعربي.",
-        "الشكل ما اتغيرش: نفس الكارت ونفس المقاس ونفس سمك الإطار.",
-        "الشاشة الرئيسية والجاليري ما اتلمسوش، وودجتس 2×2 زي ما هي في البناء ده."
+        "نفس كود 1022 بالحرف، مفيش أي تعديل على المعاينة ولا على أي حاجة تانية.",
+        "رقم الإصدار أعلى بس عشان التركيب فوق النسخة الحالية."
     ],
     "changes_en": [
-        "A wide widget preview is now one render at the size it is shown, instead of two extra renders at a small size that were thrown away.",
-        "That cuts the drawing work by about a third for the wide widgets: weather, glass, tall, calendar, calendar 2, wide clock, prayer card, Photo Wide and the Arabic weekday widget.",
-        "Nothing looks different: same card, same size, same frame thickness.",
-        "The home screen and the gallery were not touched, and the 2x2 widgets are unchanged in this build."
+        "Exactly 1022's code; no changes to the preview or anything else.",
+        "Only the version code is higher so it installs over the current build."
     ],
     "delta": 0,
     "deltaText": ""
