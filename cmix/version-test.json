@@ -1,23 +1,19 @@
 {
- "versionCode": 1026,
+ "versionCode": 1027,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1026.apk",
- "md5": "dac296fc1e5c5dc3a8f6709b54b363d1",
- "size": 7021458,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1027.apk",
+ "md5": "8e25dbcaf4c69386e76d67e5d4cedb02",
+ "size": 7017362,
  "required": false,
- "notes_ar": "تجهيز مسبق لمعاينة 4 ودجتات (أيام الأسبوع بالعربي، ويدجت الطقس العريض، الساعة العريضة، والزجاج): الجاليري بيرسم صورة المعاينة في الخلفية، وصفحة التخصيص بتلزقها على أول فريم وتلغي أي رسم متأخر.",
- "notes_en": "Preview prewarm for 4 widgets (Arabic Weekday, Weather Wide, Clock Wide, Omni/Glass): the gallery renders the preview in the background and the customize page pastes it on the first frame, cancelling any late render.",
+ "notes_ar": "إصدار استرجاع: نفس كود 1025 بالحرف (آخر نسخة شغالة)، برقم إصدار أعلى عشان يتركب فوق 1026. مفيش أي تغيير في الشكل أو السلوك.",
+ "notes_en": "Restore build: exactly 1025's code (the last working build), with a higher version code so it installs over 1026. No visual or behaviour change.",
  "changes_ar": [
-  "تجهيز مسبق للمعاينة لأربعة ودجتات: أيام الأسبوع بالعربي، الطقس العريض، الساعة العريضة، الزجاج.",
-  "كل ودجت بيجهّز صورته بمقاس الصندوق بتاعه (978×489 للتلاتة و978×551 للزجاج) ويحفظها.",
-  "صفحة التخصيص بتلزق الصورة الجاهزة فورًا وتلغي التحديث المتأخر لو الصورة مطابقة للإعدادات الحالية.",
-  "مفيش أي تغيير في الكومبوزر المشترك ولا الهوم ولا أي ودجت تاني."
+  "نفس كود 1025 بالحرف، مفيش أي تعديل على المعاينة ولا على أي حاجة تانية.",
+  "رقم الإصدار أعلى بس عشان التركيب فوق 1026."
  ],
  "changes_en": [
-  "Preview prewarm for four widgets: Arabic Weekday, Weather Wide, Clock Wide, Omni/Glass.",
-  "Each widget warms its own preview at its box size (978x489 for the three, 978x551 for Glass) and stores it.",
-  "The customize page pastes the ready image immediately and cancels the late refresh when the image matches current settings.",
-  "No change to the shared compositor, the home screen or any other widget."
+  "Exactly 1025's code; no changes to the preview or anything else.",
+  "Only the version code is higher so it installs over 1026."
  ],
  "delta": 0,
  "deltaText": ""
