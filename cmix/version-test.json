@@ -1,21 +1,23 @@
 {
-    "versionCode": 1019,
+    "versionCode": 1020,
     "versionName": "1.6",
-    "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1019.apk",
-    "md5": "c6f4cf96ada0931c81958ec7a95bfce0",
+    "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1020.apk",
+    "md5": "92a04d82e191feec2b51bc6937e4f4b9",
     "size": 7017362,
     "required": false,
-    "notes_ar": "رجوع لنسخة 1017 بالظبط: نفس الكود بالحرف، والرقم بس اللي اتغيّر عشان يتركب فوق 1018. مفيش أي تعديل تاني.",
-    "notes_en": "Back to exactly the 1017 build: the same code byte for byte, only the version number changed so it installs over 1018. Nothing else is different.",
+    "notes_ar": "معاينة الودجتس في صفحة التخصيص بقت بتترسم على مقاس العرض بالظبط، فالمحتوى بقى حاد والإطار سمكه زي بريرز بار — لكل الودجتس مش نوع واحد.",
+    "notes_en": "Widget previews on the customize page are now drawn at the exact size they are shown, so the content is sharp and the frame matches the Prayer Bar, for every widget.",
     "changes_ar": [
-        "الكود رجع 1017 بالظبط، مفيش أي تعديل فيه.",
-        "الرقم بس اتغيّر لـ1019 عشان يتسطّب فوق 1018.",
-        "المعاينات والشاشة الرئيسية زي 1017 بالظبط."
+        "معاينة كل ودجت بقت تترسم على نفس المقاس اللي بتتعرض بيه بالظبط، مفيش صورة صغيرة بتتكبر بعد كده.",
+        "المحتوى بقى حاد، والإطار رجع سمكه الصح زي بريرز بار.",
+        "ده بيشمل الودجتس الصغيرة 2×2 والكبيرة 4×2، مش نوع واحد.",
+        "بريرز بار ما اتلمسش، والشاشة الرئيسية ما اتغيرتش."
     ],
     "changes_en": [
-        "The code is exactly 1017 again, with no changes in it.",
-        "Only the version number moved to 1019 so it installs over 1018.",
-        "Previews and the home screen are exactly as in 1017."
+        "Every widget preview is now drawn at the exact size it is shown, so no small picture is blown up afterwards.",
+        "The content is sharp and the frame is back to its real thickness, like the Prayer Bar.",
+        "This covers the small 2x2 widgets and the big 4x2 ones, not just one kind.",
+        "The Prayer Bar was not touched and the home screen is unchanged."
     ],
     "delta": 0,
     "deltaText": ""
