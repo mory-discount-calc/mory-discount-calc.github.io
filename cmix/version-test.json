@@ -1,19 +1,17 @@
 {
- "versionCode": 1028,
+ "versionCode": 1029,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1028.apk",
- "md5": "ba1a292b17c8a5a7d74b35f8cdde479b",
- "size": 7017362,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1029.apk",
+ "md5": "f3a8ca2f2222cf2a35d673ee5424f8a1",
+ "size": 7013266,
  "required": false,
- "notes_ar": "كاش صور كروت الجاليري بقى بحد 10 ميجا (الكروت البعيدة بتخرج وترجع من ملفاتها)، وسحب الجاليري بقى أهدى.",
- "notes_en": "Gallery card bitmap cache is now capped at 10 MB (far cards evict and reload from disk) and the scroll listener is throttled.",
+ "notes_ar": "إصدار استرجاع: نفس ملف 1017 المنشور بالحرف، برقم إصدار 1029 بس عشان يتركب فوق 1028. مفيش أي تغيير في الكود ولا الشكل ولا السلوك.",
+ "notes_en": "Restore build: exactly the published 1017 APK, with version code 1029 only so it installs over 1028. No code, visual or behaviour change.",
  "changes_ar": [
-  "حد لميموري صور كروت الجاليري (10 ميجا) بدل ما تفضل كلها محفوظة.",
-  "تخفيف نداء تحديث الكروت من سكرول الجاليري (كل 150 مللي على الأكثر)."
+  "نفس 1017 المنشور بالحرف، مفيش أي تعديل غير رقم الإصدار."
  ],
  "changes_en": [
-  "Capped the gallery card bitmap cache at 10 MB instead of keeping all cards.",
-  "Throttled the gallery scroll listener to at most every 150 ms."
+  "Exactly the published 1017 build; only the version code changed."
  ],
  "delta": 0,
  "deltaText": ""
