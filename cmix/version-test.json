@@ -1,24 +1,24 @@
 {
- "versionCode": 1017,
- "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1017.apk",
- "md5": "67ab57145a7a9989b32d59b3d189b7dc",
- "size": 7017362,
- "required": false,
- "notes_ar": "صفحة معاينة الساعة الكبيرة بقت تفتح والساعة ظاهرة من أول لحظة، ومفيش أي حاجة بتتغير بعد كده. مفيش أي ودجت تاني اتغير.",
- "notes_en": "The Big Clock preview page now opens with the clock already on screen from the very first moment, and nothing changes after that. No other widget was touched.",
- "changes_ar": [
-  "صفحة معاينة الساعة الكبيرة بقت تفتح والساعة موجودة من أول فريم، زي باقي الودجتس.",
-  "الصورة بقت بتترسم في الجاليري على مقاس صفحة المعاينة بالظبط، فلما تدوس على الكارت بتلاقيها جاهزة.",
-  "اتصلح السبب الحقيقي: جزء «هات الصورة المحفوظة قبل الفتح» كان مكتوب بشرط مقلوب فماكانش بيشتغل خالص من 1015.",
-  "مفيش أي إعادة رسم بعد ما الصفحة تفتح، ومفيش أي ودجت تاني اتغير."
- ],
- "changes_en": [
-  "The Big Clock preview page now opens with the clock already there from the first frame, like the other widgets.",
-  "The picture is now drawn while you are still on the gallery, at the exact preview-page size, so tapping the card finds it ready.",
-  "Fixed the real cause: the part that puts the saved picture on screen before the page opens was written with an inverted condition and never ran at all, since 1015.",
-  "Nothing is redrawn after the page opens, and no other widget was touched."
- ],
- "delta": 0,
- "deltaText": ""
+    "versionCode": 1018,
+    "versionName": "1.6",
+    "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1018.apk",
+    "md5": "89c192a97b3c82bfc1acf69dc76b0656",
+    "size": 7017362,
+    "required": false,
+    "notes_ar": "معاينة الودجتس في صفحة التخصيص بقت زي معاينة بريرز بار بالظبط: المحتوى واضح مش مبكسل، والإطار سمكه صح مش تخين. مفيش أي ودجت اتغيرت ولا الشاشة الرئيسية اتغيرت.",
+    "notes_en": "Widget previews on the customize page now look like the Prayer Bar's: sharp content and a frame at the right thickness. No widget itself was changed and the home screen is untouched.",
+    "changes_ar": [
+        "صفحة التخصيص بقت ترسم معاينة الودجت على نفس المقاس اللي بتتعرض بيه، فمفيش صورة صغيرة بتتكبر بعد كده، والمحتوى بقى واضح.",
+        "الإطار رجع سمكه الصح زي ما هو على الشاشة الرئيسية، مش تخين.",
+        "ده بيشمل كل ودجتس 4×2 اللي كانت بتتعرض مبكسلة، مش ودجت واحد بس.",
+        "بريرز بار ما اتلمسش، والشاشة الرئيسية ما اتغيرتش."
+    ],
+    "changes_en": [
+        "The customize page now draws each widget preview at the exact size it is shown, so no small picture is blown up afterwards and the content is sharp.",
+        "The frame is back to its real thickness, the same as on the home screen.",
+        "This covers every 4x2 widget whose preview looked pixelated, not just one.",
+        "The Prayer Bar was not touched and the home screen is unchanged."
+    ],
+    "delta": 0,
+    "deltaText": ""
 }
