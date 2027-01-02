@@ -1,24 +1,22 @@
 {
- "versionCode": 1017,
- "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1017.apk",
- "md5": "67ab57145a7a9989b32d59b3d189b7dc",
- "size": 7017362,
- "required": false,
- "notes_ar": "صفحة معاينة الساعة الكبيرة بقت تفتح والساعة ظاهرة من أول لحظة، ومفيش أي حاجة بتتغير بعد كده. مفيش أي ودجت تاني اتغير.",
- "notes_en": "The Big Clock preview page now opens with the clock already on screen from the very first moment, and nothing changes after that. No other widget was touched.",
- "changes_ar": [
-  "صفحة معاينة الساعة الكبيرة بقت تفتح والساعة موجودة من أول فريم، زي باقي الودجتس.",
-  "الصورة بقت بتترسم في الجاليري على مقاس صفحة المعاينة بالظبط، فلما تدوس على الكارت بتلاقيها جاهزة.",
-  "اتصلح السبب الحقيقي: جزء «هات الصورة المحفوظة قبل الفتح» كان مكتوب بشرط مقلوب فماكانش بيشتغل خالص من 1015.",
-  "مفيش أي إعادة رسم بعد ما الصفحة تفتح، ومفيش أي ودجت تاني اتغير."
- ],
- "changes_en": [
-  "The Big Clock preview page now opens with the clock already there from the first frame, like the other widgets.",
-  "The picture is now drawn while you are still on the gallery, at the exact preview-page size, so tapping the card finds it ready.",
-  "Fixed the real cause: the part that puts the saved picture on screen before the page opens was written with an inverted condition and never ran at all, since 1015.",
-  "Nothing is redrawn after the page opens, and no other widget was touched."
- ],
- "delta": 0,
- "deltaText": ""
+    "versionCode": 1019,
+    "versionName": "1.6",
+    "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1019.apk",
+    "md5": "c6f4cf96ada0931c81958ec7a95bfce0",
+    "size": 7017362,
+    "required": false,
+    "notes_ar": "رجوع لنسخة 1017 بالظبط: نفس الكود بالحرف، والرقم بس اللي اتغيّر عشان يتركب فوق 1018. مفيش أي تعديل تاني.",
+    "notes_en": "Back to exactly the 1017 build: the same code byte for byte, only the version number changed so it installs over 1018. Nothing else is different.",
+    "changes_ar": [
+        "الكود رجع 1017 بالظبط، مفيش أي تعديل فيه.",
+        "الرقم بس اتغيّر لـ1019 عشان يتسطّب فوق 1018.",
+        "المعاينات والشاشة الرئيسية زي 1017 بالظبط."
+    ],
+    "changes_en": [
+        "The code is exactly 1017 again, with no changes in it.",
+        "Only the version number moved to 1019 so it installs over 1018.",
+        "Previews and the home screen are exactly as in 1017."
+    ],
+    "delta": 0,
+    "deltaText": ""
 }
