@@ -1,19 +1,17 @@
 {
- "versionCode": 1034,
+ "versionCode": 1037,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1034.apk",
- "md5": "09134feb83cfed1167d1da650e5ac402",
- "size": 7021458,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1037.apk",
+ "md5": "968eda2c8ae562ad50e7ee2618027dc7",
+ "size": 7017362,
  "required": false,
- "notes_ar": "ويدجت أيام الأسبوع بالعربي: صفحة التخصيص بقت تفتح على طول بالصورة الجاهزة، والتسخين بيبدأ بس لما تدوس على الكارت في الجاليري.",
- "notes_en": "Arabic Weekdays widget: the customize page now opens with the preview ready; warming starts only when you tap its card in the gallery.",
+ "notes_ar": "نسخة 1033 بالظبط — هي اللي كانت شغالة عنده. رجعنا كل حاجة زي ما كانت.",
+ "notes_en": "The same build as 1033 - the one that worked for him. Everything is back as it was.",
  "changes_ar": [
-  "تسخين معاينة أيام الأسبوع بالعربي في الخلفية عند الدوس على الكارت في الجاليري.",
-  "صفحة التخصيص بتحط الصورة الجاهزة على أول فريم وبتلغي إعادة الرسم لو الصورة مطابقة."
+  "رجوع لـ1033 بالظبط: نفس الكود، نفس الملفات، مفيش أي تغيير غير رقم الإصدار."
  ],
  "changes_en": [
-  "Arabic Weekdays preview is warmed in the background when its gallery card is tapped.",
-  "The customize page shows the ready image on the first frame and skips the late redraw when it matches."
+  "Back to 1033 exactly: same code, same files, only the version number changed."
  ],
  "delta": 0,
  "deltaText": ""
