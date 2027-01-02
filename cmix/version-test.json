@@ -1,19 +1,19 @@
 {
- "versionCode": 1042,
+ "versionCode": 1043,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1042.apk",
- "md5": "80ecaf72fc6bd6d54f00e6bd78802a68",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1043.apk",
+ "md5": "b4a453b5b4ae6da95586a7e87bca034e",
  "size": 7017362,
  "required": false,
- "notes_ar": "صفحة أيام الأسبوع بقت زي صفحة آيات بالظبط: نفس صندوق المعاينة بعرض الشاشة، والكارت بيملا الصندوق. وباقي الصفحات زي ما هي.",
- "notes_en": "The Arabic Weekdays page now matches the Ayat page: same full-width preview box, and the card fills it. Every other page is unchanged.",
+ "notes_ar": "الساعة الطويلة في صفحة التخصيص بقت بنفس مقاس كارت صفحة الأيام مع المواقيت بالظبط. باقي الصفحات زي ما هي.",
+ "notes_en": "Tall Clock's customize preview card now matches the size of the days-with-prayer-times card. Every other page is unchanged.",
  "changes_ar": [
-  "صفحة أيام الأسبوع: صندوق المعاينة بقى بيتحسب من عرض الشاشة زي صفحة آيات (طرح 24dp من الجناب + 10dp زيادة)، والرسمة واحدة بمقاس الصندوق الجديد.",
-  "باقي صفحات الويدجت مالمسناهاش: نفس كود 1039 بالحرف."
+  "صفحة الساعة الطويلة: كارت المعاينة بقى 978×603 بكسل زي صفحة الأيام مع المواقيت، برسمة واحدة على المقاس ده.",
+  "باقي الصفحات مالمسناهاش."
  ],
  "changes_en": [
-  "Arabic Weekdays: the preview box is now computed from the screen width the same way the Ayat page does it (minus 24dp each side, plus 10dp), and the render is a single pass at the new box size.",
-  "All other widget pages untouched: exactly the same code as 1039."
+  "Tall Clock page: preview card is now 978x603 px, same as the days-with-prayer-times page, drawn once at that size.",
+  "No other page touched."
  ],
  "delta": 0,
  "deltaText": ""
