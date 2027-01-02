@@ -1,20 +1,22 @@
 {
-    "versionCode": 1024,
-    "versionName": "1.6",
-    "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1024.apk",
-    "md5": "4bfadb728272c752d6825f683182cd1d",
-    "size": 7017362,
-    "required": false,
-    "notes_ar": "إصدار استرجاع: نفس كود 1022 بالحرف (اللي كان شغال تمام)، برقم إصدار أعلى عشان يتركب فوق 1023. مفيش أي تغيير في الشكل أو السلوك.",
-    "notes_en": "Restore build: exactly 1022's code (the one that worked), with a higher version code so it installs over 1023. No visual or behaviour change.",
-    "changes_ar": [
-        "نفس كود 1022 بالحرف، مفيش أي تعديل على المعاينة ولا على أي حاجة تانية.",
-        "رقم الإصدار أعلى بس عشان التركيب فوق النسخة الحالية."
-    ],
-    "changes_en": [
-        "Exactly 1022's code; no changes to the preview or anything else.",
-        "Only the version code is higher so it installs over the current build."
-    ],
-    "delta": 0,
-    "deltaText": ""
+ "versionCode": 1025,
+ "versionName": "1.6",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1025.apk",
+ "md5": "c70a9718a925a5e967edc6a81379c81a",
+ "size": 7017362,
+ "required": false,
+ "notes_ar": "معاينة فوتو وايد مبقتش تستخدم كارت الطقس كمسطرة خالص. مستطيل كارت الصورة بقى محسوب من نسبة الكارت نفسه (250:125) جوه صندوق 978×489، والكارت بيترسم مرة واحدة 1:1. باقي الودجتات زي ما هي.",
+ "notes_en": "Photo Wide's preview no longer uses the weather card as a ruler. The photo card's rect is now computed from its own ratio (250:125) inside the 978x489 box, rendered once at 1:1. All other widgets unchanged.",
+ "changes_ar": [
+  "فوتو وايد: شيلنا رسمة كارت الطقس من مسار المعاينة بالكامل.",
+  "فوتو وايد: مستطيل الكارت بقى من نسبة الكارت نفسه جوه صندوق 978×489 بدل حدود حبر الطقس.",
+  "مفيش أي تغيير في الكومبوزر المشترك ولا الهوم ولا الجاليري ولا أي ودجت تاني."
+ ],
+ "changes_en": [
+  "Photo Wide: the weather card render is removed from the preview path entirely.",
+  "Photo Wide: the card rect now comes from the card's own ratio inside the 978x489 box instead of the weather ink bounds.",
+  "No change to the shared compositor, home screen, gallery or any other widget."
+ ],
+ "delta": 0,
+ "deltaText": ""
 }
