@@ -1,19 +1,19 @@
 {
- "versionCode": 1033,
+ "versionCode": 1034,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1033.apk",
- "md5": "1b324124a2233dd0ed3e44ed754909de",
- "size": 7017362,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1034.apk",
+ "md5": "09134feb83cfed1167d1da650e5ac402",
+ "size": 7021458,
  "required": false,
- "notes_ar": "صور الكروت القديمة بتتمسح أول ما التطبيق يفتح، وشفافية الساعة الكبيرة الافتراضية بقت 85 لأي تركيب جديد.",
- "notes_en": "Old card image files are cleaned at startup, and the Big Clock default clock transparency is now 85 for fresh installs.",
+ "notes_ar": "ويدجت أيام الأسبوع بالعربي: صفحة التخصيص بقت تفتح على طول بالصورة الجاهزة، والتسخين بيبدأ بس لما تدوس على الكارت في الجاليري.",
+ "notes_en": "Arabic Weekdays widget: the customize page now opens with the preview ready; warming starts only when you tap its card in the gallery.",
  "changes_ar": [
-  "تنضيف صور الكروت بتاعة الإصدارات القديمة أول ما التطبيق يفتح.",
-  "شفافية الساعة الكبيرة الافتراضية 85 بدل 68 (التركيب الجديد بس)."
+  "تسخين معاينة أيام الأسبوع بالعربي في الخلفية عند الدوس على الكارت في الجاليري.",
+  "صفحة التخصيص بتحط الصورة الجاهزة على أول فريم وبتلغي إعادة الرسم لو الصورة مطابقة."
  ],
  "changes_en": [
-  "Old-build card image files are deleted at app start.",
-  "Big Clock default clock transparency is 85 instead of 68 (fresh install only)."
+  "Arabic Weekdays preview is warmed in the background when its gallery card is tapped.",
+  "The customize page shows the ready image on the first frame and skips the late redraw when it matches."
  ],
  "delta": 0,
  "deltaText": ""
