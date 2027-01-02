@@ -1,17 +1,17 @@
 {
- "versionCode": 1038,
+ "versionCode": 1039,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1038.apk",
- "md5": "2c6219f38b53c2ba3a10a768f4503e9f",
- "size": 7021458,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1039.apk",
+ "md5": "f3552daf10db84ca03421fe988a7a18a",
+ "size": 7017362,
  "required": false,
- "notes_ar": "نسخة تشخيص: نفس 1034 بس أي خطأ بيتكتب في ملف (crash.txt) وبيظهر في صفحة المطوّر. مش نسخة استخدام يومي.",
- "notes_en": "Diagnostic build: same as 1034 but any crash is written to crash.txt and shown on the Developer page. Not a daily-use build.",
+ "notes_ar": "نسخة 1033 بالظبط — هي اللي كانت شغالة. مفيش أي تغيير غير رقم الإصدار.",
+ "notes_en": "The same build as 1033 - the one that worked. Only the version number changed.",
  "changes_ar": [
-  "نسخة تشخيص: UncaughtExceptionHandler بيكتب نوع الخطأ ورسالته والـstack trace كامل في Android/data/com.mory.yawm/files/crash.txt وبيظهر في صفحة المطوّر."
+  "رجوع لـ1033 بالظبط: نفس الكود ونفس الملفات، مفيش أي تغيير غير رقم الإصدار."
  ],
  "changes_en": [
-  "Diagnostic build: an uncaught exception handler writes the exception class, message and full stack trace to Android/data/com.mory.yawm/files/crash.txt, and shows it on the Developer page."
+  "Back to 1033 exactly: same code and files, only the version number changed."
  ],
  "delta": 0,
  "deltaText": ""
