@@ -1,21 +1,17 @@
 {
- "versionCode": 1031,
- "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1031.apk",
- "md5": "649942150279041eb289edc1bf6bfbe6",
- "size": 7017362,
+ "versionCode": 1032,
+ "versionName": "1.5",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1032.apk",
+ "md5": "7c705d6ba62827e6276e6782a7c7fd3a",
+ "size": 6779045,
  "required": false,
- "notes_ar": "كروت الجاليري بقت بتترسم في الخلفية مش على الترابط الرئيسي، والرجوع للتطبيق بقى ما يعيدش ترتيب الكروت اللي في الذاكرة. تسخين معاينة الساعة الكبيرة بقى بس عند الدوس على كارت الساعة الكبيرة.",
- "notes_en": "Gallery cards are now drawn off the main thread, returning to the app no longer re-queues cards already in memory, and the Big Clock preview warm runs only when the Big Clock card is tapped.",
+ "notes_ar": "إصدار تجربة: نفس ملف 905 المنشور بالحرف، برقم إصدار 1032 بس عشان يتركب فوق 1031. اختبار هل الثقل من الكود الجديد ولا من تركيب جديد.",
+ "notes_en": "Test build: exactly the published 905 APK, with version code 1032 only so it installs over 1031. Tests whether the heaviness comes from new code or a fresh install.",
  "changes_ar": [
-  "رسم كروت الجاليري كله بقى في الخلفية؛ الترابط الرئيسي بسيط بس البتماپ الجاهز.",
-  "الرجوع من الإعدادات أو صفحة المطوّر أو أي ودجت ما بقاش يعيد ترتيب الكروت اللي في الذاكرة.",
-  "تسخين معاينة الساعة الكبيرة اتشال من onResume وبناء الجاليري، وبقى عند فتح الساعة الكبيرة بس."
+  "نفس 905 المنشور بالحرف، مفيش أي تعديل غير رقم الإصدار."
  ],
  "changes_en": [
-  "All gallery card drawing now runs in the background; the main thread only sets a finished bitmap.",
-  "Returning from Settings, Developer or a widget no longer re-queues cards already in memory.",
-  "Big Clock preview warm removed from onResume and gallery build; it runs only when the Big Clock card is opened."
+  "Exactly the published 905 build; only the version code changed."
  ],
  "delta": 0,
  "deltaText": ""
