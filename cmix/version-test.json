@@ -1,23 +1,23 @@
 {
- "versionCode": 1016,
+ "versionCode": 1017,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1016.apk",
- "md5": "55bd8a3c2616846eea93759ca64ad9e5",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1017.apk",
+ "md5": "67ab57145a7a9989b32d59b3d189b7dc",
  "size": 7017362,
  "required": false,
- "notes_ar": "صفحة معاينة الساعة الكبيرة بقت تفتح والساعة ظاهرة على طول: مفيش صندوق فاضي، ومفيش لحظة تختفي فيها وتظهر. مفيش أي ودجت تاني اتغير.",
- "notes_en": "The Big Clock preview page now opens with the clock already on screen: no empty box and no moment where it disappears and comes back. Nothing else changed.",
+ "notes_ar": "صفحة معاينة الساعة الكبيرة بقت تفتح والساعة ظاهرة من أول لحظة، ومفيش أي حاجة بتتغير بعد كده. مفيش أي ودجت تاني اتغير.",
+ "notes_en": "The Big Clock preview page now opens with the clock already on screen from the very first moment, and nothing changes after that. No other widget was touched.",
  "changes_ar": [
-  "صفحة معاينة الساعة الكبيرة بقت تفتح والصورة موجودة من أول لحظة، زي باقي الودجتس.",
-  "اتصلح السبب اللي كان بيخلي الصورة المحفوظة ما تتحطش على الشاشة لما تفتح الصفحة تاني في نفس الجلسة، وكانت ساعات تفضل فاضية خالص.",
-  "أول فتحة بعد التسطيب بقت بترسم الصورة قبل ما الصفحة تظهر، فمفيش فراغ ولا وميض.",
-  "الساعة الكبيرة على الشاشة الرئيسية وباقي الودجتس: زي 1015 بالظبط."
+  "صفحة معاينة الساعة الكبيرة بقت تفتح والساعة موجودة من أول فريم، زي باقي الودجتس.",
+  "الصورة بقت بتترسم في الجاليري على مقاس صفحة المعاينة بالظبط، فلما تدوس على الكارت بتلاقيها جاهزة.",
+  "اتصلح السبب الحقيقي: جزء «هات الصورة المحفوظة قبل الفتح» كان مكتوب بشرط مقلوب فماكانش بيشتغل خالص من 1015.",
+  "مفيش أي إعادة رسم بعد ما الصفحة تفتح، ومفيش أي ودجت تاني اتغير."
  ],
  "changes_en": [
-  "The Big Clock preview page now opens with the picture already there, like the other widgets.",
-  "Fixed why the saved picture was not put on screen when the page is opened again in the same session, which could leave it completely empty.",
-  "The first open after installing now draws the picture before the page appears, so there is no gap and no flash.",
-  "Big Clock on the home screen and every other widget: exactly as in 1015."
+  "The Big Clock preview page now opens with the clock already there from the first frame, like the other widgets.",
+  "The picture is now drawn while you are still on the gallery, at the exact preview-page size, so tapping the card finds it ready.",
+  "Fixed the real cause: the part that puts the saved picture on screen before the page opens was written with an inverted condition and never ran at all, since 1015.",
+  "Nothing is redrawn after the page opens, and no other widget was touched."
  ],
  "delta": 0,
  "deltaText": ""
