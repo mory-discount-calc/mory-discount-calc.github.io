@@ -1,23 +1,23 @@
 {
- "versionCode": 1015,
+ "versionCode": 1016,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1015.apk",
- "md5": "ac071a8ed8723cf59f5881ed108433ac",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1016.apk",
+ "md5": "55bd8a3c2616846eea93759ca64ad9e5",
  "size": 7017362,
  "required": false,
- "notes_ar": "ودجت بطاريات الأجهزة: دايرة الساعة بقت بتقرأ الاتصال الحقيقي من النظام مع كل تحديث، فبتنوّر مع أي ساعة متوصلة فعلًا وبتطفي أول ما تفصل، مهما كان نوع الساعة. وتوصيل أو فصل أي جهاز تاني مابقاش بيأثر على الحلقة. مفيش أي حاجة تانية اتغيرت.",
- "notes_en": "Device Batteries: the watch ring now reads the real connection from the system on every update, so it lights for any watch that is actually connected and goes dark when it disconnects, whatever the watch type. Connecting or disconnecting any other device no longer affects it. Nothing else changed.",
+ "notes_ar": "صفحة معاينة الساعة الكبيرة بقت تفتح والساعة ظاهرة على طول: مفيش صندوق فاضي، ومفيش لحظة تختفي فيها وتظهر. مفيش أي ودجت تاني اتغير.",
+ "notes_en": "The Big Clock preview page now opens with the clock already on screen: no empty box and no moment where it disappears and comes back. Nothing else changed.",
  "changes_ar": [
-  "بطاريات الأجهزة: الحلقة بتسأل النظام عن الأجهزة المتوصلة فعلًا مع كل تحديث للودجت، فبتنوّر مع أي ساعة متوصلة.",
-  "بطاريات الأجهزة: فصل أي جهاز تاني (سماعة، كيبورد، تلفزيون) مابقاش يطفي دايرة الساعة.",
-  "بطاريات الأجهزة: قراءة بطارية الساعة بالبلوتوث اتشالت، فمفيش محاولة اتصال بالساعة كل شوية.",
-  "الساعة الكبيرة وميديا وايد وباقي الودجت: زي 1014 بالظبط."
+  "صفحة معاينة الساعة الكبيرة بقت تفتح والصورة موجودة من أول لحظة، زي باقي الودجتس.",
+  "اتصلح السبب اللي كان بيخلي الصورة المحفوظة ما تتحطش على الشاشة لما تفتح الصفحة تاني في نفس الجلسة، وكانت ساعات تفضل فاضية خالص.",
+  "أول فتحة بعد التسطيب بقت بترسم الصورة قبل ما الصفحة تظهر، فمفيش فراغ ولا وميض.",
+  "الساعة الكبيرة على الشاشة الرئيسية وباقي الودجتس: زي 1015 بالظبط."
  ],
  "changes_en": [
-  "Device Batteries: the ring asks the system which devices are really connected on every widget update, so it lights for any connected watch.",
-  "Device Batteries: disconnecting any other device (earbuds, keyboard, TV) no longer turns the watch ring off.",
-  "Device Batteries: the Bluetooth battery read for the watch is gone, so there is no connection attempt to the watch every few minutes.",
-  "Big Clock, Media Wide and every other widget: exactly as in 1014."
+  "The Big Clock preview page now opens with the picture already there, like the other widgets.",
+  "Fixed why the saved picture was not put on screen when the page is opened again in the same session, which could leave it completely empty.",
+  "The first open after installing now draws the picture before the page appears, so there is no gap and no flash.",
+  "Big Clock on the home screen and every other widget: exactly as in 1015."
  ],
  "delta": 0,
  "deltaText": ""
