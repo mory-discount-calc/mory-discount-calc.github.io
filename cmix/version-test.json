@@ -1,18 +1,18 @@
 {
- "versionCode": 1041,
+ "versionCode": 1042,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1041.apk",
- "md5": "e505d81ca087876f757c56825688040b",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1042.apk",
+ "md5": "80ecaf72fc6bd6d54f00e6bd78802a68",
  "size": 7017362,
  "required": false,
- "notes_ar": "صفحة أيام الأسبوع بقت تعرض المعاينة على طول، من أول لحظة، برسمة واحدة وبمقاسها الحقيقي. باقي صفحات الويدجت زي ما هي بالحرف.",
- "notes_en": "The Arabic Weekdays page now shows its preview right away: one render at its true size. Every other widget page is unchanged.",
+ "notes_ar": "صفحة أيام الأسبوع بقت زي صفحة آيات بالظبط: نفس صندوق المعاينة بعرض الشاشة، والكارت بيملا الصندوق. وباقي الصفحات زي ما هي.",
+ "notes_en": "The Arabic Weekdays page now matches the Ayat page: same full-width preview box, and the card fills it. Every other page is unchanged.",
  "changes_ar": [
-  "صفحة أيام الأسبوع: رسمة واحدة للمعاينة بدل رسمتين وتركيب — اللمعة الفاضية عند الفتح اختفت.",
+  "صفحة أيام الأسبوع: صندوق المعاينة بقى بيتحسب من عرض الشاشة زي صفحة آيات (طرح 24dp من الجناب + 10dp زيادة)، والرسمة واحدة بمقاس الصندوق الجديد.",
   "باقي صفحات الويدجت مالمسناهاش: نفس كود 1039 بالحرف."
  ],
  "changes_en": [
-  "Arabic Weekdays page: one preview render instead of two plus compositing - the empty flash on open is gone.",
+  "Arabic Weekdays: the preview box is now computed from the screen width the same way the Ayat page does it (minus 24dp each side, plus 10dp), and the render is a single pass at the new box size.",
   "All other widget pages untouched: exactly the same code as 1039."
  ],
  "delta": 0,
