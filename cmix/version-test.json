@@ -1,17 +1,17 @@
 {
- "versionCode": 1029,
+ "versionCode": 1030,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1029.apk",
- "md5": "f3a8ca2f2222cf2a35d673ee5424f8a1",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1030.apk",
+ "md5": "168cd844ab436c82711cba7f3f608073",
  "size": 7013266,
  "required": false,
- "notes_ar": "إصدار استرجاع: نفس ملف 1017 المنشور بالحرف، برقم إصدار 1029 بس عشان يتركب فوق 1028. مفيش أي تغيير في الكود ولا الشكل ولا السلوك.",
- "notes_en": "Restore build: exactly the published 1017 APK, with version code 1029 only so it installs over 1028. No code, visual or behaviour change.",
+ "notes_ar": "إصدار استرجاع: نفس ملف 1028 المنشور بالحرف، برقم إصدار 1030 بس عشان يتركب فوق 1029. نفس كاش الكروت بحد 10 ميجا وتهدئة السكرول.",
+ "notes_en": "Restore build: exactly the published 1028 APK, with version code 1030 only so it installs over 1029. Same 10 MB card cache cap and scroll throttle.",
  "changes_ar": [
-  "نفس 1017 المنشور بالحرف، مفيش أي تعديل غير رقم الإصدار."
+  "نفس 1028 المنشور بالحرف، مفيش أي تعديل غير رقم الإصدار."
  ],
  "changes_en": [
-  "Exactly the published 1017 build; only the version code changed."
+  "Exactly the published 1028 build; only the version code changed."
  ],
  "delta": 0,
  "deltaText": ""
