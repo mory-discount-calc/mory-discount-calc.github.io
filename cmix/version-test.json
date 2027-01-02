@@ -5,19 +5,19 @@
     "md5": "12e659053814dae3b196b95a5026d136",
     "size": 7017362,
     "required": false,
-    "notes_ar": "معاينة الودجتس بقت بتترسم مرة واحدة على المقاس النهائي بدل تلات مرات، فالصفحة بتفتح أسرع. الشكل زي ما هو بالحرف: نفس الكارت ونفس المقاس ونفس الإطار.",
-    "notes_en": "Widget previews are now drawn once at their final size instead of three times, so the customize page opens faster. Nothing looks different: same card, same size, same frame.",
+    "notes_ar": "معاينة الودجتس العريضة بقت بتترسم مرة واحدة على المقاس النهائي بدل تلات مرات، فالصفحة بتفتح أسرع. الشكل زي ما هو بالحرف: نفس الكارت ونفس المقاس ونفس الإطار.",
+    "notes_en": "Wide widget previews are now drawn once at their final size instead of three times, so the customize page opens faster. Nothing looks different: same card, same size, same frame.",
     "changes_ar": [
-        "معاينة الودجت بقيت رسمة واحدة على المقاس اللي بتتعرض بيه، بدل رسمتين زيادة على مقاس صغير كانوا بيترموا.",
-        "ده بيقلل شغل الرسم حوالي التلت للودجتس العريضة، وأكتر من النص للودجتس الصغيرة 2×2.",
+        "معاينة الودجت العريض بقت رسمة واحدة على المقاس اللي بتتعرض بيه، بدل رسمتين زيادة على مقاس صغير كانوا بيترموا.",
+        "ده بيقلل شغل الرسم حوالي التلت للودجتس العريضة: الطقس العريض، الزجاج، الطويل، التقويم، تقويم الشهرين، الساعة العريضة، كارت الصلاة، Photo Wide، وودجت الأيام بالعربي.",
         "الشكل ما اتغيرش: نفس الكارت ونفس المقاس ونفس سمك الإطار.",
-        "الشاشة الرئيسية والجاليري ما اتلمسوش."
+        "الشاشة الرئيسية والجاليري ما اتلمسوش، وودجتس 2×2 زي ما هي في البناء ده."
     ],
     "changes_en": [
-        "A widget preview is now one render at the size it is shown, instead of two extra renders at a small size that were thrown away.",
-        "That cuts the drawing work by about a third for the wide widgets and more than half for the small 2x2 ones.",
+        "A wide widget preview is now one render at the size it is shown, instead of two extra renders at a small size that were thrown away.",
+        "That cuts the drawing work by about a third for the wide widgets: weather, glass, tall, calendar, calendar 2, wide clock, prayer card, Photo Wide and the Arabic weekday widget.",
         "Nothing looks different: same card, same size, same frame thickness.",
-        "The home screen and the gallery were not touched."
+        "The home screen and the gallery were not touched, and the 2x2 widgets are unchanged in this build."
     ],
     "delta": 0,
     "deltaText": ""
