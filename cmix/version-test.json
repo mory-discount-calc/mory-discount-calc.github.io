@@ -1,21 +1,23 @@
 {
- "versionCode": 1025,
+ "versionCode": 1026,
  "versionName": "1.6",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1025.apk",
- "md5": "c70a9718a925a5e967edc6a81379c81a",
- "size": 7017362,
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1026.apk",
+ "md5": "dac296fc1e5c5dc3a8f6709b54b363d1",
+ "size": 7021458,
  "required": false,
- "notes_ar": "معاينة فوتو وايد مبقتش تستخدم كارت الطقس كمسطرة خالص. مستطيل كارت الصورة بقى محسوب من نسبة الكارت نفسه (250:125) جوه صندوق 978×489، والكارت بيترسم مرة واحدة 1:1. باقي الودجتات زي ما هي.",
- "notes_en": "Photo Wide's preview no longer uses the weather card as a ruler. The photo card's rect is now computed from its own ratio (250:125) inside the 978x489 box, rendered once at 1:1. All other widgets unchanged.",
+ "notes_ar": "تجهيز مسبق لمعاينة 4 ودجتات (أيام الأسبوع بالعربي، ويدجت الطقس العريض، الساعة العريضة، والزجاج): الجاليري بيرسم صورة المعاينة في الخلفية، وصفحة التخصيص بتلزقها على أول فريم وتلغي أي رسم متأخر.",
+ "notes_en": "Preview prewarm for 4 widgets (Arabic Weekday, Weather Wide, Clock Wide, Omni/Glass): the gallery renders the preview in the background and the customize page pastes it on the first frame, cancelling any late render.",
  "changes_ar": [
-  "فوتو وايد: شيلنا رسمة كارت الطقس من مسار المعاينة بالكامل.",
-  "فوتو وايد: مستطيل الكارت بقى من نسبة الكارت نفسه جوه صندوق 978×489 بدل حدود حبر الطقس.",
-  "مفيش أي تغيير في الكومبوزر المشترك ولا الهوم ولا الجاليري ولا أي ودجت تاني."
+  "تجهيز مسبق للمعاينة لأربعة ودجتات: أيام الأسبوع بالعربي، الطقس العريض، الساعة العريضة، الزجاج.",
+  "كل ودجت بيجهّز صورته بمقاس الصندوق بتاعه (978×489 للتلاتة و978×551 للزجاج) ويحفظها.",
+  "صفحة التخصيص بتلزق الصورة الجاهزة فورًا وتلغي التحديث المتأخر لو الصورة مطابقة للإعدادات الحالية.",
+  "مفيش أي تغيير في الكومبوزر المشترك ولا الهوم ولا أي ودجت تاني."
  ],
  "changes_en": [
-  "Photo Wide: the weather card render is removed from the preview path entirely.",
-  "Photo Wide: the card rect now comes from the card's own ratio inside the 978x489 box instead of the weather ink bounds.",
-  "No change to the shared compositor, home screen, gallery or any other widget."
+  "Preview prewarm for four widgets: Arabic Weekday, Weather Wide, Clock Wide, Omni/Glass.",
+  "Each widget warms its own preview at its box size (978x489 for the three, 978x551 for Glass) and stores it.",
+  "The customize page pastes the ready image immediately and cancels the late refresh when the image matches current settings.",
+  "No change to the shared compositor, the home screen or any other widget."
  ],
  "delta": 0,
  "deltaText": ""
