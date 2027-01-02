@@ -1,23 +1,25 @@
 {
-    "versionCode": 1020,
+    "versionCode": 1021,
     "versionName": "1.6",
-    "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1020.apk",
-    "md5": "92a04d82e191feec2b51bc6937e4f4b9",
+    "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1021.apk",
+    "md5": "dddfb585db17a135aa2b5ce77b3a2375",
     "size": 7017362,
     "required": false,
-    "notes_ar": "معاينة الودجتس في صفحة التخصيص بقت بتترسم على مقاس العرض بالظبط، فالمحتوى بقى حاد والإطار سمكه زي بريرز بار — لكل الودجتس مش نوع واحد.",
-    "notes_en": "Widget previews on the customize page are now drawn at the exact size they are shown, so the content is sharp and the frame matches the Prayer Bar, for every widget.",
+    "notes_ar": "معاينة ودجتس 4×2 بقت بتستخدم نفس مقاس بريرز بار: العرض ناقص 48dp والطول نصه، وبتترسم على المقاس ده بالظبط — فالمحتوى حاد والإطار سمكه بقى زي بريرز بار، ومفيش أطراف بتتقص.",
+    "notes_en": "The 4x2 widget previews now use the Prayer Bar's box: screen width minus 48dp, half of that as height, rendered at exactly that size, so the content is sharp, the frame is as thin as the Prayer Bar's and no side edges are clipped.",
     "changes_ar": [
-        "معاينة كل ودجت بقت تترسم على نفس المقاس اللي بتتعرض بيه بالظبط، مفيش صورة صغيرة بتتكبر بعد كده.",
-        "المحتوى بقى حاد، والإطار رجع سمكه الصح زي بريرز بار.",
-        "ده بيشمل الودجتس الصغيرة 2×2 والكبيرة 4×2، مش نوع واحد.",
-        "بريرز بار ما اتلمسش، والشاشة الرئيسية ما اتغيرتش."
+        "ودجتس 4×2 (الطقس، الزجاج، الطويل، كارت التقويم، تقويم 2، الساعة العريضة، كارت الصلاة، وودجت الأيام بالعربي) بقت معاينتها على نفس مقاس بريرز بار: العرض = عرض الشاشة − 48dp، والطول = نص العرض.",
+        "الصورة بقت بتترسم على المقاس النهائي ومفيش تكبير بعد كده، فالإطار رجع سمكه الطبيعي والمحتوى بقى حاد.",
+        "الإطار اللي كان بيطلع عريض في بعض الودجتس اتصلح، والأطراف الجانبية مش بتتقص.",
+        "بريرز بار والساعة مع المواقيت والأيام بالمواقيت والودجتس 2×2 ما اتلمسوش.",
+        "سلايدر المقاس زي ما هو، والشاشة الرئيسية ما اتغيرتش."
     ],
     "changes_en": [
-        "Every widget preview is now drawn at the exact size it is shown, so no small picture is blown up afterwards.",
-        "The content is sharp and the frame is back to its real thickness, like the Prayer Bar.",
-        "This covers the small 2x2 widgets and the big 4x2 ones, not just one kind.",
-        "The Prayer Bar was not touched and the home screen is unchanged."
+        "The 4x2 previews (weather, glass, tall, calendar card, calendar 2, wide clock, prayer card and the Arabic weekday widget) now use the Prayer Bar's box: width = screen width minus 48dp, height = half the width.",
+        "The image is rendered at that final size and drawn 1:1, so the frame is back to its real thickness and the content is sharp.",
+        "The thick frame some widgets showed is gone and the side edges are no longer clipped.",
+        "The Prayer Bar, the prayer-times widgets and the 2x2 widgets were not touched.",
+        "The size slider is unchanged and the home screen is untouched."
     ],
     "delta": 0,
     "deltaText": ""
