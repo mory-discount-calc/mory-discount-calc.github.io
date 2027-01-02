@@ -1,25 +1,23 @@
 {
-    "versionCode": 1022,
+    "versionCode": 1023,
     "versionName": "1.6",
-    "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1022.apk",
-    "md5": "9e13551f622e16f9cb195a3c193d7a51",
+    "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1023.apk",
+    "md5": "12e659053814dae3b196b95a5026d136",
     "size": 7017362,
     "required": false,
-    "notes_ar": "معاينة ودجتس 4×2 بقت كلها بنفس الصندوق: العرض كامل 978 والطول حسب نسبة كل كارت. الزجاج والساعة التلات لوحات بقوا يملوا العرض، وكارت الصورة رجع لصورته بدل كارت الطقس، وإطار المعاينة بقى 1dp زي بريرز بار. الشاشة الرئيسية ما اتلمستش.",
-    "notes_en": "All 4x2 previews now use the same box: the full 978 width and a height from each card's own proportion. The glass and the three-panel clock now fill the width, Photo Wide shows its photo again instead of the weather card, and the preview frame is 1dp like the Prayer Bar. The home screen is untouched.",
+    "notes_ar": "معاينة الودجتس بقت بتترسم مرة واحدة على المقاس النهائي بدل تلات مرات، فالصفحة بتفتح أسرع. الشكل زي ما هو بالحرف: نفس الكارت ونفس المقاس ونفس الإطار.",
+    "notes_en": "Widget previews are now drawn once at their final size instead of three times, so the customize page opens faster. Nothing looks different: same card, same size, same frame.",
     "changes_ar": [
-        "معاينة الزجاج والساعة التلات لوحات بقت تملأ العرض بالكامل (الطول بقى 551 بدل 489 على شاشة 1080) — مفيش فراغ على الجناب.",
-        "Photo Wide: بقت على نفس الصندوق المشترك، وبقت تعرض كارت الصورة بدل كارت الطقس اللي كان بيظهر بالغلط.",
-        "إطار المعاينة في الساعة العريضة والزجاج بقى 1dp زي بريرز بار بالظبط (كان 4 بكسل).",
-        "كل ده في المعاينة بس — الشاشة الرئيسية زي ما هي بالحرف.",
-        "بريرز بار والساعة مع المواقيت والأيام بالمواقيت وودجتس 2×2 ما اتلمسوش."
+        "معاينة الودجت بقيت رسمة واحدة على المقاس اللي بتتعرض بيه، بدل رسمتين زيادة على مقاس صغير كانوا بيترموا.",
+        "ده بيقلل شغل الرسم حوالي التلت للودجتس العريضة، وأكتر من النص للودجتس الصغيرة 2×2.",
+        "الشكل ما اتغيرش: نفس الكارت ونفس المقاس ونفس سمك الإطار.",
+        "الشاشة الرئيسية والجاليري ما اتلمسوش."
     ],
     "changes_en": [
-        "The glass and three-panel clock previews now fill the full width (height 551 instead of 489 on a 1080 screen), with no empty side margins.",
-        "Photo Wide is on the same shared box and shows its photo again instead of the weather card that appeared by mistake.",
-        "The preview frame on the wide clock and the glass widget is now 1dp, exactly like the Prayer Bar (it was 4 px).",
-        "All of this is in the preview only; the home screen is unchanged.",
-        "The Prayer Bar, the prayer-times widgets and the 2x2 widgets were not touched."
+        "A widget preview is now one render at the size it is shown, instead of two extra renders at a small size that were thrown away.",
+        "That cuts the drawing work by about a third for the wide widgets and more than half for the small 2x2 ones.",
+        "Nothing looks different: same card, same size, same frame thickness.",
+        "The home screen and the gallery were not touched."
     ],
     "delta": 0,
     "deltaText": ""
