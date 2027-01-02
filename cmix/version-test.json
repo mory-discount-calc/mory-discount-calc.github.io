@@ -1,17 +1,19 @@
 {
- "versionCode": 1032,
- "versionName": "1.5",
- "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1032.apk",
- "md5": "7c705d6ba62827e6276e6782a7c7fd3a",
- "size": 6779045,
+ "versionCode": 1033,
+ "versionName": "1.6",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1033.apk",
+ "md5": "1b324124a2233dd0ed3e44ed754909de",
+ "size": 7017362,
  "required": false,
- "notes_ar": "إصدار تجربة: نفس ملف 905 المنشور بالحرف، برقم إصدار 1032 بس عشان يتركب فوق 1031. اختبار هل الثقل من الكود الجديد ولا من تركيب جديد.",
- "notes_en": "Test build: exactly the published 905 APK, with version code 1032 only so it installs over 1031. Tests whether the heaviness comes from new code or a fresh install.",
+ "notes_ar": "صور الكروت القديمة بتتمسح أول ما التطبيق يفتح، وشفافية الساعة الكبيرة الافتراضية بقت 85 لأي تركيب جديد.",
+ "notes_en": "Old card image files are cleaned at startup, and the Big Clock default clock transparency is now 85 for fresh installs.",
  "changes_ar": [
-  "نفس 905 المنشور بالحرف، مفيش أي تعديل غير رقم الإصدار."
+  "تنضيف صور الكروت بتاعة الإصدارات القديمة أول ما التطبيق يفتح.",
+  "شفافية الساعة الكبيرة الافتراضية 85 بدل 68 (التركيب الجديد بس)."
  ],
  "changes_en": [
-  "Exactly the published 905 build; only the version code changed."
+  "Old-build card image files are deleted at app start.",
+  "Big Clock default clock transparency is 85 instead of 68 (fresh install only)."
  ],
  "delta": 0,
  "deltaText": ""
