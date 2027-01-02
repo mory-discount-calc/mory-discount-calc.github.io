@@ -1,22 +1,24 @@
 {
-  "versionCode": 1014,
-  "versionName": "1.6",
-  "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1014.apk",
-  "md5": "ba110f119ec3ac904d27919d5a5acc3c",
-  "size": 7041938,
-  "required": false,
-  "notes_ar": "خط \"No Music Playing\" في ودجت ميديا وايد بقى أصغر، والمسافة بينه وبين السطر اللي تحته بقت أوسع شوية. مفيش أي حاجة تانية اتغيرت.",
-  "notes_en": "The \"No Music Playing\" line in the Media Wide widget is smaller, with a wider gap to the line under it. Nothing else changed.",
-  "changes_ar": [
-    "ميديا وايد: اتشال القص اللي كان بيكسر رسم الكارت وصفحة المعاينة، فالكارت والصفحة رجعوا يرسموا زي الأول.",
-    "ميديا وايد: النوتة بقت متزحزحة 5% من ارتفاع الكارت لليمين، فالخط اللي كان بيعدي على حرف الدايرة مشي والنوتة بمقاسها.",
-    "الساعة الكبيرة: مفيش أي تغيير عن 1010."
-  ],
-  "changes_en": [
-    "Media Wide: the clipping that broke its drawing is gone, so the gallery card and the preview page render as before.",
-    "Media Wide: the note is shifted right by 5% of the card height, so the line that crossed the circle's edge is gone and the note keeps its size.",
-    "Big clock: no change from 1010."
-  ],
-  "delta": 0,
-  "deltaText": ""
+ "versionCode": 1015,
+ "versionName": "1.6",
+ "apk": "https://mory-discount-calc.github.io/cmix/CMix-v1.1015.apk",
+ "md5": "ac071a8ed8723cf59f5881ed108433ac",
+ "size": 7017362,
+ "required": false,
+ "notes_ar": "ودجت بطاريات الأجهزة: دايرة الساعة بقت بتقرأ الاتصال الحقيقي من النظام مع كل تحديث، فبتنوّر مع أي ساعة متوصلة فعلًا وبتطفي أول ما تفصل، مهما كان نوع الساعة. وتوصيل أو فصل أي جهاز تاني مابقاش بيأثر على الحلقة. مفيش أي حاجة تانية اتغيرت.",
+ "notes_en": "Device Batteries: the watch ring now reads the real connection from the system on every update, so it lights for any watch that is actually connected and goes dark when it disconnects, whatever the watch type. Connecting or disconnecting any other device no longer affects it. Nothing else changed.",
+ "changes_ar": [
+  "بطاريات الأجهزة: الحلقة بتسأل النظام عن الأجهزة المتوصلة فعلًا مع كل تحديث للودجت، فبتنوّر مع أي ساعة متوصلة.",
+  "بطاريات الأجهزة: فصل أي جهاز تاني (سماعة، كيبورد، تلفزيون) مابقاش يطفي دايرة الساعة.",
+  "بطاريات الأجهزة: قراءة بطارية الساعة بالبلوتوث اتشالت، فمفيش محاولة اتصال بالساعة كل شوية.",
+  "الساعة الكبيرة وميديا وايد وباقي الودجت: زي 1014 بالظبط."
+ ],
+ "changes_en": [
+  "Device Batteries: the ring asks the system which devices are really connected on every widget update, so it lights for any connected watch.",
+  "Device Batteries: disconnecting any other device (earbuds, keyboard, TV) no longer turns the watch ring off.",
+  "Device Batteries: the Bluetooth battery read for the watch is gone, so there is no connection attempt to the watch every few minutes.",
+  "Big Clock, Media Wide and every other widget: exactly as in 1014."
+ ],
+ "delta": 0,
+ "deltaText": ""
 }
